@@ -262,5 +262,6 @@
   $("start-btn").addEventListener("click", startRound);
   els.next.addEventListener("click", next);
   $("start-over-btn").addEventListener("click", startOver);
+  $("summary-start-over-btn").addEventListener("click", startOver);
   $("again-btn").addEventListener("click", startRound);
 })();
