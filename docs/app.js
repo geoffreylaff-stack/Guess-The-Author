@@ -178,7 +178,6 @@
       return li;
     }));
     els.reveal.hidden = true;
-    els.next.hidden = true;
     els.choices.querySelector("button").focus();
   }
 
@@ -209,7 +208,6 @@
     els.score.textContent = `Score: ${score}`;
     els.next.textContent = index + 1 < round.length ? "Next question" : "See results";
     els.reveal.hidden = false;
-    els.next.hidden = false;
     els.next.focus();
   }
 

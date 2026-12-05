@@ -144,11 +144,7 @@ kbd {
 .dates, .note { color: var(--muted); }
 .answer-work { margin: 0.15rem 0 0.5rem; }
 .answer-work cite { font-family: var(--serif); font-style: italic; font-size: 1.1rem; }
-.source { font-size: 0.9rem; margin: 0; }
-
-/* "Next question" on the left (once answered), "Start Over" always on the right. */
-.question-actions { display: flex; align-items: center; gap: 0.75rem; margin-top: 1rem; }
-.question-actions #start-over-btn { margin-left: auto; }
+.source { font-size: 0.9rem; margin: 0 0 1rem; }
 .source a { color: var(--accent); }
 
 button.primary {
@@ -162,20 +158,14 @@ button.primary {
   cursor: pointer;
 }
 button.primary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-button.primary[hidden], button.secondary[hidden] { display: none; }
 
-button.secondary {
-  font: inherit;
-  font-weight: 600;
-  background: transparent;
-  color: var(--accent);
-  border: 1px solid var(--accent);
-  border-radius: 8px;
-  padding: 0.6rem 1.1rem;
-  cursor: pointer;
-}
-button.secondary:hover { background: var(--paper); }
-button.secondary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+/* Next question on the left, Start Over on the right, same size and shape. */
+.reveal-actions { display: flex; align-items: center; gap: 0.75rem; }
+.reveal-actions #start-over-btn { margin-left: auto; }
+.reveal-actions button { white-space: nowrap; }
+/* Outlined variant: the border is drawn with an inset shadow so the box matches button.primary exactly. */
+button.primary.outline { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+button.primary.outline:hover { background: var(--paper); }
 
 .final-score { font-family: var(--serif); font-size: 1.5rem; margin: 0 0 1rem; }
 .review { padding-left: 1.25rem; margin: 0 0 1.25rem; }
