@@ -161,3 +161,67 @@ Granville-Barker,Waste,15788,1909,"privately performed 1907; this is the origina
 Fitch,The Climbers,16635,1905,first performed 1901,"verified: web (Bijou Theatre, 21 Jan 1901; Macmillan scan reads 'Published December, 1905'); Gutenberg text is a Samuel French reprint, copyright 1905 Little, Brown","_A drawing-room at the Hunters', handsomely",,play
 Jones,Dolly Reforming Herself,27271,1910,first performed 1908,"verified: Haymarket, 3 Nov 1908 (cast list in the text); publication year from the text's copyright line, 1910",SCENE: _Drawing-room at_ HARRY TELFER'S,^\s*Page \d+: ,play
 Gilbert,H.M.S. Pinafore,808,1878,first performed 1878,"partly verified: premiere 25 May 1878 (web); an 1878 libretto printing is a cataloguer's estimate (Morgan Library, '[1878?]'). Gutenberg #808 does not name its source edition",SCENE—Quarter-deck of H.M.S. Pinafore. Sailors,^IOLANTHE\s*$,play
+Swift,A Tale of a Tub,4737,1704,,verified: wikidata,I HERE present your Highness,^THE HISTORY OF MARTIN\.,novel
+Sterne,A Sentimental Journey,804,1768,,verified: wikidata,"THEY order, said I, this matter better in France",^\s+THE END,novel
+Shelley,The Last Man,18247,1826,,verified: wikidata,I visited Naples in the year 1818,^\s*THE END\.,novel
+Scott,Waverley,5998,1814,,verified: wikidata,The title of this work has not been chosen without,^\s*NOTES—Volume I\.,novel
+Thackeray,The History of Henry Esmond,2511,1852,,verified: wikidata,"The estate of Castlewood, in Virginia, which was given",,novel
+Stoker,The Snake's Pass,68966,1890,,verified: wikidata,Between two great mountains of grey and green,^\s*\[Colophon\],novel
+Alcott,Little Men,2788,1871,,"verified: web (Roberts Brothers 1871; LoC, HathiTrust)","Please, sir, is this Plumfield?",,novel
+Crane,Maggie: A Girl of the Streets,447,1893,quoted from Crane's revised text of 1896,"verified: web (1893 private printing; 1896 Appleton revision deletes the 'torn and greasy garments' paragraph, which this text lacks)",A very little boy stood upon a heap of gravel,,novel
+Chopin,Bayou Folk,46650,1894,,"verified: web (Houghton, Mifflin 1894; DocSouth)",One agreeable afternoon in late autumn two young men,,novel
+Farquhar,The Recruiting Officer,37012,1706,first performed 1706,"verified: web (Drury Lane premiere 8 Apr 1706, London Stage Database; Lintott 1706 edition)",Drum beats the Grenadier's March,^\s*THE END\.,play
+Sheridan,The Critic,7108,1781,first performed 1779,"verified: Britannica (produced 1779, published 1781)",SCENE I.--_A Room in_ DANGLE's _House_.,,play
+Pinero,Trelawny of the 'Wells',47561,1898,first performed 1898,"partly verified: premiere Jan 1898 (Court Theatre); earliest printing dated 1898 in some catalogues (Heinemann; Dramatic Publishing Co.), 1899 in others; the Gutenberg edition is dated 1899",The scene represents a sitting room on the first floor of a respectable,^\s*THE END\.,play
+Richardson,Clarissa,9296 9798 9881 10462 10799 11364 11889 12180 12398,1748,"published in instalments, 1747–48","verified: web (seven volumes, Dec 1747–Dec 1748; Britannica)","I am extremely concerned, my dearest friend, for the disturbances || My heart fluttered with the hope and the fear of seeing my mother || I write, because you enjoin me to do so. Love you still! || At length, my dearest Miss Howe, I am in London, and in my new lodgings. || Just returned from an airing with my charmer || No rest, says a text that I once heard preached upon || I write, my dearest creature, I cannot but write, to express my concern || I can write but just now a few lines. || The lady is still alive.",^POSTSCRIPT\s+REFERRED TO IN THE PREFACE|^\s*END OF VOL,novel
+Smollett,Roderick Random,4085,1748,,verified: wikidata,I was born in the northern part of this united kingdom,,novel
+Burney,Cecilia,6346 7146 7152,1782,,verified: web (July 1782; Wikipedia),"Peace to the spirits of my honoured parents || Unable to relieve herself from this perplexity, Cecilia || Scarce less unhappy in her decision",,novel
+Walpole,Hieroglyphic Tales,14098,1785,privately printed; published 1798,"verified: web (Strawberry Hill, T. Kirgate 1785; Works vol. IV, 1798)",As the invaluable present I am making to the world,^\s*FINIS\.,novel
+Radcliffe,The Romance of the Forest,64701,1791,,verified: web (Hookham and Carpenter 1791),When once sordid interest seizes on the heart,,novel
+Edgeworth,The Absentee,1473,1812,,verified: wikidata,Are you to be at Lady Clonbrony's gala next week?,,novel
+Meredith,The Ordeal of Richard Feverel,4412,1859,quoted from a later text; Meredith condensed the opening chapters in 1878,verified: web (1859 first edition; 1878 Kegan Paul revision per ODNB as quoted by Type & Forme); Gutenberg text is a 1905 printing,Some years ago a book was published under the title of,^\s*THE END,novel
+Gissing,The Odd Women,4313,1893,,verified: wikidata,"So to-morrow, Alice,",,novel
+Butler,Erewhon,1906,1872,quoted from Butler's revised and enlarged text of 1901,verified: wikidata + web (revised-edition preface dated 1901),"If the reader will excuse me, I will say nothing of my antecedents",,novel
+Braddon,Aurora Floyd,48020 48021 48022,1863,serialized 1862–63,verified: web (Temple Bar Jan 1862–Jan 1863; Tinsley 1863),"Faint streaks of crimson glimmer here and there amidst the rich || Talbot Bulstrode yielded at last to John's repeated invitations || Mr. William Dork, the constable, reached Doncaster",,novel
+Le Fanu,Carmilla,10007,1872,,verified: wikidata,Upon a paper attached to the Narrative which follows,^Other books by J\. Sheridan LeFanu,novel
+Haggard,She,3155,1887,,verified: wikidata,In giving to the world the record of what,,novel
+Jerome,Three Men on the Bummel,2183,1900,,verified: wikidata,"""What we want,"" said Harris, ""is a change.""",,novel
+Chesterton,The Innocence of Father Brown,204,1911,,verified: web (Cassell 1911; Spectator review Aug 1911),Between the silver ribbon of morning,,novel
+Bennett,Clayhanger,21249,1910,,verified: wikidata,Edwin Clayhanger stood on the steep-sloping,,novel
+Ford,Some Do Not...,64248,1924,,verified: wikidata,The two young men--they were of the English public official class--sat,^\s*THE END,novel
+Maugham,The Moon and Sixpence,222,1919,,verified: wikidata,I confess that when first I made acquaintance with Charles Strickland,,novel
+Wodehouse,The Inimitable Jeeves,59254,1923,,verified: wikidata,said Jeeves. He put the good old cup of tea softly,"^\+-{20,}",novel
+Buchan,Greenmantle,559,1916,,verified: wikidata,I had just finished breakfast and was filling my pipe,,novel
+Grahame,The Golden Age,291,1895,,verified: web (Stone & Kimball May 1895; John Lane),"Looking back to those days of old, ere the gate shut behind me",,novel
+Burnett,A Little Princess,146,1905,,verified: wikidata,"Once on a dark winter's day, when the yellow fog",,novel
+Cooper,The Deerslayer,3285,1841,,verified: wikidata,On the human imagination events produce the effects of time.,,novel
+Stowe,The Minister's Wooing,47958,1859,serialized 1858–59,verified: web (Atlantic Monthly Dec 1858–Dec 1859; Derby & Jackson / Sampson Low 1859),MRS. KATY SCUDDER had invited Mrs. Brown,^Transcriber’s Notes:,novel
+Howells,A Hazard of New Fortunes,4600,1890,,verified: wikidata,"""Now, you think this thing over, March,",^PG EDITOR'S BOOKMARKS:,novel
+Dreiser,Jennie Gerhardt,28988,1911,,verified: wikidata,"One morning, in the fall of 1880, a middle-aged woman, accompanied",^\s*THE END,novel
+Norris,The Octopus,268,1901,,verified: wikidata,"Just after passing Caraher's saloon, on the County Road",,novel
+Sinclair,Oil!,70379,1927,serialized 1926–27,verified: web (Daily Worker serial Jun 1926–Mar 1927; A. & C. Boni 1927); wikidata gives 1926,"The road ran, smooth and flawless, precisely fourteen feet wide",^\s*THE END,novel
+Lewis,Babbitt,1156,1922,,verified: wikidata,The towers of Zenith aspired above the morning mist,,novel
+Tarkington,Alice Adams,980,1921,,verified: wikidata,"The patient, an old-fashioned man, thought the nurse made a mistake",,novel
+Glasgow,Virginia,26316,1913,,"verified: web (Doubleday, Page 1913; DocSouth)","Toward the close of a May afternoon in the year 1884, Miss Priscilla",^\s*THE END,novel
+Chesnutt,The House Behind the Cedars,472,1900,,"verified: web (Houghton Mifflin, Oct 1900)",Time touches all things with destroying hand,,novel
+Dunbar,The Uncalled,25171,1898,,"verified: web (Dodd, Mead 1898)",It was about six o'clock of a winter's morning.,^\s*THE END,novel
+Hemingway,A Farewell to Arms,75201,1929,,verified: web (Scribner's Magazine May–Oct 1929; Scribner 1929),In the late summer of that year we lived in a house in a village that,^\s*THE END,novel
+Poe,The Narrative of Arthur Gordon Pym,51060,1838,"opening chapters printed in a magazine, 1837","verified: web (Southern Literary Messenger Jan–Feb 1837; Harper, July 1838)",Upon my return to the United States a few months ago,^\[Transcriber's Note:,novel
+O. Henry,Cabbages and Kings,2777,1904,,verified: wikidata,"They will tell you in Anchuria, that President Miraflores",,novel
+Bierce,In the Midst of Life,13334,1909,first collected as Tales of Soldiers and Civilians (dated 1891); quoted from Bierce's revised collected edition of 1909,"verified: web (Neale, Collected Works vol. II, 1909; first edition E.L.G. Steele, dated 1891)",One sunny afternoon in the autumn of the year 1861,,novel
+Saki,Beasts and Super-Beasts,269,1914,,verified: wikidata,Leonard Bilsiter was one of those people,,novel
+Mansfield,"Bliss, and Other Stories",44385,1920,,verified: web (Constable 1920),There was not an inch of room for Lottie and Kezia in the buggy.,^Transcriber’s Note,novel
+Jewett,Deephaven,15985,1877,,verified: web (James R. Osgood 1877),"I had been spending the winter in Boston, and Kate Lancaster and I",^SELECTED STORIES AND SKETCHES\s*$,novel
+Gilman,What Diantha Did,3016,1910,serialized 1909–10,verified: web (The Forerunner 1909–10; Charlton Co. 1910),The Warden house was more impressive in appearance than its neighbors.,,novel
+Anderson,Poor White,7414,1920,,verified: web (B. W. Huebsch 1920),Hugh McVey was born in a little hole of a town,,novel
+Irving,Tales of a Traveller,13514,1824,,verified: wikidata,The following adventures were related to me by the same nervous,,novel
+Schreiner,Trooper Peter Halket of Mashonaland,1431,1897,,verified: web (T. Fisher Unwin 1897),It was a dark night; a chill breath was coming from the east,,novel
+Franklin,Some Everyday Folk and Dawn,21659,1909,,verified: web (Blackwood 1909),The summer sun streamed meltingly down on the asphalted siding,^\s*THE END\.,novel
+Montgomery,The Blue Castle,67979,1926,,verified: wikidata,If it had not rained on a certain May morning,^\s*THE END,novel
+Leacock,Arcadian Adventures with the Idle Rich,4020,1914,,verified: web (John Lane 1914),The Mausoleum Club stands on the quietest corner,,novel
+Centlivre,The Stolen Heiress,36234,1703,first performed 1702,verified: web (Lincoln's Inn Fields 31 Dec 1702; Turner and Nutt [1703]),_Enter Count_ Gravello _and_ Rosco.,^TRANSCRIBER'S NOTE,play
+Granville-Barker,The Voysey Inheritance,35640,1909,first performed 1905,verified: web (Court Theatre 7 Nov 1905; Sidgwick & Jackson 1909),The Office of Voysey and Son is in the best part of Lincoln's Inn,^\s+WASTE\s*$,play
+Fitch,The Girl with the Green Eyes,19101,1905,first performed 1902,verified: web (Savoy Theatre NY 25 Dec 1902; Macmillan 1905),Three smart-looking SERVANTS are peering through the crack of the,^REPRESENTATIVE PLAYS,play
+Jones,Michael and His Lost Angel,47331,1896,first performed 1896,"verified: web (premiere Jan 1896; Macmillan, May 1896)",The Vicarage parlour at Cleveheddon. An old-fashioned,^Printed in the United States of America\.,play
+Gilbert,The Mikado,808,1885,first performed 1885,verified: web (Savoy 14 Mar 1885; Chappell libretto [1885]),SCENE.—Courtyard of Ko-Ko's Palace in Titipu.,^\s+CURTAIN\.,play
+Dryden,Marriage A-la-Mode,15349,1673,first performed 1672,"verified: Britannica + London Stage Database (performed 1672, published 1673)",SCENE I.--_Walks near the Court._,^\s+EPILOGUE\.,play
