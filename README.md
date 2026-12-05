@@ -62,6 +62,23 @@ except that whitespace is normalised and the underscores Gutenberg uses for ital
 Name filtering is automatic, so a name used only once or twice in a book can still slip through.
 Read new excerpts before publishing.
 
+## Reviewing excerpts
+
+Excerpts are chosen automatically, so a person should read them before they go live.
+
+1. `python3 build/make_review_sheet.py` writes `review/excerpt-review.xlsx`, with one row per
+   excerpt. The reviewer marks each row **keep** or **drop** (column H) and gives a reason for drops
+   (column I). Column G lists capitalised words in mid-sentence, which are the likeliest missed
+   names. Decisions already recorded are filled in.
+2. `python3 build/import_review.py path/to/excerpt-review.xlsx` copies the decisions into
+   `build/review.csv`, the permanent record. Rows left blank are ignored.
+3. `python3 build/build_excerpts.py` rebuilds the quiz. Dropped excerpts are never chosen again;
+   each is replaced by the next-best passage from the same part of the book.
+4. Run `make_review_sheet.py` again. The replacements appear with a blank Decision.
+
+Each excerpt's ID is derived from its work and text, so decisions stay attached to the right
+passage across rebuilds.
+
 ## Adding works
 
 1. Find the work's ebook number in the Gutenberg catalog (`build/pg_catalog.csv`, created by
