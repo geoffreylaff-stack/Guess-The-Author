@@ -537,8 +537,10 @@ ROMAN = r"(?=[MDCLXVI])M*(?:C[MD]|D?C{0,3})(?:X[CL]|L?X{0,3})(?:I[XV]|V?I{0,3})"
 NUMBER_HEADING = re.compile(rf"^(?:{ROMAN}|\d+)\.?$")
 ORDINALS = r"FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH"
 # "PART I.", "BOOK THE SECOND", "CANTO III", "THE FIRST BOOK", "SECOND SESTIAD": a division of the current poem.
-PART_HEADING = re.compile(rf"^(?:(?:THE )?(?:{ORDINALS}) )?(?:PART|BOOK|CANTO|SESTIAD|FYTTE|SECTION|DUAN)S?"
+PART_HEADING = re.compile(rf"^(?:(?:THE )?(?:{ORDINALS}) )?(?:PART|BOOK|CANTO|SESTIAD|FYTTE|SECTION|DUAN|ANTIPHONE)S?"
                           rf"(?: (?:THE )?(?:{ROMAN}|\d+|{ORDINALS}))?\.?$", re.I)
+# The divisions of a Pindaric ode: "STR. 2", "ANT. 1", "EPODE".
+ODE_PART = re.compile(r"^(?:STR|ANT|STROPHE|ANTISTROPHE)\.?(?: ?\d+\.?)?$|^EPODE\.?$", re.I)
 # Words of a collection's title that are not names and are not banned.
 GENERIC_TITLE_WORDS = set("""Poems Poem Other Songs Song Lyrics Lyric Ballads Ballad Verses Verse Sonnets Sonnet Book
 Books Series Second First Third Last Some Together With Collected Selected Lines Pieces Miscellaneous""".split())
@@ -596,7 +598,7 @@ def is_poem_verse(lines):
 
 def title_case(heading):
     """'ODE TO A NIGHTINGALE' -> 'Ode to a Nightingale'. Headings already in mixed case are kept."""
-    heading = re.sub(r"\s+", " ", heading).strip().rstrip(".")
+    heading = re.sub(r"\s+", " ", heading.replace("_", "")).strip().rstrip(".:;,")
     heading = re.sub(rf"^(?:\d+|{ROMAN})\.\s+(?=\S)", "", heading)  # "1. THE ARGUMENT OF HIS BOOK", "XIII. ADDRESSED TO HAYDON"
     letters = [c for c in heading if c.isalpha()]
     if not letters or sum(c.isupper() for c in letters) / len(letters) < 0.8:
@@ -605,12 +607,12 @@ def title_case(heading):
              "from", "as", "o'er", "into", "upon"}
     words = []
     for k, w in enumerate(heading.split(" ")):
-        if re.fullmatch(ROMAN + r"[.,:;]?", w):
-            words.append(w)
+        if re.fullmatch(ROMAN + r"[.,:;]?", w) or re.fullmatch(r"[(“‘\"']?(?:[A-Z]\.){2,}[)”’\"',]?", w):
+            words.append(w)  # "XIII.", "P.M."
         elif k > 0 and w.lower().rstrip(",;:") in small and words[-1].lower() != "or,":
             words.append(w.lower())
         else:
-            words.append(re.sub(r"(?:^|(?<=-))[A-Za-zÀ-ɏ]+", lambda m: m.group(0).capitalize(), w.lower()))
+            words.append(re.sub(r"(?:^|(?<=[-(“‘\"']))[A-Za-zÀ-ɏ]+", lambda m: m.group(0).capitalize(), w.lower()))
     return " ".join(words)
 
 
@@ -644,21 +646,28 @@ def split_poems(body, mode):
           "" - capitalised headings are poem titles (the last of several in a row).
     Flags after "+": "col0" - lines set flush left above indented verse are
           titles; "wrap" - lines indented deeper than a stanza's first line
-          continue the line above (long lines wrapped by the edition); "apparatus" - a
+          continue the line above (long lines wrapped by the edition); "wraplc" - the same,
+          only for deeper lines that start in lower case or are a word or two after a full
+          line (where verse itself indents some lines); "apparatus" - a
           block opening with "[" starts an editor's textual notes, which run to the
           next title set flush left (needs a "re:" mode); "stars" - a row of asterisks
           between poems starts a new poem, known by its first line (straight after a
           title it is only an ornament). Without "stars" such a row is only a break;
           "capsub" - a capitalised line set flush left with indented lines below it
-          in the same block is a title and its subtitle (the subtitle is not shown). Number-only headings are
+          in the same block is a title and its subtitle (the subtitle is not shown);
+          "numparts" - "II. OUTSIDE CHURCH" under a titled poem is its second part;
+          "speakers" - a heading used three times or more in the work ("BRIDE",
+          "GHOST") names a speaker in the current poem, not a new poem; "lead" - a
+          short block straight after a title that ends without punctuation ("felled
+          1879", "to a young child") is a subtitle or dedication, not verse. Number-only headings are
           parts of the current poem if it starts with part 1; otherwise each
           is a separate untitled poem, known by its first line."""
     # Only known flags at the very end count: a "re:" pattern may itself contain "+".
-    m = re.match(r"^(.*?)((?:\+(?:col0|wrap|apparatus|stars|capsub))*)$", mode, re.S)
+    m = re.match(r"^(.*?)((?:\+(?:col0|wraplc|wrap|apparatus|stars|capsub|numparts|speakers|lead))*)$", mode, re.S)
     mode, flags = m.group(1), set(filter(None, m.group(2).split("+")))
     blocks, col0, raws = [], set(), {}
     title_re = re.compile(mode[3:]) if mode.startswith("re:") else None
-    in_apparatus = False
+    in_apparatus, rejoined = False, set()
     body = re.sub(r"\[(?:Picture|Decoration)[^\]]*\]", " ", strip_editorial(body.replace("\r\n", "\n")))
     body = re.sub(r"(?<=\S)\[(?:[A-Z]|\*)\]", "", body)  # note references: "thyrse[C]", "Knight[*]"
     for block in re.split(r"\n\s*\n", body):
@@ -674,23 +683,33 @@ def split_poems(body, mode):
             if in_apparatus:
                 blocks.append(None)
                 continue
-        if "wrap" in flags:
+        if "wrap" in flags or "wraplc" in flags:
             # Long lines wrapped onto a deeper indent continue the line above.
             joined = [raw[0]]
             for r in raw[1:]:
-                if indent(r) >= indent(raw[0]) + 3:
+                if indent(r) >= indent(raw[0]) + 3 and ("wrap" in flags or r.strip()[:1].islower()
+                                                         or (len(r.strip()) <= 12 and len(joined[-1].rstrip()) >= 66)):
                     joined[-1] = joined[-1].rstrip() + " " + r.strip()
                 else:
                     joined.append(r)
+            if len(joined) < len(raw):
+                rejoined.add(len(blocks))  # verse with long lines, whatever their length
             raw = joined
         lines = [clean_verse_line(l) for l in raw]
         capsub = False
+        paren = next((i for i, l in enumerate(lines) if l.startswith("(")), None)
+        if paren and not mode.startswith("re:") and len(lines) <= 4 and is_heading(lines[:paren]) \
+                and re.fullmatch(r"\(.*\)[.:]?", " ".join(lines[paren:])):
+            lines, raw = lines[:paren], raw[:paren]  # "EMBARCATION" above "(Southampton Docks: October, 1899)"
         if "capsub" in flags and 1 < len(raw) <= 5 and indent(raw[0]) == 0 and is_heading(lines[:1]) \
                 and all(indent(r) >= 2 for r in raw[1:]):
             lines, raw = [lines[0].rstrip(",.;:")], raw[:1]  # "_LINES_," above "Composed at Grasmere..."
             capsub = True
         glossed = [r for r in raw if re.match(r"^\s*_[^_]+_,\s", r)]
         gloss = not capsub and raw[0] in glossed and (len(raw) <= 2 or len(glossed) * 2 >= len(raw) or not is_poem_verse(lines))
+        if len(raw) == 1 and indent(raw[0]) >= 25 and not mode.startswith("re:") and not is_heading(lines):
+            blocks.append(None)  # a right-set note below a poem: "Published in 'The Trumpet-Major,' 1880"
+            continue
         if (lines[0].startswith("[") and lines[-1].endswith("]")) or gloss \
                 or re.match(r"^\[[\w:.]+\]", lines[0]):
             blocks.append(None)  # an editor's note or gloss ("_Hock-cart_, the last cart from the harvest-field.")
@@ -734,6 +753,13 @@ def split_poems(body, mode):
     def flush():
         nonlocal stanzas
         if any(stanzas):
+            # Editions often set a poem's first word in capitals: "I CAUGHT this morning".
+            first = next(st for st in stanzas if st)
+            m = re.match(r"^([“‘\"'(]?(?:[AIO] )?)([A-Z][A-Z’']+)(?=[\s,;:!?.—-])(.*)$", first[0])
+            if m and re.search(r"[a-z]", m.group(3)):
+                # "I HAVE" -> "I have", "A BUGLER" -> "A bugler", but "O LORD" -> "O Lord"
+                word = m.group(2).lower() if m.group(1)[-2:] in ("I ", "A ") else m.group(2).capitalize()
+                first[0] = m.group(1) + word + m.group(3)
             name = title
             if mode == "single":
                 name = None
@@ -752,6 +778,8 @@ def split_poems(body, mode):
                  or re.fullmatch(ROMAN, w) for w in re.findall(r"[A-Za-z]+", title)):
             title = None  # a section heading such as "POEMS." or "SONNETS": poems below go by first line
 
+    heading_count = collections.Counter(
+        " ".join(b).upper().strip(" .") for b in blocks if isinstance(b, list) and is_heading(b))
     for k, lines in enumerate(blocks):
         if lines is None:
             stanzas.append(None)
@@ -764,12 +792,19 @@ def split_poems(body, mode):
         if k in col0:
             new_title(" ".join(lines))
             continue
-        m = custom.fullmatch(raws.get(k, "")) if custom and len(lines) <= 3 else None
+        m = custom.fullmatch(raws.get(k, "")) if custom and len(lines) <= 4 else None
         if m:
             new_title(m.group(1) if m.groups() else m.group(0))
             continue
+        if title and not any(stanzas) and len(lines) <= 2 and re.fullmatch(r"\(.*\)[.:]?", " ".join(lines)):
+            stanzas.append(None)  # "(TRIOLET)", "(1803)": a note below the title
+            continue
         if not is_heading(lines):
             pass
+        elif "speakers" in flags and title and heading_count[" ".join(lines).upper().strip(" .")] >= 3 \
+                and not GENERIC_TITLE_WORDS.issuperset(w.capitalize() for w in re.findall(r"[A-Za-z]+", " ".join(lines))):
+            stanzas.append(None)  # a speaker's name: a break in the current poem
+            continue
         elif custom:
             stanzas.append(None)  # with custom titles, other headings (sections, speakers) are breaks
             continue
@@ -780,7 +815,9 @@ def split_poems(body, mode):
             if not NUMBER_HEADING.match(" ".join(lines).replace(" ", "")):
                 stanzas.append(None)  # book or canto heading: a break; a stanza number is skipped
             continue
-        elif title and not untitled and (PART_HEADING.match(" ".join(lines)) or PART_HEADING.match(
+        elif title and not untitled and (PART_HEADING.match(" ".join(lines)) or ODE_PART.match(" ".join(lines))
+                or ("numparts" in flags and (m := re.match(rf"^({ROMAN})\.?\s+[A-Za-z]", " ".join(lines)))
+                    and roman_to_int(m.group(1)) > 1) or PART_HEADING.match(
                 re.sub(rf"^{re.escape(title)}\.?\s+", "", title_case(" ".join(lines)), flags=re.I))):
             # "PART II." or "MAUD PART II": a division of the current poem
             parts = True              # "PART II." of the current titled poem
@@ -809,7 +846,10 @@ def split_poems(body, mode):
             heading_text = text
             new_title(text)
             continue
-        if is_poem_verse(lines) or "wrap" in flags:  # rejoined long lines are verse however long
+        if "lead" in flags and title and not any(stanzas) and len(lines) <= 6 and re.search(r"[\w)]$", lines[-1]):
+            stanzas.append(None)  # "Foundered March 24. 1878": a subtitle below the title
+            continue
+        if is_poem_verse(lines) or "wrap" in flags or k in rejoined:  # rejoined long lines are verse however long
             stanzas.append(lines)
         else:
             stanzas.append(None)  # prose: never quoted, and breaks any run of verse

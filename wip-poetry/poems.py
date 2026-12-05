@@ -1,4 +1,4 @@
-"""poems.py ROWINDEX|TITLE-SUBSTRING [-v]  : show the poem split for a works.csv poetry row."""
+"""poems.py TITLE-SUBSTRING|=EXACT-TITLE [-v]  : show the poem split for a works.csv poetry row."""
 import sys, csv, re
 sys.path.insert(0, '/home/user/guess-the-author/build')
 import build_excerpts as B
@@ -6,8 +6,13 @@ here = B.here
 works = list(csv.DictReader(open(here / 'works.csv', encoding='utf-8')))
 authors = {r['author_key']: r for r in csv.DictReader(open(here / 'authors.csv', encoding='utf-8'))}
 key = sys.argv[1]
+author_key = None
+if ':' in key and not key.startswith('='):
+    author_key, key = key.split(':', 1)  # "Dickinson:=Poems"
 for w in works:
-    if w['form'] != 'poetry' or key.lower() not in w['title'].lower():
+    if author_key and w['author_key'] != author_key:
+        continue
+    if w['form'] != 'poetry' or not (w['title'] == key[1:] if key.startswith('=') else key.lower() in w['title'].lower()):
         continue
     text = ''
     starts = (w.get('start_marker') or '').split(' || ')

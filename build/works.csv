@@ -293,3 +293,13 @@ Longfellow,Evangeline,2039,1847,,,THIS is the forest primeval,,poetry,,single
 Longfellow,The Song of Hiawatha,30795,1855,,,^INTRODUCTION\.\s*$,^THE SKELETON IN ARMOR\.,poetry,,
 Whittier,Snow-Bound,20226,1866,,,^SNOW BOUND\.\s*$,,poetry,,single
 Whitman,Leaves of Grass,1322,1855,"First edition 1855; quoted from the text of the final edition (1891–92), which Whitman had revised and greatly enlarged.",,^BOOK I\.  INSCRIPTIONS,,poetry,,+col0+wrap
+Arnold,The Scholar-Gypsy,54985,1853,First published in Poems (1853); quoted from a later collected edition.,,^^_THE SCHOLAR-GYPSY\._,^_THYRSIS\._,poetry,,single
+Rossetti,Goblin Market and Other Poems,16950,1862,"Quoted from the collected Poems (1904), edited by W. M. Rossetti.",,"^GOBLIN MARKET, AND OTHER POEMS, 1862\s*$","^THE PRINCE'S PROGRESS, AND OTHER POEMS, 1866",poetry,,+speakers
+Rossetti,The Prince's Progress and Other Poems,16950,1866,"Quoted from the collected Poems (1904), edited by W. M. Rossetti.",,"^^THE PRINCE'S PROGRESS, AND OTHER POEMS, 1866","^MISCELLANEOUS POEMS, 1848-69",poetry,,
+Swinburne,Poems and Ballads,35402,1866,,,^A BALLAD OF LIFE\s*$,,poetry,^SONG BEFORE DEATH\s*$ >> ^ROCOCO\s*$ ;; ^MAY JANET\s*$ >> ^THE SEA-SWALLOWS\s*$ ;; ^ +EXPLICIT LAUS VENERIS\. >> ^THE TRIUMPH OF TIME\s*$ ;; ^THE MASQUE OF QUEEN BERSABE\s*$ >> ^ST\. DOROTHY\s*$,sub+wraplc
+Swinburne,Songs before Sunrise,4072,1871,,,^PRELUDE\s*$,^NOTES\s*$,poetry,^THE LITANY OF NATIONS\s*$ >> ^HERTHA\s*$,sub+numparts
+Dickinson,Poems,2678,1890,"Published after Dickinson's death; quoted from the 1890 text edited by Mabel Loomis Todd and T. W. Higginson, who regularised some of her wording and punctuation.",,^\s+LIFE\.\s*$,,poetry,,firstline
+Dickinson,"Poems, Second Series",2679,1891,"Published after Dickinson's death; quoted from the 1891 text edited by T. W. Higginson and Mabel Loomis Todd, who regularised some of her wording and punctuation.",,^\s+LIFE\.\s*$,,poetry,,firstline
+Hopkins,Poems,22403,1918,"Published after Hopkins's death, edited by Robert Bridges.",,^_EARLY POEMS_,^UNFINISHED POEMS,poetry,^To Christ our Lord_ >> ^I CAUGHT,re:_\d+\n([^\n]+?(?:(?<= of)\n[^\n]+?|(?<= we)\n[^\n]+?|(?<=Beautiful)\n[^\n]+?|\n(?=OF )[^\n]+?)?)[_:]?(?:\n[^\n]+)*+lead
+Hardy,Wessex Poems and Other Verses,3167,1898,Quoted from a 1919 Macmillan printing.,,^THE TEMPORARY THE ALL\s*$,,poetry,,
+Hardy,Poems of the Past and the Present,3168,1901,Quoted from a 1919 Macmillan printing.,,^WAR POEMS\s*$,^FOOTNOTES\s*$,poetry,"^IMITATIONS, ETC\.\s*$ >> ^RETROSPECT\s*$",

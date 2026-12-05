@@ -41,11 +41,36 @@ NEW = [
  ("Longfellow", "The Song of Hiawatha", "30795", "1855", P, "", r"^INTRODUCTION\.\s*$", r"^THE SKELETON IN ARMOR\.", ""),
  ("Whittier", "Snow-Bound", "20226", "1866", P, "single", r"^SNOW BOUND\.\s*$", "", ""),
  ("Whitman", "Leaves of Grass", "1322", "1855", P, "+col0+wrap", r"^BOOK I\.  INSCRIPTIONS", "", "First edition 1855; quoted from the text of the final edition (1891–92), which Whitman had revised and greatly enlarged."),
+ # --- Victorian batch ---
+ ("Arnold", "The Scholar-Gypsy", "54985", "1853", P, "single", r"^^_THE SCHOLAR-GYPSY\._", r"^_THYRSIS\._", "First published in Poems (1853); quoted from a later collected edition."),
+ ("Rossetti", "Goblin Market and Other Poems", "16950", "1862", P, "+speakers", r"^GOBLIN MARKET, AND OTHER POEMS, 1862\s*$", r"^THE PRINCE'S PROGRESS, AND OTHER POEMS, 1866", "Quoted from the collected Poems (1904), edited by W. M. Rossetti."),
+ ("Rossetti", "The Prince's Progress and Other Poems", "16950", "1866", P, "", r"^^THE PRINCE'S PROGRESS, AND OTHER POEMS, 1866", r"^MISCELLANEOUS POEMS, 1848-69", "Quoted from the collected Poems (1904), edited by W. M. Rossetti."),
+ ("Swinburne", "Poems and Ballads", "35402", "1866", P, "sub+wraplc", r"^A BALLAD OF LIFE\s*$", "", "",
+     # A song translated from the French and two folk ballads translated from Breton and
+     # Finnish; and two verse dramas whose speakers' names are set as headings.
+     r"^SONG BEFORE DEATH\s*$ >> ^ROCOCO\s*$ ;; ^MAY JANET\s*$ >> ^THE SEA-SWALLOWS\s*$ ;; "
+     r"^ +EXPLICIT LAUS VENERIS\. >> ^THE TRIUMPH OF TIME\s*$ ;; ^THE MASQUE OF QUEEN BERSABE\s*$ >> ^ST\. DOROTHY\s*$"),
+ ("Swinburne", "Songs before Sunrise", "4072", "1871", P, "sub+numparts", r"^PRELUDE\s*$", r"^NOTES\s*$", "",
+     r"^THE LITANY OF NATIONS\s*$ >> ^HERTHA\s*$"),  # its speakers (nations) are set as headings
+ ("Dickinson", "Poems", "2678", "1890", P, "firstline", r"^\s+LIFE\.\s*$", "", "Published after Dickinson's death; quoted from the 1890 text edited by Mabel Loomis Todd and T. W. Higginson, who regularised some of her wording and punctuation."),
+ ("Dickinson", "Poems, Second Series", "2679", "1891", P, "firstline", r"^\s+LIFE\.\s*$", "", "Published after Dickinson's death; quoted from the 1891 text edited by T. W. Higginson and Mabel Loomis Todd, who regularised some of her wording and punctuation."),
+ ("Hopkins", "Poems", "22403", "1918", P, # mode below
+     # "_12\nThe Windhover:" - a number, then the title in italics; a second line continues
+     # the title only after "of", "we" or "Beautiful" or before "OF" ("THE WRECK / OF THE
+     # DEUTSCHLAND"); otherwise further lines are a subtitle or dedication.
+     r"re:_\d+\n([^\n]+?(?:(?<= of)\n[^\n]+?|(?<= we)\n[^\n]+?|(?<=Beautiful)\n[^\n]+?|\n(?=OF )[^\n]+?)?)[_:]?(?:\n[^\n]+)*+lead",
+     r"^_EARLY POEMS_", r"^UNFINISHED POEMS", "Published after Hopkins's death, edited by Robert Bridges.",
+     r"^To Christ our Lord_ >> ^I CAUGHT"),  # a dedication set apart from its title
+ # --- Hardy to Yeats ---
+ ("Hardy", "Wessex Poems and Other Verses", "3167", "1898", P, "", r"^THE TEMPORARY THE ALL\s*$", "", "Quoted from a 1919 Macmillan printing."),
+ ("Hardy", "Poems of the Past and the Present", "3168", "1901", P, "", r"^WAR POEMS\s*$", r"^FOOTNOTES\s*$", "Quoted from a 1919 Macmillan printing.",
+     r"^IMITATIONS, ETC\.\s*$ >> ^RETROSPECT\s*$"),  # translations from Sappho, Catullus, Schiller, Heine, Hugo, Bembo
 ]
 STATUS = {}
 # (author_key, author_id, display_name, birth_year, born_display, died_display, gutenberg_name, dates_status)
 AUTHORS = []
 _A = [  # key, display, birth_year, born_display, died, catalog-surname-substring
+ ("Hardy", "Thomas Hardy", 1840, "1840", "1928", "Hardy, Thomas"),
  ("Spenser", "Edmund Spenser", 1552, "c. 1552", "1599", "Spenser, Edmund"),
  ("Sidney", "Philip Sidney", 1554, "1554", "1586", "Sidney, Philip"),
  ("Donne", "John Donne", 1572, "1572", "1631", "Donne, John"),
