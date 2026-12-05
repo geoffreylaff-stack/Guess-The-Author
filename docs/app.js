@@ -32,7 +32,7 @@
       "Alas, no. The answer is:",
       "A fair guess, but this is by:",
       "Not quite right. This one belongs to:",
-      "Not this one. The writer is:",
+      "Another hand entirely. The writer is:",
       "Good try, but the answer is:",
       "Not so. The pen behind it is:",
     ],
