@@ -1,0 +1,42 @@
+author_key,author_id,display_name,birth_year,born_display,died_display,gutenberg_name,dates_status
+Defoe,adefoe,Daniel Defoe,1660,c. 1660,1731,"Defoe, Daniel, 1661?-1731",uncertain birth; 1660 most often given (Britannica); Gutenberg says 1661?
+Swift,aswift,Jonathan Swift,1667,1667,1745,"Swift, Jonathan, 1667-1745",agree
+Fielding,afielding,Henry Fielding,1707,1707,1754,"Fielding, Henry, 1707-1754",agree
+Sterne,asterne,Laurence Sterne,1713,1713,1768,"Sterne, Laurence, 1713-1768",agree
+Goldsmith,agoldsmith,Oliver Goldsmith,1729,1728 or 1730,1774,"Goldsmith, Oliver, 1730?-1774",uncertain birth; sources split 1728 / 1730
+Austen,aausten,Jane Austen,1775,1775,1817,"Austen, Jane, 1775-1817",agree
+Shelley,ashelley,Mary Shelley,1797,1797,1851,"Shelley, Mary Wollstonecraft, 1797-1851",agree
+Scott,ascott,Walter Scott,1771,1771,1832,"Scott, Walter, 1771-1832",agree
+Dickens,adickens,Charles Dickens,1812,1812,1870,"Dickens, Charles, 1812-1870",agree
+"Brontë, Charlotte",abrontecharlotte,Charlotte Brontë,1816,1816,1855,"Brontë, Charlotte, 1816-1855",agree
+"Brontë, Emily",abronteemily,Emily Brontë,1818,1818,1848,"Brontë, Emily, 1818-1848",agree
+"Brontë, Anne",abronteanne,Anne Brontë,1820,1820,1849,"Brontë, Anne, 1820-1849",agree
+Eliot,aeliot,George Eliot,1819,1819,1880,"Eliot, George, 1819-1880",agree
+Hardy,ahardy,Thomas Hardy,1840,1840,1928,"Hardy, Thomas, 1840-1928",agree
+Gaskell,agaskell,Elizabeth Gaskell,1810,1810,1865,"Gaskell, Elizabeth Cleghorn, 1810-1865",agree
+Trollope,atrollope,Anthony Trollope,1815,1815,1882,"Trollope, Anthony, 1815-1882",agree
+Thackeray,athackeray,William Makepeace Thackeray,1811,1811,1863,"Thackeray, William Makepeace, 1811-1863",agree
+Collins,acollins,Wilkie Collins,1824,1824,1889,"Collins, Wilkie, 1824-1889",agree
+Carroll,acarroll,Lewis Carroll,1832,1832,1898,"Carroll, Lewis, 1832-1898",agree
+Stevenson,astevenson,Robert Louis Stevenson,1850,1850,1894,"Stevenson, Robert Louis, 1850-1894",agree
+Wilde,awilde,Oscar Wilde,1854,1854,1900,"Wilde, Oscar, 1854-1900",agree
+Doyle,adoyle,Arthur Conan Doyle,1859,1859,1930,"Doyle, Arthur Conan, 1859-1930",agree
+Stoker,astoker,Bram Stoker,1847,1847,1912,"Stoker, Bram, 1847-1912",agree
+Wells,awells,H. G. Wells,1866,1866,1946,"Wells, H. G. (Herbert George), 1866-1946",agree
+Kipling,akipling,Rudyard Kipling,1865,1865,1936,"Kipling, Rudyard, 1865-1936",agree
+Conrad,aconrad,Joseph Conrad,1857,1857,1924,"Conrad, Joseph, 1857-1924",agree
+Forster,aforster,E. M. Forster,1879,1879,1970,"Forster, E. M. (Edward Morgan), 1879-1970",agree
+Woolf,awoolf,Virginia Woolf,1882,1882,1941,"Woolf, Virginia, 1882-1941",agree
+Joyce,ajoyce,James Joyce,1882,1882,1941,"Joyce, James, 1882-1941",agree
+Lawrence,alawrence,D. H. Lawrence,1885,1885,1930,"Lawrence, D. H. (David Herbert), 1885-1930",agree
+Hawthorne,ahawthorne,Nathaniel Hawthorne,1804,1804,1864,"Hawthorne, Nathaniel, 1804-1864",agree
+Melville,amelville,Herman Melville,1819,1819,1891,"Melville, Herman, 1819-1891",agree
+Twain,atwain,Mark Twain,1835,1835,1910,"Twain, Mark, 1835-1910",agree
+James,ajames,Henry James,1843,1843,1916,"James, Henry, 1843-1916",agree
+Wharton,awharton,Edith Wharton,1862,1862,1937,"Wharton, Edith, 1862-1937",agree
+Alcott,aalcott,Louisa May Alcott,1832,1832,1888,"Alcott, Louisa May, 1832-1888",agree
+Crane,acrane,Stephen Crane,1871,1871,1900,"Crane, Stephen, 1871-1900",agree
+London,alondon,Jack London,1876,1876,1916,"London, Jack, 1876-1916",agree
+Chopin,achopin,Kate Chopin,1850,1850,1904,"Chopin, Kate, 1850-1904",agree
+Cather,acather,Willa Cather,1873,1873,1947,"Cather, Willa, 1873-1947",agree
+Fitzgerald,afitzgerald,F. Scott Fitzgerald,1896,1896,1940,"Fitzgerald, F. Scott (Francis Scott), 1896-1940",agree

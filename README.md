@@ -1,1 +1,69 @@
-# Guess-The-Author
+# Guess the Author
+
+A static quiz website. Each question shows a short passage quoted word for word from a classic
+English-language novel or story. The player picks the author from five options. After each answer
+the site shows the author's name and dates, plus the title and publication date of the work.
+
+The site is plain HTML, CSS and JavaScript (`site/`). It has no server and makes no network
+requests, so it can be hosted anywhere static, such as GitHub Pages, or opened straight from disk.
+
+## How the quiz data is made
+
+The quiz data (`site/data/quiz.js`) is generated once, offline, by the scripts in `build/`:
+
+1. **`fetch_texts.py`** downloads the plain-text editions listed in `works.csv` from the
+   Project Gutenberg mirror at `gutenberg.pglaf.org`, waiting 2 seconds between requests. It also
+   downloads Gutenberg's catalog CSV. Gutenberg's
+   [robot-access policy](https://www.gutenberg.org/policy/robot_access.html) forbids automated
+   access to www.gutenberg.org itself but permits mirrors and catalog downloads. Downloads are
+   cached in `build/cache/` (not committed) and never fetched twice.
+2. **`verify_wikidata.py`** cross-checks each work's publication year, and each author's birth and
+   death years, against Wikidata. It matches books by their Gutenberg ebook number (Wikidata
+   property P2034) and writes `wikidata_check.csv` for review.
+3. **`build_excerpts.py`** strips the Gutenberg header and footer and cuts each text to the
+   author's own words, starting at its opening words and skipping introductions by other people,
+   contents pages and bundled extra material. It then picks 12 excerpts per work, spread evenly
+   through the book, and writes `site/data/quiz.js`.
+
+```bash
+cd build
+python3 fetch_texts.py
+python3 verify_wikidata.py
+python3 build_excerpts.py
+```
+
+### Excerpt rules
+
+Excerpts are 1–4 whole sentences (150–380 characters) from a single paragraph. A passage is
+rejected if it:
+
+- contains dialogue (quotation marks);
+- contains a recurring proper noun (character or place names) or a word from the book's title;
+- comes from verse or a chapter epigraph (often written by someone else);
+- is mostly non-English, or contains headings, footnotes or illustration markers;
+- contains a racial or ethnic slur. This is an editorial choice; the passages are period text.
+
+Among the passages that survive, the script prefers narration with a varied vocabulary, so excerpts
+reflect the author's style rather than plot details. Text is verbatim from the Gutenberg edition,
+except that whitespace is normalised and the underscores Gutenberg uses for italics are removed.
+
+## Adding works
+
+1. Find the work's ebook number in the Gutenberg catalog (`build/pg_catalog.csv`, created by
+   `fetch_texts.py`).
+2. Add a row to `build/works.csv`. If the author is new, add a row to `build/authors.csv` too.
+   - `pub_display` is the year of first publication as a complete book. `pub_note` records earlier
+     serial publication, for example `serialized 1854–55`.
+   - `start_marker`: the work's opening words, used to skip front matter. Leave it empty to start
+     at the first "Chapter I" heading. For multi-file works, give one marker per file, separated by
+     ` || `.
+   - `end_marker`: optional; a regular expression marking where the author's text ends.
+3. Run the three scripts, then read the new excerpts in `site/data/quiz.js` before publishing.
+
+For works still under copyright, which Gutenberg mostly does not carry, short fair-use excerpts
+would need to be entered by hand. That path is not built yet.
+
+## Data status
+
+`build/works.csv` (`date_status`) and `build/authors.csv` (`dates_status`) record how each date was
+checked. Items marked **NEEDS CHECK** have not been verified against a source yet.
