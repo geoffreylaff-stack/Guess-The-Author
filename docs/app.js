@@ -27,7 +27,7 @@
     ],
     wrong: [
       "Not quite. The answer is:",
-      "Not this time. The author is:",
+      "Mistaken identity. The real author is:",
       "Close, but no. The author is:",
       "Alas, no. The answer is:",
       "A fair guess, but this is by:",
