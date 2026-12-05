@@ -3,7 +3,10 @@
 (function () {
   "use strict";
 
-  const ROUND_LENGTH = 10;
+  // Passages per round: the player picks one of these; the choice is remembered.
+  const ROUND_SIZES = [5, 10, 20, 30, 40, 50];
+  const DEFAULT_ROUND_SIZE = 10;
+  const ROUND_SIZE_KEY = "gta-round-size";
   const CHOICES = 5;
   // Distractors are drawn at random from the authors born nearest the correct one.
   const NEAREST_POOL = 10;
@@ -61,6 +64,7 @@
     next: $("next-btn"), finalScore: $("final-score"), review: $("review"),
   };
 
+  let roundLength = loadRoundSize();
   let round = [];
   let index = 0;
   let score = 0;
@@ -84,11 +88,32 @@
     try { localStorage.setItem(SEEN_KEY, JSON.stringify([...seen])); } catch { /* storage unavailable */ }
   }
 
-  // Pick ROUND_LENGTH excerpts, each from a different author, preferring ones not shown before.
+  function loadRoundSize() {
+    let n = DEFAULT_ROUND_SIZE;
+    try { n = Number(localStorage.getItem(ROUND_SIZE_KEY)) || n; } catch { /* storage unavailable */ }
+    return ROUND_SIZES.includes(n) ? n : DEFAULT_ROUND_SIZE;
+  }
+
+  // Both selectors (start screen and end-of-round screen) show the same setting.
+  const sizeSelects = [$("round-size"), $("round-size-again")];
+  function setRoundSize(n) {
+    roundLength = n;
+    for (const sel of sizeSelects) sel.value = String(n);
+    $("round-count").textContent = String(n);
+    try { localStorage.setItem(ROUND_SIZE_KEY, String(n)); } catch { /* storage unavailable */ }
+  }
+  for (const sel of sizeSelects) {
+    sel.replaceChildren(...ROUND_SIZES.map((n) => new Option(String(n), String(n))));
+    sel.addEventListener("change", () => setRoundSize(Number(sel.value)));
+  }
+
+  // Pick roundLength excerpts, each from a different author, preferring ones not shown before.
+  // When the unseen passages cover too few authors for a full round, start afresh.
   function buildRound() {
     let seen = loadSeen();
     let pool = data.excerpts.filter((e) => !seen.has(e.id));
-    if (pool.length < ROUND_LENGTH * 3) { seen = new Set(); pool = data.excerpts; }
+    const poolAuthors = new Set(pool.map((e) => works.get(e.work_id).author_id));
+    if (poolAuthors.size < roundLength || pool.length < roundLength * 3) { seen = new Set(); pool = data.excerpts; }
     const usedAuthors = new Set();
     const picked = [];
     for (const e of shuffle(pool)) {
@@ -96,7 +121,7 @@
       if (usedAuthors.has(authorId)) continue;
       usedAuthors.add(authorId);
       picked.push(e);
-      if (picked.length === ROUND_LENGTH) break;
+      if (picked.length === roundLength) break;
     }
     picked.forEach((e) => seen.add(e.id));
     saveSeen(seen);
@@ -221,6 +246,7 @@
     }
   });
 
+  setRoundSize(roundLength);
   $("start-btn").addEventListener("click", startRound);
   els.next.addEventListener("click", next);
   $("again-btn").addEventListener("click", startRound);
