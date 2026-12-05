@@ -34,7 +34,7 @@
       "Not quite right. This one belongs to:",
       "Another hand entirely. The writer is:",
       "Good try, but the answer is:",
-      "Not so. The pen behind it is:",
+      "Wrong shelf. The author is:",
     ],
   };
   const lastVerdict = { right: -1, wrong: -1 };
