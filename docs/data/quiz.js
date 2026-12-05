@@ -881,6 +881,146 @@ window.QUIZ_DATA = {
    "born": "1880",
    "died": "1956",
    "birth_year": 1880
+  },
+  {
+   "id": "aspenser",
+   "name": "Edmund Spenser",
+   "born": "c. 1552",
+   "died": "1599",
+   "birth_year": 1552
+  },
+  {
+   "id": "asidney",
+   "name": "Philip Sidney",
+   "born": "1554",
+   "died": "1586",
+   "birth_year": 1554
+  },
+  {
+   "id": "adonne",
+   "name": "John Donne",
+   "born": "1572",
+   "died": "1631",
+   "birth_year": 1572
+  },
+  {
+   "id": "aherrick",
+   "name": "Robert Herrick",
+   "born": "1591",
+   "died": "1674",
+   "birth_year": 1591
+  },
+  {
+   "id": "amilton",
+   "name": "John Milton",
+   "born": "1608",
+   "died": "1674",
+   "birth_year": 1608
+  },
+  {
+   "id": "apope",
+   "name": "Alexander Pope",
+   "born": "1688",
+   "died": "1744",
+   "birth_year": 1688
+  },
+  {
+   "id": "awheatley",
+   "name": "Phillis Wheatley",
+   "born": "c. 1753",
+   "died": "1784",
+   "birth_year": 1753
+  },
+  {
+   "id": "acowper",
+   "name": "William Cowper",
+   "born": "1731",
+   "died": "1800",
+   "birth_year": 1731
+  },
+  {
+   "id": "ablake",
+   "name": "William Blake",
+   "born": "1757",
+   "died": "1827",
+   "birth_year": 1757
+  },
+  {
+   "id": "awordsworth",
+   "name": "William Wordsworth",
+   "born": "1770",
+   "died": "1850",
+   "birth_year": 1770
+  },
+  {
+   "id": "acoleridge",
+   "name": "Samuel Taylor Coleridge",
+   "born": "1772",
+   "died": "1834",
+   "birth_year": 1772
+  },
+  {
+   "id": "abyron",
+   "name": "Lord Byron",
+   "born": "1788",
+   "died": "1824",
+   "birth_year": 1788
+  },
+  {
+   "id": "ashelleypercy",
+   "name": "Percy Bysshe Shelley",
+   "born": "1792",
+   "died": "1822",
+   "birth_year": 1792
+  },
+  {
+   "id": "akeats",
+   "name": "John Keats",
+   "born": "1795",
+   "died": "1821",
+   "birth_year": 1795
+  },
+  {
+   "id": "abrowningelizabeth",
+   "name": "Elizabeth Barrett Browning",
+   "born": "1806",
+   "died": "1861",
+   "birth_year": 1806
+  },
+  {
+   "id": "atennyson",
+   "name": "Alfred Tennyson",
+   "born": "1809",
+   "died": "1892",
+   "birth_year": 1809
+  },
+  {
+   "id": "abrowningrobert",
+   "name": "Robert Browning",
+   "born": "1812",
+   "died": "1889",
+   "birth_year": 1812
+  },
+  {
+   "id": "alongfellow",
+   "name": "Henry Wadsworth Longfellow",
+   "born": "1807",
+   "died": "1882",
+   "birth_year": 1807
+  },
+  {
+   "id": "awhittier",
+   "name": "John Greenleaf Whittier",
+   "born": "1807",
+   "died": "1892",
+   "birth_year": 1807
+  },
+  {
+   "id": "awhitman",
+   "name": "Walt Whitman",
+   "born": "1819",
+   "died": "1892",
+   "birth_year": 1819
   }
  ],
  "works": [
@@ -3734,6 +3874,392 @@ window.QUIZ_DATA = {
    "form": "essay",
    "gutenberg_ids": [
     "63022"
+   ]
+  },
+  {
+   "id": "w259",
+   "author_id": "aspenser",
+   "title": "The Shepheardes Calender",
+   "published": "1579",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "42607"
+   ]
+  },
+  {
+   "id": "w260",
+   "author_id": "aspenser",
+   "title": "The Faerie Queene",
+   "published": "1590",
+   "note": "Books I–III 1590; Books IV–VI 1596. Quoted from Book I.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "15272"
+   ]
+  },
+  {
+   "id": "w261",
+   "author_id": "asidney",
+   "title": "Astrophel and Stella",
+   "published": "1591",
+   "note": "Published after Sidney's death; written in the early 1580s.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "56375"
+   ]
+  },
+  {
+   "id": "w262",
+   "author_id": "ashakespeare",
+   "title": "Sonnets",
+   "published": "1609",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "1041"
+   ]
+  },
+  {
+   "id": "w263",
+   "author_id": "amarlowe",
+   "title": "Hero and Leander",
+   "published": "1598",
+   "note": "Published after Marlowe's death.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "18781"
+   ]
+  },
+  {
+   "id": "w265",
+   "author_id": "aherrick",
+   "title": "Hesperides",
+   "published": "1648",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "22421"
+   ]
+  },
+  {
+   "id": "w266",
+   "author_id": "amilton",
+   "title": "Paradise Lost",
+   "published": "1667",
+   "note": "Quoted from the first edition, in ten books; the second edition (1674) has twelve.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "20"
+   ]
+  },
+  {
+   "id": "w267",
+   "author_id": "amilton",
+   "title": "Paradise Regained",
+   "published": "1671",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "58"
+   ]
+  },
+  {
+   "id": "w268",
+   "author_id": "apope",
+   "title": "The Rape of the Lock",
+   "published": "1714",
+   "note": "A two-canto version appeared in 1712; the five-canto version of 1714 is quoted.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "9800"
+   ]
+  },
+  {
+   "id": "w269",
+   "author_id": "apope",
+   "title": "An Essay on Criticism",
+   "published": "1711",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "7409"
+   ]
+  },
+  {
+   "id": "w270",
+   "author_id": "apope",
+   "title": "An Essay on Man",
+   "published": "1733–34",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "2428"
+   ]
+  },
+  {
+   "id": "w271",
+   "author_id": "awheatley",
+   "title": "Poems on Various Subjects, Religious and Moral",
+   "published": "1773",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "409"
+   ]
+  },
+  {
+   "id": "w272",
+   "author_id": "acowper",
+   "title": "The Task",
+   "published": "1785",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "3698"
+   ]
+  },
+  {
+   "id": "w273",
+   "author_id": "ablake",
+   "title": "Songs of Innocence and of Experience",
+   "published": "1794",
+   "note": "Songs of Innocence appeared alone in 1789.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "1934"
+   ]
+  },
+  {
+   "id": "w274",
+   "author_id": "awordsworth",
+   "title": "Poems, in Two Volumes",
+   "published": "1807",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "8774",
+    "8824"
+   ]
+  },
+  {
+   "id": "w275",
+   "author_id": "acoleridge",
+   "title": "The Rime of the Ancient Mariner",
+   "published": "1798",
+   "note": "First published in Lyrical Ballads (1798); quoted from Coleridge's later revised text.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "151"
+   ]
+  },
+  {
+   "id": "w276",
+   "author_id": "acoleridge",
+   "title": "Christabel",
+   "published": "1816",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "8208"
+   ]
+  },
+  {
+   "id": "w277",
+   "author_id": "abyron",
+   "title": "Childe Harold's Pilgrimage",
+   "published": "1812–18",
+   "note": "Published in four cantos, 1812–18.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "5131"
+   ]
+  },
+  {
+   "id": "w278",
+   "author_id": "abyron",
+   "title": "Don Juan",
+   "published": "1819–24",
+   "note": "Published in parts, 1819–24.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "21700"
+   ]
+  },
+  {
+   "id": "w279",
+   "author_id": "ashelleypercy",
+   "title": "Alastor",
+   "published": "1816",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "4797"
+   ]
+  },
+  {
+   "id": "w280",
+   "author_id": "ashelleypercy",
+   "title": "Adonais",
+   "published": "1821",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "10119"
+   ]
+  },
+  {
+   "id": "w281",
+   "author_id": "akeats",
+   "title": "Poems",
+   "published": "1817",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "8209"
+   ]
+  },
+  {
+   "id": "w282",
+   "author_id": "akeats",
+   "title": "Endymion",
+   "published": "1818",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "24280"
+   ]
+  },
+  {
+   "id": "w283",
+   "author_id": "akeats",
+   "title": "Lamia, Isabella, The Eve of St. Agnes, and Other Poems",
+   "published": "1820",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "23684"
+   ]
+  },
+  {
+   "id": "w284",
+   "author_id": "abrowningelizabeth",
+   "title": "Sonnets from the Portuguese",
+   "published": "1850",
+   "note": "First published in Poems (1850).",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "2002"
+   ]
+  },
+  {
+   "id": "w285",
+   "author_id": "abrowningelizabeth",
+   "title": "Aurora Leigh",
+   "published": "1856",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "56621"
+   ]
+  },
+  {
+   "id": "w286",
+   "author_id": "atennyson",
+   "title": "In Memoriam A. H. H.",
+   "published": "1850",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "70950"
+   ]
+  },
+  {
+   "id": "w287",
+   "author_id": "atennyson",
+   "title": "Maud, and Other Poems",
+   "published": "1855",
+   "note": "Quoted from a later printing (\"A New Edition\").",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "56913"
+   ]
+  },
+  {
+   "id": "w288",
+   "author_id": "atennyson",
+   "title": "Idylls of the King",
+   "published": "1859–85",
+   "note": "The first four idylls appeared in 1859; the full sequence of twelve, quoted here, was completed in 1885.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "610"
+   ]
+  },
+  {
+   "id": "w289",
+   "author_id": "abrowningrobert",
+   "title": "The Pied Piper of Hamelin",
+   "published": "1842",
+   "note": "First published in Dramatic Lyrics (1842).",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "18343"
+   ]
+  },
+  {
+   "id": "w290",
+   "author_id": "abrowningrobert",
+   "title": "Christmas-Eve",
+   "published": "1850",
+   "note": "First published in Christmas-Eve and Easter-Day (1850).",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "6670"
+   ]
+  },
+  {
+   "id": "w291",
+   "author_id": "alongfellow",
+   "title": "Evangeline",
+   "published": "1847",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "2039"
+   ]
+  },
+  {
+   "id": "w292",
+   "author_id": "alongfellow",
+   "title": "The Song of Hiawatha",
+   "published": "1855",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "30795"
+   ]
+  },
+  {
+   "id": "w293",
+   "author_id": "awhittier",
+   "title": "Snow-Bound",
+   "published": "1866",
+   "note": "",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "20226"
+   ]
+  },
+  {
+   "id": "w294",
+   "author_id": "awhitman",
+   "title": "Leaves of Grass",
+   "published": "1855",
+   "note": "First edition 1855; quoted from the text of the final edition (1891–92), which Whitman had revised and greatly enlarged.",
+   "form": "poetry",
+   "gutenberg_ids": [
+    "1322"
    ]
   }
  ],
@@ -40937,6 +41463,4798 @@ window.QUIZ_DATA = {
    "work_id": "w258",
    "kind": "narration",
    "text": "Tolerate the spasmodic, the obscure, the fragmentary, the failure. Your help is invoked in a good cause. For I will make one final and surpassingly rash prediction--we are trembling on the verge of one of the great ages of English literature."
+  },
+  {
+   "id": "x55d09a6eed",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "A shepheard's boy, (no better do him call,)\nWhen winter's wasteful spite was almost spent,\nAll in a sunshine day, as did befall,\nLed forth his flock, that had been long ypent:\nSo faint they wox, and feeble in the fold,\nThat now unnethes their feet could them uphold.",
+   "poem": "Januarie"
+  },
+  {
+   "id": "x16c717432a",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "Thy waste bigness but cumbers the ground,\nAnd dirks the beauty of my blossoms round:\nThe mouldy moss, which thee accloyeth,\nMy cinnamon smell too much annoyeth:\nWherefore soon I rede thee hence remove,\nLest thou the price of my displeasure prove.'",
+   "poem": "Februarie"
+  },
+  {
+   "id": "xd1a90ca0f9",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "Flora now calleth forth each flower,\nAnd bids make ready Maia's bower\nThat new is uprist from bed:\nThen shall we sporten in delight,\nAnd learn with Lettice to wax light,\nThat scornfully looks askance;\nThen will we little Love awake,\nThat now sleepeth in Lethe lake,\nAnd pray him leaden our dance.",
+   "poem": "March"
+  },
+  {
+   "id": "xda6fc66036",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "Or is thy bagpipe broke, that sounds so sweet?\nOr art thou of thy loved lass forlorn?\nOr be thine eyes attemper'd to the year,\nQuenching the gasping furrows' thirst with rain?\nLike April shower, so stream the trickling tears\nAdown thy cheek, to quench thy thirsty pain.",
+   "poem": "April"
+  },
+  {
+   "id": "x47582e2b50",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "\"Ah! good young master,\" (then gan he cry,)\n\"Jesus bless that sweet face I espy,\nAnd keep your corpse from the careful stounds\nThat in my carrion carcase abounds.\"\nThe Kid, pitying his heaviness,\nAsked the cause of his great distress,\nAnd also who, and whence that he were.",
+   "poem": "May"
+  },
+  {
+   "id": "x30c78dd077",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "Then should my plaints, caus'd of discourtesy,\nAs messengers of this my painful plight,\nFly to my love where ever that she be,\nAnd pierce her heart with point of worthy wite,\nAs she deserves, that wrought so deadly spite.\nAnd thou, Menalcas! that by treachery\nDidst underfong my lass to wax so light,\nShouldst well be known for such thy villany.",
+   "poem": "June"
+  },
+  {
+   "id": "xf25e035d19",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "Here grows melampode every where,\nAnd terebinth, good for goats;\nThe one my madding kids to smear,\nThe next to heal their throats.\nHereto, the hills be nigher heaven,\nAnd then the passage eath;\nAs well can prove the piercing levin,\nThat seldom falls beneath.",
+   "poem": "July"
+  },
+  {
+   "id": "x897aa0149e",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "Thereby is a lamb in the wolvës jaws;\nBut see, how fast runneth the shepheard swain\nTo save the innocent from the beast's paws,\nAnd here with his sheephook hath him slain.\nTell me, such a cup hast thou ever seen?\nWell might it beseem any harvest queen.",
+   "poem": "August"
+  },
+  {
+   "id": "x49dfb0f24f",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "That such mischief graseth them among,\nAll for they casten too much of world's care,\nTo deck their dame, and enrich their heir;\nFor such encheason, if you go nigh,\nFew chimneys reeking you shall espy.\nThe fat ox, that wont lig in the stall,\nIs now fast stalled in their crumenall.",
+   "poem": "September"
+  },
+  {
+   "id": "x5c1551deea",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "Soon as thou 'ginn'st to set thy notes in frame,\nO how the rural routs to thee do cleave!\nSeemeth thou dost their soul of sense bereave,\nAll as the shepheard that did fetch his dame\nFrom Pluto's baleful bower withouten leave;\nHis music's might the hellish hound did tame.",
+   "poem": "October"
+  },
+  {
+   "id": "x56eb5c4ca1",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "But after Virtue gan for age to stoop,\nAnd mighty Manhood brought a bed of ease,\nThe vaunting poets found nought worth a pease\nTo put in press among the learned troop;\nThen gan the streams of flowing wits to cease,\nAnd sunbright honour penn'd in shameful coop.",
+   "poem": "October"
+  },
+  {
+   "id": "x56cb63261e",
+   "work_id": "w259",
+   "kind": "verse",
+   "text": "\"Dido is gone afore; (whose turn shall be the next?)\nThere lives she with the blessed gods in bliss,\nThere drinks she nectar with ambrosia mixt,\nAnd joys enjoys that mortal men do miss.\nThe honour now of highest gods she is,\nThat whilome was poor shepheards' pride,\nWhile here on earth she did abide.\nO happy herse!\nCease now, my song, my woe now wasted is;\nO joyful verse!\"",
+   "poem": "November"
+  },
+  {
+   "id": "x161ed3ff3f",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "And as she lay upon the durtie ground,\nHer huge long taile her den all overspred,\nYet was in knots and many boughtes upwound,\nPointed with mortall sting. Of her there bred\nA thousand yong ones, which she dayly fed,\nSucking upon her poisnous dugs, eachone\nOf sundry shapes, yet all ill favored:\nSoone as that uncouth light upon them shone,\nInto her mouth they crept, and suddain all were gone."
+  },
+  {
+   "id": "x73f250f42e",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "A little lowly Hermitage it was,\nDowne in a dale, hard by a forests side,\nFar from resort of people, that did pas\nIn travell to and froe: a little wyde\nThere was an holy Chappell edifyde,\nWherein the Hermite dewly wont to say\nHis holy things each morne and eventyde:\nThereby a Christall streame did gently play,\nWhich from a sacred fountaine welled forth alway."
+  },
+  {
+   "id": "x8a979eaac5",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "When those accursed messengers of hell,\nThat feigning dreame, and that faire-forged Spright\nCame to their wicked maister, and gan tell\nTheir bootelesse paines, and ill succeeding night:\nWho all in rage to see his skilfull might\nDeluded so, gan threaten hellish paine\nAnd sad Proserpines wrath, them to affright.\nBut when he saw his threatning was but vaine,\nHe cast about, and searcht his baleful bookes againe."
+  },
+  {
+   "id": "x05f15835d1",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "At last whenas the dreadfull passion\nWas overpast, and manhood well awake,\nYet musing at the straunge occasion,\nAnd doubting much his sence, he thus bespake;\nWhat voyce of damned Ghost from Limbo lake,\nOr guilefull spright wandring in empty aire,\nBoth which fraile men do oftentimes mistake,\nSends to my doubtfull eares these speaches rare,\nAnd ruefull plaints, me bidding guiltlesse bloud to spare?"
+  },
+  {
+   "id": "xfb6428ee9d",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "Now when Aldeboran was mounted hie\nAbove the shynie Cassiopeias chaire,\nAnd all in deadly sleepe did drowned lie,\nOne knocked at the dore, and in would fare;\nHe knocked fast, and often curst, and sware,\nThat readie entrance was not at his call:\nFor on his backe a heavy load he bare\nOf nightly stelths, and pillage severall,\nWhich he had got abroad by purchase criminall."
+  },
+  {
+   "id": "xac0a310e9c",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "O then too weake and feeble was the forse\nOf salvage beast, his puissance to withstand:\nFor he was strong, and of so mightie corse,\nAs ever wielded speare in warlike hand,\nAnd feates of armes did wisely understand.\nEftsoones he perced through his chaufed chest\nWith thrilling point of deadly yron brand,\nAnd launcht his Lordly hart: with death opprest\nHe roar'd aloud, whiles life forsooke his stubborne brest."
+  },
+  {
+   "id": "x1c2d1805d3",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "From worldly cares himselfe he did esloyne,\nAnd greatly shunned manly exercise,\nFrom every worke he chalenged essoyne,\nFor contemplation sake: yet otherwise,\nHis life he led in lawlesse riotise;\nBy which he grew to grievous malady;\nFor in his lustlesse limbs through evill guise\nA shaking fever raignd continually:\nSuch one was Idlenesse, first of this company."
+  },
+  {
+   "id": "xa0405ec4bb",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "His ruffin raiment all was staind with blood,\nWhich he had spilt, and all to rags yrent,\nThrough unadvized rashnesse woxen wood;\nFor of his hands he had no governement,\nNe car'd for bloud in his avengement:\nBut when the furious fit was overpast,\nHis cruell facts he often would repent;\nYet wilfull man he never would forecast,\nHow many mischieves should ensue his heedlesse hast."
+  },
+  {
+   "id": "x0090b6da37",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "Not all so satisfide, with greedie eye\nHe sought all round about, his thristie blade\nTo bath in bloud of faithlesse enemy;\nWho all that while lay hid in secret shade:\nHe standes amazed, how he thence should fade.\nAt last the trumpets Triumph sound on hie,\nAnd running Heralds humble homage made,\nGreeting him goodly with new victorie,\nAnd to him brought the shield, the cause of enmitie."
+  },
+  {
+   "id": "x57ea5be59e",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "A ruefull sight, as could be seene with eie;\nOf whom he learned had in secret wise\nThe hidden cause of their captivitie,\nHow mortgaging their lives to Covetise,\nThrough wastfull Pride and wanton Riotise,\nThey were by law of that proud Tyrannesse,\nProvokt with Wrath, and Envies false surmise,\nCondemned to that Dongeon mercilesse,\nWhere they should live in woe, and die in wretchednesse."
+  },
+  {
+   "id": "xef8c807813",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "The wyld woodgods arrived in the place,\nThere find the virgin dolefull desolate,\nWith ruffled rayments, and faire blubbred face,\nAs her outrageous foe had left her late;\nAnd trembling yet through feare of former hate:\nAll stand amazed at so uncouth sight,\nAnd gin to pittie her unhappie state;\nAll stand astonied at her beautie bright,\nIn their rude eyes unworthy of so wofull plight."
+  },
+  {
+   "id": "xeb1bc78ff3",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "He wondred at her wisedome heavenly rare,\nWhose like in womens wit he never knew;\nAnd when her curteous deeds he did compare,\nGan her admire, and her sad sorrowes rew,\nBlaming of Fortune, which such troubles threw,\nAnd joyd to make proofe of her crueltie,\nOn gentle Dame, so hurtlesse, and so trew:\nThenceforth he kept her goodly company,\nAnd learnd her discipline of faith and veritie."
+  },
+  {
+   "id": "xe578f42878",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "So growen great through arrogant delight\nOf th' high descent, whereof he was yborne,\nAnd through presumption of his matchlesse might,\nAll other powres and knighthood he did scorne.\nSuch now he marcheth to this man forlorne,\nAnd left to losse: his stalking steps are stayde\nUpon a snaggy Oke, which he had torne\nOut of his mothers bowelles, and it made\nHis mortall mace, wherewith his foeman he dismayde."
+  },
+  {
+   "id": "xefe6951b86",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "Well hoped I, and faire beginnings had,\nThat he my captive languor should redeeme,\nTill all unweeting, an Enchaunter bad\nHis sence abusd, and made him to misdeeme\nMy loyalty, not such as it did seeme;\nThat rather death desire, then such despight.\nBe judge ye heavens, that all things right esteeme,\nHow I him lov'd, and love with all my might,\nSo thought I eke of him, and thinke I thought aright."
+  },
+  {
+   "id": "x62dfe58ea7",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "Dismayed with so desperate deadly wound,\nAnd eke impatient of unwonted paine,\nHe lowdly brayd with beastly yelling sound,\nThat all the fields rebellowed againe;\nAs great a noyse, as when in Cymbrian plaine\nAn heard of Bulles, whom kindly rage doth sting,\nDo for the milkie mothers want complaine,\nAnd fill the fields with troublous bellowing,\nThe neighbour woods around with hollow murmur ring."
+  },
+  {
+   "id": "x8dece40cb2",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "Which when that Champion heard, with percing point\nOf pitty deare his hart was thrilled sore,\nAnd trembling horrour ran through every joynt\nFor ruth of gentle knight so fowle forlore:\nWhich shaking off, he rent that yron dore,\nWith furious force, and indignation fell;\nWhere entred in, his foot could find no flore,\nBut all a deepe descent, as darke as hell,\nThat breathed ever forth a filthie banefull smell."
+  },
+  {
+   "id": "xc7ecdb0ccd",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "But all in vaine: no fort can be so strong,\nNe fleshly brest can armed be so sound,\nBut will at last be wonne with battrie long,\nOr unawares at disadvantage found:\nNothing is sure, that growes on earthly ground:\nAnd who most trustes in arme of fleshly might,\nAnd boasts in beauties chaine not to be bound,\nDoth soonest fall in disaventrous fight,\nAnd yeeldes his caytive neck to victours most despight."
+  },
+  {
+   "id": "x2d0878d07c",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "From whom returning sad and comfortlesse,\nAs on the way together we did fare,\nWe met that villen (God from him me blesse)\nThat cursed wight, from whom I scapt whyleare,\nA man of hell, that cals himselfe Despaire:\nWho first us greets, and after faire areedes\nOf tydings strange, and of adventures rare:\nSo creeping close, as Snake in hidden weedes,\nInquireth of our states, and of our knightly deedes."
+  },
+  {
+   "id": "xc74bce4f3d",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "The knight was much enmoved with his speach,\nThat as a swords point through his hart did perse,\nAnd in his conscience made a secret breach,\nWell knowing true all that he did reherse,\nAnd to his fresh remembraunce did reverse\nThe ugly vew of his deformed crimes,\nThat all his manly powres it did disperse,\nAs he were charmed with inchaunted rimes,\nThat oftentimes he quakt, and fainted oftentimes."
+  },
+  {
+   "id": "x3616bbda3d",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "In ashes and sackcloth he did array\nHis daintie corse, proud humors to abate,\nAnd dieted with fasting every day,\nThe swelling of his wounds to mitigate,\nAnd made him pray both earely and eke late:\nAnd ever as superfluous flesh did rot\nAmendment readie still at hand did wayt,\nTo pluck it out with pincers firie whot,\nThat soone in him was left no one corrupted jot."
+  },
+  {
+   "id": "xe81172d6e1",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "Thence forward by that painfull way they pas,\nForth to an hill, that was both steepe and hy;\nOn top whereof a sacred chappell was,\nAnd eke a little Hermitage thereby,\nWherein an aged holy man did lye,\nThat day and night said his devotion,\nNe other worldly busines did apply;\nHis name was heavenly Contemplation;\nOf God and goodnesse was his meditation."
+  },
+  {
+   "id": "x13e8a7e235",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "His hideous tayle then hurled he about,\nAnd therewith all enwrapt the nimble thyes\nOf his froth-fomy steed, whose courage stout\nStriving to loose the knot that fast him tyes,\nHimselfe in streighter bandes too rash implyes,\nThat to the ground he is perforce constraynd\nTo throw his rider: who can quickly ryse\nFrom off the earth, with durty blood distaynd,\nFor that reprochfull fall right fowly he disdaynd."
+  },
+  {
+   "id": "x84f227d369",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "Tho when he saw no power might prevaile,\nHis trustie sword he cald to his last aid,\nWherewith he fiercely did his foe assaile,\nAnd double blowes about him stoutly laid,\nThat glauncing fire out of the yron plaid;\nAs sparckles from the Andvile use to fly,\nWhen heavy hammers on the wedge are swaid;\nTherewith at last he forst him to unty\nOne of his grasping feete, him to defend thereby."
+  },
+  {
+   "id": "x350cdc3ee8",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "Then gan triumphant Trompets sound on hie,\nThat sent to heaven the ecchoed report\nOf their new joy, and happie victorie\nGainst him, that had them long opprest with tort,\nAnd fast imprisoned in sieged fort.\nThen all the people, as in solemne feast,\nTo him assembled with one full consort,\nRejoycing at the fall of that great beast,\nFrom whose eternall bondage now they were releast."
+  },
+  {
+   "id": "xde2d4299f3",
+   "work_id": "w260",
+   "kind": "verse",
+   "text": "During the which there was an heavenly noise\nHeard sound through all the Pallace pleasantly,\nLike as it had bene many an Angels voice\nSinging before th' eternall Majesty,\nIn their trinall triplicities on hye;\nYet wist no creature whence that heavenly sweet\nProceeded, yet eachone felt secretly\nHimselfe thereby reft of his sences meet,\nAnd ravished with rare impression in his sprite."
+  },
+  {
+   "id": "x0ff8f34fa4",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "Some one his songs in Jove and Joves straunge tales attyres,\nBordered with Bulles and Swannes, poudered with golden raine:\nAnother humbler witte to shepheards pipe retyres,\nYet hiding royall blood, full oft in Rurall vaine."
+  },
+  {
+   "id": "xbbcf81e912",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "If that be sinne which doth the manners frame,\nWell stayed with trueth, in worde and faith of deede,\nReadie of wit, and fearing nought but shame;\nIf it be sin which in fixt hart dooth breede,\nA loathing of all lose unchastitie;\nThen love is sin, and let me sinfull bee."
+  },
+  {
+   "id": "xb97f6fb1b5",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "Poore passenger, passe now thereby I did,\nAnd staid pleasd with prospect of the place,\nWhile that black hue from me the bad guest hid,\nBut straight I saw motions of lightnings grace,\nAnd there descried the glisterings of his dart:\nBut ere I could flie thence, it pearst my hart."
+  },
+  {
+   "id": "x13b4ea3b80",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "And thus her hart escapes, but thus her eyes\nServe him with shot, her lips his Heralds are,\nHer brests his Tents, legges his tryumphall Chare,\nHerselfe his foode, her skin his Armour brave.\nAnd I but for because my prospect lyes:\nUpon that coast, am given up for slave."
+  },
+  {
+   "id": "xb5c17ee5ea",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "When he will play, then in her lips he is,\nWhere blushing red, that Loves selfe them do love,\nWith either lip he doth the other kisse\nBut when he will for quiets sake remove\nFrom all the world, her hart is then his roome:\nWhere well he knowes, no man to him can come."
+  },
+  {
+   "id": "x4e1b9e3ec9",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "What, have I thus betraide my libertie,\nCan those black beames, such burning marks engrave\nIn my free side, or am I borne a slave,\nWhose necke becomes such yoke of tyrannie?"
+  },
+  {
+   "id": "xed26d350bf",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "She heard my plaints, and did not onely heare.\nBut them, so sweet is she, most sweetly sing,\nWith that faire brest, making Woes darknes cleere,\nA prittie case I hoped her to bring,\nTo feele my griefe, and she with face and voice,\nSo sweetes my paines, that my paines me rejoyce."
+  },
+  {
+   "id": "xcb941d5869",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "Mine eyes, my light, my life, my hart alas,\nIf so great services may scorned be:\nYet let this thought thy Tygrish courage passe,\nThat I perhaps am somewhat kin to thee:\nSince in thine armes, if learn’d fame truth hath spred,\nThou bearst the Arrowe, I the Arrowhed."
+  },
+  {
+   "id": "xd92bd977f2",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "Oh how the pleasant ayres of true love bee\nInflicted by those vapours, which arise\nFrom out that noysome gulfe: which gaping lies\nBetweene the jawes of hellish Jelousey.\nA Monster, others harmes, selfe misery."
+  },
+  {
+   "id": "xc27417ab93",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "Nest of yong joyes, Scholemaster of delight,\nTeaching the meanes at once to take and give,\nThe friendly fray where blowes do wound and heale,\nThe prettie death while each in other live,\nPoore hopes first wealth a stage of promised weale."
+  },
+  {
+   "id": "xe8ab4f58d5",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "Out Traytour absence dar’st thou counsell mee\nFrom my deare Captainnesse to runne away,\nBecause in brave arraye here marcheth shee\nThat to winne mee oft showes a present paye.\nIs Faith so weake, or is such force in thee?"
+  },
+  {
+   "id": "x609d7232a8",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "But faine those friendly winds there would their stay\nHave made, but forst by Nature still to flie,\nFirst did with puffing kisse those Lockes display:\nShe so discovered, blusht. From window I\nWith sight thereof cride out; Ah faire disgrace,\nLet honours selfe to thee graunt highest place."
+  },
+  {
+   "id": "xa05a7c51bc",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "Have I caught my heavenly Juel\nTeaching Sleepe most faire to be:\nNow will I teach her, that she\nWhen shee wakes is too too cruell."
+  },
+  {
+   "id": "xf5915e83fb",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "Onely Joy, now here you are,\nFit to heare and ease my care:\nLet my whispering voyce obtaine\nSweete rewards for sharpest paine:\nTake me to thee, and thee to mee."
+  },
+  {
+   "id": "xcf3ca3e405",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "While favour fed my hope, delight with hope was brought,\nThought waited on delight, and speach did follow thought,\nThen drew my tongue and pen records unto thy glorie;\nI thought all words were lost that were not spent of thee,\nI thought each place was darke but where thy lights would be,\nAnd all eares worse than deaffe, that heard not out thy storie."
+  },
+  {
+   "id": "xeba763e103",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "O You that heare this voice,\nO you that see this face,\nSay whether of the choice,\nDeserves the better place,\nFeare not to judge this bate,\nFor it is voide of hate."
+  },
+  {
+   "id": "x67e809d62a",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "In a grove most rich of shade;\nWhere birds wanton Musicke made:\nMaie then yong his pide weeds shewing,\nNew perfumes with flowrs fresh growing."
+  },
+  {
+   "id": "xbb51cd57f9",
+   "work_id": "w261",
+   "kind": "verse",
+   "text": "O Deare Life, when shall it bee,\nThat mine eyes thine eyes shall see,\nAnd in them thy minde discover,\nWhether absence have had force\nThy remembrance to divorce\nFrom the image of thy Lover?"
+  },
+  {
+   "id": "xcdd1076fae",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Nature’s bequest gives nothing, but doth lend,\nAnd being frank she lends to those are free:\nThen, beauteous niggard, why dost thou abuse\nThe bounteous largess given thee to give?\nProfitless usurer, why dost thou use\nSo great a sum of sums, yet canst not live?",
+   "poem": "Sonnet 4"
+  },
+  {
+   "id": "x43b37e18c2",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Mark how one string, sweet husband to another,\nStrikes each in each by mutual ordering;\nResembling sire and child and happy mother,\nWho, all in one, one pleasing note do sing:\nWhose speechless song being many, seeming one,\nSings this to thee: ‘Thou single wilt prove none.’",
+   "poem": "Sonnet 8"
+  },
+  {
+   "id": "xf0b0b10fac",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "So should my papers, yellow’d with their age,\nBe scorn’d, like old men of less truth than tongue,\nAnd your true rights be term’d a poet’s rage\nAnd stretched metre of an antique song:\nBut were some child of yours alive that time,\nYou should live twice,—in it, and in my rhyme.",
+   "poem": "Sonnet 17"
+  },
+  {
+   "id": "x5f6034099c",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "O! let my looks be then the eloquence\nAnd dumb presagers of my speaking breast,\nWho plead for love, and look for recompense,\nMore than that tongue that more hath more express’d.",
+   "poem": "Sonnet 23"
+  },
+  {
+   "id": "x1e3311867a",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Thy bosom is endeared with all hearts,\nWhich I by lacking have supposed dead;\nAnd there reigns Love, and all Love’s loving parts,\nAnd all those friends which I thought buried.",
+   "poem": "Sonnet 31"
+  },
+  {
+   "id": "x232f243d4f",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "If thou survive my well-contented day,\nWhen that churl Death my bones with dust shall cover\nAnd shalt by fortune once more re-survey\nThese poor rude lines of thy deceased lover,\nCompare them with the bett’ring of the time,\nAnd though they be outstripp’d by every pen,\nReserve them for my love, not for their rhyme,\nExceeded by the height of happier men.",
+   "poem": "Sonnet 32"
+  },
+  {
+   "id": "x4b883314e4",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "O absence! what a torment wouldst thou prove,\nWere it not thy sour leisure gave sweet leave,\nTo entertain the time with thoughts of love,\nWhich time and thoughts so sweetly doth deceive,\nAnd that thou teachest how to make one twain,\nBy praising him here who doth hence remain.",
+   "poem": "Sonnet 39"
+  },
+  {
+   "id": "x27f80755e7",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "How careful was I when I took my way,\nEach trifle under truest bars to thrust,\nThat to my use it might unused stay\nFrom hands of falsehood, in sure wards of trust!\nBut thou, to whom my jewels trifles are,\nMost worthy comfort, now my greatest grief,\nThou best of dearest, and mine only care,\nArt left the prey of every vulgar thief.",
+   "poem": "Sonnet 48"
+  },
+  {
+   "id": "xbe6e224d76",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Not marble, nor the gilded monuments\nOf princes, shall outlive this powerful rhyme;\nBut you shall shine more bright in these contents\nThan unswept stone, besmear’d with sluttish time.",
+   "poem": "Sonnet 55"
+  },
+  {
+   "id": "x946123e0ee",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Time doth transfix the flourish set on youth\nAnd delves the parallels in beauty’s brow,\nFeeds on the rarities of nature’s truth,\nAnd nothing stands but for his scythe to mow:\nAnd yet to times in hope, my verse shall stand.\nPraising thy worth, despite his cruel hand.",
+   "poem": "Sonnet 60"
+  },
+  {
+   "id": "xe2a827b2d4",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Ah! wherefore with infection should he live,\nAnd with his presence grace impiety,\nThat sin by him advantage should achieve,\nAnd lace itself with his society?\nWhy should false painting imitate his cheek,\nAnd steel dead seeming of his living hue?",
+   "poem": "Sonnet 67"
+  },
+  {
+   "id": "xe18a36df07",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "But be contented: when that fell arrest\nWithout all bail shall carry me away,\nMy life hath in this line some interest,\nWhich for memorial still with thee shall stay.",
+   "poem": "Sonnet 74"
+  },
+  {
+   "id": "xe8a8fa09f8",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Why with the time do I not glance aside\nTo new-found methods, and to compounds strange?\nWhy write I still all one, ever the same,\nAnd keep invention in a noted weed,\nThat every word doth almost tell my name,\nShowing their birth, and where they did proceed?",
+   "poem": "Sonnet 76"
+  },
+  {
+   "id": "x54d654d7ea",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "He, nor that affable familiar ghost\nWhich nightly gulls him with intelligence,\nAs victors of my silence cannot boast;\nI was not sick of any fear from thence:\nBut when your countenance fill’d up his line,\nThen lacked I matter; that enfeebled mine.",
+   "poem": "Sonnet 86"
+  },
+  {
+   "id": "xc5e466d384",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Say that thou didst forsake me for some fault,\nAnd I will comment upon that offence:\nSpeak of my lameness, and I straight will halt,\nAgainst thy reasons making no defence.",
+   "poem": "Sonnet 89"
+  },
+  {
+   "id": "xb91ad409c9",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "How like a winter hath my absence been\nFrom thee, the pleasure of the fleeting year!\nWhat freezings have I felt, what dark days seen!\nWhat old December’s bareness everywhere!",
+   "poem": "Sonnet 97"
+  },
+  {
+   "id": "x27aa0fba0d",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "O! blame me not, if I no more can write!\nLook in your glass, and there appears a face\nThat over-goes my blunt invention quite,\nDulling my lines, and doing me disgrace.\nWere it not sinful then, striving to mend,\nTo mar the subject that before was well?",
+   "poem": "Sonnet 103"
+  },
+  {
+   "id": "x40a5319f52",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Now with the drops of this most balmy time,\nMy love looks fresh, and Death to me subscribes,\nSince, spite of him, I’ll live in this poor rime,\nWhile he insults o’er dull and speechless tribes:\nAnd thou in this shalt find thy monument,\nWhen tyrants’ crests and tombs of brass are spent.",
+   "poem": "Sonnet 107"
+  },
+  {
+   "id": "xf36f995cc9",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Or whether shall I say, mine eye saith true,\nAnd that your love taught it this alchemy,\nTo make of monsters and things indigest\nSuch cherubins as your sweet self resemble,\nCreating every bad a perfect best,\nAs fast as objects to his beams assemble?",
+   "poem": "Sonnet 114"
+  },
+  {
+   "id": "x374a85373a",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "That poor retention could not so much hold,\nNor need I tallies thy dear love to score;\nTherefore to give them from me was I bold,\nTo trust those tables that receive thee more:\nTo keep an adjunct to remember thee\nWere to import forgetfulness in me.",
+   "poem": "Sonnet 122"
+  },
+  {
+   "id": "xa84dc76df8",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Were’t aught to me I bore the canopy,\nWith my extern the outward honouring,\nOr laid great bases for eternity,\nWhich proves more short than waste or ruining?\nHave I not seen dwellers on form and favour\nLose all and more by paying too much rent\nFor compound sweet; forgoing simple savour,\nPitiful thrivers, in their gazing spent?",
+   "poem": "Sonnet 125"
+  },
+  {
+   "id": "x956e22d1ed",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Shall will in others seem right gracious,\nAnd in my will no fair acceptance shine?\nThe sea, all water, yet receives rain still,\nAnd in abundance addeth to his store;\nSo thou, being rich in ‘Will,’ add to thy ‘Will’\nOne will of mine, to make thy large will more.",
+   "poem": "Sonnet 135"
+  },
+  {
+   "id": "x74f03f9dc4",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "Let me excuse thee: ah! my love well knows\nHer pretty looks have been mine enemies;\nAnd therefore from my face she turns my foes,\nThat they elsewhere might dart their injuries:\nYet do not so; but since I am near slain,\nKill me outright with looks, and rid my pain.",
+   "poem": "Sonnet 139"
+  },
+  {
+   "id": "xf8bdf86759",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "My love is as a fever longing still,\nFor that which longer nurseth the disease;\nFeeding on that which doth preserve the ill,\nThe uncertain sickly appetite to please.",
+   "poem": "Sonnet 147"
+  },
+  {
+   "id": "x8a8aa1ea34",
+   "work_id": "w262",
+   "kind": "verse",
+   "text": "To make me give the lie to my true sight,\nAnd swear that brightness doth not grace the day?\nWhence hast thou this becoming of things ill,\nThat in the very refuse of thy deeds\nThere is such strength and warrantise of skill,\nThat, in my mind, thy worst all best exceeds?",
+   "poem": "Sonnet 150"
+  },
+  {
+   "id": "xc9bec00e1a",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "Buskins of shells, all silvered used she,\nAnd branched with blushing coral to the knee;\nWhere sparrows perched of hollow pearl and gold,\nSuch as the world would wonder to behold.\nThose with sweet water oft her handmaid fills,\nWhich, as she went, would chirrup through the bills."
+  },
+  {
+   "id": "x6a372b1653",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "His dangling tresses, that were never shorn,\nHad they been cut, and unto Colchos borne,\nWould have allured the vent’rous youth of Greece\nTo hazard more than for the golden fleece.\nFair Cynthia wished his arms might be her sphere;\nGrief makes her pale, because she moves not there."
+  },
+  {
+   "id": "x69dcebb2fe",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "For every street like to a firmament\nGlistered with breathing stars who, where they went,\nFrighted the melancholy earth which deemed\nEternal heaven to burn, for so it seemed,\nAs if another Phaeton had got\nThe guidance of the sun’s rich chariot."
+  },
+  {
+   "id": "x5bc87bb785",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "The walls were of discoloured jasper stone\nWherein was Proteus carved, and o’erhead\nA lively vine of green sea agate spread,\nWhere by one hand lightheaded Bacchus hung,\nAnd, with the other, wine from grapes out wrung.\nOf crystal shining fair the pavement was."
+  },
+  {
+   "id": "x7d09d7bc86",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "It lies not in our power to love or hate,\nFor will in us is overruled by fate.\nWhen two are stripped, long ere the course begin\nWe wish that one should lose, the other win.\nAnd one especially do we affect\nOf two gold ingots like in each respect.\nThe reason no man knows; let it suffice\nWhat we behold is censured by our eyes.\nWhere both deliberate, the love is slight:\nWho ever loved, that loved not at first sight?"
+  },
+  {
+   "id": "x294e307349",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "A diamond set in lead his worth retains;\nA heavenly nymph, beloved of human swains,\nReceives no blemish, but ofttimes more grace;\nWhich makes me hope, although I am but base:\nBase in respect of thee, divine and pure,\nDutiful service may thy love procure."
+  },
+  {
+   "id": "xbf21101513",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "Thee as a holy idiot doth she scorn\nFor thou in vowing chastity hast sworn\nTo rob her name and honour, and thereby\nCommitt’st a sin far worse than perjury,\nEven sacrilege against her deity,\nThrough regular and formal purity.\nTo expiate which sin, kiss and shake hands."
+  },
+  {
+   "id": "x20c0152a44",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "Thereat she smiled and did deny him so,\nAs put thereby, yet might he hope for moe.\nWhich makes him quickly re-enforce his speech,\nAnd her in humble manner thus beseech."
+  },
+  {
+   "id": "x8e98672886",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "Maids are not won by brutish force and might,\nBut speeches full of pleasure, and delight.\nAnd, knowing Hermes courted her, was glad\nThat she such loveliness and beauty had\nAs could provoke his liking, yet was mute\nAnd neither would deny nor grant his suit."
+  },
+  {
+   "id": "x5fdeaba5a3",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "The mirthful god of amorous pleasure smiled\nTo see how he this captive nymph beguiled.\nFor hitherto he did but fan the fire,\nAnd kept it down that it might mount the higher.\nNow waxed she jealous lest his love abated,\nFearing her own thoughts made her to be hated."
+  },
+  {
+   "id": "x59cf2ab016",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "Like as the sun in a diameter\nFires and inflames objects removed far,\nAnd heateth kindly, shining laterally,\nSo beauty sweetly quickens when ’tis nigh,\nBut being separated and removed,\nBurns where it cherished, murders where it loved."
+  },
+  {
+   "id": "x33c4f49322",
+   "work_id": "w263",
+   "kind": "verse",
+   "text": "And now she lets him whisper in her ear,\nFlatter, entreat, promise, protest and swear;\nYet ever, as he greedily assayed\nTo touch those dainties, she the harpy played,\nAnd every limb did, as a soldier stout,\nDefend the fort, and keep the foeman out."
+  },
+  {
+   "id": "xf860f200ed",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "There with the reed thou mayst express\nThe shepherd's fleecy happiness,\nAnd with thy eclogues intermix\nSome smooth and harmless bucolics.\nThere on a hillock thou mayst sing\nUnto a handsome shepherdling,\nOr to a girl, that keeps the neat,\nWith breath more sweet than violet.",
+   "poem": "To His Muse"
+  },
+  {
+   "id": "x45f441dc91",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "More discontents I never had\nSince I was born than here,\nWhere I have been, and still am sad,\nIn this dull Devonshire;\nYet, justly too, I must confess\nI ne'er invented such\nEnnobled numbers for the press,\nThan where I loathed so much.",
+   "poem": "Discontents in Devon"
+  },
+  {
+   "id": "x734dfef786",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "All things decay with time: the forest sees\nThe growth and downfall of her aged trees;\nThat timber tall, which threescore lusters stood\nThe proud dictator of the state-like wood,--\nI mean (the sovereign of all plants) the oak--\nDroops, dies, and falls without the cleaver's stroke.",
+   "poem": "All Things Decay and Die"
+  },
+  {
+   "id": "xb1b15f0460",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Who with his looks, too, can appease\nThe ruffling winds and raging seas,\nIn midst of all their outrages.\n\nThis, this a virtuous man can do,\nSail against rocks, and split them too;\nAy, and a world of pikes pass through.",
+   "poem": "His Cavalier"
+  },
+  {
+   "id": "x4c567f0866",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Nor are thy daily and devout affairs\nAttended with those desp'rate cares\nTh' industrious merchant has; who, for to find\nGold, runneth to the Western Inde,\nAnd back again, tortured with fears, doth fly,\nUntaught to suffer poverty.",
+   "poem": "A Country-Life: to His Brother, Mr. Tho. Herrick"
+  },
+  {
+   "id": "x55f4e95329",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "But we, as fearless of the sun,\nAs faultless, will not wish undone\nWhat now is done, since where no sin\nUnbolts the door, no shame comes in.\nThen, comely and most fragrant maid,\nBe you more wary than afraid\nOf these reports, because you see\nThe fairest most suspected be.",
+   "poem": "The Suspicion upon His Over-Much Familiarity with a Gentlewoman"
+  },
+  {
+   "id": "x4874b7b923",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "And now the yellow veil at last\nOver her fragrant cheek is cast.\nNow seems she to express\nA bashful willingness:\nShowing a heart consenting,\nAs with a will repenting.\nThen gently lead her on\nWith wise suspicion;\nFor that, matrons say, a measure\nOf that passion sweetens pleasure.",
+   "poem": "An Epithalamy to Sir Thomas Southwell and His Lady"
+  },
+  {
+   "id": "x029f894175",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Thy azure robe I did behold\nAs airy as the leaves of gold,\nWhich, erring here, and wandering there,\nPleas'd with transgression ev'rywhere:\nSometimes 'twould pant, and sigh, and heave,\nAs if to stir it scarce had leave:\nBut, having got it, thereupon\n'Twould make a brave expansion.",
+   "poem": "Julia's Petticoat"
+  },
+  {
+   "id": "x65666190f3",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Like to a bride, come forth, my book, at last,\nWith all thy richest jewels overcast;\nSay, if there be, 'mongst many gems here, one\nDeserveless of the name of paragon;\nBlush not at all for that, since we have set\nSome pearls on queens that have been counterfeit.",
+   "poem": "To His Book"
+  },
+  {
+   "id": "xf4daf3d09c",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Thou'st dar'd too far; but, fury, now forbear\nTo give the least disturbance to her hair:\nBut less presume to lay a plait upon\nHer skin's most smooth and clear expansion.\n'Tis like a lawny firmament as yet,\nQuite dispossess'd of either fray or fret.",
+   "poem": "To the Fever, Not to Trouble Julia"
+  },
+  {
+   "id": "xde7a33d403",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "For sanctity they have to these\nTheir curious copes and surplices\nOf cleanest cobweb hanging by\nIn their religious vestery.",
+   "poem": "The Temple"
+  },
+  {
+   "id": "xaa9b017b16",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Some bless the cart, some kiss the sheaves,\nSome prank them up with oaken leaves:\nSome cross the fill-horse, some with great\nDevotion stroke the home-borne wheat:\nWhile other rustics, less attent\nTo prayers than to merriment,\nRun after with their breeches rent.",
+   "poem": "The Hock-Cart or Harvest Home. to the Right Honourable Mildmay, Earl of Westmoreland"
+  },
+  {
+   "id": "x7d7c836da6",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Why do not all fresh maids appear\nTo work love's sampler only here,\nWhere spring-time smiles throughout the year?\nAre not here rosebuds, pinks, all flowers\nNature begets by th' sun and showers,\nMet in one hearse-cloth to o'erspread\nThe body of the under-dead?",
+   "poem": "Upon the Death of His Sparrow. an Elegy"
+  },
+  {
+   "id": "xe472a07422",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "All now is hushed in silence: midwife-moon\nWith all her owl-eyed issue begs a boon,\nWhich you must grant; that's entrance; with\nWhich extract, all we can call pith\nAnd quintessence\nOf planetary bodies, so commence,\nAll fair constellations\nLooking upon ye, that two nations,\nSpringing from two such fires\nMay blaze the virtue of their sires.",
+   "poem": "A Nuptial Song or Epithalamy on Sir Clipseby Crew and His Lady"
+  },
+  {
+   "id": "xca06e2e5bf",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "For having now my journey done,\nJust at the setting of the sun,\nHere I have found a chamber fit,\nGod and good friends be thanked for it,\nWhere if I can a lodger be,\nA little while from tramplers free,\nAt my up-rising next I shall,\nIf not requite, yet thank ye all.",
+   "poem": "On Himself"
+  },
+  {
+   "id": "xceefee8e3c",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Believe, young man, all those were tears\nBy wretched wooers sent,\nIn mournful hyacinths and rue,\nThat figure discontent;\nWhich when not warmed by her view,\nBy cold neglect, each one\nCongeal'd to pearl and stone;\nWhich precious spoils upon her\nShe wears as trophies of her honour.",
+   "poem": "The Admonition"
+  },
+  {
+   "id": "xc190412a7d",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Nor suffer you the poets to sit cold,\nBut warm their wits and turn their lines to gold.\nOthers there be who righteously will swear\nThose smooth-paced numbers amble everywhere,\nAnd these brave measures go a stately trot;\nLove those, like these, regard, reward them not.",
+   "poem": "To the Right Honourable Philip, Earl of Pembroke and Montgomery"
+  },
+  {
+   "id": "xa97232c94c",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Frolic virgins once these were,\nOver-loving, living here;\nBeing here their ends denied,\nRan for sweethearts mad, and died.\nLove, in pity of their tears,\nAnd their loss in blooming years,\nFor their restless here-spent hours,\nGave them heart's-ease turn'd to flowers.",
+   "poem": "How Pansies or Heart's-Ease Came First"
+  },
+  {
+   "id": "x55e289a75d",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Nor think these ages that do hoarsely sing\nThe farting tanner and familiar king,\nThe dancing friar, tatter'd in the bush;\nThose monstrous lies of little Robin Rush,\nTom Chipperfeild, and pretty lisping Ned,\nThat doted on a maid of gingerbread;\nThe flying pilchard and the frisking dace,\nWith all the rabble of Tim Trundell's race\n(Bred from the dunghills and adulterous rhymes),\nShall live, and thou not superlast all times.",
+   "poem": "To His Book"
+  },
+  {
+   "id": "xd1737e994b",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Upon this convex all the flowers\nNature begets by th' sun and showers,\nAre to a wild digestion brought,\nAs if love's sampler here was wrought:\nOr Citherea's ceston, which\nAll with temptation doth bewitch.",
+   "poem": "Oberon's Palace"
+  },
+  {
+   "id": "xe2a991aabd",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "So Medullina fell; yet none\nOf these had imputation\nFor the least trespass, 'cause the mind\nHere was not with the act combin'd.\nThe body sins not, 'tis the will\nThat makes the action, good or ill.\nAnd if thy fall should this way come,\nTriumph in such a martyrdom.",
+   "poem": "The Jimmall Ring or True-Love Knot"
+  },
+  {
+   "id": "x870d5c1291",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Since to the country first I came\nI have lost my former flame:\nAnd, methinks, I not inherit,\nAs I did, my ravish'd spirit.\nIf I write a verse or two,\n'Tis with very much ado;\nIn regard I want that wine\nWhich should conjure up a line.",
+   "poem": "To Sir Clipseby Crew"
+  },
+  {
+   "id": "x6e2ccbaad0",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "What though the heaven be lowering now,\nAnd look with a contracted brow?\nWe shall discover, by-and-by,\nA repurgation of the sky;\nAnd when those clouds away are driven,\nThen will appear a cheerful heaven.",
+   "poem": "Hope Well and Have Well: or, Fair After Foul Weather"
+  },
+  {
+   "id": "xde4042767b",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "One chief transgression is, among the rest,\nBecause with flowers her temple was not dressed;\nThe next, because her altars did not shine\nWith daily fires; the last, neglect of wine;\nFor which her wrath is gone forth to consume\nUs all, unless preserved by thy perfume.",
+   "poem": "To Julia, the Flaminica Dialis or Queen-Priest"
+  },
+  {
+   "id": "x39a30a4f93",
+   "work_id": "w265",
+   "kind": "verse",
+   "text": "Or pea, or bean, or wort, or beet,\nWhatever comes, content makes sweet.\nHere we rejoice, because no rent\nWe pay for our poor tenement,\nWherein we rest, and never fear\nThe landlord or the usurer.\nThe quarter-day does ne'er affright\nOur peaceful slumbers in the night.",
+   "poem": "His Content in the Country"
+  },
+  {
+   "id": "x0e79b210e4",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "But wherefore let we then our faithful friends,\nTh’ associates and copartners of our loss\nLye thus astonisht on th’ oblivious Pool,\nAnd call them not to share with us their part\nIn this unhappy Mansion, or once more\nWith rallied Arms to try what may be yet\nRegaind in Heav’n, or what more lost in Hell?"
+  },
+  {
+   "id": "x7347123231",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "Warr therefore, open or conceal’d, alike\nMy voice disswades; for what can force or guile\nWith him, or who deceive his mind, whose eye\nViews all things at one view? he from heav’ns highth\nAll these our motions vain, sees and derides;\nNot more Almighty to resist our might\nThen wise to frustrate all our plots and wiles."
+  },
+  {
+   "id": "x4d96a7bf3c",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "Thence more at ease thir minds and somwhat rais’d\nBy false presumptuous hope, the ranged powers\nDisband, and wandring, each his several way\nPursues, as inclination or sad choice\nLeads him perplext, where he may likeliest find\nTruce to his restless thoughts, and entertain\nThe irksome hours, till his great Chief return."
+  },
+  {
+   "id": "xfa899b22e1",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "Thee next they sang of all Creation first,\nBegotten Son, Divine Similitude,\nIn whose conspicuous count’nance, without cloud\nMade visible, th’ Almighty Father shines,\nWhom else no Creature can behold; on thee\nImpresst the effulgence of his Glorie abides,\nTransfus’d on thee his ample Spirit rests."
+  },
+  {
+   "id": "x0b6f0ed211",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "This knows my punisher; therefore as farr\nFrom granting hee, as I from begging peace:\nAll hope excluded thus, behold in stead\nOf us out-cast, exil’d, his new delight,\nMankind created, and for him this World."
+  },
+  {
+   "id": "x29a472d08d",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "Farr be it, that I should write thee sin or blame,\nOr think thee unbefitting holiest place,\nPerpetual Fountain of Domestic sweets,\nWhose Bed is undefil’d and chast pronounc’t,\nPresent, or past, as Saints and Patriarchs us’d."
+  },
+  {
+   "id": "xe6a0a81d74",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "To which the Fiend thus answerd frowning stern.\nNot that I less endure, or shrink from pain,\nInsulting Angel, well thou knowst I stood\nThy fiercest, when in Battel to thy aide\nThe blasting volied Thunder made all speed\nAnd seconded thy else not dreaded Spear."
+  },
+  {
+   "id": "x3e4841220d",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "Oft in her absence mimic Fansie wakes\nTo imitate her; but misjoyning shapes,\nWilde work produces oft, and most in dreams,\nIll matching words and deeds long past or late.\nSom such resemblances methinks I find\nOf our last Eevnings talk, in this thy dream,\nBut with addition strange; yet be not sad."
+  },
+  {
+   "id": "x6da63ae9ea",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "Deep malice thence conceiving & disdain,\nSoon as midnight brought on the duskie houre\nFriendliest to sleep and silence, he resolv’d\nWith all his Legions to dislodge, and leave\nUnworshipt, unobey’d the Throne supream\nContemptuous, and his next subordinate\nAwak’ning, thus to him in secret spake."
+  },
+  {
+   "id": "xe0e6125be5",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "That we were formd then saist thou? & the work\nOf secondarie hands, by task transferd\nFrom Father to his Son? strange point and new!\nDoctrin which we would know whence learnt: who saw\nWhen this creation was? rememberst thou\nThy making, while the Maker gave thee being?"
+  },
+  {
+   "id": "x1a6d7c5ea7",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "O Heav’n! that such resemblance of the Highest\nShould yet remain, where faith and realtie\nRemain not; wherfore should not strength & might\nThere fail where Vertue fails, or weakest prove\nWhere boldest; though to sight unconquerable?"
+  },
+  {
+   "id": "x529dc1bc58",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "This saw his hapless Foes, but stood obdur’d,\nAnd to rebellious fight rallied thir Powers\nInsensate, hope conceiving from despair.\nIn heav’nly Spirits could such perverseness dwell?\nBut to convince the proud what Signs availe,\nOr Wonders move th’ obdurate to relent?"
+  },
+  {
+   "id": "xadfedd9195",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "But Knowledge is as food, and needs no less\nHer Temperance over Appetite, to know\nIn measure what the mind may well contain,\nOppresses else with Surfet, and soon turns\nWisdom to Folly, as Nourishment to Winde."
+  },
+  {
+   "id": "x79272df507",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "For such vast room in Nature unpossest\nBy living Soule, desert and desolate,\nOnely to shine, yet scarce to contribute\nEach Orb a glimps of Light, conveyd so farr\nDown to this habitable, which returnes\nLight back to them, is obvious to dispute."
+  },
+  {
+   "id": "xe6c9119719",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "But if the sense of touch whereby mankind\nIs propagated seem such dear delight\nBeyond all other, think the same voutsaf’t\nTo Cattel and each Beast; which would not be\nTo them made common & divulg’d, if aught\nTherein enjoy’d were worthy to subdue\nThe Soule of Man, or passion in him move."
+  },
+  {
+   "id": "x162e939670",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "Not then mistrust, but tender love enjoynes,\nThat I should mind thee oft, and mind thou me.\nFirm we subsist, yet possible to swerve,\nSince Reason not impossibly may meet\nSome specious object by the Foe subornd,\nAnd fall into deception unaware,\nNot keeping strictest watch, as she was warnd."
+  },
+  {
+   "id": "xf6e0671bf5",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "To whom the wilie Adder, blithe and glad.\nEmpress, the way is readie, and not long,\nBeyond a row of Myrtles, on a Flat,\nFast by a Fountain, one small Thicket past\nOf blowing Myrrh and Balme; if thou accept\nMy conduct, I can bring thee thither soon."
+  },
+  {
+   "id": "xcb67f98ce8",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "In recompence (for such compliance bad\nSuch recompence best merits) from the bough\nShe gave him of that fair enticing Fruit\nWith liberal hand: he scrupl’d not to eat\nAgainst his better knowledge, not deceav’d,\nBut fondly overcome with Femal charm."
+  },
+  {
+   "id": "xc0e00cbf64",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "This Woman whom thou mad’st to be my help,\nAnd gav’st me as thy perfet gift, so good,\nSo fit, so acceptable, so Divine,\nThat from her hand I could suspect no ill,\nAnd what she did, whatever in it self,\nHer doing seem’d to justifie the deed;\nShee gave me of the Tree, and I did eate."
+  },
+  {
+   "id": "x8531771f6f",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "To him with swift ascent he up returnd,\nInto his blissful bosom reassum’d\nIn glory as of old, to him appeas’d\nAll, though all-knowing, what had past with Man\nRecounted, mixing intercession sweet."
+  },
+  {
+   "id": "x33a68b48cd",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "Unwarie, and too desirous, as before,\nSo now of what thou knowst not, who desir’st\nThe punishment all on thy self; alas,\nBeare thine own first, ill able to sustaine\nHis full wrauth whose thou feelst as yet lest part,\nAnd my displeasure bearst so ill. If Prayers\nCould alter high Decrees, I to that place\nWould speed before thee, and be louder heard,\nThat on my head all might be visited,\nThy frailtie and infirmer Sex forgiv’n,\nTo me committed and by me expos’d."
+  },
+  {
+   "id": "xa33c885715",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "But let us call to Synod all the Blest\nThrough Heav’ns wide bounds; from them I will not hide\nMy judgments, how with Mankind I proceed,\nAs how with peccant Angels late they saw;\nAnd in thir state, though firm, stood more confirmd."
+  },
+  {
+   "id": "x67a033d76e",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "Thee lastly nuptial Bowre, by mee adornd\nWith what to sight or smell was sweet; from thee\nHow shall I part, and whither wander down\nInto a lower World, to this obscure\nAnd wilde, how shall we breath in other Aire\nLess pure, accustomd to immortal Fruits?"
+  },
+  {
+   "id": "xcb5165134a",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "Those Tents thou sawst so pleasant, were the Tents\nOf wickedness, wherein shall dwell his Race\nWho slew his Brother; studious they appere\nOf Arts that polish Life, Inventers rare,\nUnmindful of thir Maker, though his Spirit\nTaught them, but they his gifts acknowledg’d none."
+  },
+  {
+   "id": "x99ddcc2d78",
+   "work_id": "w266",
+   "kind": "verse",
+   "text": "But say, if our deliverer up to Heav’n\nMust reascend, what will betide the few\nHis faithful, left among th’ unfaithful herd,\nThe enemies of truth; who then shall guide\nHis people, who defend? will they not deale\nWors with his followers then with him they dealt?"
+  },
+  {
+   "id": "x6945e8cda2",
+   "work_id": "w267",
+   "kind": "verse",
+   "text": "I, as all others, to his baptism came,\nWhich I believed was from above; but he\nStraight knew me, and with loudest voice proclaimed\nMe him (for it was shewn him so from Heaven)—\nMe him whose harbinger he was; and first\nRefused on me his baptism to confer,\nAs much his greater, and was hardly won."
+  },
+  {
+   "id": "x850d98eaa1",
+   "work_id": "w267",
+   "kind": "verse",
+   "text": "Therefore with manlier objects we must try\nHis constancy—with such as have more shew\nOf worth, of honour, glory, and popular praise\n(Rocks whereon greatest men have oftest wrecked);\nOr that which only seems to satisfy\nLawful desires of nature, not beyond."
+  },
+  {
+   "id": "x8a0a54e462",
+   "work_id": "w267",
+   "kind": "verse",
+   "text": "It was a mountain at whose verdant feet\nA spacious plain outstretched in circuit wide\nLay pleasant; from his side two rivers flowed,\nThe one winding, the other straight, and left between\nFair champaign, with less rivers interveined,\nThen meeting joined their tribute to the sea."
+  },
+  {
+   "id": "xcf88fd8133",
+   "work_id": "w267",
+   "kind": "verse",
+   "text": "Uncertain and unsettled still remains,\nDeep-versed in books and shallow in himself,\nCrude or intoxicate, collecting toys\nAnd trifles for choice matters, worth a sponge,\nAs children gathering pebbles on the shore."
+  },
+  {
+   "id": "xd0228c392f",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "The Fair and Innocent shall still believe.\nKnow, then, unnumber'd Spirits round thee fly,\nThe light Militia of the lower sky:\nThese, tho' unseen, are ever on the wing,\nHang o'er the Box, and hover round the Ring.\nThink what an equipage thou hast in Air,\nAnd view with scorn two Pages and a Chair."
+  },
+  {
+   "id": "x8207c7d8cc",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "When Florio speaks what virgin could withstand,\nIf gentle Damon did not squeeze her hand?\nWith varying vanities, from ev'ry part,\nThey shift the moving Toyshop of their heart;\nWhere wigs with wigs, with sword-knots sword-knots strive,\nBeaux banish beaux, and coaches coaches drive."
+  },
+  {
+   "id": "xc213ec1145",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "Now awful Beauty puts on all its arms;\nThe fair each moment rises in her charms,\nRepairs her smiles, awakens ev'ry grace,\nAnd calls forth all the wonders of her face;\nSees by degrees a purer blush arise,\nAnd keener lightnings quicken in her eyes."
+  },
+  {
+   "id": "x8694b472b8",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "On her white breast a sparkling Cross she wore,\nWhich Jews might kiss, and Infidels adore.\nHer lively looks a sprightly mind disclose,\nQuick as her eyes, and as unfix'd as those:\nFavours to none, to all she smiles extends;\nOft she rejects, but never once offends."
+  },
+  {
+   "id": "x42a0b0bc1e",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "Some less refin'd, beneath the moon's pale light\nPursue the stars that shoot athwart the night,\nOr suck the mists in grosser air below,\nOr dip their pinions in the painted bow,\nOr brew fierce tempests on the wintry main,\nOr o'er the glebe distil the kindly rain."
+  },
+  {
+   "id": "xf7319de730",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "This day, black Omens threat the brightest Fair,\nThat e'er deserv'd a watchful spirit's care;\nSome dire disaster, or by force, or slight;\nBut what, or where, the fates have wrapt in night."
+  },
+  {
+   "id": "x72014ae0fb",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "He spoke; the spirits from the sails descend;\nSome, orb in orb, around the nymph extend;\nSome thrid the mazy ringlets of her hair;\nSome hang upon the pendants of her ear:\nWith beating hearts the dire event they wait,\nAnxious, and trembling for the birth of Fate."
+  },
+  {
+   "id": "x14303c7d61",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "Now move to war her sable Matadores,\nIn show like leaders of the swarthy Moors.\nSpadillio first, unconquerable Lord!\nLed off two captive trumps, and swept the board.\nAs many more Manillio forc'd to yield,\nAnd march'd a victor from the verdant field."
+  },
+  {
+   "id": "x89996e942b",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "At this, the blood the virgin's cheek forsook,\nA livid paleness spreads o'er all her look;\nShe sees, and trembles at th' approaching ill,\nJust in the jaws of ruin, and Codille.\nAnd now (as oft in some distemper'd State)\nOn one nice Trick depends the gen'ral fate."
+  },
+  {
+   "id": "x191e3ce234",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "But anxious cares the pensive nymph oppress'd,\nAnd secret passions labour'd in her breast.\nNot youthful kings in battle seiz'd alive,\nNot scornful virgins who their charms survive,\nNot ardent lovers robb'd of all their bliss,\nNot ancient ladies when refus'd a kiss,\nNot tyrants fierce that unrepenting die,\nNot Cynthia when her manteau's pinn'd awry,\nE'er felt such rage, resentment, and despair,\nAs thou, sad Virgin! for thy ravish'd Hair."
+  },
+  {
+   "id": "xa798755c65",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "Two handmaids wait the throne: alike in place,\nBut diff'ring far in figure and in face.\nHere stood Ill-nature like an ancient maid,\nHer wrinkled form in black and white array'd;\nWith store of pray'rs, for mornings, nights, and noons,\nHer hand is fill'd; her bosom with lampoons."
+  },
+  {
+   "id": "xe4eb93c6b9",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "Who rule the sex to fifty from fifteen:\nParent of vapours and of female wit,\nWho give th' hysteric, or poetic fit,\nOn various tempers act by various ways,\nMake some take physic, others scribble plays;\nWho cause the proud their visits to delay,\nAnd send the godly in a pet to pray."
+  },
+  {
+   "id": "x66f8583253",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "How shall I, then, your helpless fame defend?\n'T will then be infamy to seem your friend!\nAnd shall this prize, th' inestimable prize,\nExpos'd thro' crystal to the gazing eyes,\nAnd heighten'd by the diamond's circling rays,\nOn that rapacious hand for ever blaze?"
+  },
+  {
+   "id": "x8c54532a3c",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "My hands shall rend what ev'n thy rapine spares:\nThese in two sable ringlets taught to break,\nOnce gave new beauties to the snowy neck;\nThe sister-lock now sits uncouth, alone,\nAnd in its fellow's fate foresees its own;\nUncurl'd it hangs, the fatal shears demands,\nAnd tempts once more thy sacrilegious hands."
+  },
+  {
+   "id": "x14b12a0b6f",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "Oh! if to dance all night, and dress all day,\nCharm'd the small-pox, or chas'd old-age away;\nWho would not scorn what housewife's cares produce,\nOr who would learn one earthly thing of use?\nTo patch, nay ogle, might become a Saint,\nNor could it sure be such a sin to paint."
+  },
+  {
+   "id": "x4a349b2509",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "Now Jove suspends his golden scales in air,\nWeighs the Men's wits against the Lady's hair;\nThe doubtful beam long nods from side to side;\nAt length the wits mount up, the hairs subside."
+  },
+  {
+   "id": "xa75597c09f",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "\"Boast not my fall\" (he cry'd) \"insulting foe!\nThou by some other shalt be laid as low,\nNor think, to die dejects my lofty mind:\nAll that I dread is leaving you behind!\nRather than so, ah let me still survive,\nAnd burn in Cupid's flames--but burn alive.\""
+  },
+  {
+   "id": "xea4c89299c",
+   "work_id": "w268",
+   "kind": "verse",
+   "text": "Some thought it mounted to the Lunar sphere,\nSince all things lost on earth are treasur'd there.\nThere Hero's wits are kept in pond'rous vases,\nAnd beau's in snuff-boxes and tweezer-cases.\nThere broken vows and death-bed alms are found,\nAnd lovers' hearts with ends of riband bound,\nThe courtier's promises, and sick man's pray'rs,\nThe smiles of harlots, and the tears of heirs,\nCages for gnats, and chains to yoke a flea,\nDry'd butterflies, and tomes of casuistry."
+  },
+  {
+   "id": "xd95268239b",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "'Tis hard to say if greater want of skill\nAppear in writing or in judging ill,\nBut of the two less dangerous is the offense\nTo tire our patience than mislead our sense\nSome few in that but numbers err in this,\nTen censure wrong for one who writes amiss,\nA fool might once himself alone expose,\nNow one in verse makes many more in prose."
+  },
+  {
+   "id": "xddcbb20359",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Some have at first for wits then poets passed\nTurned critics next and proved plain fools at last\nSome neither can for wits nor critics pass\nAs heavy mules are neither horse nor ass.\nThose half-learned witlings, numerous in our isle,\nAs half-formed insects on the banks of Nile\nUnfinished things one knows not what to call\nTheir generation is so equivocal\nTo tell them would a hundred tongues require,\nOr one vain wits that might a hundred tire."
+  },
+  {
+   "id": "x272c90b1d0",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "But you who seek to give and merit fame,\nAnd justly bear a critic's noble name,\nBe sure yourself and your own reach to know\nHow far your genius taste and learning go.\nLaunch not beyond your depth, but be discreet\nAnd mark that point where sense and dullness meet."
+  },
+  {
+   "id": "xdeeeb13eb8",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Some on the leaves of ancient authors prey,\nNor time nor moths e'er spoil so much as they.\nSome dryly plain, without invention's aid,\nWrite dull receipts how poems may be made\nThese leave the sense their learning to display,\nAnd those explain the meaning quite away."
+  },
+  {
+   "id": "x871cd92881",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "But though the ancients thus their rules invade\n(As kings dispense with laws themselves have made),\nModerns beware! or if you must offend\nAgainst the precept, ne'er transgress its end,\nLet it be seldom, and compelled by need,\nAnd have, at least, their precedent to plead."
+  },
+  {
+   "id": "x4280632a8c",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "See, from each clime the learned their incense bring;\nHear, in all tongues consenting Paeans ring!\nIn praise so just let every voice be joined,\nAnd fill the general chorus of mankind.\nHail! bards triumphant! born in happier days;\nImmortal heirs of universal praise!"
+  },
+  {
+   "id": "x76c0497d1c",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Fired at first sight with what the muse imparts,\nIn fearless youth we tempt the heights of arts\nWhile from the bounded level of our mind\nShort views we take nor see the lengths behind\nBut more advanced behold with strange surprise,\nNew distant scenes of endless science rise!"
+  },
+  {
+   "id": "x24f78605a7",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Whoever thinks a faultless piece to see.\nThinks what ne'er was, nor is, nor e'er shall be.\nIn every work regard the writer's end,\nSince none can compass more than they intend;\nAnd if the means be just, the conduct true,\nApplause, in spite of trivial faults, is due."
+  },
+  {
+   "id": "xbd6e7c5030",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Thus critics of less judgment than caprice,\nCurious, not knowing, not exact, but nice,\nForm short ideas, and offend in arts\n(As most in manners) by a love to parts."
+  },
+  {
+   "id": "x8920d83342",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Unlucky, as Fungoso in the play,\nThese sparks with awkward vanity display\nWhat the fine gentleman wore yesterday;\nAnd but so mimic ancient wits at best,\nAs apes our grandsires in their doublets dressed.\nIn words as fashions the same rule will hold,\nAlike fantastic if too new or old."
+  },
+  {
+   "id": "x63908e1d3e",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "True ease in writing comes from art, not chance,\nAs those move easiest who have learned to dance\n'Tis not enough no harshness gives offense,\nThe sound must seem an echo to the sense."
+  },
+  {
+   "id": "xf326cc7688",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Of all this servile herd the worst is he\nThat in proud dullness joins with quality\nA constant critic at the great man's board,\nTo fetch and carry nonsense for my lord\nWhat woful stuff this madrigal would be,\nIn some starved hackney sonnetteer, or me!"
+  },
+  {
+   "id": "x6629223ba7",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Once school-divines this zealous isle o'erspread.\nWho knew most sentences was deepest read,\nFaith, Gospel, all, seemed made to be disputed,\nAnd none had sense enough to be confuted:\nScotists and Thomists now in peace remain,\nAmidst their kindred cobwebs in Duck Lane."
+  },
+  {
+   "id": "xcd51e235f6",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "If wit so much from ignorance undergo,\nAh! let not learning too commence its foe!\nOf old, those met rewards who could excel,\nAnd such were praised who but endeavored well:\nThough triumphs were to generals only due,\nCrowns were reserved to grace the soldiers too."
+  },
+  {
+   "id": "x6bbba7b0f6",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "And taught more pleasant methods of salvation;\nWhere Heaven's free subjects might their rights dispute,\nLest God himself should seem too absolute:\nPulpits their sacred satire learned to spare,\nAnd vice admired to find a flatterer there!"
+  },
+  {
+   "id": "xa9809ed8c3",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Learn, then, what morals critics ought to show,\nFor 'tis but half a judge's task to know.\n'Tis not enough, taste, judgment, learning, join;\nIn all you speak, let truth and candor shine:\nThat not alone what to your sense is due\nAll may allow, but seek your friendship too."
+  },
+  {
+   "id": "x8b50ca1d5d",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "'Tis not enough your counsel still be true;\nBlunt truths more mischief than nice falsehoods do;\nMen must be taught as if you taught them not,\nAnd things unknown proposed as things forgot.\nWithout good breeding truth is disapproved;\nThat only makes superior sense beloved."
+  },
+  {
+   "id": "xc5857017d9",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "What crowds of these, impenitently bold,\nIn sounds and jingling syllables grown old,\nStill run on poets in a raging vein,\nEven to the dregs and squeezing of the brain;\nStrain out the last dull droppings of their sense,\nAnd rhyme with all the rage of impotence!"
+  },
+  {
+   "id": "x7001b10c10",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "No place so sacred from such fops is barred,\nNor is Paul's Church more safe than Paul's Churchyard:\nNay, fly to altars; there they'll talk you dead,\nFor fools rush in where angels fear to tread\nDistrustful sense with modest caution speaks,\nIt still looks home, and short excursions makes;\nBut rattling nonsense in full volleys breaks,\nAnd, never shocked, and never turned aside."
+  },
+  {
+   "id": "x64d84de604",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "In grave Quintilian's copious work we find\nThe justest rules and clearest method joined:\nThus useful arms in magazines we place,\nAll ranged in order, and disposed with grace,\nBut less to please the eye, than arm the hand,\nStill fit for use, and ready at command."
+  },
+  {
+   "id": "x515b28a1f0",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Thee bold Longinus! all the Nine inspire,\nAnd bless their critic with a poet's fire.\nAn ardent judge, who, zealous in his trust,\nWith warmth gives sentence, yet is always just:\nWhose own example strengthens all his laws;\nAnd is himself that great sublime he draws."
+  },
+  {
+   "id": "x6bf2955efc",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "At length Erasmus, that great injured name\n(The glory of the priesthood and the shame!)\nStemmed the wild torrent of a barbarous age,\nAnd drove those holy Vandals off the stage."
+  },
+  {
+   "id": "x7523621281",
+   "work_id": "w269",
+   "kind": "verse",
+   "text": "Yet some there were, among the sounder few\nOf those who less presumed and better knew,\nWho durst assert the juster ancient cause,\nAnd here restored wit's fundamental laws.\nSuch was the muse, whose rule and practice tell\n\"Nature's chief masterpiece is writing well.\""
+  },
+  {
+   "id": "xf0701585d7",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Let us (since life can little more supply\nThan just to look about us and to die)\nExpatiate free o'er all this scene of man;\nA mighty maze! but not without a plan;\nA wild, where weeds and flowers promiscuous shoot;\nOr garden tempting with forbidden fruit."
+  },
+  {
+   "id": "x484d368cc6",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "But of this frame, the bearings, and the ties,\nThe strong connections, nice dependencies,\nGradations just, has thy pervading soul\nLooked through? or can a part contain the whole?\nIs the great chain, that draws all to agree,\nAnd drawn supports, upheld by God, or thee?"
+  },
+  {
+   "id": "x978c959ea3",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Respecting man, whatever wrong we call,\nMay, must be right, as relative to all.\nIn human works, though laboured on with pain,\nA thousand movements scarce one purpose gain;\nIn God's one single can its end produce;\nYet serves to second too some other use."
+  },
+  {
+   "id": "xb841c9fa5c",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Aspiring to be gods, if angels fell,\nAspiring to be angels, men rebel:\nAnd who but wishes to invert the laws\nOf order, sins against the Eternal Cause."
+  },
+  {
+   "id": "x8210b738a7",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "As much that end a constant course requires\nOf showers and sunshine, as of man's desires;\nAs much eternal springs and cloudless skies,\nAs men for ever temperate, calm, and wise.\nIf plagues or earthquakes break not Heaven's design,\nWhy then a Borgia, or a Catiline?"
+  },
+  {
+   "id": "x662204c9e8",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Or quick effluvia darting through the brain,\nDie of a rose in aromatic pain?\nIf Nature thundered in his opening ears,\nAnd stunned him with the music of the spheres,\nHow would he wish that Heaven had left him still\nThe whispering zephyr, and the purling rill?"
+  },
+  {
+   "id": "x1b8284f30e",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Let earth unbalanced from her orbit fly,\nPlanets and suns run lawless through the sky;\nLet ruling angels from their spheres be hurled,\nBeing on being wrecked, and world on world;\nHeaven's whole foundations to their centre nod,\nAnd nature tremble to the throne of God."
+  },
+  {
+   "id": "x8f2693096e",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "What if the head, the eye, or ear repined\nTo serve mere engines to the ruling mind?\nJust as absurd for any part to claim\nTo be another, in this general frame:\nJust as absurd, to mourn the tasks or pains,\nThe great directing Mind of All ordains."
+  },
+  {
+   "id": "xea653db5fc",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "All nature is but art, unknown to thee;\nAll chance, direction, which thou canst not see;\nAll discord, harmony not understood;\nAll partial evil, universal good:\nAnd, spite of pride in erring reason's spite,\nOne truth is clear, whatever is, is right."
+  },
+  {
+   "id": "xeb37a833b0",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Superior beings, when of late they saw\nA mortal man unfold all Nature's law,\nAdmired such wisdom in an earthly shape\nAnd showed a Newton as we show an ape.\nCould he, whose rules the rapid comet bind,\nDescribe or fix one movement of his mind?"
+  },
+  {
+   "id": "x7719f19d05",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Self-love still stronger, as its objects nigh;\nReason's at distance, and in prospect lie:\nThat sees immediate good by present sense;\nReason, the future and the consequence.\nThicker than arguments, temptations throng.\nAt best more watchful this, but that more strong."
+  },
+  {
+   "id": "xc4da06b609",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Or from a judge turn pleader, to persuade\nThe choice we make, or justify it made;\nProud of an easy conquest all along,\nShe but removes weak passions for the strong;\nSo, when small humours gather to a gout,\nThe doctor fancies he has driven them out."
+  },
+  {
+   "id": "x83cc69ec73",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Man cares for all: to birds he gives his woods,\nTo beasts his pastures, and to fish his floods;\nFor some his interest prompts him to provide,\nFor more his pleasure, yet for more his pride:\nAll feed on one vain patron, and enjoy\nThe extensive blessing of his luxury."
+  },
+  {
+   "id": "x8febf74f1f",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Prescient, the tides or tempests to withstand,\nBuild on the wave, or arch beneath the sand?\nWho made the spider parallels design,\nSure as Demoivre, without rule or line?\nWho did the stork, Columbus-like, explore\nHeavens not his own, and worlds unknown before?"
+  },
+  {
+   "id": "x13bc7cfba4",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "The last, scarce ripened into perfect man,\nSaw helpless him from whom their life began:\nMemory and forecast just returns engage,\nThat pointed back to youth, this on to age;\nWhile pleasure, gratitude, and hope combined,\nStill spread the interest, and preserved the kind."
+  },
+  {
+   "id": "x7b7e557aed",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Did here the trees with ruddier burdens bend,\nAnd there the streams in purer rills descend?\nWhat war could ravish, commerce could bestow,\nAnd he returned a friend, who came a foe.\nConverse and love mankind might strongly draw,\nWhen love was liberty, and Nature law."
+  },
+  {
+   "id": "xdabf78d742",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "Man, like the generous vine, supported lives;\nThe strength he gains is from the embrace he gives.\nOn their own axis as the planets run,\nYet make at once their circle round the sun;\nSo two consistent motions act the soul;\nAnd one regards itself, and one the whole."
+  },
+  {
+   "id": "x037b3d5cb2",
+   "work_id": "w270",
+   "kind": "verse",
+   "text": "On air or sea new motions be imprest,\nOh, blameless Bethel! to relieve thy breast?\nWhen the loose mountain trembles from on high,\nShall gravitation cease, if you go by?\nOr some old temple, nodding to its fall,\nFor Chartres' head reserve the hanging wall?"
+  },
+  {
+   "id": "x3b2f9904e7",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Students, to you 'tis giv'n to scan the heights\nAbove, to traverse the ethereal space,\nAnd mark the systems of revolving worlds.\nStill more, ye sons of science ye receive\nThe blissful news by messengers from heav'n,\nHow Jesus' blood for your redemption flows.",
+   "poem": "To the University of Cambridge, in New-England"
+  },
+  {
+   "id": "x42fb4d1194",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Hail, holy man, arriv'd th' immortal shore,\nThough we shall hear thy warning voice no more.\nCome, let us all behold with wishful eyes\nThe saint ascending to his native skies;\nFrom hence the prophet wing'd his rapt'rous way\nTo the blest mansions in eternal day.",
+   "poem": "To the King's Most Excellent Majesty. 1768"
+  },
+  {
+   "id": "xdcc0164fe3",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Unhappy we the setting sun deplore,\nSo glorious once, but ah! it shines no more.\nBehold the prophet in his tow'ring flight!\nHe leaves the earth for heav'n's unmeasur'd height,\nAnd worlds unknown receive him from our sight.",
+   "poem": "To the King's Most Excellent Majesty. 1768"
+  },
+  {
+   "id": "x841a391c34",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "What heav'nly grandeur should exalt her strain!\nWhat holy raptures in her numbers reign!\nTo sooth the troubles of the mind to peace,\nTo still the tumult of life's tossing seas,\nTo ease the anguish of the parents heart,\nWhat shall my sympathizing verse impart?",
+   "poem": "To the King's Most Excellent Majesty. 1768"
+  },
+  {
+   "id": "x892e56100e",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Thyself prepare to pass the vale of night\nTo join for ever on the hills of light:\nTo thine embrace this joyful spirit moves\nTo thee, the partner of his earthly loves;\nHe welcomes thee to pleasures more refin'd,\nAnd better suited to th' immortal mind.",
+   "poem": "To the King's Most Excellent Majesty. 1768"
+  },
+  {
+   "id": "xf4e079fb93",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "From air adust what num'rous ills would rise?\nWhat dire contagion taint the burning skies?\nWhat pestilential vapours, fraught with death,\nWould rise, and overspread the lands beneath?\nHail, smiling morn, that from the orient main\nAscending dost adorn the heav'nly plain!",
+   "poem": "To the King's Most Excellent Majesty. 1768"
+  },
+  {
+   "id": "x562dfdc685",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "\"There too may the dear pledges of our love\n\"Arrive, and taste with us the joys above;\n\"Attune the harp to more than mortal lays,\n\"And join with us the tribute of their praise\n\"To him, who dy'd stern justice to stone,\n\"And make eternal glory all our own.",
+   "poem": "To the King's Most Excellent Majesty. 1768"
+  },
+  {
+   "id": "x97923d291f",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Soft purl the streams, the birds renew their notes,\nAnd through the air their mingled music floats.\nThrough all the heav'ns what beauteous dies are spread!\nBut the west glories in the deepest red:\nSo may our breasts with ev'ry virtue glow,\nThe living temples of our God below!",
+   "poem": "To the King's Most Excellent Majesty. 1768"
+  },
+  {
+   "id": "xac4e773465",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "How sweet the sound when we her plaudit hear?\nSweeter than music to the ravish'd ear,\nSweeter than Maro's entertaining strains\nResounding through the groves, and hills, and plains.\nBut how is Mneme dreaded by the race,\nWho scorn her warnings and despise her grace?",
+   "poem": "On Recollection"
+  },
+  {
+   "id": "x4e55dd7a1d",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Joyful he spoke: exulting cherubs round\nClapt their glad wings, the heav'nly vaults resound.\nSay, parents, why this unavailing moan?\nWhy heave your pensive bosoms with the groan?\nTo Charles, the happy subject of my song,\nA brighter world, and nobler strains belong.",
+   "poem": "On Imagination"
+  },
+  {
+   "id": "xa79105c00d",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Long lost to realms beneath the northern skies\nShe shines supreme, while hated faction dies:\nSoon as appear'd the Goddess long desir'd,\nSick at the view, she languish'd and expir'd;\nThus from the splendors of the morning light\nThe owl in sadness seeks the caves of night.",
+   "poem": "On Imagination"
+  },
+  {
+   "id": "x723ac7d778",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Soon as she spoke in my ideal view\nThe winds assented, and the vessel flew.\nMadam, your spouse bereft of wife and son,\nIn the grove's dark recesses pours his moan;\nEach branch, wide-spreading to the ambient sky,\nForgets its verdure, and submits to die.",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "xa5ac5ba586",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Reluctant rose the daughters of the main,\nAnd slow ascending glided o'er the plain,\nTill AEolus in his rapid chariot drove\nIn gloomy grandeur from the vault above:\nFurious he comes. His winged sons obey\nTheir frantic sire, and madden all the sea.",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "x124c7cedde",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "The brother weeps, the hapless sisters join\nTh' increasing woe, and swell the crystal brine;\nThe poor, who once his gen'rous bounty fed,\nDroop, and bewail their benefactor dead.\nIn death the friend, the kind companion lies,\nAnd in one death what various comfort dies!",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "x2bab772122",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "But I to R----- would paint the British shore,\nAnd vast Atlantic, not untry'd before:\nThy life impair'd commands thee to arise,\nLeave these bleak regions and inclement skies,\nWhere chilling winds return the winter past,\nAnd nature shudders at the furious blast.",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "xf805349ee9",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Parents, no more indulge the falling tear:\nLet Faith to heav'n's refulgent domes repair,\nThere see your infant, like a seraph glow:\nWhat charms celestial in his numbers flow\nMelodious, while the foul-enchanting strain\nDwells on his tongue, and fills th' ethereal plain?",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "x6bc86c3f86",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "LO! for this dark terrestrial ball\nForsakes his azure-paved hall\nA prince of heav'nly birth!\nDivine Humanity behold,\nWhat wonders rise, what charms unfold\nAt his descent to earth!",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "xad3c761f23",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "For when thy pitying eye did see\nThe languid muse in low degree,\nThen, then at thy desire\nDescended the celestial nine;\nO'er me methought they deign'd to shine,\nAnd deign'd to string my lyre.",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "x33106478da",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "He flies to raise them in a kind embrace;\nA brother's fondness triumphs in his face:\nAlphenor fails in this fraternal deed,\nA dart dispatch'd him (so the fates decreed:)\nSoon as the arrow left the deadly wound,\nHis issuing entrails smoak'd upon the ground.",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "xafbede287c",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "TO show the lab'ring bosom's deep intent,\nAnd thought in living characters to paint,\nWhen first thy pencil did those beauties give,\nAnd breathing figures learnt from thee to live,\nHow did those prospects give my soul delight,\nA new creation rushing on my sight?",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "xc98b9a96a6",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "There sits, illustrious Sir, thy beauteous spouse;\nA gem-blaz'd circle beaming on her brows.\nHail'd with acclaim among the heav'nly choirs,\nHer soul new-kindling with seraphic fires,\nTo notes divine she tunes the vocal strings,\nWhile heav'n's high concave with the music rings.",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "x766d050441",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "In vain for me the flow'rets rise,\nAnd boast their gaudy pride,\nWhile here beneath the northern skies\nI mourn for health deny'd.",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "x6a00e84f23",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Not unregarding can I see\nHer soul with grief opprest:\nBut let no sighs, no groans for me,\nSteal from her pensive breast.",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "xc5f528bf6d",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Lo! Health appears! celestial dame!\nComplacent and serene,\nWith Hebe's mantle o'er her Frame,\nWith soul-delighting mein.",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "x66ee6cfc2d",
+   "work_id": "w271",
+   "kind": "verse",
+   "text": "Thrice happy they, whose heav'nly shield\nSecures their souls from harms,\nAnd fell Temptation on the field\nOf all its pow'r disarms!",
+   "poem": "Ode to Neptune"
+  },
+  {
+   "id": "xf8439c08b8",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "On such a stool immortal Alfred sat,\nAnd swayed the sceptre of his infant realms;\nAnd such in ancient halls and mansions drear\nMay still be seen, but perforated sore\nAnd drilled in holes the solid oak is found,\nBy worms voracious eating through and through."
+  },
+  {
+   "id": "x98921d44c7",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "And hidden as it is, and far remote\nFrom such unpleasing sounds as haunt the ear\nIn village or in town, the bay of curs\nIncessant, clinking hammers, grinding wheels,\nAnd infants clamorous whether pleased or pained,\nOft have I wished the peaceful covert mine."
+  },
+  {
+   "id": "xa5c10c6a2b",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Not distant far, a length of colonnade\nInvites us; monument of ancient taste,\nNow scorned, but worthy of a better fate.\nOur fathers knew the value of a screen\nFrom sultry suns, and, in their shaded walks\nAnd long-protracted bowers, enjoyed at noon\nThe gloom and coolness of declining day."
+  },
+  {
+   "id": "xa31119100b",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "By ceaseless action, all that is subsists.\nConstant rotation of the unwearied wheel\nThat Nature rides upon, maintains her health,\nHer beauty, her fertility. She dreads\nAn instant's pause, and lives but while she moves.\nIts own revolvency upholds the world."
+  },
+  {
+   "id": "x42e832c020",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Strange! that a creature rational, and cast\nIn human mould, should brutalise by choice\nHis nature, and, though capable of arts\nBy which the world might profit and himself,\nSelf-banished from society, prefer\nSuch squalid sloth to honourable toil."
+  },
+  {
+   "id": "xc3ecab9a9c",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Pours she not all her choicest fruits abroad,\nHer sweetest flowers, her aromatic gums,\nDisclosing paradise where'er He treads?\nShe quakes at His approach. Her hollow womb,\nConceiving thunders, through a thousand deeps\nAnd fiery caverns roars beneath His foot."
+  },
+  {
+   "id": "x6a6d59a370",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Such joys has he that sings. But ah! not such,\nOr seldom such, the hearers of his song.\nFastidious, or else listless, or perhaps\nAware of nothing arduous in a task\nThey never undertook, they little note\nHis dangers or escapes, and haply find\nThere least amusement where he found the most."
+  },
+  {
+   "id": "x93a237b8ca",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "He stablishes the strong, restores the weak,\nReclaims the wanderer, binds the broken heart,\nAnd, armed himself in panoply complete\nOf heavenly temper, furnishes with arms\nBright as his own, and trains, by every rule\nOf holy discipline, to glorious war,\nThe sacramental host of God's elect."
+  },
+  {
+   "id": "x6f5dd670ca",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Variety's the very spice of life,\nThat gives it all its flavour. We have run\nThrough every change that fancy, at the loom\nExhausted, has had genius to supply,\nAnd, studious of mutation still, discard\nA real elegance, a little used,\nFor monstrous novelty and strange disguise."
+  },
+  {
+   "id": "x5c3ddacc2e",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Some minds are tempered happily, and mixt\nWith such ingredients of good sense and taste\nOf what is excellent in man, they thirst\nWith such a zeal to be what they approve,\nThat no restraints can circumscribe them more\nThan they themselves by choice, for wisdom's sake."
+  },
+  {
+   "id": "xc1a1489419",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Forsaking thee, what shipwreck have we made\nOf honour, dignity, and fair renown,\nTill prostitution elbows us aside\nIn all our crowded streets, and senates seem\nConvened for purposes of empire less,\nThan to release the adult'ress from her bond."
+  },
+  {
+   "id": "xe5b48f74b7",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "He that attends to his interior self,\nThat has a heart and keeps it; has a mind\nThat hungers and supplies it; and who seeks\nA social, not a dissipated life,\nHas business; feels himself engaged to achieve\nNo unimportant, though a silent task."
+  },
+  {
+   "id": "xe953b9b6f3",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Strange that so fair a creature should yet want\nAdmirers, and be destined to divide\nWith meaner objects even the few she finds.\nStript of her ornaments, her leaves and flowers,\nShe loses all her influence. Cities then\nAttract us, and neglected Nature pines,\nAbandoned, as unworthy of our love."
+  },
+  {
+   "id": "x7dbf60a2ec",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "But oh, the important budget! ushered in\nWith such heart-shaking music, who can say\nWhat are its tidings? have our troops awaked?\nOr do they still, as if with opium drugged,\nSnore to the murmurs of the Atlantic wave?"
+  },
+  {
+   "id": "x5385c73cbe",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Nectareous essences, Olympian dews,\nSermons and city feasts and favourite airs,\nEthereal journeys, submarine exploits,\nAnd Katterfelto with his hair on end\nAt his own wonders, wondering for his bread."
+  },
+  {
+   "id": "x1b49dbc945",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "'Tis thus the understanding takes repose\nIn indolent vacuity of thought,\nAnd sleeps and is refreshed. Meanwhile the face\nConceals the mood lethargic with a mask\nOf deep deliberation, as the man\nWere tasked to his full strength, absorbed and lost."
+  },
+  {
+   "id": "x32e9a126a8",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Even daylight has its dangers; and the walk\nThrough pathless wastes and woods, unconscious once\nOf other tenants than melodious birds,\nOr harmless flocks, is hazardous and bold.\nLamented change! to which full many a cause\nInveterate, hopeless of a cure, conspires."
+  },
+  {
+   "id": "x0c09a82c30",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Thenceforth they are his cattle: drudges, born\nTo bear his burdens, drawing in his gears,\nAnd sweating in his service. His caprice\nBecomes the soul that animates them all.\nHe deems a thousand, or ten thousand lives,\nSpent in the purchase of renown for him\nAn easy reckoning, and they think the same."
+  },
+  {
+   "id": "x6427b4967e",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "'Tis therefore many, whose sequestered lot\nForbids their interference, looking on,\nAnticipate perforce some dire event;\nAnd seeing the old castle of the state,\nThat promised once more firmness, so assailed\nThat all its tempest-beaten turrets shake,\nStand motionless expectants of its fall."
+  },
+  {
+   "id": "xf90a0a68d7",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Do they themselves, who undertake for hire\nThe teacher's office, and dispense at large\nTheir weekly dole of edifying strains,\nAttend to their own music? have they faith\nIn what, with such solemnity of tone\nAnd gesture, they propound to our belief?"
+  },
+  {
+   "id": "x7428a78683",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "His are the mountains, and the valleys his,\nAnd the resplendent river's. His to enjoy\nWith a propriety that none can feel,\nBut who, with filial confidence inspired,\nCan lift to heaven an unpresumptuous eye,\nAnd smiling say--My Father made them all!"
+  },
+  {
+   "id": "xfd694739ea",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Books are not seldom talismans and spells\nBy which the magic art of shrewder wits\nHolds an unthinking multitude enthralled.\nSome to the fascination of a name\nSurrender judgment hoodwinked. Some the style\nInfatuates, and, through labyrinths and wilds\nOf error, leads them by a tune entranced."
+  },
+  {
+   "id": "xa8c311babd",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "The creeping vermin, loathsome to the sight,\nAnd charged perhaps with venom, that intrudes\nA visitor unwelcome into scenes\nSacred to neatness and repose, the alcove,\nThe chamber, or refectory, may die.\nA necessary act incurs no blame."
+  },
+  {
+   "id": "x25bef1cbbb",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Their strength, or speed, or vigilance, were given\nIn aid of our defects. In some are found\nSuch teachable and apprehensive parts,\nThat man's attainments in his own concerns,\nMatched with the expertness of the brutes in theirs,\nAre ofttimes vanquished and thrown far behind."
+  },
+  {
+   "id": "xcd7958c9fb",
+   "work_id": "w272",
+   "kind": "verse",
+   "text": "Not slothful he, though seeming unemployed,\nAnd censured oft as useless. Stillest streams\nOft water fairest meadows; and the bird\nThat flutters least is longest on the wing.\nAsk him, indeed, what trophies he has raised,\nOr what achievements of immortal fame\nHe purposes, and he shall answer--None."
+  },
+  {
+   "id": "xc62b4c7b5b",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "The sun does arise,\nAnd make happy the skies;\nThe merry bells ring\nTo welcome the Spring;\nThe skylark and thrush,\nThe birds of the bush,\nSing louder around\nTo the bells’ cheerful sound;\nWhile our sports shall be seen\nOn the echoing green.",
+   "poem": "The Echoing Green"
+  },
+  {
+   "id": "x22126d364b",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "Till the little ones, weary,\nNo more can be merry:\nThe sun does descend,\nAnd our sports have an end.\nRound the laps of their mothers\nMany sisters and brothers,\nLike birds in their nest,\nAre ready for rest,\nAnd sport no more seen\nOn the darkening green.",
+   "poem": "The Echoing Green"
+  },
+  {
+   "id": "x689cea90e6",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "And by came an angel, who had a bright key,\nAnd he opened the coffins, and set them all free;\nThen down a green plain, leaping, laughing, they run\nAnd wash in a river, and shine in the sun.",
+   "poem": "The Chimney-Sweeper"
+  },
+  {
+   "id": "x70403dbb4d",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "He kissed the child, and by the hand led,\nAnd to his mother brought,\nWho in sorrow pale, through the lonely dale,\nHer little boy weeping sought.",
+   "poem": "The Little Boy Found"
+  },
+  {
+   "id": "x77d7d95086",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "When the painted birds laugh in the shade,\nWhere our table with cherries and nuts is spread:\nCome live, and be merry, and join with me,\nTo sing the sweet chorus of ‘Ha ha he!’",
+   "poem": "Laughing Song"
+  },
+  {
+   "id": "xb2d533b767",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "O what a multitude they seemed, these flowers of London town!\nSeated in companies they sit, with radiance all their own.\nThe hum of multitudes was there, but multitudes of lambs,\nThousands of little boys and girls raising their innocent hands.",
+   "poem": "Holy Thursday"
+  },
+  {
+   "id": "xfd835d013c",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "Farewell, green fields and happy groves,\nWhere flocks have took delight,\nWhere lambs have nibbled, silent moves\nThe feet of angels bright;\nUnseen, they pour blessing,\nAnd joy without ceasing,\nOn each bud and blossom,\nAnd each sleeping bosom.",
+   "poem": "Night"
+  },
+  {
+   "id": "x35ff3b8752",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "‘No, no, let us play, for it is yet day,\nAnd we cannot go to sleep;\nBesides, in the sky the little birds fly,\nAnd the hills are all covered with sheep.’",
+   "poem": "Nurse’s Song"
+  },
+  {
+   "id": "xc647e337a1",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "Pitying, I dropped a tear:\nBut I saw a glow-worm near,\nWho replied, ‘What wailing wight\nCalls the watchman of the night?’",
+   "poem": "A Dream"
+  },
+  {
+   "id": "x22b6181576",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "Calling the lapséd soul,\nAnd weeping in the evening dew;\nThat might control\nThe starry pole,\nAnd fallen, fallen light renew!",
+   "poem": "Introduction"
+  },
+  {
+   "id": "x4dd75de542",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "‘Break this heavy chain,\nThat does freeze my bones around!\nSelfish, vain,\nEternal bane,\nThat free love with bondage bound.’",
+   "poem": "Earth’s Answer"
+  },
+  {
+   "id": "xef9585c089",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "Is this a holy thing to see\nIn a rich and fruitful land,—\nBabes reduced to misery,\nFed with cold and usurous hand?",
+   "poem": "Holy Thursday"
+  },
+  {
+   "id": "xb63a65cbc9",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "‘And because I am happy and dance and sing,\nThey think they have done me no injury,\nAnd are gone to praise God and His priest and king,\nWho made up a heaven of our misery.’",
+   "poem": "The Chimney-Sweeper"
+  },
+  {
+   "id": "x917eee8a92",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "So he took his wings, and fled;\nThen the morn blushed rosy red.\nI dried my tears, and armed my fears\nWith ten thousand shields and spears.",
+   "poem": "The Angel"
+  },
+  {
+   "id": "x54fca9ef77",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "Tiger, tiger, burning bright\nIn the forests of the night,\nWhat immortal hand or eye\nCould frame thy fearful symmetry?",
+   "poem": "The Tiger"
+  },
+  {
+   "id": "x0e7528e4c8",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "And I saw it was filled with graves,\nAnd tombstones where flowers should be;\nAnd priests in black gowns were walking their rounds,\nAnd binding with briars my joys and desires.",
+   "poem": "The Garden of Love"
+  },
+  {
+   "id": "x1dadff46b6",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "And God, like a father, rejoicing to see\nHis children as pleasant and happy as He,\nWould have no more quarrel with the Devil or the barrel,\nBut kiss him, and give him both drink and apparel.",
+   "poem": "The Little Vagabond"
+  },
+  {
+   "id": "x612b7ed0b2",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "And I watered it in fears\nNight and morning with my tears,\nAnd I sunnèd it with smiles\nAnd with soft deceitful wiles.",
+   "poem": "A Poison Tree"
+  },
+  {
+   "id": "xb5fe0a49e2",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "The Priest sat by and heard the child;\nIn trembling zeal he seized his hair,\nHe led him by his little coat,\nAnd all admired his priestly care.",
+   "poem": "A Little Boy Lost"
+  },
+  {
+   "id": "x78a18d9de9",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "Once a youthful pair,\nFilled with softest care,\nMet in garden bright\nWhere the holy light\nHad just removed the curtains of the night.",
+   "poem": "A Little Girl Lost"
+  },
+  {
+   "id": "x20a152ab3a",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "Whate’er is born of mortal birth\nMust be consumèd with the earth,\nTo rise from generation free:\nThen what have I to do with thee?",
+   "poem": "To Tirzah"
+  },
+  {
+   "id": "x9c27752f1c",
+   "work_id": "w273",
+   "kind": "verse",
+   "text": "I love to rise in a summer morn,\nWhen the birds sing on every tree;\nThe distant huntsman winds his horn,\nAnd the skylark sings with me:\nO what sweet company!",
+   "poem": "The Schoolboy"
+  },
+  {
+   "id": "xf54b709cc7",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "When, smitten by the morning ray,\nI see thee rise alert and gay,\nThen, chearful Flower! my spirits play\nWith kindred motion:\nAt dusk, I've seldom mark'd thee press\nThe ground, as if in thankfulness,\nWithout some feeling, more or less,\nOf true devotion.",
+   "poem": "To the Daisy"
+  },
+  {
+   "id": "x7994156c5f",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "The ancient Spirit is not dead;\nOld times, thought I, are breathing there;\nProud was I that my country bred\nSuch strength, a dignity so fair:\nShe begg'd an alms, like one in poor estate;\nI look'd at her again, nor did my pride abate.",
+   "poem": "The Sailor's Mother"
+  },
+  {
+   "id": "x664baea000",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "Soon as gentle breezes bring\nNews of winter's vanishing,\nAnd the children build their bowers,\nSticking 'kerchief-plots of mold\nAll about with full-blown flowers,\nThick as sheep in shepherd's fold!\nWith the proudest Thou art there,\nMantling in the tiny square.",
+   "poem": "To the Same Flower"
+  },
+  {
+   "id": "xdbf0239e4c",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "Were her antics play'd in the eye\nOf a thousand Standers-by,\nClapping hands with shout and stare,\nWhat would little Tabby care\nFor the plaudits of the Crowd?\nOver happy to be proud,\nOver wealthy in the treasure\nOf her own exceeding pleasure!",
+   "poem": "The Kitten and the Falling Leaves"
+  },
+  {
+   "id": "xc0c57d51f6",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "Thou art a Dew-drop, which, the morn brings forth,\nNot doom'd to jostle with unkindly shocks;\nOr to be trail'd along the soiling earth;\nA Gem that glitters while it lives,\nAnd no forewarning gives;\nBut, at the touch of wrong, without a strife\nSlips in a moment out of life.",
+   "poem": "Six Years Old"
+  },
+  {
+   "id": "x5c0fc71955",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "Through no disturbance of my soul,\nOr strong compunction in me wrought,\nI supplicate for thy controul;\nBut in the quietness of thought:\nMe this uncharter'd freedom tires;\nI feel the weight of chance desires:\nMy hopes no more must change their name,\nI long for a repose which ever is the same.",
+   "poem": "Ode to Duty"
+  },
+  {
+   "id": "xd119c65e54",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "But, as it sometimes chanceth, from the might\nOf joy in minds that can no farther go,\nAs high as we have mounted in delight\nIn our dejection do we sink as low,\nTo me that morning did it happen so;\nAnd fears, and fancies, thick upon me came;\nDim sadness, & blind thoughts I knew not nor could name.",
+   "poem": "Resolution and Independence"
+  },
+  {
+   "id": "xa9fdc54ae3",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "At length, himself unsettling, he the Pond\nStirred with his Staff, and fixedly did look\nUpon the muddy water, which he conn'd,\nAs if he had been reading in a book:\nAnd now such freedom as I could I took;\nAnd, drawing to his side, to him did say,\n\"This morning gives us promise of a glorious day.\"",
+   "poem": "Resolution and Independence"
+  },
+  {
+   "id": "x466c1f89bf",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "Yes! when the sun of life more feebly shines,\nBecoming thoughts, I trust, of solemn gloom\nOr of high gladness you shall hither bring;\nAnd these perennial bowers and murmuring pines\nBe gracious as the music and the bloom\nAnd all the mighty ravishment of Spring.",
+   "poem": "Methought I saw the footsteps of a throne"
+  },
+  {
+   "id": "xfa1f27cf7b",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "It is a beauteous Evening, calm and free;\nThe holy time is quiet as a Nun\nBreathless with adoration; the broad sun\nIs sinking down in its tranquillity;\nThe gentleness of heaven is on the Sea:\nListen! the mighty Being is awake\nAnd doth with his eternal motion make\nA sound like thunder--everlastingly.",
+   "poem": "It is a beauteous Evening, calm and free"
+  },
+  {
+   "id": "xc86bf1a490",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "How piteous then that there should be such dearth\nOf knowledge; that whole myriads should unite\nTo work against themselves such fell despite:\nShould come in phrenzy and in drunken mirth,\nImpatient to put out the only light\nOf Liberty that yet remains on Earth!",
+   "poem": "October, 1803"
+  },
+  {
+   "id": "x41a23316ee",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "\"All freakishness of mind is check'd;\nHe tam'd, who foolishly aspires;\nWhile to the measure of his might\nEach fashions his desires.\"",
+   "poem": "Rob Roy's Grave"
+  },
+  {
+   "id": "x0e17c739dc",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "Will no one tell me what she sings?\nPerhaps the plaintive numbers flow\nFor old, unhappy, far-off things,\nAnd battles long ago:\nOr is it some more humble lay,\nFamiliar matter of today?\nSome natural sorrow, loss, or pain,\nThat has been, and may be again!",
+   "poem": "The Solitary Reaper"
+  },
+  {
+   "id": "x979a15692f",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "With admiration I behold\nThy gladness unsubdued and bold:\nThy looks, thy gestures, all present\nThe picture of a life well-spent:\nThis do I see; and something more;\nA strength unthought of heretofore!\nDelighted am I for thy sake;\nAnd yet a higher joy partake.",
+   "poem": "The Matron of Jedborough and Her Husband"
+  },
+  {
+   "id": "x3add9094bf",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "The cook is crowing,\nThe stream is flowing,\nThe small birds twitter,\nThe lake doth glitter,\nThe green field sleeps in the sun;\nThe oldest and youngest\nAre at work with the strongest;\nThe cattle are grazing,\nTheir heads never raising;\nThere are forty feeding like one!",
+   "poem": "My heart leaps up when I behold"
+  },
+  {
+   "id": "xd11fdeae02",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "Who fancied what a pretty sight\nThis Rock would be if edged around\nWith living Snowdrops? circlet bright!\nHow glorious to this Orchard ground!\nWho loved the little Rock, and set\nUpon its Head this Coronet?",
+   "poem": "Who fancied what a pretty sight"
+  },
+  {
+   "id": "xb2eaa7ae71",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "Yet more it pleased him, more it stirr'd,\nWhen from the water-side he heard\nThe shouting, and the jolly cheers,\nThe bustle of the mariners\nIn stillness or in storm.",
+   "poem": "The Blind Highland Boy; with Other Poems"
+  },
+  {
+   "id": "xea7efe1828",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "The May is come again:--how sweet\nTo sit upon my Orchard-seat!\nAnd Birds and Flowers once more to greet,\nMy last year's Friends together:\nMy thoughts they all by turns employ;\nA whispering Leaf is now my joy,\nAnd then a Bird will be the toy\nThat doth my fancy tether.",
+   "poem": "The Green Linnet"
+  },
+  {
+   "id": "x4ee70bebfd",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "While Birds, and Butterflies, and Flowers\nMake all one Band of Paramours,\nThou, ranging up and down the bowers,\nArt sole in thy employment;\nA Life, a Presence like the Air,\nScattering thy gladness without care,\nToo bless'd with any one to pair,\nThyself thy own enjoyment.",
+   "poem": "The Green Linnet"
+  },
+  {
+   "id": "x801ad7840f",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "Thou wander'st the wide world about,\nUncheck'd by pride or scrupulous doubt,\nWith friends to greet thee, or without,\nYet pleased and willing;\nMeek, yielding to the occasion's call,\nAnd all things suffering from all,\nThy function apostolical\nIn peace fulfilling.",
+   "poem": "To the Same Flower"
+  },
+  {
+   "id": "xa2f4ff0a3e",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "From the brink her paws she stretches,\nVery hands as you would say!\nAnd afflicting moans she fetches,\nAs he breaks the ice away.\nFor herself she hath no fears,\nHim alone she sees and hears,\nMakes efforts and complainings; nor gives o'er\nUntil her Fellow sunk, and reappear'd no more.",
+   "poem": "To the Same Flower"
+  },
+  {
+   "id": "xe367650c44",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "There do I find a never-failing store\nOf personal themes, and such as I love best;\nMatter wherein right voluble I am:\nTwo will I mention, dearer than the rest;\nThe gentle Lady, married to the Moor;\nAnd heavenly Una with her milk-white Lamb.",
+   "poem": "A Complaint"
+  },
+  {
+   "id": "x54b0483ec5",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "Silent, deserted of her best,\nWithout an Inmate or a Guest,\nKnight, Squire, or Yeoman, Page, or Groom;\nWe have them at the Feast of Brough'm.\nHow glad Pendragon though the sleep\nOf years be on her!--She shall reap\nA taste of this great pleasure, viewing\nAs in a dream her own renewing.",
+   "poem": "A Complaint"
+  },
+  {
+   "id": "x8393e98754",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "So once it would have been,--'tis so no more;\nI have submitted to a new controul:\nA power is gone, which nothing can restore;\nA deep distress hath humaniz'd my Soul.",
+   "poem": "A Complaint"
+  },
+  {
+   "id": "x62d39bbacb",
+   "work_id": "w274",
+   "kind": "verse",
+   "text": "But it will not be long\nEre this be thrown aside,\nAnd with new joy and pride\nThe little Actor cons another part,\nFilling from time to time his \"humourous stage\"\nWith all the Persons, down to palsied Age,\nThat Life brings with her in her Equipage;\nAs if his whole vocation\nWere endless imitation.",
+   "poem": "Ode"
+  },
+  {
+   "id": "xf3b7f2b61e",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "The ship was cheered, the harbour cleared,\nMerrily did we drop\nBelow the kirk, below the hill,\nBelow the light-house top."
+  },
+  {
+   "id": "xace10181b5",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "With sloping masts and dipping prow,\nAs who pursued with yell and blow\nStill treads the shadow of his foe\nAnd forward bends his head,\nThe ship drove fast, loud roared the blast,\nAnd southward aye we fled."
+  },
+  {
+   "id": "x28eef29193",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "It ate the food it ne'er had eat,\nAnd round and round it flew.\nThe ice did split with a thunder-fit;\nThe helmsman steered us through!"
+  },
+  {
+   "id": "x70e7e1e986",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "And the good south wind still blew behind\nBut no sweet bird did follow,\nNor any day for food or play\nCame to the mariners' hollo!"
+  },
+  {
+   "id": "xa70ddb8847",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "The fair breeze blew, the white foam flew,\nThe furrow followed free:\nWe were the first that ever burst\nInto that silent sea."
+  },
+  {
+   "id": "xb57df05474",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "And every tongue, through utter drought,\nWas withered at the root;\nWe could not speak, no more than if\nWe had been choked with soot."
+  },
+  {
+   "id": "x13d1d01ba0",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "With throats unslaked, with black lips baked,\nAgape they heard me call:\nGramercy! they for joy did grin,\nAnd all at once their breath drew in,\nAs they were drinking all."
+  },
+  {
+   "id": "x3932295a8d",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "The naked hulk alongside came,\nAnd the twain were casting dice;\n\"The game is done! I've won! I've won!\"\nQuoth she, and whistles thrice."
+  },
+  {
+   "id": "x124f7a67b6",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "Four times fifty living men,\n(And I heard nor sigh nor groan)\nWith heavy thump, a lifeless lump,\nThey dropped down one by one."
+  },
+  {
+   "id": "x37fdd8be41",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "The many men, so beautiful!\nAnd they all dead did lie:\nAnd a thousand thousand slimy things\nLived on; and so did I."
+  },
+  {
+   "id": "x8647f74be7",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "Beyond the shadow of the ship,\nI watched the water-snakes:\nThey moved in tracks of shining white,\nAnd when they reared, the elfish light\nFell off in hoary flakes."
+  },
+  {
+   "id": "x410140e2dc",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "O happy living things! no tongue\nTheir beauty might declare:\nA spring of love gushed from my heart,\nAnd I blessed them unaware:\nSure my kind saint took pity on me,\nAnd I blessed them unaware."
+  },
+  {
+   "id": "xac915f1c9b",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "The upper air burst into life!\nAnd a hundred fire-flags sheen,\nTo and fro they were hurried about!\nAnd to and fro, and in and out,\nThe wan stars danced between."
+  },
+  {
+   "id": "x2792141cc8",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "The helmsman steered, the ship moved on;\nYet never a breeze up blew;\nThe mariners all 'gan work the ropes,\nWhere they were wont to do:\nThey raised their limbs like lifeless tools--\nWe were a ghastly crew."
+  },
+  {
+   "id": "x4aff040b6f",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "Till noon we quietly sailed on,\nYet never a breeze did breathe:\nSlowly and smoothly went the ship,\nMoved onward from beneath."
+  },
+  {
+   "id": "x49fb010713",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "The other was a softer voice,\nAs soft as honey-dew:\nQuoth he, \"The man hath penance done,\nAnd penance more will do.\""
+  },
+  {
+   "id": "xc5cdcdbb96",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "The pang, the curse, with which they died,\nHad never passed away:\nI could not draw my eyes from theirs,\nNor turn them up to pray."
+  },
+  {
+   "id": "x17be388b3a",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "It raised my hair, it fanned my cheek\nLike a meadow-gale of spring--\nIt mingled strangely with my fears,\nYet it felt like a welcoming."
+  },
+  {
+   "id": "x1d2e79b0c5",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "A little distance from the prow\nThose crimson shadows were:\nI turned my eyes upon the deck--\nOh, Christ! what saw I there!"
+  },
+  {
+   "id": "x77a62b8656",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "This seraph-band, each waved his hand,\nNo voice did they impart--\nNo voice; but oh! the silence sank\nLike music on my heart."
+  },
+  {
+   "id": "x0930f33910",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "The skiff-boat neared: I heard them talk,\n\"Why this is strange, I trow!\nWhere are those lights so many and fair,\nThat signal made but now?\""
+  },
+  {
+   "id": "xc261bad665",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "Under the water it rumbled on,\nStill louder and more dread:\nIt reached the ship, it split the bay;\nThe ship went down like lead."
+  },
+  {
+   "id": "x652c47056c",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "Since then, at an uncertain hour,\nThat agony returns;\nAnd till my ghastly tale is told,\nThis heart within me burns."
+  },
+  {
+   "id": "x1ba3fe00d1",
+   "work_id": "w275",
+   "kind": "verse",
+   "text": "He went like one that hath been stunned,\nAnd is of sense forlorn:\nA sadder and a wiser man,\nHe rose the morrow morn."
+  },
+  {
+   "id": "x2cf250eef8",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "\"The Bridegroom's doors are opened wide,\nAnd I am next of kin;\nThe guests are met, the feast is set:\nMay'st hear the merry din.\""
+  },
+  {
+   "id": "x6858b8538c",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "With sloping masts and dipping prow,\nAs who pursued with yell and blow\nStill treads the shadow of his foe,\nAnd forward bends his head,\nThe ship drove fast, loud roared the blast,\nAnd southward aye we fled."
+  },
+  {
+   "id": "x63dbe22c2b",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "Nor, dim nor red, like God's own head,\nThe glorious Sun uprist:\nThen all averred, I had killed the bird\nThat brought the fog and mist.\n'Twas right, said they, such birds to slay,\nThat bring the fog and mist."
+  },
+  {
+   "id": "xaed599a273",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "With throats unslaked, with black lips baked,\nAgape they heard me call:\nGramercy! they for joy did grin,\nAnd all at once their breath drew in,\nAs they were drinking all."
+  },
+  {
+   "id": "xf1a458d4f0",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "We listened and looked sideways up!\nFear at my heart, as at a cup,\nMy life-blood seemed to sip!\nThe stars were dim, and thick the night,\nThe steersman's face by his lamp gleamed white;\nFrom the sails the dew did drip--\nTill clomb above the eastern bar\nThe horned Moon, with one bright star\nWithin the nether tip."
+  },
+  {
+   "id": "x22d8954709",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "O happy living things! no tongue\nTheir beauty might declare:\nA spring of love gushed from my heart,\nAnd I blessed them unaware:\nSure my kind saint took pity on me,\nAnd I blessed them unaware."
+  },
+  {
+   "id": "x4bf602f752",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "The helmsman steered, the ship moved on;\nYet never a breeze up blew;\nThe mariners all 'gan work the ropes,\nWhere they were wont to do;\nThey raised their limbs like lifeless tools--\nWe were a ghastly crew."
+  },
+  {
+   "id": "xf7732d1ab2",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "How long in that same fit I lay,\nI have not to declare;\nBut ere my living life returned,\nI heard and in my soul discerned\nTwo voices in the air."
+  },
+  {
+   "id": "x19c88570a5",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "All stood together on the deck,\nFor a charnel-dungeon fitter:\nAll fixed on me their stony eyes,\nThat in the Moon did glitter."
+  },
+  {
+   "id": "x7ff58152b7",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "A little distance from the prow\nThose crimson shadows were:\nI turned my eyes upon the deck--\nOh, Christ! what saw I there!"
+  },
+  {
+   "id": "xff7a5a53f3",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "Since then, at an uncertain hour,\nThat agony returns:\nAnd till my ghastly tale is told,\nThis heart within me burns."
+  },
+  {
+   "id": "x310c21ecbf",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "She stole along, she nothing spoke,\nThe sighs she heaved were soft and low,\nAnd naught was green upon the oak\nBut moss and rarest misletoe:\nShe kneels beneath the huge oak tree,\nAnd in silence prayeth she."
+  },
+  {
+   "id": "xd27979d89e",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "Some muttered words his comrades spoke:\nHe placed me underneath this oak;\nHe swore they would return with haste;\nWhither they went I cannot tell\nI thought I heard, some minutes past,\nSounds as of a castle bell.\nStretch forth thy hand (thus ended she),\nAnd help a wretched maid to flee."
+  },
+  {
+   "id": "x8b86a16e3d",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "Yea, she doth smile, and she doth weep,\nLike a youthful hermitess,\nBeauteous in a wilderness,\nWho, praying always, prays in sleep.\nAnd, if she move unquietly,\nPerchance,'tis but the blood so free\nComes back and tingles in her feet.\nNo doubt, she hath a vision sweet."
+  },
+  {
+   "id": "xb10c755d16",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "\"And if they dare deny the same,\nMy herald shall appoint a week,\nAnd let the recreant traitors seek\nMy tourney court--that there and then\nI may dislodge their reptile souls\nFrom the bodies and forms of men!\"\nHe spake: his eye in lightning rolls!"
+  },
+  {
+   "id": "x5ab8868021",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "The maid, devoid of guile and sin,\nI know not how, in fearful wise,\nSo deeply had she drunken in\nThat look, those shrunken serpent eyes,\nThat all her features were resigned\nTo this sole image in her mind:\nAnd passively did imitate\nThat look of dull and treacherous hate!"
+  },
+  {
+   "id": "x783358871a",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "For who would trust the seeming sighs\nOf wife or paramour?\nFresh feeres will dry the bright blue eyes\nWe late saw streaming o'er.\nFor pleasures past I do not grieve,\nNor perils gathering near;\nMy greatest grief is that I leave\nNo thing that claims a tear."
+  },
+  {
+   "id": "x4d92c9c639",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "And now I'm in the world alone,\nUpon the wide, wide sea;\nBut why should I for others groan,\nWhen none will sigh for me?\nPerchance my dog will whine in vain\nTill fed by stranger hands;\nBut long ere I come back again\nHe'd tear me where he stands."
+  },
+  {
+   "id": "x95cf983ef8",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "By Heaven! it is a splendid sight to see\n(For one who hath no friend, no brother there)\nTheir rival scarfs of mixed embroidery,\nTheir various arms that glitter in the air!\nWhat gallant war-hounds rouse them from their lair,\nAnd gnash their fangs, loud yelling for the prey!\nAll join the chase, but few the triumph share:\nThe Grave shall bear the chiefest prize away,\nAnd Havoc scarce for joy can cumber their array."
+  },
+  {
+   "id": "xd8a01e4278",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "Some o'er thy Thamis row the ribboned fair,\nOthers along the safer turnpike fly;\nSome Richmond Hill ascend, some scud to Ware,\nAnd many to the steep of Highgate hie.\nAsk ye, Boeotian shades, the reason why?\n'Tis to the worship of the solemn Horn,\nGrasped in the holy hand of Mystery,\nIn whose dread name both men and maids are sworn,\nAnd consecrate the oath with draught and dance till morn."
+  },
+  {
+   "id": "x4683ca7246",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "It is that weariness which springs\nFrom all I meet, or hear, or see:\nTo me no pleasure Beauty brings;\nThine eyes have scarce a charm for me."
+  },
+  {
+   "id": "x2056aadc90",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "Or burst the vanished hero's lofty mound;\nFar on the solitary shore he sleeps;\nHe fell, and falling nations mourned around;\nBut now not one of saddening thousands weeps,\nNor warlike worshipper his vigil keeps\nWhere demi-gods appeared, as records tell.\nRemove yon skull from out the scattered heaps:\nIs that a temple where a God may dwell?\nWhy, e'en the worm at last disdains her shattered cell!"
+  },
+  {
+   "id": "xb7e505a651",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "'Tis an old lesson: Time approves it true,\nAnd those who know it best deplore it most;\nWhen all is won that all desire to woo,\nThe paltry prize is hardly worth the cost:\nYouth wasted, minds degraded, honour lost,\nThese are thy fruits, successful Passion! these!\nIf, kindly cruel, early hope is crossed,\nStill to the last it rankles, a disease,\nNot to be cured when Love itself forgets to please."
+  },
+  {
+   "id": "x177644dbaa",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "Dusky and huge, enlarging on the sight,\nNature's volcanic amphitheatre,\nChimera's alps extend from left to right:\nBeneath, a living valley seems to stir;\nFlocks play, trees wave, streams flow, the mountain fir\nNodding above; behold black Acheron!\nOnce consecrated to the sepulchre.\nPluto! if this be hell I look upon,\nClose shamed Elysium's gates, my shade shall seek for none."
+  },
+  {
+   "id": "xda5183e452",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "Tambourgi! Tambourgi! thy larum afar\nGives hope to the valiant, and promise of war;\nAll the sons of the mountains arise at the note,\nChimariot, Illyrian, and dark Suliote!"
+  },
+  {
+   "id": "x8f3ee58e36",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "Remember the moment when Previsa fell,\nThe shrieks of the conquered, the conqueror's yell;\nThe roofs that we fired, and the plunder we shared,\nThe wealthy we slaughtered, the lovely we spared."
+  },
+  {
+   "id": "x947856e018",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "'Tis to create, and in creating live\nA being more intense, that we endow\nWith form our fancy, gaining as we give\nThe life we image, even as I do now.\nWhat am I? Nothing: but not so art thou,\nSoul of my thought! with whom I traverse earth,\nInvisible but gazing, as I glow\nMixed with thy spirit, blended with thy birth,\nAnd feeling still with thee in my crushed feelings' dearth."
+  },
+  {
+   "id": "xf28a934275",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "And there was mounting in hot haste: the steed,\nThe mustering squadron, and the clattering car,\nWent pouring forward with impetuous speed,\nAnd swiftly forming in the ranks of war;\nAnd the deep thunder peal on peal afar;\nAnd near, the beat of the alarming drum\nRoused up the soldier ere the morning star;\nWhile thronged the citizens with terror dumb,\nOr whispering, with white lips--'The foe! They come! they come!'"
+  },
+  {
+   "id": "x63c1a40fe3",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "Their breath is agitation, and their life\nA storm whereon they ride, to sink at last,\nAnd yet so nursed and bigoted to strife,\nThat should their days, surviving perils past,\nMelt to calm twilight, they feel overcast\nWith sorrow and supineness, and so die;\nEven as a flame unfed, which runs to waste\nWith its own flickering, or a sword laid by,\nWhich eats into itself, and rusts ingloriously."
+  },
+  {
+   "id": "xded750aa9e",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "But ere these matchless heights I dare to scan,\nThere is a spot should not be passed in vain,--\nMorat! the proud, the patriot field! where man\nMay gaze on ghastly trophies of the slain,\nNor blush for those who conquered on that plain;\nHere Burgundy bequeathed his tombless host,\nA bony heap, through ages to remain,\nThemselves their monument;--the Stygian coast\nUnsepulchred they roamed, and shrieked each wandering ghost."
+  },
+  {
+   "id": "x32d3863cf3",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "They made themselves a fearful monument!\nThe wreck of old opinions--things which grew,\nBreathed from the birth of time: the veil they rent,\nAnd what behind it lay, all earth shall view.\nBut good with ill they also overthrew,\nLeaving but ruins, wherewith to rebuild\nUpon the same foundation, and renew\nDungeons and thrones, which the same hour refilled,\nAs heretofore, because ambition was self-willed."
+  },
+  {
+   "id": "xa94d4bd974",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "The one was fire and fickleness, a child\nMost mutable in wishes, but in mind\nA wit as various,--gay, grave, sage, or wild,--\nHistorian, bard, philosopher combined:\nHe multiplied himself among mankind,\nThe Proteus of their talents: But his own\nBreathed most in ridicule,--which, as the wind,\nBlew where it listed, laying all things prone,--\nNow to o'erthrow a fool, and now to shake a throne."
+  },
+  {
+   "id": "xc60fed951c",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "The beings of the mind are not of clay;\nEssentially immortal, they create\nAnd multiply in us a brighter ray\nAnd more beloved existence: that which Fate\nProhibits to dull life, in this our state\nOf mortal bondage, by these spirits supplied,\nFirst exiles, then replaces what we hate;\nWatering the heart whose early flowers have died,\nAnd with a fresher growth replenishing the void."
+  },
+  {
+   "id": "xee054b2404",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "And the soft quiet hamlet where he dwelt\nIs one of that complexion which seems made\nFor those who their mortality have felt,\nAnd sought a refuge from their hopes decayed\nIn the deep umbrage of a green hill's shade,\nWhich shows a distant prospect far away\nOf busy cities, now in vain displayed,\nFor they can lure no further; and the ray\nOf a bright sun can make sufficient holiday."
+  },
+  {
+   "id": "x068a5c2999",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "In Santa Croce's holy precincts lie\nAshes which make it holier, dust which is\nE'en in itself an immortality,\nThough there were nothing save the past, and this\nThe particle of those sublimities\nWhich have relapsed to chaos:--here repose\nAngelo's, Alfieri's bones, and his,\nThe starry Galileo, with his woes;\nHere Machiavelli's earth returned to whence it rose."
+  },
+  {
+   "id": "x8cb8f1107f",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "The Niobe of nations! there she stands,\nChildless and crownless, in her voiceless woe;\nAn empty urn within her withered hands,\nWhose holy dust was scattered long ago;\nThe Scipios' tomb contains no ashes now;\nThe very sepulchres lie tenantless\nOf their heroic dwellers: dost thou flow,\nOld Tiber! through a marble wilderness?\nRise, with thy yellow waves, and mantle her distress!"
+  },
+  {
+   "id": "x1e94783b9d",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "Sylla was first of victors; but our own,\nThe sagest of usurpers, Cromwell!--he\nToo swept off senates while he hewed the throne\nDown to a block--immortal rebel! See\nWhat crimes it costs to be a moment free\nAnd famous through all ages! But beneath\nHis fate the moral lurks of destiny;\nHis day of double victory and death\nBeheld him win two realms, and, happier, yield his breath."
+  },
+  {
+   "id": "x744727df46",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "Here didst thou dwell, in this enchanted cover,\nEgeria! thy all heavenly bosom beating\nFor the far footsteps of thy mortal lover;\nThe purple Midnight veiled that mystic meeting\nWith her most starry canopy, and seating\nThyself by thine adorer, what befell?\nThis cave was surely shaped out for the greeting\nOf an enamoured Goddess, and the cell\nHaunted by holy Love--the earliest oracle!"
+  },
+  {
+   "id": "x9b073b28c1",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "Few--none--find what they love or could have loved:\nThough accident, blind contact, and the strong\nNecessity of loving, have removed\nAntipathies--but to recur, ere long,\nEnvenomed with irrevocable wrong;\nAnd Circumstance, that unspiritual god\nAnd miscreator, makes and helps along\nOur coming evils with a crutch-like rod,\nWhose touch turns hope to dust--the dust we all have trod."
+  },
+  {
+   "id": "xb4d15cd16a",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "But thou, of temples old, or altars new,\nStandest alone--with nothing like to thee--\nWorthiest of God, the holy and the true,\nSince Zion's desolation, when that he\nForsook his former city, what could be,\nOf earthly structures, in his honour piled,\nOf a sublimer aspect? Majesty,\nPower, Glory, Strength, and Beauty, all are aisled\nIn this eternal ark of worship undefiled."
+  },
+  {
+   "id": "xa4dec74578",
+   "work_id": "w277",
+   "kind": "verse",
+   "text": "There is a pleasure in the pathless woods,\nThere is a rapture on the lonely shore,\nThere is society where none intrudes,\nBy the deep Sea, and music in its roar:\nI love not Man the less, but Nature more,\nFrom these our interviews, in which I steal\nFrom all I may be, or have been before,\nTo mingle with the Universe, and feel\nWhat I can ne'er express, yet cannot all conceal."
+  },
+  {
+   "id": "x04e1041598",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "He died: and most unluckily, because,\nAccording to all hints I could collect\nFrom counsel learned in those kinds of laws\n(Although their talk ’s obscure and circumspect),\nHis death contrived to spoil a charming cause;\nA thousand pities also with respect\nTo public feeling, which on this occasion\nWas manifested in a great sensation."
+  },
+  {
+   "id": "xe1237d528c",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "‘Oh Love! in such a wilderness as this,\nWhere transport and security entwine,\nHere is the empire of thy perfect bliss,\nAnd here thou art a god indeed divine.’\nThe bard I quote from does not sing amiss,\nWith the exception of the second line,\nFor that same twining ‘transport and security’\nAre twisted to a phrase of some obscurity."
+  },
+  {
+   "id": "xaa96648539",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "There’s only one slight difference between\nMe and my epic brethren gone before,\nAnd here the advantage is my own, I ween\n(Not that I have not several merits more,\nBut this will more peculiarly be seen);\nThey so embellish, that ’tis quite a bore\nTheir labyrinth of fables to thread through,\nWhereas this story ’s actually true."
+  },
+  {
+   "id": "x7830781bbe",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "He felt that chilling heaviness of heart,\nOr rather stomach, which, alas! attends,\nBeyond the best apothecary’s art,\nThe loss of love, the treachery of friends,\nOr death of those we dote on, when a part\nOf us dies with them as each fond hope ends:\nNo doubt he would have been much more pathetic,\nBut the sea acted as a strong emetic."
+  },
+  {
+   "id": "xb4e5c4d670",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "A fisherman he had been in his youth,\nAnd still a sort of fisherman was he;\nBut other speculations were, in sooth,\nAdded to his connection with the sea,\nPerhaps not so respectable, in truth:\nA little smuggling, and some piracy,\nLeft him, at last, the sole of many masters\nOf an ill-gotten million of piastres."
+  },
+  {
+   "id": "x354c35ca24",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "Let not his mode of raising cash seem strange,\nAlthough he fleeced the flags of every nation,\nFor into a prime minister but change\nHis title, and ’tis nothing but taxation;\nBut he, more modest, took an humbler range\nOf life, and in an honester vocation\nPursued o’er the high seas his watery journey,\nAnd merely practised as a sea-attorney."
+  },
+  {
+   "id": "x97f59a769c",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "But let me to my story: I must own,\nIf I have any fault, it is digression—\nLeaving my people to proceed alone,\nWhile I soliloquize beyond expression;\nBut these are my addresses from the throne,\nWhich put off business to the ensuing session:\nForgetting each omission is a loss to\nThe world, not quite so great as Ariosto."
+  },
+  {
+   "id": "xcf880324d8",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "Some have accused me of a strange design\nAgainst the creed and morals of the land,\nAnd trace it in this poem every line:\nI don’t pretend that I quite understand\nMy own meaning when I would be very fine;\nBut the fact is that I have nothing plann’d,\nUnless it were to be a moment merry,\nA novel word in my vocabulary."
+  },
+  {
+   "id": "x74d14a426d",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "At last they settled into simple grumbling,\nAnd pulling out reluctant purses, and\nTurning each piece of silver o’er, and tumbling\nSome down, and weighing others in their hand,\nAnd by mistake sequins with paras jumbling,\nUntil the sum was accurately scann’d,\nAnd then the merchant giving change, and signing\nReceipts in full, began to think of dining."
+  },
+  {
+   "id": "x55146fa8df",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "That injured Queen by chroniclers so coarse\nHas been accused (I doubt not by conspiracy)\nOf an improper friendship for her horse\n(Love, like religion, sometimes runs to heresy):\nThis monstrous tale had probably its source\n(For such exaggerations here and there I see)\nIn writing ‘Courser’ by mistake for ‘Courier:’\nI wish the case could come before a jury here."
+  },
+  {
+   "id": "x4c4559954c",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "I am not, like Cassio, ‘an arithmetician,’\nBut by ‘the bookish theoric’ it appears,\nIf ’tis summ’d up with feminine precision,\nThat, adding to the account his Highness’ years,\nThe fair Sultana err’d from inanition;\nFor, were the Sultan just to all his dears,\nShe could but claim the fifteen-hundredth part\nOf what should be monopoly—the heart."
+  },
+  {
+   "id": "x6b3f28535f",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "And next she gave her (I say her, because\nThe gender still was epicene, at least\nIn outward show, which is a saving clause)\nAn outline of the customs of the East,\nWith all their chaste integrity of laws,\nBy which the more a haram is increased,\nThe stricter doubtless grow the vestal duties\nOf any supernumerary beauties."
+  },
+  {
+   "id": "xddfa887da9",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "But certes matters took a different face;\nThere was enthusiasm and much applause,\nThe fleet and camp saluted with great grace,\nAnd all presaged good fortune to their cause.\nWithin a cannon-shot length of the place\nThey drew, constructed ladders, repair’d flaws\nIn former works, made new, prepared fascines,\nAnd all kinds of benevolent machines."
+  },
+  {
+   "id": "x782ccc4110",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "The troops, already disembark’d, push’d on\nTo take a battery on the right; the others,\nWho landed lower down, their landing done,\nHad set to work as briskly as their brothers:\nBeing grenadiers, they mounted one by one,\nCheerful as children climb the breasts of mothers,\nO’er the entrenchment and the palisade,\nQuite orderly, as if upon parade."
+  },
+  {
+   "id": "xed243f669d",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "It is an awful topic—but ’tis not\nMy cue for any time to be terrific:\nFor checker’d as is seen our human lot\nWith good, and bad, and worse, alike prolific\nOf melancholy merriment, to quote\nToo much of one sort would be soporific;—\nWithout, or with, offence to friends or foes,\nI sketch your world exactly as it goes."
+  },
+  {
+   "id": "x7071d9a3f3",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "But I, the mildest, meekest of mankind,\nLike Moses, or Melancthon, who have ne’er\nDone anything exceedingly unkind,—\nAnd (though I could not now and then forbear\nFollowing the bent of body or of mind)\nHave always had a tendency to spare,—\nWhy do they call me misanthrope? Because\nThey hate me, not I them.—and here we’ll pause."
+  },
+  {
+   "id": "xee8c6aeb22",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "O! oh! through meadows managed like a garden,\nA paradise of hops and high production;\nFor after years of travel by a bard in\nCountries of greater heat, but lesser suction,\nA green field is a sight which makes him pardon\nThe absence of that more sublime construction,\nWhich mixes up vines, olives, precipices,\nGlaciers, volcanos, oranges, and ices."
+  },
+  {
+   "id": "xb393e1126e",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "Some rumour also of some strange adventures\nHad gone before him, and his wars and loves;\nAnd as romantic heads are pretty painters,\nAnd, above all, an Englishwoman’s roves\nInto the excursive, breaking the indentures\nOf sober reason wheresoe’er it moves,\nHe found himself extremely in the fashion,\nWhich serves our thinking people for a passion."
+  },
+  {
+   "id": "xe8ac4bc18f",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "But they who blunder thus are raw beginners;\nA little genial sprinkling of hypocrisy\nHas saved the fame of thousand splendid sinners,\nThe loveliest oligarchs of our gynocracy;\nYou may see such at all the balls and dinners,\nAmong the proudest of our aristocracy,\nSo gentle, charming, charitable, chaste—\nAnd all by having tact as well as taste."
+  },
+  {
+   "id": "x6d032f8d22",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "I know that some would fain postpone this era,\nReluctant as all placemen to resign\nTheir post; but theirs is merely a chimera,\nFor they have pass’d life’s equinoctial line:\nBut then they have their claret and Madeira\nTo irrigate the dryness of decline;\nAnd county meetings, and the parliament,\nAnd debt, and what not, for their solace sent."
+  },
+  {
+   "id": "x6b321d1b3b",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "‘Petticoat influence’ is a great reproach,\nWhich even those who obey would fain be thought\nTo fly from, as from hungry pikes a roach;\nBut since beneath it upon earth we are brought,\nBy various joltings of life’s hackney coach,\nI for one venerate a petticoat—\nA garment of a mystical sublimity,\nNo matter whether russet, silk, or dimity."
+  },
+  {
+   "id": "x7c3c2226d7",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "This noble personage began to look\nA little black upon this new flirtation;\nBut such small licences must lovers brook,\nMere freedoms of the female corporation.\nWoe to the man who ventures a rebuke!\n’Twill but precipitate a situation\nExtremely disagreeable, but common\nTo calculators when they count on woman."
+  },
+  {
+   "id": "xd17f4abbb5",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "She had a good opinion of advice,\nLike all who give and eke receive it gratis,\nFor which small thanks are still the market price,\nEven where the article at highest rate is:\nShe thought upon the subject twice or thrice,\nAnd morally decided, the best state is\nFor morals, marriage; and this question carried,\nShe seriously advised him to get married."
+  },
+  {
+   "id": "x91978594e1",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "There was a picture-dealer who had brought\nA special Titian, warranted original,\nSo precious that it was not to be bought,\nThough princes the possessor were besieging all.\nThe king himself had cheapen’d it, but thought\nThe civil list he deigns to accept (obliging all\nHis subjects by his gracious acceptation)\nToo scanty, in these times of low taxation."
+  },
+  {
+   "id": "xa941f0d33a",
+   "work_id": "w278",
+   "kind": "verse",
+   "text": "Our hero was in canto the sixteenth\nLeft in a tender moonlight situation,\nSuch as enables man to show his strength\nMoral or physical: on this occasion\nWhether his virtue triumphed, or at length\nHis vice—for he was of a kindling nation—\nIs more than I shall venture to describe,\nUnless some beauty with a kiss should bribe."
+  },
+  {
+   "id": "x90adde8666",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "Strangers have wept to hear his passionate notes,\nAnd virgins, as unknown he passed, have pined\nAnd wasted for fond love of his wild eyes.\nThe fire of those soft orbs has ceased to burn,\nAnd Silence, too enamoured of that voice,\nLocks its mute music in her rugged cell."
+  },
+  {
+   "id": "x546225be53",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "The fountains of divine philosophy\nFled not his thirsting lips, and all of great,\nOr good, or lovely, which the sacred past\nIn truth or fable consecrates, he felt\nAnd knew. When early youth had passed, he left\nHis cold fireside and alienated home\nTo seek strange truths in undiscovered lands."
+  },
+  {
+   "id": "x0df49bbcc3",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "Meanwhile an Arab maiden brought his food,\nHer daily portion, from her father's tent,\nAnd spread her matting for his couch, and stole\nFrom duties and repose to tend his steps,\nEnamoured, yet not daring for deep awe\nTo speak her love:--and watched his nightly sleep,\nSleepless herself, to gaze upon his lips\nParted in slumber, whence the regular breath\nOf innocent dreams arose; then, when red morn\nMade paler the pale moon, to her cold home\nWildered, and wan, and panting, she returned."
+  },
+  {
+   "id": "x44bc97ebf9",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "His strong heart sunk and sickened with excess\nOf love. He reared his shuddering limbs and quelled\nHis gasping breath, and spread his arms to meet\nHer panting bosom:...she drew back a while,\nThen, yielding to the irresistible joy,\nWith frantic gesture and short breathless cry\nFolded his frame in her dissolving arms."
+  },
+  {
+   "id": "x508f71b559",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "The spirit of sweet human love has sent\nA vision to the sleep of him who spurned\nHer choicest gifts. He eagerly pursues\nBeyond the realms of dream that fleeting shade;\nHe overleaps the bounds. Alas! Alas!"
+  },
+  {
+   "id": "x13e95bf896",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "For sleep, he knew, kept most relentlessly\nIts precious charge, and silent death exposed,\nFaithless perhaps as sleep, a shadowy lure,\nWith doubtful smile mocking its own strange charms."
+  },
+  {
+   "id": "x48207b48e7",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "The day was fair and sunny; sea and sky\nDrank its inspiring radiance, and the wind\nSwept strongly from the shore, blackening the waves.\nFollowing his eager soul, the wanderer\nLeaped in the boat, he spread his cloak aloft\nOn the bare mast, and took his lonely seat,\nAnd felt the boat speed o'er the tranquil sea\nLike a torn cloud before the hurricane."
+  },
+  {
+   "id": "x25d3dd9854",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "As one that in a silver vision floats\nObedient to the sweep of odorous winds\nUpon resplendent clouds, so rapidly\nAlong the dark and ruffled waters fled\nThe straining boat.--A whirlwind swept it on,\nWith fierce gusts and precipitating force,\nThrough the white ridges of the chafed sea."
+  },
+  {
+   "id": "x4805f1e28b",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "The noonday sun\nNow shone upon the forest, one vast mass\nOf mingling shade, whose brown magnificence\nA narrow vale embosoms. There, huge caves,\nScooped in the dark base of their aery rocks,\nMocking its moans, respond and roar for ever."
+  },
+  {
+   "id": "xd2fde0698a",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "And measureless ocean may declare as soon\nWhat oozy cavern or what wandering cloud\nContains thy waters, as the universe\nTell where these living thoughts reside, when stretched\nUpon thy flowers my bloodless limbs shall waste\nI' the passing wind!'"
+  },
+  {
+   "id": "x3c9e59a42a",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "Yet the grey precipice and solemn pine\nAnd torrent were not all;--one silent nook\nWas there. Even on the edge of that vast mountain,\nUpheld by knotty roots and fallen rocks,\nIt overlooked in its serenity\nThe dark earth, and the bending vault of stars."
+  },
+  {
+   "id": "x26626c825c",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "The dim and horned moon hung low, and poured\nA sea of lustre on the horizon's verge\nThat overflowed its mountains. Yellow mist\nFilled the unbounded atmosphere, and drank\nWan moonlight even to fulness; not a star\nShone, not a sound was heard; the very winds,\nDanger's grim playmates, on that precipice\nSlept, clasped in his embrace.--O, storm of death!"
+  },
+  {
+   "id": "xba3397e721",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "It paused--it fluttered. But when heaven remained\nUtterly black, the murky shades involved\nAn image, silent, cold, and motionless,\nAs their own voiceless earth and vacant air."
+  },
+  {
+   "id": "x05dbce5f4c",
+   "work_id": "w279",
+   "kind": "verse",
+   "text": "It is a woe \"too deep for tears,\" when all\nIs reft at once, when some surpassing Spirit,\nWhose light adorned the world around it, leaves\nThose who remain behind, not sobs or groans,\nThe passionate tumult of a clinging hope;\nBut pale despair and cold tranquillity,\nNature's vast frame, the web of human things,\nBirth and the grave, that are not as they were."
+  },
+  {
+   "id": "x9e036e0542",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "Most musical of mourners, weep anew!\nNot all to that bright station dared to climb:\nAnd happier they their happiness who knew,\nWhose tapers yet burn through that night of time\nIn which suns perished. Others more sublime,\nStruck by the envious wrath of man or God,\nHave sunk, extinct in their refulgent prime;\nAnd some yet live, treading the thorny road\nWhich leads, through toil and hate, to Fame's serene abode."
+  },
+  {
+   "id": "xdd6a8d96be",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "To that high Capital where kingly Death\nKeeps his pale court in beauty and decay\nHe came; and bought, with price of purest breath,\nA grave among the eternal.--Come away!\nHaste, while the vault of blue Italian day\nIs yet his fitting charnel-roof, while still\nHe lies as if in dewy sleep he lay.\nAwake him not! surely he takes his fill\nOf deep and liquid rest, forgetful of all ill."
+  },
+  {
+   "id": "x87cb4bd980",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "He will awake no more, oh never more!\nWithin the twilight chamber spreads apace\nThe shadow of white Death, and at the door\nInvisible Corruption waits to trace\nHis extreme way to her dim dwelling-place;\nThe eternal Hunger sits, but pity and awe\nSoothe her pale rage, nor dares she to deface\nSo fair a prey, till darkness and the law\nOf change shall o'er his sleep the mortal curtain draw."
+  },
+  {
+   "id": "xc7d47f0c00",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "One from a lucid urn of starry dew\nWashed his light limbs, as if embalming them;\nAnother dipt her profuse locks, and threw\nThe wreath upon him, like an anadem\nWhich frozen tears instead of pearls begem;\nAnother in her wilful grief would break\nHer bow and wingèd reeds, as if to stem\nA greater loss with one which was more weak,\nAnd dull the barbèd fire against his frozen cheek."
+  },
+  {
+   "id": "x8a44e70630",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "And others came,--Desires and Adorations,\nWingèd Persuasions, and veiled Destinies,\nSplendours, and Glooms, and glimmering incarnations\nOf Hopes and Fears, and twilight Phantasies;\nAnd Sorrow, with her family of Sighs,\nAnd Pleasure, blind with tears, led by the gleam\nOf her own dying smile instead of eyes,\nCame in slow pomp;--the moving pomp might seem\nLike pageantry of mist on an autumnal stream."
+  },
+  {
+   "id": "x223314b8e7",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "Lost Echo sits amid the voiceless mountains,\nAnd feeds her grief with his remembered lay,\nAnd will no more reply to winds or fountains,\nOr amorous birds perched on the young green spray,\nOr herdsman's horn, or bell at closing day;\nSince she can mimic not his lips, more dear\nThan those for whose disdain she pined away\nInto a shadow of all sounds:--a drear\nMurmur, between their songs, is all the woodmen hear."
+  },
+  {
+   "id": "x56cc9fcf74",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "Ah woe is me! Winter is come and gone,\nBut grief returns with the revolving year.\nThe airs and streams renew their joyous tone;\nThe ants, the bees, the swallows, re-appear;\nFresh leaves and flowers deck the dead Seasons' bier;\nThe amorous birds now pair in every brake,\nAnd build their mossy homes in field and brere;\nAnd the green lizard and the golden snake,\nLike unimprisoned flames, out of their trance awake."
+  },
+  {
+   "id": "xa08245121a",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "The leprous corpse, touched by this spirit tender,\nExhales itself in flowers of gentle breath;\nLike incarnations of the stars, when splendour\nIs changed to fragrance, they illumine death,\nAnd mock the merry worm that wakes beneath.\nNought we know dies: shall that alone which knows\nBe as a sword consumed before the sheath\nBy sightless lightning? Th' intense atom glows\nA moment, then is quenched in a most cold repose."
+  },
+  {
+   "id": "xebd522be6f",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "Alas that all we loved of him should be,\nBut for our grief, as if it had not been,\nAnd grief itself be mortal! Woe is me!\nWhence are we, and why are we? of what scene\nThe actors or spectators? Great and mean\nMeet massed in death, who lends what life must borrow.\nAs long as skies are blue and fields are green,\nEvening must usher night, night urge the morrow,\nMonth follow month with woe, and year wake year to sorrow."
+  },
+  {
+   "id": "xef71876969",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "Out of her secret paradise she sped,\nThrough camps and cities rough with stone and steel\nAnd human hearts, which, to her aery tread\nYielding not, wounded the invisible\nPalms of her tender feet where'er they fell.\nAnd barbèd tongues, and thoughts more sharp than they,\nRent the soft form they never could repel,\nWhose sacred blood, like the young tears of May,\nPaved with eternal flowers that undeserving way."
+  },
+  {
+   "id": "xf7f6ac49fa",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "'O gentle child, beautiful as thou wert,\nWhy didst thou leave the trodden paths of men\nToo soon, and with weak hands though mighty heart\nDare the unpastured dragon in his den?\nDefenceless as thou wert, oh where was then\nWisdom the mirrored shield, or scorn the spear?--\nOr, hadst thou waited the full cycle when\nThy spirit should have filled its crescent sphere,\nThe monsters of life's waste had fled from thee like deer."
+  },
+  {
+   "id": "x9d3e2ab52c",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "'The herded wolves bold only to pursue,\nThe obscene ravens clamorous o'er the dead,\nThe vultures to the conqueror's banner true,\nWho feed where desolation first has fed,\nAnd whose wings rain contagion,--how they fled,\nWhen like Apollo, from his golden bow,\nThe Pythian of the age one arrow sped,\nAnd smiled!--The spoilers tempt no second blow,\nThey fawn on the proud feet that spurn them lying low."
+  },
+  {
+   "id": "xe410cfd544",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "Thus ceased she: and the Mountain Shepherds came,\nTheir garlands sere, their magic mantles rent.\nThe Pilgrim of Eternity, whose fame\nOver his living head like heaven is bent,\nAn early but enduring monument,\nCame, veiling all the lightnings of his song\nIn sorrow. From her wilds Ierne sent\nThe sweetest lyrist of her saddest wrong,\nAnd love taught grief to fall like music from his tongue."
+  },
+  {
+   "id": "x04ca3d74b8",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "His head was bound with pansies overblown,\nAnd faded violets, white and pied and blue;\nAnd a light spear topped with a cypress cone,\nRound whose rude shaft dark ivy tresses grew\nYet dripping with the forest's noonday dew,\nVibrated, as the ever-beating heart\nShook the weak hand that grasped it. Of that crew\nHe came the last, neglected and apart;\nA herd-abandoned deer struck by the hunter's dart."
+  },
+  {
+   "id": "xb34d01ade7",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "What softer voice is hushed over the dead?\nAthwart what brow is that dark mantle thrown?\nWhat form leans sadly o'er the white death-bed,\nIn mockery of monumental stone,\nThe heavy heart heaving without a moan?\nIf it be he who, gentlest of the wise,\nTaught, soothed, loved, honoured, the departed one.\nLet me not vex with inharmonious sighs\nThe silence of that heart's accepted sacrifice."
+  },
+  {
+   "id": "xd59549ed0b",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "Nor let us weep that our delight is fled\nFar from these carrion kites that scream below.\nHe wakes or sleeps with the enduring dead;\nThou canst not soar where he is sitting now.\nDust to the dust: but the pure spirit shall flow\nBack to the burning fountain whence it came,\nA portion of the Eternal, which must glow\nThrough time and change, unquenchably the same,\nWhilst thy cold embers choke the sordid hearth of shame."
+  },
+  {
+   "id": "x31e9547562",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "He has outsoared the shadow of our night.\nEnvy and calumny and hate and pain,\nAnd that unrest which men miscall delight,\nCan touch him not and torture not again.\nFrom the contagion of the world's slow stain\nHe is secure; and now can never mourn\nA heart grown cold, a head grown grey in vain--\nNor, when the spirit's self has ceased to burn,\nWith sparkless ashes load an unlamented urn."
+  },
+  {
+   "id": "x869d2c419c",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "He is made one with Nature. There is heard\nHis voice in all her music, from the moan\nOf thunder to the song of night's sweet bird.\nHe is a presence to be felt and known\nIn darkness and in light, from herb and stone,\nSpreading itself where'er that Power may move\nWhich has withdrawn his being to its own,\nWhich wields the world with never wearied love,\nSustains it from beneath, and kindles it above."
+  },
+  {
+   "id": "x3fc3d7f28b",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "He is a portion of the loveliness\nWhich once he made more lovely. He doth bear\nHis part, while the One Spirit's plastic stress\nSweeps through the dull dense world; compelling there\nAll new successions to the forms they wear;\nTorturing th' unwilling dross, that checks its flight,\nTo its own likeness, as each mass may bear;\nAnd bursting in its beauty and its might\nFrom trees and beasts and men into the heaven's light."
+  },
+  {
+   "id": "x257032e90c",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "The inheritors of unfulfilled renown\nRose from their thrones, built beyond mortal thought,\nFar in the unapparent. Chatterton\nRose pale, his solemn agony had not\nYet faded from him; Sidney, as he fought\nAnd as he fell and as he lived and loved\nSublimely mild, a spirit without spot,\nArose; and Lucan, by his death approved;--\nOblivion as they rose shrank like a thing reproved."
+  },
+  {
+   "id": "x702e086cdf",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "And grey walls moulder round, on which dull Time\nFeeds, like slow fire upon a hoary brand;\nAnd one keen pyramid with wedge sublime,\nPavilioning the dust of him who planned\nThis refuge for his memory, doth stand\nLike flame transformed to marble; and beneath\nA field is spread, on which a newer band\nHave pitched in heaven's smile their camp of death,\nWelcoming him we lose with scarce extinguished breath."
+  },
+  {
+   "id": "x623ffc18a1",
+   "work_id": "w280",
+   "kind": "verse",
+   "text": "That light whose smile kindles the universe,\nThat beauty in which all things work and move,\nThat benediction which the eclipsing curse\nOf birth can quench not, that sustaining Love\nWhich, through the web of being blindly wove\nBy man and beast and earth and air and sea,\nBurns bright or dim, as each are mirrors of\nThe fire for which all thirst, now beams on me,\nConsuming the last clouds of cold mortality."
+  },
+  {
+   "id": "x7036521bc8",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "I stood tip-toe upon a little hill,\nThe air was cooling, and so very still.\nThat the sweet buds which with a modest pride\nPull droopingly, in slanting curve aside,\nTheir scantly leaved, and finely tapering stems,\nHad not yet lost those starry diadems\nCaught from the early sobbing of the morn.",
+   "poem": "I stood tip-toe upon a little hill"
+  },
+  {
+   "id": "x457adc68a2",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "In some delicious ramble, he had found\nA little space, with boughs all woven round;\nAnd in the midst of all, a clearer pool\nThan e'er reflected in its pleasant cool,\nThe blue sky here, and there, serenely peeping\nThrough tendril wreaths fantastically creeping.",
+   "poem": "I stood tip-toe upon a little hill"
+  },
+  {
+   "id": "x5487f5be21",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "How sing the splendour of the revelries,\nWhen buts of wine are drunk off to the lees?\nAnd that bright lance, against the fretted wall,\nBeneath the shade of stately banneral,\nIs slung with shining cuirass, sword, and shield?\nWhere ye may see a spur in bloody field.",
+   "poem": "Specimen of an Induction to a Poem"
+  },
+  {
+   "id": "xaedd1e64a5",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Scarce can his clear and nimble eye-sight follow\nThe freaks, and dartings of the black-wing'd swallow,\nDelighting much, to see it half at rest,\nDip so refreshingly its wings, and breast\n'Gainst the smooth surface, and to mark anon,\nThe widening circles into nothing gone.",
+   "poem": "Calidore"
+  },
+  {
+   "id": "xa23cb5a652",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "The little chapel with the cross above\nUpholding wreaths of ivy; the white dove,\nThat on the windows spreads his feathers light,\nAnd seems from purple clouds to wing its flight.",
+   "poem": "Calidore"
+  },
+  {
+   "id": "x8f15492d9c",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Amid the pages, and the torches' glare,\nThere stood a knight, patting the flowing hair\nOf his proud horse's mane: he was withal\nA man of elegance, and stature tall:\nSo that the waving of his plumes would be\nHigh as the berries of a wild ash tree,\nOr as the winged cap of Mercury.",
+   "poem": "Calidore"
+  },
+  {
+   "id": "xf71d55d6f8",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "For, indeed, 'tis a sweet and peculiar pleasure,\n(And blissful is he who such happiness finds,)\nTo possess but a span of the hour of leisure,\nIn elegant, pure, and aerial minds.",
+   "poem": "To Some Ladies"
+  },
+  {
+   "id": "xdec7fa4b17",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Hast thou from the caves of Golconda, a gem\nPure as the ice-drop that froze on the mountain?\nBright as the humming-bird's green diadem,\nWhen it flutters in sun-beams that shine through a fountain?",
+   "poem": "On Receiving a Curious Shell, and a Copy of Verses, from the Same Ladies"
+  },
+  {
+   "id": "x0deebdbbe2",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "There, oft would he bring from his soft sighing lute\nWild strains to which, spell-bound, the nightingales listened;\nThe wondering spirits of heaven were mute,\nAnd tears 'mong the dewdrops of morning oft glistened.",
+   "poem": "On Receiving a Curious Shell, and a Copy of Verses, from the Same Ladies"
+  },
+  {
+   "id": "xdf3fdc50e3",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Over which thine eyebrows, leaning,\nPicture out each lovely meaning:\nIn a dainty bend they lie,\nLike two streaks across the sky,\nOr the feathers from a crow,\nFallen on a bed of snow.\nOf thy dark hair that extends\nInto many graceful bends:\nAs the leaves of Hellebore\nTurn to whence they sprung before.",
+   "poem": "To * * * *"
+  },
+  {
+   "id": "xf69a8bf91e",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Should Disappointment, parent of Despair,\nStrive for her son to seize my careless heart;\nWhen, like a cloud, he sits upon the air,\nPreparing on his spell-bound prey to dart:\nChace him away, sweet Hope, with visage bright,\nAnd fright him as the morning frightens night!",
+   "poem": "To Hope"
+  },
+  {
+   "id": "xcabbea6dbf",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "And as, in sparkling majesty, a star\nGilds the bright summit of some gloomy cloud;\nBrightening the half veil'd face of heaven afar:\nSo, when dark thoughts my boding spirit shroud,\nSweet Hope, celestial influence round me shed,\nWaving thy silver pinions o'er my head.",
+   "poem": "To Hope"
+  },
+  {
+   "id": "x71d93b3ca6",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Yet these I leave as thoughtless as a lark;\nThese lures I straight forget,--e'en ere I dine,\nOr thrice my palate moisten: but when I mark\nSuch charms with mild intelligences shine,\nMy ear is open like a greedy shark,\nTo catch the tunings of a voice divine.",
+   "poem": "Imitation of Spenser"
+  },
+  {
+   "id": "x7ef0e98f15",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Where on one side are covert branches hung,\n'Mong which the nightingales have always sung\nIn leafy quiet; where to pry, aloof,\nAtween the pillars of the sylvan roof,\nWould be to find where violet beds were nestling,\nAnd where the bee with cowslip bells was wrestling.",
+   "poem": "To George Felton Mathew"
+  },
+  {
+   "id": "x7b6b2fcdb0",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "All that's reveal'd from that far seat of blisses,\nIs, the clear fountains' interchanging kisses.\nAs gracefully descending, light and thin,\nLike silver streaks across a dolphin's fin,\nWhen he upswimmeth from the coral caves.\nAnd sports with half his tail above the waves.",
+   "poem": "To My Brother George"
+  },
+  {
+   "id": "xdf816a4bbc",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Who read for me the sonnet swelling loudly\nUp to its climax and then dying proudly?\nWho found for me the grandeur of the ode,\nGrowing, like Atlas, stronger from its load?\nWho let me taste that more than cordial dram,\nThe sharp, the rapier-pointed epigram?",
+   "poem": "To Charles Cowden Clarke"
+  },
+  {
+   "id": "x8915bd9a4f",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "A few of them have ever been the food\nOf my delighted fancy,--I could brood\nOver their beauties, earthly, or sublime:\nAnd often, when I sit me down to rhyme,\nThese will in throngs before my mind intrude:\nBut no confusion, no disturbance rude\nDo they occasion; 'tis a pleasing chime.",
+   "poem": "How many bards gild the lapses of time"
+  },
+  {
+   "id": "x06e519412d",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "But though I'll gladly trace these scenes with thee,\nYet the sweet converse of an innocent mind,\nWhose words are images of thoughts refin'd,\nIs my soul's pleasure; and it sure must be\nAlmost the highest bliss of human-kind,\nWhen to thy haunts two kindred spirits flee.",
+   "poem": "O Solitude! if I must with thee dwell"
+  },
+  {
+   "id": "xa274970dd6",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Returning home at evening, with an ear\nCatching the notes of Philomel,--an eye\nWatching the sailing cloudlet's bright career,\nHe mourns that day so soon has glided by:\nE'en like the passage of an angel's tear\nThat falls through the clear ether silently.",
+   "poem": "To one who has been long in city pent"
+  },
+  {
+   "id": "x9c1cb7731c",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "How glorious this affection for the cause\nOf stedfast genius, toiling gallantly!\nWhat when a stout unbending champion awes\nEnvy, and Malice to their native sty?\nUnnumber'd souls breathe out a still applause,\nProud to behold him in his country's eye.",
+   "poem": "Addressed to Haydon"
+  },
+  {
+   "id": "x19e9d32065",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Happy is England, sweet her artless daughters;\nEnough their simple loveliness for me,\nEnough their whitest arms in silence clinging:\nYet do I often warmly burn to see\nBeauties of deeper glance, and hear their singing,\nAnd float with them about the summer waters.",
+   "poem": "Happy is England! I could be content"
+  },
+  {
+   "id": "xc8bb91b469",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Light hoverer around our happy pillows!\nWreather of poppy buds, and weeping willows!\nSilent entangler of a beauty's tresses!\nMost happy listener! when the morning blesses\nThee for enlivening all the cheerful eyes\nThat glance so brightly at the new sun-rise.",
+   "poem": "Sleep and Poetry"
+  },
+  {
+   "id": "x2ebd1373cf",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Is there so small a range\nIn the present strength of manhood, that the high\nImagination cannot freely fly\nAs she was wont of old? prepare her steeds,\nPaw up against the light, and do strange deeds\nUpon the clouds? Has she not shewn us all?",
+   "poem": "Sleep and Poetry"
+  },
+  {
+   "id": "xc10bf635d9",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "And with these airs come forms of elegance\nStooping their shoulders o'er a horse's prance,\nCareless, and grand--fingers soft and round\nParting luxuriant curls;--and the swift bound\nOf Bacchus from his chariot, when his eye\nMade Ariadne's cheek look blushingly.",
+   "poem": "Sleep and Poetry"
+  },
+  {
+   "id": "x7dc2b07fb1",
+   "work_id": "w281",
+   "kind": "verse",
+   "text": "Petrarch, outstepping from the shady green,\nStarts at the sight of Laura; nor can wean\nHis eyes from her sweet face. Most happy they!\nFor over them was seen a free display\nOf out-spread wings, and from between them shone\nThe face of Poesy: from off her throne\nShe overlook'd things that I scarce could tell.",
+   "poem": "Sleep and Poetry"
+  },
+  {
+   "id": "xc3aa1098df",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "And it had gloomy shades, sequestered deep,\nWhere no man went; and if from shepherd's keep\nA lamb strayed far a-down those inmost glens,\nNever again saw he the happy pens\nWhither his brethren, bleating with content,\nOver the hills at every nightfall went."
+  },
+  {
+   "id": "xd78f8f92e6",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "O kindly muse! let not my weak tongue faulter\nIn telling of this goodly company,\nOf their old piety, and of their glee:\nBut let a portion of ethereal dew\nFall on my head, and presently unmew\nMy soul; that I may dare, in wayfaring,\nTo stammer where old Chaucer used to sing."
+  },
+  {
+   "id": "xf3f7ac6b4f",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "High genitors, unconscious did they cull\nTime's sweet first-fruits--they danc'd to weariness,\nAnd then in quiet circles did they press\nThe hillock turf, and caught the latter end\nOf some strange history, potent to send\nA young mind from its bodily tenement."
+  },
+  {
+   "id": "x8e5e1f787b",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "So she was gently glad to see him laid\nUnder her favourite bower's quiet shade,\nOn her own couch, new made of flower leaves,\nDried carefully on the cooler side of sheaves\nWhen last the sun his autumn tresses shook,\nAnd the tann'd harvesters rich armfuls took."
+  },
+  {
+   "id": "x4319903f40",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "Feel we these things?--that moment have we stept\nInto a sort of oneness, and our state\nIs like a floating spirit's. But there are\nRicher entanglements, enthralments far\nMore self-destroying, leading, by degrees,\nTo the chief intensity: the crown of these\nIs made of love and friendship, and sits high\nUpon the forehead of humanity."
+  },
+  {
+   "id": "x1f743522c2",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "The woes of Troy, towers smothering o'er their blaze,\nStiff-holden shields, far-piercing spears, keen blades,\nStruggling, and blood, and shrieks--all dimly fades\nInto some backward corner of the brain;\nYet, in our very souls, we feel amain\nThe close of Troilus and Cressid sweet."
+  },
+  {
+   "id": "x182e5f2602",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "'Twas far too strange, and wonderful for sadness;\nSharpening, by degrees, his appetite\nTo dive into the deepest. Dark, nor light,\nThe region; nor bright, nor sombre wholly,\nBut mingled up; a gleaming melancholy;\nA dusky empire and its diadems;\nOne faint eternal eventide of gems."
+  },
+  {
+   "id": "x15150485f8",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "Feast on, and meanwhile I will let thee know\nOf all these things around us.\" He did so,\nStill brooding o'er the cadence of his lyre;\nAnd thus: \"I need not any hearing tire\nBy telling how the sea-born goddess pin'd\nFor a mortal youth, and how she strove to bind\nHim all in all unto her doting self."
+  },
+  {
+   "id": "x7d76336df3",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "Thus spake he, and that moment felt endued\nWith power to dream deliciously; so wound\nThrough a dim passage, searching till he found\nThe smoothest mossy bed and deepest, where\nHe threw himself, and just into the air\nStretching his indolent arms, he took, O bliss!"
+  },
+  {
+   "id": "x4eeb3e111f",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "O, not so idle: for down-glancing thence\nShe fathoms eddies, and runs wild about\nO'erwhelming water-courses; scaring out\nThe thorny sharks from hiding-holes, and fright'ning\nTheir savage eyes with unaccustomed lightning.\nWhere will the splendor be content to reach?"
+  },
+  {
+   "id": "x8bb6ef4a97",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "O what a wild and harmonized tune\nMy spirit struck from all the beautiful!\nOn some bright essence could I lean, and lull\nMyself to immortality: I prest\nNature's soft pillow in a wakeful rest.\nBut, gentle Orb! there came a nearer bliss--\nMy strange love came--Felicity's abyss!"
+  },
+  {
+   "id": "x7b5ca6298c",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "One thousand years!--Is it then possible\nTo look so plainly through them? to dispel\nA thousand years with backward glance sublime?\nTo breathe away as 'twere all scummy slime\nFrom off a crystal pool, to see its deep,\nAnd one's own image from the bottom peep?"
+  },
+  {
+   "id": "xca9eeb3d21",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "And I was free of haunts umbrageous;\nCould wander in the mazy forest-house\nOf squirrels, foxes shy, and antler'd deer,\nAnd birds from coverts innermost and drear\nWarbling for very joy mellifluous sorrow--\nTo me new born delights!"
+  },
+  {
+   "id": "x9d76f6deb3",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "The tempest came: I saw that vessel's shrouds\nIn perilous bustle; while upon the deck\nStood trembling creatures. I beheld the wreck;\nThe final gulphing; the poor struggling souls:\nI heard their cries amid loud thunder-rolls."
+  },
+  {
+   "id": "x721d8ed3ac",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "\"Let us commence,\nWhisper'd the guide, stuttering with joy, even now.\"\nHe spake, and, trembling like an aspen-bough,\nBegan to tear his scroll in pieces small,\nUttering the while some mumblings funeral."
+  },
+  {
+   "id": "x833a4ad0ab",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "A little patience, youth! 'twill not be long,\nOr I am skilless quite: an idle tongue,\nA humid eye, and steps luxurious,\nWhere these are new and strange, are ominous.\nAye, I have seen these signs in one of heaven,\nWhen others were all blind; and were I given\nTo utter secrets, haply I might say\nSome pleasant words:--but Love will have his day."
+  },
+  {
+   "id": "x2c85790d2c",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "Unfortunates on earth, we see at last\nAll death-shadows, and glooms that overcast\nOur spirits, fann'd away by thy light pinions.\nO sweetest essence! sweetest of all minions!\nGod of warm pulses, and dishevell'd hair,\nAnd panting bosoms bare!"
+  },
+  {
+   "id": "x492c074e7f",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "O first-born on the mountains! by the hues\nOf heaven on the spiritual air begot:\nLong didst thou sit alone in northern grot,\nWhile yet our England was a wolfish den;\nBefore our forests heard the talk of men;\nBefore the first of Druids was a child;--\nLong didst thou sit amid our regions wild\nRapt in a deep prophetic solitude."
+  },
+  {
+   "id": "x7885b240cd",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "Do not those curls of glossy jet surpass\nFor tenderness the arms so idly lain\nAmongst them? Feelest not a kindred pain,\nTo see such lovely eyes in swimming search\nAfter some warm delight, that seems to perch\nDovelike in the dim cell lying beyond\nTheir upper lids?--Hist!"
+  },
+  {
+   "id": "x6637b2b072",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "Like to a moving vintage down they came,\nCrown'd with green leaves, and faces all on flame;\nAll madly dancing through the pleasant valley,\nTo scare thee, Melancholy!"
+  },
+  {
+   "id": "xf8d5a80e31",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "This is the giddy air, and I must spread\nWide pinions to keep here; nor do I dread\nOr height, or depth, or width, or any chance\nPrecipitous: I have beneath my glance\nThose towering horses and their mournful freight."
+  },
+  {
+   "id": "x52d926f5bb",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "His litter of smooth semilucent mist,\nDiversely ting'd with rose and amethyst,\nPuzzled those eyes that for the centre sought;\nAnd scarcely for one moment could be caught\nHis sluggish form reposing motionless."
+  },
+  {
+   "id": "xde3c32c410",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "Aye, his lull'd soul was there, although upborne\nWith dangerous speed: and so he did not mourn\nBecause he knew not whither he was going.\nSo happy was he, not the aerial blowing\nOf trumpets at clear parley from the east\nCould rouse from that fine relish, that high feast."
+  },
+  {
+   "id": "xa2eff4d93c",
+   "work_id": "w282",
+   "kind": "verse",
+   "text": "Many upon thy death have ditties made;\nAnd many, even now, their foreheads shade\nWith cypress, on a day of sacrifice.\nNew singing for our maids shalt thou devise,\nAnd pluck the sorrow from our huntsmen's brows.\nTell me, my lady-queen, how to espouse\nThis wayward brother to his rightful joys!"
+  },
+  {
+   "id": "xd893c7cbd4",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "Pale grew her immortality, for woe\nOf all these lovers, and she grieved so\nI took compassion on her, bade her steep\nHer hair in weird syrops, that would keep\nHer loveliness invisible, yet free\nTo wander as she loves, in liberty.",
+   "poem": "Lamia"
+  },
+  {
+   "id": "xd9aae75d99",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "The lady, ever watchful, penetrant,\nSaw this with pain, so arguing a want\nOf something more, more than her empery\nOf joys; and she began to moan and sigh\nBecause he mused beyond her, knowing well\nThat but a moment's thought is passion's passing bell.",
+   "poem": "Lamia"
+  },
+  {
+   "id": "x63aff084c9",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "The many heard, and the loud revelry\nGrew hush; the stately music no more breathes;\nThe myrtle sicken'd in a thousand wreaths.\nBy faint degrees, voice, lute, and pleasure ceased;\nA deadly silence step by step increased,\nUntil it seem'd a horrid presence there,\nAnd not a man but felt the terror in his hair.",
+   "poem": "Lamia"
+  },
+  {
+   "id": "x9f0eefdd50",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "He knew whose gentle hand was at the latch,\nBefore the door had given her to his eyes;\nAnd from her chamber-window he would catch\nHer beauty farther than the falcon spies;\nAnd constant as her vespers would he watch,\nBecause her face was turn'd to the same skies;\nAnd with sick longing all the night outwear,\nTo hear her morning-step upon the stair.",
+   "poem": "Isabella; or, The Pot of Basil"
+  },
+  {
+   "id": "x850e58765c",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "So said he one fair morning, and all day\nHis heart beat awfully against his side;\nAnd to his heart he inwardly did pray\nFor power to speak; but still the ruddy tide\nStifled his voice, and puls'd resolve away--\nFever'd his high conceit of such a bride,\nYet brought him to the meekness of a child:\nAlas! when passion is both meek and wild!",
+   "poem": "Isabella; or, The Pot of Basil"
+  },
+  {
+   "id": "x53559f80eb",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "Yet were these Florentines as self-retired\nIn hungry pride and gainful cowardice,\nAs two close Hebrews in that land inspired,\nPaled in and vineyarded from beggar-spies;\nThe hawks of ship-mast forests--the untired\nAnd pannier'd mules for ducats and old lies--\nQuick cat's-paws on the generous stray-away,--\nGreat wits in Spanish, Tuscan, and Malay.",
+   "poem": "Isabella; or, The Pot of Basil"
+  },
+  {
+   "id": "x9cbd924715",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "And as he to the court-yard pass'd along,\nEach third step did he pause, and listen'd oft\nIf he could hear his lady's matin-song,\nOr the light whisper of her footstep soft;\nAnd as he thus over his passion hung,\nHe heard a laugh full musical aloft;\nWhen, looking up, he saw her features bright\nSmile through an in-door lattice, all delight.",
+   "poem": "Isabella; or, The Pot of Basil"
+  },
+  {
+   "id": "xa8e23a2b98",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "But Selfishness, Love's cousin, held not long\nIts fiery vigil in her single breast;\nShe fretted for the golden hour, and hung\nUpon the time with feverish unrest--\nNot long--for soon into her heart a throng\nOf higher occupants, a richer zest,\nCame tragic; passion not to be subdued,\nAnd sorrow for her love in travels rude.",
+   "poem": "Isabella; or, The Pot of Basil"
+  },
+  {
+   "id": "x86144f17bd",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "Its eyes, though wild, were still all dewy bright\nWith love, and kept all phantom fear aloof\nFrom the poor girl by magic of their light,\nThe while it did unthread the horrid woof\nOf the late darken'd time,--the murderous spite\nOf pride and avarice,--the dark pine roof\nIn the forest,--and the sodden turfed dell,\nWhere, without any word, from stabs he fell.",
+   "poem": "Isabella; or, The Pot of Basil"
+  },
+  {
+   "id": "x92edce4b6e",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "She gaz'd into the fresh-thrown mould, as though\nOne glance did fully all its secrets tell;\nClearly she saw, as other eyes would know\nPale limbs at bottom of a crystal well;\nUpon the murderous spot she seem'd to grow,\nLike to a native lily of the dell:\nThen with her knife, all sudden, she began\nTo dig more fervently than misers can.",
+   "poem": "Isabella; or, The Pot of Basil"
+  },
+  {
+   "id": "xeec50012b0",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "O leave the palm to wither by itself;\nLet not quick Winter chill its dying hour!--\nIt may not be--those Baaelites of pelf,\nHer brethren, noted the continual shower\nFrom her dead eyes; and many a curious elf,\nAmong her kindred, wonder'd that such dower\nOf youth and beauty should be thrown aside\nBy one mark'd out to be a Noble's bride.",
+   "poem": "Isabella; or, The Pot of Basil"
+  },
+  {
+   "id": "x05751431a2",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "His prayer he saith, this patient, holy man;\nThen takes his lamp, and riseth from his knees,\nAnd back returneth, meagre, barefoot, wan,\nAlong the chapel aisle by slow degrees:\nThe sculptur'd dead, on each side, seem to freeze,\nEmprison'd in black, purgatorial rails:\nKnights, ladies, praying in dumb orat'ries,\nHe passeth by; and his weak spirit fails\nTo think how they may ache in icy hoods and mails.",
+   "poem": "Eve of St. Agnes"
+  },
+  {
+   "id": "xe9021d8349",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "He ventures in: let no buzz'd whisper tell:\nAll eyes be muffled, or a hundred swords\nWill storm his heart, Love's fev'rous citadel:\nFor him, those chambers held barbarian hordes,\nHyena foemen, and hot-blooded lords,\nWhose very dogs would execrations howl\nAgainst his lineage: not one breast affords\nHim any mercy, in that mansion foul,\nSave one old beldame, weak in body and in soul.",
+   "poem": "Eve of St. Agnes"
+  },
+  {
+   "id": "xf12d753172",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "Out went the taper as she hurried in;\nIts little smoke, in pallid moonshine, died:\nShe clos'd the door, she panted, all akin\nTo spirits of the air, and visions wide:\nNo uttered syllable, or, woe betide!\nBut to her heart, her heart was voluble,\nPaining with eloquence her balmy side;\nAs though a tongueless nightingale should swell\nHer throat in vain, and die, heart-stifled, in her dell.",
+   "poem": "Eve of St. Agnes"
+  },
+  {
+   "id": "x728341368d",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "Then by the bed-side, where the faded moon\nMade a dim, silver twilight, soft he set\nA table, and, half anguish'd, threw thereon\nA cloth of woven crimson, gold, and jet:--\nO for some drowsy Morphean amulet!\nThe boisterous, midnight, festive clarion,\nThe kettle-drum, and far-heard clarionet,\nAffray his ears, though but in dying tone:--\nThe hall door shuts again, and all the noise is gone.",
+   "poem": "Eve of St. Agnes"
+  },
+  {
+   "id": "xeea1056237",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "Thus whispering, his warm, unnerved arm\nSank in her pillow. Shaded was her dream\nBy the dusk curtains:--'twas a midnight charm\nImpossible to melt as iced stream:\nThe lustrous salvers in the moonlight gleam;\nBroad golden fringe upon the carpet lies:\nIt seem'd he never, never could redeem\nFrom such a stedfast spell his lady's eyes;\nSo mus'd awhile, entoil'd in woofed phantasies.",
+   "poem": "Eve of St. Agnes"
+  },
+  {
+   "id": "xf68af5096f",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "She hurried at his words, beset with fears,\nFor there were sleeping dragons all around,\nAt glaring watch, perhaps, with ready spears--\nDown the wide stairs a darkling way they found.--\nIn all the house was heard no human sound.\nA chain-droop'd lamp was flickering by each door;\nThe arras, rich with horseman, hawk, and hound,\nFlutter'd in the besieging wind's uproar;\nAnd the long carpets rose along the gusty floor.",
+   "poem": "Eve of St. Agnes"
+  },
+  {
+   "id": "x2bfb8e4c43",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "I cannot see what flowers are at my feet,\nNor what soft incense hangs upon the boughs,\nBut, in embalmed darkness, guess each sweet\nWherewith the seasonable month endows\nThe grass, the thicket, and the fruit-tree wild;\nWhite hawthorn, and the pastoral eglantine;\nFast fading violets cover'd up in leaves;\nAnd mid-May's eldest child,\nThe coming musk-rose, full of dewy wine,\nThe murmurous haunt of flies on summer eves.",
+   "poem": "Ode to a Nightingale"
+  },
+  {
+   "id": "x8dff09a05f",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "Ever let the Fancy roam,\nPleasure never is at home:\nAt a touch sweet Pleasure melteth,\nLike to bubbles when rain pelteth;\nThen let winged Fancy wander\nThrough the thought still spread beyond her:\nOpen wide the mind's cage-door,\nShe'll dart forth, and cloudward soar.",
+   "poem": "Fancy"
+  },
+  {
+   "id": "x5f3e6a232f",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "Here, your earth-born souls still speak\nTo mortals, of their little week;\nOf their sorrows and delights;\nOf their passions and their spites;\nOf their glory and their shame;\nWhat doth strengthen and what maim.\nThus ye teach us, every day,\nWisdom, though fled far away.",
+   "poem": "Ode"
+  },
+  {
+   "id": "x3e9b3d4ccb",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "No, the bugle sounds no more,\nAnd the twanging bow no more;\nSilent is the ivory shrill\nPast the heath and up the hill;\nThere is no mid-forest laugh,\nWhere lone Echo gives the half\nTo some wight, amaz'd to hear\nJesting, deep in forest drear.",
+   "poem": "Robin Hood"
+  },
+  {
+   "id": "x7a2f8a25ce",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "There was a listening fear in her regard,\nAs if calamity had but begun;\nAs if the vanward clouds of evil days\nHad spent their malice, and the sullen rear\nWas with its stored thunder labouring up.",
+   "poem": "Hyperion"
+  },
+  {
+   "id": "xcc91f14a69",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "It was a den where no insulting light\nCould glimmer on their tears; where their own groans\nThey felt, but heard not, for the solid roar\nOf thunderous waterfalls and torrents hoarse,\nPouring a constant bulk, uncertain where.",
+   "poem": "Hyperion"
+  },
+  {
+   "id": "x9b435acf22",
+   "work_id": "w283",
+   "kind": "verse",
+   "text": "And the most patient brilliance of the moon!\nAnd stars by thousands! Point me out the way\nTo any one particular beauteous star,\nAnd I will flit into it with my lyre,\nAnd make its silvery splendour pant with bliss.\nI have heard the cloudy thunder: Where is power?",
+   "poem": "Hyperion"
+  },
+  {
+   "id": "x59fe35acc5",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Men could not part us with their worldly jars,\nNor the seas change us, nor the tempests bend;\nOur hands would touch for all the mountain-bars:\nAnd, heaven being rolled between us at the end,\nWe should but vow the faster for the stars.",
+   "poem": "Sonnet 2"
+  },
+  {
+   "id": "xd4fcb33ed8",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Look up and see the casement broken in,\nThe bats and owlets builders in the roof!\nMy cricket chirps against thy mandolin.\nHush, call no echo up in further proof\nOf desolation! there’s a voice within\nThat weeps . . . as thou must sing . . . alone, aloof.",
+   "poem": "Sonnet 4"
+  },
+  {
+   "id": "xe8ced52e4c",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Not so; not cold,—but very poor instead.\nAsk God who knows. For frequent tears have run\nThe colours from my life, and left so dead\nAnd pale a stuff, it were not fitly done\nTo give the same as pillow to thy head.\nGo farther! let it serve to trample on.",
+   "poem": "Sonnet 8"
+  },
+  {
+   "id": "x5bfcc902f2",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "To let thee sit beneath the fall of tears\nAs salt as mine, and hear the sighing years\nRe-sighing on my lips renunciative\nThrough those infrequent smiles which fail to live\nFor all thy adjurations? O my fears,\nThat this can scarce be right! We are not peers\nSo to be lovers; and I own, and grieve,\nThat givers of such gifts as mine are, must\nBe counted with the ungenerous. Out, alas!",
+   "poem": "Sonnet 9"
+  },
+  {
+   "id": "xc25179b433",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "And yet, because I love thee, I obtain\nFrom that same love this vindicating grace\nTo live on still in love, and yet in vain,—\nTo bless thee, yet renounce thee to thy face.",
+   "poem": "Sonnet 11"
+  },
+  {
+   "id": "xbc62ec9964",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Nay, let the silence of my womanhood\nCommend my woman-love to thy belief,—\nSeeing that I stand unwon, however wooed,\nAnd rend the garment of my life, in brief,\nBy a most dauntless, voiceless fortitude,\nLest one touch of this heart convey its grief.",
+   "poem": "Sonnet 13"
+  },
+  {
+   "id": "x8c64ce1336",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Accuse me not, beseech thee, that I wear\nToo calm and sad a face in front of thine;\nFor we two look two ways, and cannot shine\nWith the same sunlight on our brow and hair.",
+   "poem": "Sonnet 15"
+  },
+  {
+   "id": "x4e62f090cb",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "And yet, because thou overcomest so,\nBecause thou art more noble and like a king,\nThou canst prevail against my fears and fling\nThy purple round me, till my heart shall grow\nToo close against thine heart henceforth to know\nHow it shook when alone. Why, conquering\nMay prove as lordly and complete a thing\nIn lifting upward, as in crushing low!",
+   "poem": "Sonnet 16"
+  },
+  {
+   "id": "xa22d3ba9ca",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "How, Dearest, wilt thou have me for most use?\nA hope, to sing by gladly? or a fine\nSad memory, with thy songs to interfuse?\nA shade, in which to sing—of palm or pine?\nA grave, on which to rest from singing? Choose.",
+   "poem": "Sonnet 17"
+  },
+  {
+   "id": "xd44ede341d",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Thus, with a fillet of smooth-kissing breath,\nI tie the shadows safe from gliding back,\nAnd lay the gift where nothing hindereth;\nHere on my heart, as on thy brow, to lack\nNo natural heat till mine grows cold in death.",
+   "poem": "Sonnet 19"
+  },
+  {
+   "id": "x4b1d485951",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Say over again, and yet once over again,\nThat thou dost love me. Though the word repeated\nShould seem a “cuckoo-song,” as thou dost treat it,\nRemember, never to the hill or plain,\nValley and wood, without her cuckoo-strain\nComes the fresh Spring in all her green completed.",
+   "poem": "Sonnet 21"
+  },
+  {
+   "id": "x6c7fb7e12e",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Then, love me, Love! look on me—breathe on me!\nAs brighter ladies do not count it strange,\nFor love, to give up acres and degree,\nI yield the grave for thy sake, and exchange\nMy near sweet view of heaven, for earth with thee!",
+   "poem": "Sonnet 23"
+  },
+  {
+   "id": "x2a38af4778",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "I find thee; I am safe, and strong, and glad.\nAs one who stands in dewless asphodel,\nLooks backward on the tedious time he had\nIn the upper life,—so I, with bosom-swell,\nMake witness, here, between the good and bad,\nThat Love, as strong as Death, retrieves as well.",
+   "poem": "Sonnet 27"
+  },
+  {
+   "id": "x3d1fc87107",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Yet, O my palm-tree, be it understood\nI will not have my thoughts instead of thee\nWho art dearer, better! Rather, instantly\nRenew thy presence; as a strong tree should,\nRustle thy boughs and set thy trunk all bare,\nAnd let these bands of greenery which insphere thee,\nDrop heavily down,—burst, shattered everywhere!",
+   "poem": "Sonnet 29"
+  },
+  {
+   "id": "x5a36258b1b",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Quick-loving hearts, I thought, may quickly loathe;\nAnd, looking on myself, I seemed not one\nFor such man’s love!—more like an out-of-tune\nWorn viol, a good singer would be wroth\nTo spoil his song with, and which, snatched in haste,\nIs laid down at the first ill-sounding note.",
+   "poem": "Sonnet 32"
+  },
+  {
+   "id": "xdf16215d2c",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "With the same heart, I said, I’ll answer thee\nAs those, when thou shalt call me by my name—\nLo, the vain promise! is the same, the same,\nPerplexed and ruffled by life’s strategy?\nWhen called before, I told how hastily\nI dropped my flowers or brake off from a game.",
+   "poem": "Sonnet 34"
+  },
+  {
+   "id": "xbbe3215db6",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "If I leave all for thee, wilt thou exchange\nAnd be all to me? Shall I never miss\nHome-talk and blessing and the common kiss\nThat comes to each in turn, nor count it strange,\nWhen I look up, to drop on a new range\nOf walls and floors, another home than this?",
+   "poem": "Sonnet 35"
+  },
+  {
+   "id": "x4399344ce9",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "It is that distant years which did not take\nThy sovranty, recoiling with a blow,\nHave forced my swimming brain to undergo\nTheir doubt and dread, and blindly to forsake\nThy purity of likeness and distort\nThy worthiest love to a worthless counterfeit.",
+   "poem": "Sonnet 37"
+  },
+  {
+   "id": "xd157cd6864",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Slow to world-greetings, quick with its “O, list,”\nWhen the angels speak. A ring of amethyst\nI could not wear here, plainer to my sight,\nThan that first kiss. The second passed in height\nThe first, and sought the forehead, and half missed,\nHalf falling on the hair. O beyond meed!",
+   "poem": "Sonnet 38"
+  },
+  {
+   "id": "x858aa1abea",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "Instruct me how to thank thee! Oh, to shoot\nMy soul’s full meaning into future years,\nThat they should lend it utterance, and salute\nLove that endures, from life that disappears!",
+   "poem": "Sonnet 41"
+  },
+  {
+   "id": "xa8ce7db0d2",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "How do I love thee? Let me count the ways.\nI love thee to the depth and breadth and height\nMy soul can reach, when feeling out of sight\nFor the ends of Being and ideal Grace.\nI love thee to the level of everyday’s\nMost quiet need, by sun and candlelight.",
+   "poem": "Sonnet 43"
+  },
+  {
+   "id": "x9f5f41e9a2",
+   "work_id": "w284",
+   "kind": "verse",
+   "text": "So, in the like name of that love of ours,\nTake back these thoughts which here unfolded too,\nAnd which on warm and cold days I withdrew\nFrom my heart’s ground. Indeed, those beds and bowers\nBe overgrown with bitter weeds and rue,\nAnd wait thy weeding; yet here’s eglantine,\nHere’s ivy!—take them, as I used to do\nThy flowers, and keep them where they shall not pine.",
+   "poem": "Sonnet 44"
+  },
+  {
+   "id": "x4c60316987",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "I am like,\nThey tell me, my dear father. Broader brows\nHowbeit, upon a slenderer undergrowth\nOf delicate features,—paler, near as grave;\nBut then my mother’s smile breaks up the whole,\nAnd makes it better sometimes than itself."
+  },
+  {
+   "id": "x92871eeaf9",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "I learnt the royal genealogies\nOf Oviedo, the internal laws\nOf the Burmese empire, ... by how many feet\nMount Chimborazo outsoars Himmeleh,\nWhat navigable river joins itself\nTo Lara, and what census of the year five\nWas taken at Klagenfurt,—because she liked\nA general insight into useful facts."
+  },
+  {
+   "id": "xfd5c13f4e0",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "We read, or talked, or quarrelled, as it chanced:\nWe were not lovers, nor even friends well-matched—\nSay rather, scholars upon different tracks,\nAnd thinkers disagreed; he, overfull\nOf what is, and I, haply, overbold\nFor what might be."
+  },
+  {
+   "id": "x6dd5f31881",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "What delicate discernment ... almost thought!\nThe book does honour to the sex, we hold.\nAmong our female authors we make room\nFor this fair writer, and congratulate\nThe country that produces in these times\nSuch women, competent to ... spell.’\n‘Stop there!’"
+  },
+  {
+   "id": "x3dfe1f779a",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "A Roman died so; smeared with honey, teased\nBy insects, stared to torture by the noon:\nAnd many patient souls ’neath English roofs\nHave died like Romans. I, in looking back,\nWish only, now, I had borne the plague of all\nWith meeker spirits than were rife in Rome."
+  },
+  {
+   "id": "x4bc3c82fa9",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "Thank you: we’re getting to the facts at last.\nPerhaps she played at commerce with a ship\nWhich came in heavy with Australian gold?\nOr touched a lottery with her finger-end,\nWhich tumbled on a sudden into her lap\nSome old Rhine tower or principality?"
+  },
+  {
+   "id": "x7d39c8b709",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "I prosper, if I gain a step, although\nA nail then pierced my foot: although my brain\nEmbracing any truth, froze paralysed,\nI prosper. I but change my instrument;\nI break the spade off, digging deep for gold,\nAnd catch the mattock up.\nI worked on, on."
+  },
+  {
+   "id": "xf4ed5659a0",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "At first he thought her dead; but when he had wiped\nThe mouth and heard it sigh, he raised her up,\nAnd laid her in his waggon in the straw,\nAnd so conveyed her to the distant town\nTo which his business called himself, and left\nThat heap of misery at the hospital."
+  },
+  {
+   "id": "x7a06531e0a",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "Then catching up her smile to ravishment,\nShe added quickly, ‘I repeat his words,\nBut not his tones: can any one repeat\nThe music of an organ, out of church?\nAnd when he said ‘poor child,’ I shut my eyes\nTo feel how tenderly his voice broke through,\nAs the ointment-box broke on the Holy feet\nTo let out the rich medicative nard.’"
+  },
+  {
+   "id": "xfe3326052c",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "It was not so with us, indeed. While he\nStruck midnight, I kept striking six at dawn,\nWhile he marked judgment, I, redemption-day;\nAnd such exception to a general law,\nImperious upon inert matter even,\nMight make us, each to either, insecure,\nA beckoning mystery, or a troubling fear."
+  },
+  {
+   "id": "x6db55199cf",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "He never could be anything complete,\nExcept a loyal, upright gentleman,\nA liberal landlord, graceful diner-out,\nAnd entertainer more than hospitable,\nWhom authors dine with and forget the port.\nWhatever he believes, and it is much,\nBut no-wise certain ... now here and now there, ..."
+  },
+  {
+   "id": "xa233e71632",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "The little shepherd-maiden, eight years old,\nI’ve seen upon the mountains of Vaucluse,\nAsleep i’ the sun, her head upon her knees,\nThe flocks all scattered,—is more laudable\nThan any sheep-dog trained imperfectly,\nWho bites the kids through too much zeal.’"
+  },
+  {
+   "id": "x7b6f439d02",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "My ballads prospered; but the ballad’s race\nIs rapid for a poet who bears weights\nOf thought and golden image. He can stand\nLike Atlas, in the sonnet,—and support\nHis own heavens pregnant with dynastic stars;\nBut then he must stand still, nor take a step."
+  },
+  {
+   "id": "xd483e53ace",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "At which that bilious Grimwald, (he who writes\nFor the Renovator) who had seemed absorbed\nUpon the table-book of autographs,\n(I dare say mentally he crunched the bones\nOf all those writers, wishing them alive\nTo feel his tooth in earnest) turned short round\nWith low carnivorous laugh,—‘A flower, of course!"
+  },
+  {
+   "id": "xf41282c549",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "‘Be\nLess bitter with me, for ... in short,’ he said,\n‘I have a letter, which he urged me so\nTo bring you ... I could scarcely choose but yield;\nInsisting that a new love passing through\nThe hand of an old friendship, caught from it\nSome reconciling perfume.’"
+  },
+  {
+   "id": "x90ab6d0488",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "Since when was genius found respectable?\nIt passes in its place, indeed,—which means\nThe seventh floor back, or else the hospital:\nRevolving pistols are ingenious things,\nBut prudent men (Academicians are)\nScarce keep them in the cupboard, next the prunes."
+  },
+  {
+   "id": "x67a6d310fa",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "Then she led\nThe way, and I, as by a narrow plank\nAcross devouring waters, followed her,\nStepping by her footsteps, breathing by her breath,\nAnd holding her with eyes that would not slip;\nAnd so, without a word, we walked a mile,\nAnd so, another mile, without a word."
+  },
+  {
+   "id": "x77fe83d01e",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "No need to bring their damnable drugged cup,\nAnd yet they brought it! Hell’s so prodigal\nOf devil’s gifts ... hunts liberally in packs,\nWill kill no poor small creature of the wilds\nBut fifty red wide throats must smoke at it,—\nAs HIS at me ... when waking up at last ..."
+  },
+  {
+   "id": "x6a4182f920",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "I had not thought of that, in all my thoughts,—\nThrough all the cold, numb aching of my brow,\nThrough all the heaving of impatient life\nWhich threw me on death at intervals,—through all\nThe upbreak of the fountains of my heart\nThe rains had swelled too large: it could mean that?"
+  },
+  {
+   "id": "x19da240ab2",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "No danger of being wrecked upon a friend,\nAnd forced to take an iceberg for an isle!\nThe very English, here, must wait to learn\nTo hang the cobweb of their gossip out\nAnd catch a fly. I’m happy. It’s sublime,\nThis perfect solitude of foreign lands!"
+  },
+  {
+   "id": "xa7bea0aa03",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "Last night I started at a cockchafer,\nAnd shook a half-hour after. Have you learnt\nNo more of women, ’spite of privilege,\nThan still to take account too seriously\nOf such weak flutterings? Why, we like it, sir,—\nWe get our powers and our effects that way."
+  },
+  {
+   "id": "xc4a26aaa70",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "‘The rest is like the first,’\nHe answered,—‘for the book is in my heart,\nLives in me, wakes in me, and dreams in me:\nMy daily bread tastes of it,—and my wine\nWhich has no smack of it, I pour it out;\nIt seems unnatural drinking.’"
+  },
+  {
+   "id": "xd85c4505f0",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "The vicar preached from ‘Revelations,’ (till\nThe doctor woke) and found me with ‘the frogs’\nOn three successive Sundays; ay, and stopped\nTo weep a little (for he’s getting old)\nThat such perdition should o’ertake a man\nOf such fair acres,—in the parish, too!"
+  },
+  {
+   "id": "xd63fea2378",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "Breathe closer, sweetest mouth!’ and when at last\nThe fever gone, the wasted face extinct\nAs if it irked him much to know me there,\nHe said, ‘’Twas kind, ’twas good, ’twas womanly,’\n(And fifty praises to excuse one love)\n‘But was the picture safe he had ventured for?’"
+  },
+  {
+   "id": "x6c46d8221d",
+   "work_id": "w285",
+   "kind": "verse",
+   "text": "What he said,\nI fain would write. But if an angel spoke\nIn thunder, should we, haply, know much more\nThan that it thundered? If a cloud came down\nAnd wrapt us wholly, could we draw its shape,\nAs if on the outside, and not overcome?"
+  },
+  {
+   "id": "x5110e3e679",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "Forgive my grief for one removed,\nThy creature, whom I found so fair.\nI trust he lives in thee, and there\nI find him worthier to be loved."
+  },
+  {
+   "id": "xb4e9887a8b",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "But, for the unquiet heart and brain,\nA use in measur’d language lies;\nThe sad mechanic exercise\nLike dull narcotics, numbing pain."
+  },
+  {
+   "id": "x055701b64d",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "My fancies time to rise on wing,\nAnd glance about the approaching sails,\nAs tho’ they brought but merchants’ bales,\nAnd not the burthen that they bring."
+  },
+  {
+   "id": "x969cb9435b",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "Who speak their feeling as it is,\nAnd weep the fulness from the mind:\n‘It will be hard’ they say ‘to find\nAnother service such as this.’"
+  },
+  {
+   "id": "xe37af3d49f",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "The traveller hears me now and then,\nAnd sometimes harshly will he speak;\n‘This fellow would make weakness weak,\nAnd melt the waxen hearts of men.’"
+  },
+  {
+   "id": "xf77af91f8e",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "All subtle thought, all curious fears,\nBorne down by gladness so complete,\nShe bows, she bathes the Saviour’s feet\nWith costly spikenard and with tears."
+  },
+  {
+   "id": "x0ee9372b29",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "This round of green, this orb of flame,\nFantastic beauty; such as lurks\nIn some wild Poet, when he works\nWithout a conscience or an aim."
+  },
+  {
+   "id": "x8d0b01ebb3",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "And in the long harmonious years\n(If Death so taste Lethean springs)\nMay some dim touch of earthly things\nSurprise thee ranging with thy peers."
+  },
+  {
+   "id": "xa1f7394bd4",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "The lightest wave of thought shall lisp,\nThe fancy’s tenderest eddy wreathe,\nThe slightest air of song shall breathe\nTo make the sullen surface crisp."
+  },
+  {
+   "id": "xa0718bee47",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "He mixing with his proper sphere,\nShe finds the baseness of her lot;\nHalf jealous of she knows not what,\nAnd envying all that meet him there."
+  },
+  {
+   "id": "x266e473646",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "He plays with threads, he beats his chair\nFor pastime, dreaming of the sky;\nHis inner day can never die,\nHis night of loss is always there."
+  },
+  {
+   "id": "x603c83e5a5",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "But ere the lark hath left the lea\nI wake, and I discern the truth;\nIt is the trouble of my youth\nThat foolish sleep transfers to thee."
+  },
+  {
+   "id": "x89b13c431b",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "For us the same cold streamlet curl’d\nThrough all his eddying coves; the same\nAll winds that roam the twilight came\nIn whispers of the beauteous world."
+  },
+  {
+   "id": "x3f409a51eb",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "What reed was that on which I leant?\nAh, backward fancy, wherefore wake\nThe old bitterness again, and break\nThe low beginnings of content."
+  },
+  {
+   "id": "x3de7970984",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "And so my passion hath not swerved\nTo works of weakness, but I find\nAn image comforting the mind,\nAnd in my grief a strength reserved."
+  },
+  {
+   "id": "xca0c9ca6c0",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "He brought an eye for all he saw;\nHe mixt in all our simple sports;\nThey pleased him, fresh from brawling courts\nAnd dusky purlieus of the law."
+  },
+  {
+   "id": "x2be083cba0",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "How pure at heart and sound in head,\nWith what divine affections bold\nShould be the man whose thought would hold\nAn hour’s communion with the dead."
+  },
+  {
+   "id": "x7809fb520e",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "Two partners of a married life--\nI look’d on these and thought of thee\nIn vastness and in mystery,\nAnd of my spirit as of a wife."
+  },
+  {
+   "id": "x8dc3c39b4e",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "Methought I dwelt within a hall,\nAnd maidens with me: distant hills\nFrom hidden summits fed with rills\nA river sliding by the wall."
+  },
+  {
+   "id": "xc67c6c8e71",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "But let no footstep beat the floor,\nNor bowl of wassail mantle warm;\nFor who would keep an ancient form\nThrough which the spirit breathes no more?"
+  },
+  {
+   "id": "xf3bec578ec",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "What find I in the highest place,\nBut mine own phantom chanting hymns?\nAnd on the depths of death there swims\nThe reflex of a human face."
+  },
+  {
+   "id": "x14b5d86f32",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "Who loves not knowledge? Who shall rail\nAgainst her beauty? May she mix\nWith men and prosper! Who shall fix\nHer pillars? Let her work prevail."
+  },
+  {
+   "id": "x62aa99e802",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "Let him, the wiser man who springs\nHereafter, up from childhood shape\nHis action like the greater ape,\nBut I was born to other things."
+  },
+  {
+   "id": "x57ab2dce98",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "On me she bends her blissful eyes\nAnd then on thee; they meet thy look\nAnd brighten like the star that shook\nBetwixt the palms of paradise."
+  },
+  {
+   "id": "x3dfee3d996",
+   "work_id": "w286",
+   "kind": "verse",
+   "text": "Let all my genial spirits advance\nTo meet and greet a whiter sun;\nMy drooping memory will not shun\nThe foaming grape of eastern France."
+  },
+  {
+   "id": "xd0df799cd2",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "And the vitriol madness flushes up in the ruffian's head,\nTill the filthy by-lane rings to the yell of the trampled wife,\nWhile chalk and alum and plaster are sold to the poor for bread,\nAnd the spirit of murder works in the very means of life.",
+   "poem": "Maud"
+  },
+  {
+   "id": "x050233cc12",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "What! am I raging alone as my father raged in his mood?\nMust I too creep to the hollow and dash myself down and die\nRather than hold by the law that I made, nevermore to brood\nOn a horror of shatter'd limbs and a wretched swindler's lie?",
+   "poem": "Maud"
+  },
+  {
+   "id": "x0a1bff28f4",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "But arose, and all by myself in my own dark garden ground,\nListening now to the tide in its broad-flung shipwrecking roar,\nNow to the scream of a madden'd beach dragg'd down by the wave,\nWalk'd in a wintry wind by a ghastly glimmer, and found\nThe shining daffodil dead, and Orion low in his grave.",
+   "poem": "Maud"
+  },
+  {
+   "id": "xd60f495d58",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "And thus a delicate spark\nOf glowing and growing light\nThro' the livelong hours of the dark\nKept itself warm in the heart of my dreams,\nReady to burst in a colour'd flame;\nTill at last when the morning came\nIn a cloud, it faded, and seems\nBut an ashen-gray delight.",
+   "poem": "Maud"
+  },
+  {
+   "id": "xdeaa52f369",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "Is it an echo of something\nRead with a boy's delight,\nViziers nodding together\nIn some Arabian night?",
+   "poem": "Maud"
+  },
+  {
+   "id": "xc8bed92f0d",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "I wish I could hear again\nThe chivalrous battle-song\nThat she warbled alone in her joy!\nI might persuade myself then\nShe would not do herself this great wrong\nTo take a wanton dissolute boy\nFor a man and leader of men.",
+   "poem": "Maud"
+  },
+  {
+   "id": "x7691b9974e",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "Who shall call me ungentle, unfair,\nI long'd so heartily then and there\nTo give him the grasp of fellowship;\nBut while I past he was humming an air,\nStopt, and then with a riding whip\nLeisurely tapping a glossy boot,\nAnd curving a contumelious lip,\nGorgonised me from head to foot\nWith a stony British stare.",
+   "poem": "Maud"
+  },
+  {
+   "id": "xcf2db71610",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "Why sits he here in his father's chair?\nThat old man never comes to his place:\nShall I believe him ashamed to be seen?\nFor only once, in the village street,\nLast year, I caught a glimpse of his face,\nA gray old wolf and a lean.",
+   "poem": "Maud"
+  },
+  {
+   "id": "x9f163f2a4f",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "Would die; for sullen-seeming Death may give\nMore life to Love than is or ever was\nIn our low world, where yet 'tis sweet to live.\nLet no one ask me how it came to pass;\nIt seems that I am happy, that to me\nA livelier emerald twinkles in the grass,\nA purer sapphire melts into the sea.",
+   "poem": "Maud"
+  },
+  {
+   "id": "xde9d22caac",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "My dream? do I dream of bliss?\nI have walk'd awake with Truth.\nO when did a morning shine\nSo rich in atonement as this\nFor my dark-dawning youth,\nDarkened watching a mother decline\nAnd that dead man at her heart and mine\nFor who was left to watch her but I?\nYet so did I let my freshness die.",
+   "poem": "Maud"
+  },
+  {
+   "id": "xf69ea8a4c5",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "Or for chilling his caresses\nBy the coldness of her manners,\nNay, the plainness of her dresses?\nNow I know her but in two,\nNor can pronounce upon it\nIf one should ask me whether\nThe habit, hat, and feather.",
+   "poem": "Maud"
+  },
+  {
+   "id": "x649e798fb8",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "'The fault was mine, the fault was mine'--\nWhy am I sitting here so stunn'd and still,\nPlucking the harmless wild-flower on the hill?--\nIt is this guilty hand!--\nAnd there rises ever a passionate cry\nFrom underneath in the darkening land--\nWhat is it, that has been done?",
+   "poem": "Maud"
+  },
+  {
+   "id": "x5c5379fc40",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "Strange, that the mind, when fraught\nWith a passion so intense\nOne would think that it well\nMight drown all life in the eye,--\nThat it should, by being so overwrought,\nSuddenly strike on a sharper sense\nFor a shell, or a flower, little things\nWhich else would have been past by!",
+   "poem": "Maud"
+  },
+  {
+   "id": "xc03c2697bb",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "It leads me forth at evening,\nIt lightly winds and steals\nIn a cold white robe before me,\nWhen all my spirit reels\nAt the shouts, the leagues of lights,\nAnd the roaring of the wheels.",
+   "poem": "Maud"
+  },
+  {
+   "id": "xfe1153a3ba",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "Prophet, curse me the blabbing lip,\nAnd curse me the British vermin, the rat;\nI know not whether he came in the Hanover ship,\nBut I know that he lies and listens mute\nIn an ancient mansion's crannies and holes:\nArsenic, arsenic, sure, would do it.\nExcept that now we poison our babes, poor souls!\nIt is all used up for that.",
+   "poem": "Maud"
+  },
+  {
+   "id": "xe25a8a0c71",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "Let it go or stay, so I wake to the higher aims\nOf a land that has lost for a little her lust of gold,\nAnd love of a peace that was full of wrongs and shames,\nHorrible, hateful, monstrous, not to be told;\nAnd hail once more to the banner of battle unroll'd!",
+   "poem": "Maud"
+  },
+  {
+   "id": "x38ab62db41",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "I chatter over stony ways,\nIn little sharps and trebles,\nI bubble into eddying bays,\nI babble on the pebbles.",
+   "poem": "The Brook; an Idyl"
+  },
+  {
+   "id": "x5c723338d2",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "He praised his land, his horses, his machines;\nHe praised his ploughs, his cows, his hogs, his dogs;\nHe praised his hens, his geese, his guinea-hens;\nHis pigeons, who in session on their roofs\nApproved him, bowing at their own deserts:\nThen from the plaintive mother's teat he took\nHer blind and shuddering puppies, naming each.",
+   "poem": "The Brook; an Idyl"
+  },
+  {
+   "id": "x21a5aeda90",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "She told me all her friends had said;\nI raged against the public liar;\nShe talk'd as if her love were dead,\nBut in my words were seeds of fire.\n'No more of love; your sex is known:\nI never will be twice deceived.\nHenceforth I trust the man alone,\nThe woman cannot be believed.",
+   "poem": "The Letters"
+  },
+  {
+   "id": "xa10611524e",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "Remembering all his greatness in the Past.\nNo more in soldier fashion will he greet\nWith lifted hand the gazer in the street.\nO friends, our chief state-oracle is mute:\nMourn for the man of long-enduring blood,\nThe statesman-warrior, moderate, resolute,\nWhole in himself, a common good.",
+   "poem": "Ode on the Death of the Duke of Wellington"
+  },
+  {
+   "id": "x32abcc3f09",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "What slender campanili grew\nBy bays, the peacock's neck in hue;\nWhere, here and there, on sandy beaches\nA milky-bell'd amaryllis blew.",
+   "poem": "The Daisy. Written at Edinburgh"
+  },
+  {
+   "id": "xb763fec76d",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "And stern and sad (so rare the smiles\nOf sunlight) look'd the Lombard piles;\nPorch-pillars on the lion resting,\nAnd sombre, old, colonnaded aisles.",
+   "poem": "The Daisy. Written at Edinburgh"
+  },
+  {
+   "id": "x97c43d052b",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "And I forgot the clouded Forth,\nThe gloom that saddens Heaven and Earth,\nThe bitter east, the misty summer\nAnd gray metropolis of the North.",
+   "poem": "The Daisy. Written at Edinburgh"
+  },
+  {
+   "id": "xc4fbff0ef0",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "Where, far from noise and smoke of town,\nI watch the twilight falling brown\nAll round a careless-order'd garden\nClose to the ridge of a noble down.",
+   "poem": "To the Rev. F. D. Maurice"
+  },
+  {
+   "id": "x7edce58052",
+   "work_id": "w287",
+   "kind": "verse",
+   "text": "But ill for him who, bettering not with time,\nCorrupts the strength of heaven-descended Will,\nAnd ever weaker grows thro' acted crime,\nOr seeming-genial venial fault,\nRecurring and suggesting still!\nHe seems as one whose footsteps halt,\nToiling in immeasurable sand,\nAnd o'er a weary sultry land,\nFar beneath a blazing vault,\nSown in a wrinkle of the monstrous hill,\nThe city sparkles like a grain of salt.",
+   "poem": "Will"
+  },
+  {
+   "id": "xe76cb69f41",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Break not, O woman’s-heart, but still endure;\nBreak not, for thou art Royal, but endure,\nRemembering all the beauty of that star\nWhich shone so close beside Thee that ye made\nOne light together, but has past and leaves\nThe Crown a lonely splendour.",
+   "poem": "Dedication"
+  },
+  {
+   "id": "xb3160f1fbd",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "And there was ever haunting round the palm\nA lusty youth, but poor, who often saw\nThe splendour sparkling from aloft, and thought\n‘An I could climb and lay my hand upon it,\nThen were I wealthier than a leash of kings.’",
+   "poem": "Gareth and Lynette"
+  },
+  {
+   "id": "x9662094764",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "For, midway down the side of that long hall\nA stately pile,—whereof along the front,\nSome blazoned, some but carven, and some blank,\nThere ran a treble range of stony shields,—\nRose, and high-arching overbrowed the hearth.",
+   "poem": "Gareth and Lynette"
+  },
+  {
+   "id": "xaa5d5073a3",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "He names himself the Night and oftener Death,\nAnd wears a helmet mounted with a skull,\nAnd bears a skeleton figured on his arms,\nTo show that who may slay or scape the three,\nSlain by himself, shall enter endless night.",
+   "poem": "Gareth and Lynette"
+  },
+  {
+   "id": "x3c6d8dbcd4",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Rough-thicketed were the banks and steep; the stream\nFull, narrow; this a bridge of single arc\nTook at a leap; and on the further side\nArose a silk pavilion, gay with gold\nIn streaks and rays, and all Lent-lily in hue,\nSave that the dome was purple, and above,\nCrimson, a slender banneret fluttering.",
+   "poem": "Gareth and Lynette"
+  },
+  {
+   "id": "xbf9668e850",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Thrown have I been, nor once, but many a time.\nVictor from vanquished issues at the last,\nAnd overthrower from being overthrown.\nWith sword we have not striven; and thy good horse\nAnd thou are weary; yet not less I felt\nThy manhood through that wearied lance of thine.",
+   "poem": "Gareth and Lynette"
+  },
+  {
+   "id": "xaed0c3a0a3",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Who told him, scouring still, “The sparrow-hawk!”\nThen riding close behind an ancient churl,\nWho, smitten by the dusty sloping beam,\nWent sweating underneath a sack of corn,\nAsked yet once more what meant the hubbub here?\nWho answered gruffly, “Ugh! the sparrow-hawk.”",
+   "poem": "The Marriage of Geraint"
+  },
+  {
+   "id": "x8de63a4e6b",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "For he was ever saying to himself,\n“O I that wasted time to tend upon her,\nTo compass her with sweet observances,\nTo dress her beautifully and keep her true”—\nAnd there he broke the sentence in his heart\nAbruptly, as a man upon his tongue\nMay break it, when his passion masters him.",
+   "poem": "Geraint and Enid"
+  },
+  {
+   "id": "xbd2db306a3",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Then not to disobey her lord’s behest,\nAnd yet to give him warning, for he rode\nAs if he heard not, moving back she held\nHer finger up, and pointed to the dust.\nAt which the warrior in his obstinacy,\nBecause she kept the letter of his word,\nWas in a manner pleased, and turning, stood.",
+   "poem": "Geraint and Enid"
+  },
+  {
+   "id": "x356c007fec",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "She spake so low he hardly heard her speak,\nBut like a mighty patron, satisfied\nWith what himself had done so graciously,\nAssumed that she had thanked him, adding, “Yea,\nEat and be glad, for I account you mine.”",
+   "poem": "Geraint and Enid"
+  },
+  {
+   "id": "x838ed8b419",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "He marked not this, but blind and deaf to all\nSave that chained rage, which ever yelpt within,\nPast eastward from the falling sun. At once\nHe felt the hollow-beaten mosses thud\nAnd tremble, and then the shadow of a spear,\nShot from behind him, ran along the ground.",
+   "poem": "Balin and Balan"
+  },
+  {
+   "id": "x13ac796c50",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Yet while they rode together down the plain,\nTheir talk was all of training, terms of art,\nDiet and seeling, jesses, leash and lure.\n“She is too noble” he said “to check at pies,\nNor will she rake: there is no baseness in her.”",
+   "poem": "Merlin and Vivien"
+  },
+  {
+   "id": "x40b93e9ee8",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "What other? for men sought to prove me vile,\nBecause I fain had given them greater wits:\nAnd then did Envy call me Devil’s son:\nThe sick weak beast seeking to help herself\nBy striking at her better, missed, and brought\nHer own claw back, and wounded her own heart.",
+   "poem": "Merlin and Vivien"
+  },
+  {
+   "id": "x08f815cd8c",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Another sinning on such heights with one,\nThe flower of all the west and all the world,\nHad been the sleeker for it: but in him\nHis mood was often like a fiend, and rose\nAnd drove him into wastes and solitudes\nFor agony, who was yet a living soul.",
+   "poem": "Lancelot and Elaine"
+  },
+  {
+   "id": "x2f24609d3c",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "But when they left her to herself again,\nDeath, like a friend’s voice from a distant field\nApproaching through the darkness, called; the owls\nWailing had power upon her, and she mixt\nHer fancies with the sallow-rifted glooms\nOf evening, and the moanings of the wind.",
+   "poem": "Lancelot and Elaine"
+  },
+  {
+   "id": "x0b45e5f12d",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "I swear by truth and knighthood that I gave\nNo cause, not willingly, for such a love:\nTo this I call my friends in testimony,\nHer brethren, and her father, who himself\nBesought me to be plain and blunt, and use,\nTo break her passion, some discourtesy\nAgainst my nature: what I could, I did.",
+   "poem": "Lancelot and Elaine"
+  },
+  {
+   "id": "x18509757e8",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Would she had drowned me in it, where’er it be!\nFor what am I? what profits me my name\nOf greatest knight? I fought for it, and have it:\nPleasure to have it, none; to lose it, pain;\nNow grown a part of me: but what use in it?\nTo make men worse by making my sin known?",
+   "poem": "Lancelot and Elaine"
+  },
+  {
+   "id": "x4465be608a",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "And with exceeding swiftness ran the boat,\nIf boat it were—I saw not whence it came.\nAnd when the heavens opened and blazed again\nRoaring, I saw him like a silver star—\nAnd had he set the sail, or had the boat\nBecome a living creature clad with wings?",
+   "poem": "The Holy Grail"
+  },
+  {
+   "id": "x36dd44352e",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Then his helpless heart\nLeapt, and he cried, “Ay! wilt thou if I win?”\n“Ay, that will I,” she answered, and she laughed,\nAnd straitly nipt the hand, and flung it from her;\nThen glanced askew at those three knights of hers,\nTill all her ladies laughed along with her.",
+   "poem": "Pelleas and Ettarre"
+  },
+  {
+   "id": "x9835261910",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "He heard her voice;\nThen let the strong hand, which had overthrown\nHer minion-knights, by those he overthrew\nBe bounden straight, and so they brought him in.",
+   "poem": "Pelleas and Ettarre"
+  },
+  {
+   "id": "xc1e35897c3",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Or mine the blame that oft I seem as he\nOf whom was written, ‘A sound is in his ears’?\nThe foot that loiters, bidden go,—the glance\nThat only seems half-loyal to command,—\nA manner somewhat fallen from reverence—\nOr have I dreamed the bearing of our knights\nTells of a manhood ever less and lower?",
+   "poem": "The Last Tournament"
+  },
+  {
+   "id": "xd38fe08e67",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Anon the face, as, when a gust hath blown,\nUnruffling waters re-collect the shape\nOf one that in them sees himself, returned;\nBut at the slot or fewmets of a deer,\nOr even a fallen feather, vanished again.",
+   "poem": "The Last Tournament"
+  },
+  {
+   "id": "xa94217e94c",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Till in the cold wind that foreruns the morn,\nA blot in heaven, the Raven, flying high,\nCroaked, and she thought, “He spies a field of death;\nFor now the Heathen of the Northern Sea,\nLured by the crimes and frailties of the court,\nBegin to slay the folk, and spoil the land.”",
+   "poem": "Guinevere"
+  },
+  {
+   "id": "x6686a269c6",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "And of this remnant will I leave a part,\nTrue men who love me still, for whom I live,\nTo guard thee in the wild hour coming on,\nLest but a hair of this low head be harmed.\nFear not: thou shalt be guarded till my death.\nHowbeit I know, if ancient prophecies\nHave erred not, that I march to meet my doom.",
+   "poem": "Guinevere"
+  },
+  {
+   "id": "xc856259308",
+   "work_id": "w288",
+   "kind": "verse",
+   "text": "Is this the tone of empire? here the faith\nThat made us rulers? this, indeed, her voice\nAnd meaning, whom the roar of Hougoumont\nLeft mightiest of all peoples under heaven?\nWhat shock has fooled her since, that she should speak\nSo feebly? wealthier—wealthier—hour by hour!",
+   "poem": "To the Queen"
+  },
+  {
+   "id": "x6327b7f1bf",
+   "work_id": "w289",
+   "kind": "verse",
+   "text": "Rats!\nThey fought the dogs and killed the cats,\nAnd bit the babies in the cradles,\nAnd ate the cheeses out of the vats.\nAnd licked the soup from the cook's own ladles,\nSplit open the kegs of salted sprats,\nMade nests inside men's Sunday hats,\nAnd even spoiled the women's chats,\nBy drowning their speaking\nWith shrieking and squeaking\nIn fifty different sharps and flats."
+  },
+  {
+   "id": "xc6a51aac10",
+   "work_id": "w289",
+   "kind": "verse",
+   "text": "His queer long coat from heel to head\nWas half of yellow and half of red,\nAnd he himself was tall and thin,\nWith sharp blue eyes, each like a pin,\nAnd light loose hair, yet swarthy skin\nNo tuft on cheek nor beard on chin,\nBut lips where smile went out and in;\nThere was no guessing his kith and kin:\nAnd nobody could enough admire\nThe tall man and his quaint attire."
+  },
+  {
+   "id": "x29ecfe2dab",
+   "work_id": "w289",
+   "kind": "verse",
+   "text": "(And here they noticed round his neck\nA scarf of red and yellow stripe,\nTo match with his coat of the self-same cheque;\nAnd at the scarf's end hung a pipe;\nAnd his fingers they noticed were ever straying\nAs if impatient to be playing\nUpon his pipe, as low it dangled\nOver his vesture so old-fangled.)"
+  },
+  {
+   "id": "x7e33be0ca8",
+   "work_id": "w289",
+   "kind": "verse",
+   "text": "The world is grown to one vast drysaltery!\nSo munch on, crunch on, take your nuncheon,\nBreakfast, supper, dinner, luncheon!'\nAnd just as a bulky sugar-puncheon,\nAll ready staved, like a great sun shone\nGlorious scarce an inch before me,\nJust as methought it said, 'Come, bore me!'"
+  },
+  {
+   "id": "x15a7d5edc7",
+   "work_id": "w289",
+   "kind": "verse",
+   "text": "For council dinners made rare havoc\nWith Claret, Moselle, Vin-de-Grave, Hock;\nAnd half the money would replenish\nTheir cellar's biggest butt with Rhenish.\nTo pay this sum to a wandering fellow\nWith a gipsy coat of red and yellow!"
+  },
+  {
+   "id": "xb3cef4ddfc",
+   "work_id": "w289",
+   "kind": "verse",
+   "text": "All the little boys and girls,\nWith rosy cheeks and flaxen curls,\nAnd sparkling eyes and teeth like pearls.\nTripping\nand skipping,\nran merrily after\nThe wonderful music with shouting and laughter."
+  },
+  {
+   "id": "x4266bf9f9e",
+   "work_id": "w289",
+   "kind": "verse",
+   "text": "However he turned from South to West,\nAnd to Koppelberg Hill his steps addressed,\nAnd after him the children pressed;\nGreat was the joy in every breast.\n\"He never can cross that mighty top!\nHe's forced to let the piping drop,\nAnd we shall see our children stop!\""
+  },
+  {
+   "id": "x7690303807",
+   "work_id": "w289",
+   "kind": "verse",
+   "text": "Nor suffered they hostelry or tavern\nTo shock with mirth a street so solemn;\nBut opposite the place of the cavern\nThey wrote the story on a column,\nAnd on the great church-window painted\nThe same, to make the world acquainted\nHow their children were stolen away,\nAnd there it stands to this very day."
+  },
+  {
+   "id": "x6b599d0a15",
+   "work_id": "w289",
+   "kind": "verse",
+   "text": "So, Willy, let me and you be wipers\nOf scores out with all men--especially pipers!\nAnd, whether they pipe us free from rats or from mice,\nIf we've promised them aught, let us keep our promise!"
+  },
+  {
+   "id": "xb00a6fe07a",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "Out of the little chapel I burst\nInto the fresh night-air again.\nFive minutes full, I waited first\nIn the doorway, to escape the rain\nThat drove in gusts down the common's centre\nAt the edge of which the chapel stands,\nBefore I plucked up heart to enter."
+  },
+  {
+   "id": "x5abee874d3",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "Then a tall yellow man, like the Penitent Thief,\nWith his jaw bound up in a handkerchief,\nAnd eyelids screwed together tight,\nLed himself in by some inner light.\nAnd, except from him, from each that entered,\nI got the same interrogation--\n\"What, you the alien, you have ventured\n\"To take with us, the elect, your station?"
+  },
+  {
+   "id": "x2c12fb74b7",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "There was no standing it much longer.\n\"Good folks,\" thought I, as resolve grew stronger,\n\"This way you perform the Grand-Inquisitor\n\"When the weather sends you a chance visitor?\n\"You are the men, and wisdom shall die with you,\n\"And none of the old Seven Churches vie with you!"
+  },
+  {
+   "id": "xa201c8e932",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "The man with the handkerchief untied it,\nShowed us a horrible wen inside it,\nGave his eyelids yet another screwing,\nAnd rocked himself as the woman was doing.\nThe shoemaker's lad, discreetly choking,\nKept down his cough. 'Twas too provoking!"
+  },
+  {
+   "id": "x4f8f2c83e1",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "The sermon, now--what a mingled weft\nOf good and ill! Were either less,\nIts fellow had coloured the whole distinctly;\nBut alas for the excellent earnestness,\nAnd the truths, quite true if stated succinctly,\nBut as surely false, in their quaint presentment,\nHowever to pastor and flock's contentment!"
+  },
+  {
+   "id": "x5a689e9ad4",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "The same endeavour to make you believe,\nAnd with much the same effect, no more:\nEach method abundantly convincing,\nAs I say, to those convinced before,\nBut scarce to be swallowed without wincing\nBy the not-as-yet-convinced. For me,\nI have my own church equally:\nAnd in this church my faith sprang first!"
+  },
+  {
+   "id": "x2dd22e6152",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "But above night too, like only the next,\nThe second of a wondrous sequence,\nReaching in rare and rarer frequence,\nTill the heaven of heavens were circumflexed,\nAnother rainbow rose, a mightier,\nFainter, flushier and flightier,--\nRapture dying along its verge."
+  },
+  {
+   "id": "x6b13ee63ab",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "For me, I think I said, \"Appear!\n\"Good were it to be ever here.\n\"If thou wilt, let me build to thee\n\"Service-tabernacles three,\n\"Where, forever in thy presence,\n\"In ecstatic acquiescence,\n\"Far alike from thriftless learning\n\"And ignorance's undiscerning,\n\"I may worship and remain!\""
+  },
+  {
+   "id": "x07302ff7ce",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "Then rushed the blood back, cold and clear,\nWith a fresh enhancing shiver of fear;\nAnd I hastened, cried out while I pressed\nTo the salvation of the vest,\n\"But not so, Lord! It cannot be\n\"That thou, indeed, art leaving me--\n\"Me, that have despised thy friends!\n\"Did my heart make no amends?"
+  },
+  {
+   "id": "xa1b85643ef",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "The whole face turned upon me full.\nAnd I spread myself beneath it,\nAs when the bleacher spreads, to seethe it\nIn the cleansing sun, his wool,--\nSteeps in the flood of noontide whiteness\nSome denied, discoloured web--\nSo lay I, saturate with brightness."
+  },
+  {
+   "id": "xc6905e1a1e",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "And what is this that rises propped\nWith pillars of prodigious girth?\nIs it really on the earth,\nThis miraculous Dome of God?\nHas the angel's measuring-rod\nWhich numbered cubits, gem from gem,\n'Twixt the gates of the New Jerusalem,\nMeted it out,--and what he meted,\nHave the sons of men completed?"
+  },
+  {
+   "id": "x7b90cd84a7",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "My reason, to my doubt, replied,\nAs if a book were opened wide,\nAnd at a certain page I traced\nEvery record undefaced,\nAdded by successive years,--\nThe harvestings of truth's stray ears\nSingly gleaned, and in one sheaf\nBound together for belief."
+  },
+  {
+   "id": "x69aa5ea3eb",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "So I summed up my new resolves:\nToo much love there can never be.\nAnd where the intellect devolves\nIts function on love exclusively,\nI, a man who possesses both,\nWill accept the provision, nothing loth,\n--Will feast my love, then depart elsewhere,\nThat my intellect may find its share."
+  },
+  {
+   "id": "xb825de0db5",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "No sooner said than out in the night!\nMy heart lighter and more light:\nAnd still, as before, I was walking swift,\nWith my senses settling fast and steadying,\nBut my body caught up in the whirl and drift\nOf the vesture's amplitude, still eddying\nOn just before me, still to be followed,\nAs it carried me after with its motion,\n--What shall I say?--as a path, were hollowed,\nAnd a man went weltering through the ocean,\nSucked along in the flying wake\nOf the luminous water-snake."
+  },
+  {
+   "id": "x0531e5f094",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "I felt at once as if there ran\nA shoot of love from my heart to the man--\nThat sallow virgin-minded studious\nMartyr to mild enthusiasm,\nAs he uttered a kind of cough-preludious\nThat woke my sympathetic spasm,\n(Beside some spitting that made me sorry)\nAnd stood, surveying his auditory\nWith a wan pure look, well-nigh celestial,--\nThose blue eyes had survived so much!"
+  },
+  {
+   "id": "x891e87772b",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "And while his cough, like a drouthy piston,\nTried to dislodge the husk that grew to him,\nI seized the occasion of bidding adieu to him,\nThe vesture still within my hand."
+  },
+  {
+   "id": "x3a5b96bd08",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "But if the common conscience must\nBe ultimately judge, adjust\nIts apt name to each quality\nAlready known,--I would decree\nWorship for such mere demonstration\nAnd simple work of nomenclature,\nOnly the day I praised, not nature,\nBut Harvey, for the circulation."
+  },
+  {
+   "id": "x72f7fec646",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "Be sure, he knows, in his conscience, more\nOf what right is, than arrives at birth\nIn the best man's acts that we bow before:\nThis last knows better--true, but my fact is,\n'Tis one thing to know, and another to practise.\nAnd thence I conclude that the real God-function\nIs to furnish a motive and injunction\nFor practising what we know already."
+  },
+  {
+   "id": "x5400532323",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "\"Go home and venerate the myth\n\"I thus have experimented with--\n\"This man, continue to adore him\n\"Rather than all who went before him,\n\"And all who ever followed after!\"--\nSurely for this I may praise you, my brother!\nWill you take the praise in tears or laughter?"
+  },
+  {
+   "id": "xddc00f9358",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "When ignorance wags his ears of leather\nAnd hates God's word, 'tis altogether;\nNor leaves he his congenial thistles\nTo go and browse on Paul's Epistles."
+  },
+  {
+   "id": "xe8dc8b7114",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "So sat I talking with my mind.\nI did not long to leave the door\nAnd find a new church, as before,\nBut rather was quiet and inclined\nTo prolong and enjoy the gentle resting\nFrom further tracking and trying and testing.\n\"This tolerance is a genial mood!\""
+  },
+  {
+   "id": "xfb32857f16",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "I looked, and far there, ever fleeting\nFar, far away, the receding gesture,\nAnd looming of the lessening vesture!--\nSwept forward from my stupid hand,\nWhile I watched my foolish heart expand\nIn the lazy glow of benevolence,\nO'er the various modes of man's belief."
+  },
+  {
+   "id": "xd88a026c80",
+   "work_id": "w290",
+   "kind": "verse",
+   "text": "Unless I heard it, could I have judged it?\nCould I report as I do at the close,\nFirst, the preacher speaks through his nose:\nSecond, his gesture is too emphatic:\nThirdly, to waive what's pedagogic,\nThe subject-matter itself lacks logic:\nFourthly, the English is ungrammatic."
+  },
+  {
+   "id": "xb43a43cb65",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Solemnly down the street came the parish priest, and the children\nPaused in their play to kiss the hand he extended to bless them.\nReverend walked he among them; and up rose matrons and maidens,\nHailing his slow approach with words of affectionate welcome."
+  },
+  {
+   "id": "x13451fb418",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "But a celestial brightness--a more ethereal beauty--\nShone on her face and encircled her form, when, after confession,\nHomeward serenely she walked with God's benediction upon her.\nWhen she had passed, it seemed like the ceasing of exquisite music."
+  },
+  {
+   "id": "xe5bbcb78cc",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Cheerily neighed the steeds, with dew on their manes and their fetlocks,\nWhile aloft on their shoulders the wooden and ponderous saddles,\nPainted with brilliant dyes, and adorned with tassels of crimson,\nNodded in bright array, like hollyhocks heavy with blossoms."
+  },
+  {
+   "id": "x5bba04062f",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "In-doors, warm by the wide-mouthed fireplace, idly the farmer\nSat in his elbow-chair; and watched how the flames and the smoke-wreaths\nStruggled together like foe in a burning city. Behind him,\nNodding and mocking along the wall, with gestures fantastic,\nDarted his own huge shadow, and vanished away into darkness."
+  },
+  {
+   "id": "xacccf2eb13",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Silenced, but not convinced, when the story was ended, the blacksmith\nStood like a man who fain would speak, but findeth no language;\nAll his thoughts were congealed into lines on his face, as the vapors\nFreeze in fantastic shapes on the window-panes in the winter."
+  },
+  {
+   "id": "xaf38ef8f4c",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Little she dreamed that below, among the trees of the orchard,\nWaited her lover and watched for the gleam of her lamp and her shadow.\nYet were her thoughts of him, and at times a feeling of sadness\nPassed o'er her soul, as the sailing shade of clouds in the moonlight\nFlitted across the floor and darkened the room for a moment."
+  },
+  {
+   "id": "x8f3e829006",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Is this the fruit of my toils, of my vigils and prayers and privations?\nHave you so soon forgotten all lessons of love and forgiveness?\nThis is the house of the Prince of Peace, and would you profane it\nThus with violent deeds and hearts overflowing with hatred?"
+  },
+  {
+   "id": "xff0e61a910",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Then, all-forgetful of self, she wandered into the village,\nCheering with looks and words the disconsolate hearts of the women,\nAs o'er the darkening fields with lingering steps they departed,\nUrged by their household cares, and the weary feet of their children."
+  },
+  {
+   "id": "xe7b0fb7bb2",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "There disorder prevailed, and the tumult and stir of embarking.\nBusily plied the freighted boats; and in the confusion\nWives were torn from their husbands, and mothers, too late, saw their children\nLeft on the land, extending their arms, with wildest entreaties."
+  },
+  {
+   "id": "xae282605dc",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Through the long night she lay in deep, oblivious slumber;\nAnd when she woke from the trance, she beheld a multitude near her.\nFaces of friends she beheld, that were mournfully gazing upon her,\nPallid, with tearful eyes, and looks of saddest compassion."
+  },
+  {
+   "id": "xd621b1fe8d",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Still in her heart she heard the funeral dirge of the ocean,\nBut with its sound there was mingled a voice that whispered, \"Despair not!\"\nThus did that poor soul wander in want and cheerless discomfort,\nBleeding, barefooted, over the shards and thorns of existence."
+  },
+  {
+   "id": "x201c226c57",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Faint was the air with the odorous breath of magnolia blossoms,\nAnd with the heat of noon; and numberless sylvan islands,\nFragrant and thickly embowered with blossoming hedges of roses,\nNear to whose shores they glided along, invited to slumber."
+  },
+  {
+   "id": "x77944f248d",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Northward its prow was turned, to the land of the bison and beaver.\nAt the helm sat a youth, with countenance thoughtful and care-worn.\nDark and neglected locks overshadowed his brow, and a sadness\nSomewhat beyond his years on his face was legibly written."
+  },
+  {
+   "id": "x1cb5308f44",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Hearty his welcome was, as he led his guests to the garden.\nThere in an arbor of roses with endless question and answer\nGave they vent to their hearts, and renewed their friendly embraces,\nLaughing and weeping by turns, or sitting silent and thoughtful."
+  },
+  {
+   "id": "x5fbb8dfe0d",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Loud and sudden and near the note of a whippoorwill sounded\nLike a flute in the woods; and anon, through the neighboring thickets,\nFarther and farther away it floated and dropped into silence.\n\"Patience!\" whispered the oaks from oracular caverns of darkness;\nAnd, from the moonlit meadow, a sigh responded, \"To-morrow!\""
+  },
+  {
+   "id": "x32650b86af",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "FAR in the West there lies a desert land, where the mountains\nLift, through perpetual snows, their lofty and luminous summits.\nDown from their jagged, deep ravines, where the gorge, like a gateway,\nOpens a passage rude to the wheels of the emigrant's wagon,\nWestward the Oregon flows and the Walleway and Owyhee."
+  },
+  {
+   "id": "xf5a331ebd4",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Under a towering oak, that stood in the midst of the village,\nKnelt the Black Robe chief with his children. A crucifix fastened\nHigh on the trunk of the tree, and overshadowed by grape-vines,\nLooked with its agonized face on the multitude kneeling beneath it."
+  },
+  {
+   "id": "xda57bed9b2",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Look at this delicate plant that lifts its head from the meadow,\nSee how its leaves all point to the north, as true as the magnet;\nThis is the compass-flower, that the finger of God has suspended\nHere on its fragile stock, to direct the traveller's journey\nOver the sea-like, pathless, limitless waste of the desert."
+  },
+  {
+   "id": "x0d51093973",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Thus many years she lived as a Sister of Mercy; frequenting\nLonely and wretched roofs in the crowded lanes of the city,\nWhere distress and want concealed themselves from the sunlight,\nWhere disease and sorrow in garrets languished neglected."
+  },
+  {
+   "id": "xb2fa7a0bf6",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "Noiselessly moved about the assiduous, careful attendants,\nMoistening the feverish lip, and the aching brow, and in silence\nClosing the sightless eyes of the dead, and concealing their faces,\nWhere on their pallets they lay, like drifts of snow by the roadside."
+  },
+  {
+   "id": "x810f12ee95",
+   "work_id": "w291",
+   "kind": "verse",
+   "text": "All was ended now, the hope, and the fear, and the sorrow,\nAll the aching of heart, the restless, unsatisfied longing,\nAll the dull, deep pain, and constant anguish of patience!\nAnd, as she pressed once more the lifeless head to her bosom,\nMeekly she bowed her own, and murmured, \"Father, I thank thee!\""
+  },
+  {
+   "id": "x3df340cc95",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "Whence these legends and traditions,\nWith the odors of the forest,\nWith the dew and damp of meadows,\nWith the curling smoke of wigwams,\nWith the rushing of great rivers,\nWith their frequent repetitions,\nAnd their wild reverberations,\nAs of thunder in the mountains?",
+   "poem": "Introduction"
+  },
+  {
+   "id": "xfcdc81ebed",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "But one morning, gazing earthward,\nWhile the village still was sleeping,\nAnd the fog lay on the river,\nLike a ghost, that goes at sunrise,\nHe beheld a maiden walking\nAll alone upon a meadow,\nGathering water-flags and rushes\nBy a river in the meadow.",
+   "poem": "The Four Winds"
+  },
+  {
+   "id": "xe4ff35b352",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "So he only gazed upon her,\nOnly sat and sighed with passion\nFor the maiden of the prairie.\nTill one morning, looking northward,\nHe beheld her yellow tresses\nChanged and covered o'er with whiteness,\nCovered as with whitest snow-flakes.",
+   "poem": "The Four Winds"
+  },
+  {
+   "id": "x0ebac4d8c2",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "He had moccasins enchanted,\nMagic moccasins of deer-skin;\nWhen he bound them round his ankles,\nWhen upon his feet he tied them,\nAt each stride a mile he measured!",
+   "poem": "Hiawatha and Mudjekeewis"
+  },
+  {
+   "id": "x8ff4b60514",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "On the fourth day of his fasting\nIn his lodge he lay exhausted;\nFrom his couch of leaves and branches\nGazing with half-open eyelids,\nFull of shadowy dreams and visions,\nOn the dizzy, swimming landscape,\nOn the gleaming of the water,\nOn the splendor of the sunset.",
+   "poem": "Hiawatha's Fasting"
+  },
+  {
+   "id": "xa75bd8285a",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "Down a narrow pass they wandered,\nWhere a brooklet led them onward,\nWhere the trail of deer and bison\nMarked the soft mud on the margin,\nTill they found all further passage\nShut against them, barred securely\nBy the trunks of trees uprooted,\nLying lengthwise, lying crosswise,\nAnd forbidding further passage.",
+   "poem": "Hiawatha's Friends"
+  },
+  {
+   "id": "x89f2933be2",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "With his knife the tree he girdled;\nJust beneath its lowest branches,\nJust above the roots, he cut it,\nTill the sap came oozing outward;\nDown the trunk, from top to bottom,\nSheer he cleft the bark asunder,\nWith a wooden wedge he raised it,\nStripped it from the trunk unbroken.",
+   "poem": "Hiawatha's Sailing"
+  },
+  {
+   "id": "xc1d6f2210c",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "All night long he sailed upon it,\nSailed upon that sluggish water,\nCovered with its mould of ages,\nBlack with rotting water-rushes,\nRank with flags and leaves of lilies,\nStagnant, lifeless, dreary, dismal,\nLighted by the shimmering moonlight,\nAnd by will-o'-the-wisps illumined,\nFires by ghosts of dead men kindled,\nIn their weary night-encampments.",
+   "poem": "Hiawatha and the Pearl-Feather"
+  },
+  {
+   "id": "xd36a8e754f",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "Homeward then he sailed exulting,\nHomeward through the black pitch-water,\nHomeward through the weltering serpents,\nWith the trophies of the battle,\nWith a shout and song of triumph.",
+   "poem": "Hiawatha and the Pearl-Feather"
+  },
+  {
+   "id": "x9b4a98cfae",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "\"As unto the bow the cord is,\nSo unto the man is woman,\nThough she bends him, she obeys him,\nThough she draws him, yet she follows,\nUseless each without the other!\"",
+   "poem": "Hiawatha's Wooing"
+  },
+  {
+   "id": "xc2522d418c",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "She was thinking of a hunter,\nFrom another tribe and country,\nYoung and tall and very handsome,\nWho one morning, in the Spring-time,\nCame to buy her father's arrows,\nSat and rested in the wigwam,\nLingered long about the doorway,\nLooking back as he departed.",
+   "poem": "Hiawatha's Wooing"
+  },
+  {
+   "id": "x7c4acee602",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "From the sky the moon looked at them,\nFilled the lodge with mystic splendors,\nWhispered to them, \"O my children,\nDay is restless, night is quiet,\nMan imperious, woman feeble;\nHalf is mine, although I follow;\nRule by patience, Laughing Water!\"",
+   "poem": "Hiawatha's Wooing"
+  },
+  {
+   "id": "x229d0f2e16",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "She had sent through all the village\nMessengers with wands of willow,\nAs a sign of invitation,\nAs a token of the feasting;\nAnd the wedding guests assembled,\nClad in all their richest raiment,\nRobes of fur and belts of wampum,\nSplendid with their paint and plumage,\nBeautiful with beads and tassels.",
+   "poem": "Hiawatha's Wedding-Feast"
+  },
+  {
+   "id": "x2ebb9b55f6",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "\"When thou art not pleased, beloved,\nThen my heart is sad and darkened,\nAs the shining river darkens\nWhen the clouds drop shadows on it!\n\"When thou smilest, my beloved,\nThen my troubled heart is brightened,\nAs in sunshine gleam the ripples\nThat the cold wind makes in rivers.",
+   "poem": "Hiawatha's Wedding-Feast"
+  },
+  {
+   "id": "x71835588d4",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "Strangely, too, was she transfigured.\nChanged into a weak old woman,\nWith a staff she tottered onward,\nWasted, wrinkled, old, and ugly!\nAnd the sisters and their husbands\nLaughed until the echoing forest\nRang with their unseemly laughter.",
+   "poem": "The Son of the Evening Star"
+  },
+  {
+   "id": "xc8afebc2c9",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "Without mercy he destroyed them\nRight and left, by tens and twenties,\nAnd their wretched, lifeless bodies\nHung aloft on poles for scarecrows\nRound the consecrated corn-fields,\nAs a signal of his vengeance,\nAs a warning to marauders.",
+   "poem": "Blessing the Corn-Fields"
+  },
+  {
+   "id": "x3024d10da2",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "Four whole days he journeyed onward\nDown the pathway of the dead men;\nOn the dead man's strawberry feasted,\nCrossed the melancholy river,\nOn the swinging log he crossed it,--\nCame unto the Lake of Silver,\nIn the Stone Canoe was carried\nTo the Islands of the Blessed,\nTo the land of ghosts and shadows.",
+   "poem": "Hiawatha's Lamentation"
+  },
+  {
+   "id": "xdf8b90242a",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "Thus he taught the game of hazard,\nThus displayed it and explained it,\nRunning through its various chances,\nVarious changes, various meanings:\nTwenty curious eyes stared at him,\nFull of eagerness stared at him.",
+   "poem": "Pau-Puk-Keewis"
+  },
+  {
+   "id": "x419991b5d4",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "Cautiously replied the beaver,\nWith reserve he thus made answer:\n\"Let me first consult the others,\nLet me ask the other beavers.\"\nDown he sank into the water,\nHeavily sank he, as a stone sinks,\nDown among the leaves and branches,\nBrown and matted at the bottom.",
+   "poem": "The Hunting of Pau-Puk-Keewis"
+  },
+  {
+   "id": "x7905cc5ac8",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "From their aspect and their garments,\nStrangers seemed they in the village;\nVery pale and haggard were they,\nAs they sat there sad and silent,\nTrembling, cowering with the shadows.\nWas it the wind above the smoke-flue,\nMuttering down into the wigwam?",
+   "poem": "The Ghosts"
+  },
+  {
+   "id": "x27db62efa9",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "Speak of it to all the people,\nThat henceforward and forever\nThey no more with lamentations\nSadden the souls of the departed\nIn the Islands of the Blessed.",
+   "poem": "The Ghosts"
+  },
+  {
+   "id": "xaa10eb248b",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "Then the old man's tongue was speechless\nAnd the air grew warm and pleasant,\nAnd upon the wigwam sweetly\nSang the bluebird and the robin,\nAnd the stream began to murmur,\nAnd a scent of growing grasses\nThrough the lodge was gently wafted.",
+   "poem": "The White Man's Foot"
+  },
+  {
+   "id": "xcc085eb1d9",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "I beheld the westward marches\nOf the unknown, crowded nations.\nAll the land was full of people,\nRestless, struggling, toiling, striving,\nSpeaking many tongues, yet feeling\nBut one heart-beat in their bosoms.",
+   "poem": "The White Man's Foot"
+  },
+  {
+   "id": "x2ea0d43433",
+   "work_id": "w292",
+   "kind": "verse",
+   "text": "And the people from the margin\nWatched him floating, rising, sinking,\nTill the birch canoe seemed lifted\nHigh into that sea of splendor,\nTill it sank into the vapors\nLike the new moon slowly, slowly\nSinking in the purple distance.\nAnd they said, \"Farewell forever!\"",
+   "poem": "Hiawatha's Departure"
+  },
+  {
+   "id": "x22c40ea20b",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "The sun that brief December day\nRose cheerless over hills of gray,\nAnd, darkly circled, gave at noon\nA sadder light than waning moon.\nSlow tracing down the thickening sky\nIts mute and ominous prophecy,\nA portent seeming less than threat,\nIt sank from sight before it set."
+  },
+  {
+   "id": "x9247a771db",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "So all night long the storm roared on:\nThe morning broke without a sun;\nIn tiny spherule traced with lines\nOf Nature's geometric signs,\nIn starry flake, and pellicle,\nAll day the hoary meteor fell;\nAnd, when the second morning shone,\nWe looked upon a world unknown,\nOn nothing we could call our own."
+  },
+  {
+   "id": "xeb6d16e798",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "A prompt, decisive man, no breath\nOur father wasted: \"Boys, a path!\"\nWell pleased, (for when did farmer boy\nCount such a summons less than joy?)\nOur buskins on our feet we drew;\nWith mittened hands, and caps drawn low,\nTo guard our necks and ears from snow,\nWe cut the solid whiteness through."
+  },
+  {
+   "id": "x381a261361",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "A solitude made more intense\nBy dreary voiced elements,\nThe shrieking of the mindless wind,\nThe moaning tree-boughs swaying blind,\nAnd on the glass the unmeaning beat\nOf ghostly finger-tips of sleet."
+  },
+  {
+   "id": "xc2c0d98458",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "The crane and pendent trammels showed,\nThe Turks' heads on the andirons glowed;\nWhile childish fancy, prompt to tell\nThe meaning of the miracle,\nWhispered the old rhyme: \"Under the tree,\nWhen fire outdoors burns merrily,\nThere the witches are making tea.\""
+  },
+  {
+   "id": "x191016ac3d",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "The moon above the eastern wood\nShone at its full; the hill-range stood\n\nTransfigured in the silver flood,\nIts blown snows flashing cold and keen,\nDead white, save where some sharp ravine\nTook shadow, or the sombre green\nOf hemlocks turned to pitchy black\nAgainst the whiteness at their back.\nFor such a world and such a night\nMost fitting that unwarming light,\nWhich only seemed where'er it fell\nTo make the coldness visible."
+  },
+  {
+   "id": "xe461069834",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "O Time and Change!--with hair as gray\nAs was my sire's that winter day,\nHow strange it seems, with so much gone\nOf life and love, to still live on!\nAh, brother! only I and thou\nAre left of all that circle now,--\nThe dear home faces whereupon\nThat fitful firelight paled and shone."
+  },
+  {
+   "id": "xe2400c5ea0",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "How often since, when all the land\nWas clay in Slavery's shaping hand,\nAs if a trumpet called, I've heard\nDame Mercy Warren's rousing word:\n\"Does not the voice of reason cry,\nClaim the first right which Nature gave,\nFrom the red scourge of bondage fly,\nNor deign to live a burdened slave!\""
+  },
+  {
+   "id": "xc9aa4d7594",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "We heard the tales of witchcraft old,\nAnd dream and sign and marvel told\nTo sleepy listeners as they lay\nStretched idly on the salted hay,\nAdrift along the winding shores,\n\nWhen favoring breezes deigned to blow\nThe square sail of the gundalow,\nAnd idle lay the useless oars."
+  },
+  {
+   "id": "xdd364d649a",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "Then, suddenly, as if to save\nThe good man from his living grave\nA ripple on the water grew,\nA school of porpoise flashed in view.\n\"Take, eat,\" he said, \"and be content;\nThese fishes in my stead are sent\nBy Him who gave the tangled ram\nTo spare the child of Abraham.\""
+  },
+  {
+   "id": "x5f70dfa55e",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "Our uncle, innocent of books,\nWas rich in lore of fields and brooks,\nThe ancient teachers never dumb\nOf Nature's unhoused lyceum."
+  },
+  {
+   "id": "x4ba6593943",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "For well she kept her genial mood\nAnd simple faith of maidenhood;\nBefore her still a cloud-land lay,\nThe mirage loomed across her way;\nThe morning dew, that dries so soon\nWith others, glistened at her noon;\nThrough years of toil and soil and care\nFrom glossy tress to thin gray hair,\nAll unprofaned she held apart\nThe virgin fancies of the heart.\nBe shame to him of woman born\nWho hath for such but thought of scorn."
+  },
+  {
+   "id": "xd69bf43df9",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "There, too, our elder sister plied\nHer evening task the stand beside;\nA full, rich nature, free to trust,\nTruthful and almost sternly just,\nImpulsive, earnest, prompt to act,\nAnd make her generous thought a fact,\nKeeping with many a light disguise\nThe secret of self-sacrifice."
+  },
+  {
+   "id": "xdcd6a1895c",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "The birds are glad; the brier-rose fills\nThe air with sweetness; all the hills\nStretch green to June's unclouded sky;\nBut still I wait with ear and eye\nFor something gone which should be nigh,\nA loss in all familiar things,\nIn flower that blooms, and bird that sings."
+  },
+  {
+   "id": "x2ac358d085",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "He teased the mitten-blinded cat,\nPlayed cross-pins on my uncle's hat,\nSang songs, and told us what befalls\nIn classic Dartmouth's college halls."
+  },
+  {
+   "id": "x94a4d21a89",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "A careless boy that night he seemed;\nBut at his desk he had the look\nAnd air of one who wisely schemed,\nAnd hostage from the future took\nIn trained thought and lore of book."
+  },
+  {
+   "id": "xb938eeff5c",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "Unmarked by time, and yet not young,\nThe honeyed music of her tongue\nAnd words of meekness scarcely told\nA nature passionate and bold,\nStrong, self-concentred, spurning guide,\nIts milder features dwarfed beside\nHer unbent will's majestic pride."
+  },
+  {
+   "id": "x84976d0908",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "It is not ours to separate\nThe tangled skein of will and fate,\nTo show what metes and bounds should stand\nUpon the soul's debatable land,\nAnd between choice and Providence\nDivide the circle of events;\nBut He who knows our frame is just,\nMerciful, and compassionate,\nAnd full of sweet assurances\nAnd hope for all the language is,\nThat He remembereth we are dust!"
+  },
+  {
+   "id": "x0c3957226f",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "That sign the pleasant circle broke:\nMy uncle ceased his pipe to smoke,\nKnocked from its bowl the refuse gray,\nAnd laid it tenderly away,\nThen roused himself to safely cover\nThe dull red brands with ashes over."
+  },
+  {
+   "id": "xc4fcdce67a",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "Next morn we wakened with the shout\nOf merry voices high and clear;\nAnd saw the teamsters drawing near\nTo break the drifted highways out.\nDown the long hillside treading slow\nWe saw the half-buried oxen go,\nShaking the snow from heads uptost,\nTheir straining nostrils white with frost."
+  },
+  {
+   "id": "x09941121fb",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "For, one in generous thought and deed,\nWhat mattered in the sufferer's sight\nThe Quaker matron's inward light,\nThe Doctor's mail of Calvin's creed?\nAll hearts confess the saints elect\nWho, twain in faith, in love agree,\nAnd melt not in an acid sect\nThe Christian pearl of charity!"
+  },
+  {
+   "id": "xdfffd0a974",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "At last the floundering carrier bore\nThe village paper to our door.\nLo! broadening outward as we read,\nTo warmer zones the horizon spread;\nIn panoramic length unrolled\nWe saw the marvels that it told.\nBefore us passed the painted Creeks,\nAnd daft McGregor on his raids\nIn Costa Rica's everglades."
+  },
+  {
+   "id": "x4a10d91d4b",
+   "work_id": "w293",
+   "kind": "verse",
+   "text": "And thanks untraced to lips unknown\nShall greet me like the odors blown\nFrom unseen meadows newly mown,\nOr lilies floating in some pond,\nWood-fringed, the wayside gaze beyond;\nThe traveller owns the grateful sense\nOf sweetness near, he knows not whence,\nAnd, pausing, takes with forehead bare\nThe benediction of the air."
+  },
+  {
+   "id": "x4d471165e6",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "Lo, the unbounded sea,\nOn its breast a ship starting, spreading all sails, carrying even her moonsails.\nThe pennant is flying aloft as she speeds she speeds so stately-- below emulous waves press forward,\nThey surround the ship with shining curving motions and foam.",
+   "poem": "The Ship Starting"
+  },
+  {
+   "id": "x31266cf046",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "Melange mine own, the unseen and the seen,\nMysterious ocean where the streams empty,\nProphetic spirit of materials shifting and flickering around me,\nLiving beings, identities now doubtless near us in the air that we know not of,\nContact daily and hourly that will not release me,\nThese selecting, these in hints demanded of me.",
+   "poem": "Starting from Paumanok"
+  },
+  {
+   "id": "xf7e66b941c",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "What is commonest, cheapest, nearest, easiest, is Me,\nMe going in for my chances, spending for vast returns,\nAdorning myself to bestow myself on the first that will take me,\nNot asking the sky to come down to my good will,\nScattering it freely forever.",
+   "poem": "Song of Myself"
+  },
+  {
+   "id": "x66da81fd70",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "They were the glory of the race of rangers,\nMatchless with horse, rifle, song, supper, courtship,\nLarge, turbulent, generous, handsome, proud, and affectionate,\nBearded, sunburnt, drest in the free costume of hunters,\nNot a single one over thirty years of age.",
+   "poem": "Song of Myself"
+  },
+  {
+   "id": "xef6adcfeab",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "I troop forth replenish’d with supreme power, one of an average unending procession,\nInland and sea-coast we go, and pass all boundary lines,\nOur swift ordinances on their way over the whole earth,\nThe blossoms we wear in our hats the growth of thousands of years.",
+   "poem": "Song of Myself"
+  },
+  {
+   "id": "x1f215ef276",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "I ascend from the moon, I ascend from the night,\nI perceive that the ghastly glimmer is noonday sunbeams reflected,\nAnd debouch to the steady and central from the offspring great or small.\n\n\nThere is that in me--I do not know what it is--but I know it is in me.",
+   "poem": "Song of Myself"
+  },
+  {
+   "id": "x841e4615e1",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "Whoever you are holding me now in hand,\nWithout one thing all will be useless,\nI give you fair warning before you attempt me further,\nI am not what you supposed, but far different.\n\nWho is he that would become my follower?\nWho would sign himself a candidate for my affections?",
+   "poem": "Whoever You Are Holding Me Now in Hand"
+  },
+  {
+   "id": "x21fcf49f82",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "You other Jews waiting in all lands for your Messiah!\nYou thoughtful Armenian pondering by some stream of the Euphrates!\nyou peering amid the ruins of Nineveh! you ascending mount Ararat!\nYou foot-worn pilgrim welcoming the far-away sparkle of the minarets\nof Mecca!",
+   "poem": "Salut au Monde!"
+  },
+  {
+   "id": "x4ab74375ba",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "Throb, baffled and curious brain! throw out questions and answers!\nSuspend here and everywhere, eternal float of solution!\nGaze, loving and thirsting eyes, in the house or street or public assembly!\nSound out, voices of young men! loudly and musically call me by my\nnighest name!",
+   "poem": "Crossing Brooklyn Ferry"
+  },
+  {
+   "id": "x78f60f194d",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "Somewhere within their walls shall all that forwards perfect human life be started,\nTried, taught, advanced, visibly exhibited.\n\nNot only all the world of works, trade, products,\nBut all the workmen of the world here to be represented.",
+   "poem": "Song of the Exposition"
+  },
+  {
+   "id": "x1d8cb132ae",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "Workmen and Workwomen!\nWere all educations practical and ornamental well display’d out of me, what would it amount to?\nWere I as the head teacher, charitable proprietor, wise statesman, what would it amount to?\nWere I to you as the boss employing and paying you, would that satisfy you?",
+   "poem": "A Song for Occupations"
+  },
+  {
+   "id": "xf522159525",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "O Liberty! O mate for me!\nHere too the blaze, the grape-shot and the axe, in reserve, to fetch them out in case of need,\nHere too, though long represt, can never be destroy’d,\nHere too could rise at last murdering and ecstatic,\nHere too demanding full arrears of vengeance.",
+   "poem": "France [the 18th Year of these States"
+  },
+  {
+   "id": "x742e93c69c",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "Slush and sand of the beach tireless till daylight wending,\nSteadily, slowly, through hoarse roar never remitting,\nAlong the midnight edge by those milk-white combs careering,\nA group of dim, weird forms, struggling, the night confronting,\nThat savage trinity warily watching.",
+   "poem": "Patroling Barnegat"
+  },
+  {
+   "id": "xd06c1f6f8c",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "And the sturdy artillery,\nThe guns bright as gold, the work for giants, to serve well the guns,\nUnlimber them! (no more as the past forty years for salutes for courtesies merely,\nPut in something now besides powder and wadding.)",
+   "poem": "First O Songs for a Prelude"
+  },
+  {
+   "id": "x9b70451c22",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "(The soldiers in companies or regiments--some starting away, flush’d\nand reckless,\nSome, their time up, returning with thinn’d ranks, young, yet very\nold, worn, marching, noticing nothing;)\nGive me the shores and wharves heavy-fringed with black ships!",
+   "poem": "Give Me the Splendid Silent Sun"
+  },
+  {
+   "id": "xa7c8f8905d",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "It shall be customary in the houses and streets to see manly affection,\nThe most dauntless and rude shall touch face to face lightly,\nThe dependence of Liberty shall be lovers,\nThe continuance of Equality shall be comrades.",
+   "poem": "Over the Carnage Rose Prophetic a Voice"
+  },
+  {
+   "id": "xa3fbbcfe00",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "Without extinction is Liberty, without retrograde is Equality,\nThey live in the feelings of young men and the best women,\n(Not for nothing have the indomitable heads of the earth been always ready to fall for Liberty.)\n\n\nFor the great Idea,\nThat, O my brethren, that is the mission of poets.",
+   "poem": "By Blue Ontario’s Shore"
+  },
+  {
+   "id": "x0553c0a4c2",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "While through the interior vistas,\nNoiseless uprose, phantasmic, (as by night Auroras of the north,)\nLambent tableaus, prophetic, bodiless scenes,\nSpiritual projections.",
+   "poem": "Outlines for a Tomb [G. P., Buried 1870]"
+  },
+  {
+   "id": "xec1eda1e75",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "Awaking from her woes at last retriev’d Amina sings,\nCopious as stars and glad as morning light the torrents of her joy.\n\n(The teeming lady comes,\nThe lustrious orb, Venus contralto, the blooming mother,\nSister of loftiest gods, Alboni’s self I hear.)",
+   "poem": "Proud Music of the Storm"
+  },
+  {
+   "id": "x8b4faa38bf",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "(Curious in time I stand, noting the efforts of heroes,\nIs the deferment long? bitter the slander, poverty, death?\nLies the seed unreck’d for centuries in the ground? lo, to God’s due occasion,\nUprising in the night, it sprouts, blooms,\nAnd fills the earth with use and beauty.)",
+   "poem": "Passage to India"
+  },
+  {
+   "id": "xdc6344c961",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "It is my face yellow and wrinkled instead of the old woman’s,\nI sit low in a straw-bottom chair and carefully darn my grandson’s stockings.\n\nIt is I too, the sleepless widow looking out on the winter midnight,\nI see the sparkles of starshine on the icy and pallid earth.",
+   "poem": "The Sleepers"
+  },
+  {
+   "id": "xb9f035c91d",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "Her ample gown is of cream-hued linen,\nHer grandsons raised the flax, and her grand-daughters spun it with the distaff and the wheel.\n\nThe melodious character of the earth,\nThe finish beyond which philosophy cannot go and does not wish to go,\nThe justified mother of men.",
+   "poem": "Faces"
+  },
+  {
+   "id": "x475862be52",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "But I too announce solid things,\nScience, ships, politics, cities, factories, are not nothing,\nLike a grand procession to music of distant bugles pouring, triumphantly moving, and grander heaving in sight,\nThey stand for realities--all is as it should be.",
+   "poem": "As I Walk These Broad Majestic Days"
+  },
+  {
+   "id": "x465f0ebafd",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "I announce a life that shall be copious, vehement, spiritual, bold,\nI announce an end that shall lightly and joyfully meet its translation.\n\nI announce myriads of youths, beautiful, gigantic, sweet-blooded,\nI announce a race of splendid and savage old men.",
+   "poem": "So Long!"
+  },
+  {
+   "id": "xca3f0b0dc0",
+   "work_id": "w294",
+   "kind": "verse",
+   "text": "For I too have forgotten,\n(Wrapt in these little potencies of progress, politics, culture, wealth, inventions, civilization,)\nHave lost my recognition of your silent ever-swaying power, ye mighty, elemental throes,\nIn which and upon which we float, and every one of us is buoy’d.",
+   "poem": "A Voice from Death"
   }
  ]
 };
