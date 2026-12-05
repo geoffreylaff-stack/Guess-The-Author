@@ -87,9 +87,10 @@ Plays (`form` = `play` in `works.csv`) are quoted from spoken lines only:
   are mostly used in lower case), the full names behind abbreviated labels ("CORB" → Corbaccio),
   and the names in the cast list.
 
-Plays are dated by their first performance, or by when they were written if no first performance
-is recorded ("written c. 1599–1601"). `pub_display` holds that wording, and `pub_note` gives the
-first publication, when it could be verified.
+Plays are dated like novels, by first publication as a book, including a collection such as Shaw's
+*Plays Pleasant*. Earlier printing in a periodical goes in the note, as serialization does for
+novels. The note also gives the first performance, or when the play was written if no first
+performance is recorded: `1603` with the note `First Quarto; written c. 1599–1601`.
 
 Spelling follows the standard reading editions. For Shakespeare that means modern spelling, as in
 the Folger, Arden and Oxford editions: spelling and punctuation are modernised but no word is
