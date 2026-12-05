@@ -17,10 +17,15 @@ Pipeline per work:
      of the book, so excerpts are spread across the whole work. Every third
      slice prefers a dialogue excerpt, up to MAX_DIALOGUE per work.
 
+Excerpts marked "drop" in build/review.csv (written by import_review.py from
+the review workbook) are never chosen; their slice uses its next-best passage.
+Each excerpt's ID is derived from its work and text, so it stays the same
+across rebuilds and review decisions keep pointing at the right passage.
+
 The excerpt text is verbatim from the Gutenberg edition except for whitespace
 normalisation and removal of the underscores Gutenberg uses to mark italics.
 """
-import collections, csv, json, pathlib, re, unicodedata
+import collections, csv, hashlib, json, pathlib, re, unicodedata
 
 EXCERPTS_PER_WORK = 25
 # At most this many excerpts per work may contain dialogue. Dialogue is offered
@@ -230,6 +235,19 @@ def candidates(paras, names):
                     yield idx, kind, text
 
 
+def excerpt_id(title, text):
+    """Stable ID for an excerpt: the same work and text always give the same ID."""
+    return "x" + hashlib.sha1(f"{title}\n{text}".encode("utf-8")).hexdigest()[:10]
+
+
+def load_dropped():
+    """IDs of excerpts a reviewer marked "drop" (build/review.csv, if present)."""
+    path = here / "review.csv"
+    if not path.exists():
+        return set()
+    return {r["excerpt_id"] for r in csv.DictReader(open(path, encoding="utf-8")) if r["decision"] == "drop"}
+
+
 def choose(paras, cands):
     """Best candidate per slice; every third slice prefers dialogue (up to MAX_DIALOGUE)."""
     slices = collections.defaultdict(lambda: {"narration": [], "dialogue": []})
@@ -270,6 +288,7 @@ def main():
                             "died": a["died_display"], "birth_year": int(a["birth_year"])})
 
     errors = []
+    dropped = load_dropped()
     for n, w in enumerate(works):
         a = authors[w["author_key"]]
         text = ""
@@ -285,14 +304,15 @@ def main():
             continue
         paras = list(paragraphs(text))
         names = Names(banned_words(paras, w["title"], a["display_name"]))
-        cands = list(candidates(paras, names))
+        cands = [(idx, kind, t) for idx, kind, t in candidates(paras, names)
+                 if excerpt_id(w["title"], t) not in dropped]
         chosen = choose(paras, cands)
         work_id = f"w{n + 1}"
         out_works.append({"id": work_id, "author_id": a["author_id"], "title": w["title"],
                           "published": w["pub_display"], "note": w["pub_note"],
                           "gutenberg_ids": w["pg_ids"].split()})
-        for k, (kind, t) in enumerate(chosen):
-            out_excerpts.append({"id": f"{work_id}e{k + 1}", "work_id": work_id, "kind": kind, "text": t})
+        for kind, t in chosen:
+            out_excerpts.append({"id": excerpt_id(w["title"], t), "work_id": work_id, "kind": kind, "text": t})
         report.append((w["title"], len(paras), len(cands), len(chosen),
                        sum(1 for kind, _ in chosen if kind == "dialogue")))
 
@@ -308,6 +328,8 @@ def main():
     if errors:
         raise SystemExit(f"{len(errors)} works failed; quiz.json written without them")
     n_dialogue = sum(1 for e in out_excerpts if e["kind"] == "dialogue")
+    if dropped:
+        print(f"{len(dropped)} excerpts excluded by review decisions (build/review.csv)")
     print(f"\n{len(out_authors)} authors, {len(out_works)} works, {len(out_excerpts)} excerpts "
           f"({n_dialogue} with dialogue) -> {dest}")
 
