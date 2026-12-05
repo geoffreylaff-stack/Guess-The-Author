@@ -599,6 +599,7 @@ def is_poem_verse(lines):
 def title_case(heading):
     """'ODE TO A NIGHTINGALE' -> 'Ode to a Nightingale'. Headings already in mixed case are kept."""
     heading = re.sub(r"\s+", " ", heading.replace("_", "")).strip().rstrip(".:;,")
+    heading = re.sub(r"\s*\(audio\)$", "", heading)  # Gutenberg's note that a recording exists
     heading = re.sub(rf"^(?:\d+|{ROMAN})\.\s+(?=\S)", "", heading)  # "1. THE ARGUMENT OF HIS BOOK", "XIII. ADDRESSED TO HAYDON"
     letters = [c for c in heading if c.isalpha()]
     if not letters or sum(c.isupper() for c in letters) / len(letters) < 0.8:
@@ -609,10 +610,12 @@ def title_case(heading):
     for k, w in enumerate(heading.split(" ")):
         if re.fullmatch(ROMAN + r"[.,:;]?", w) or re.fullmatch(r"[(“‘\"']?(?:[A-Z]\.){2,}[)”’\"',]?", w):
             words.append(w)  # "XIII.", "P.M."
-        elif k > 0 and w.lower().rstrip(",;:") in small and words[-1].lower() != "or,":
+        elif k > 0 and w.lower().rstrip(",;:") in small and words[-1].lower() != "or," and not words[-1].endswith(":"):
             words.append(w.lower())
         else:
-            words.append(re.sub(r"(?:^|(?<=[-(“‘\"']))[A-Za-zÀ-ɏ]+", lambda m: m.group(0).capitalize(), w.lower()))
+            # Capitals after opening punctuation and hyphens, not after an apostrophe: "Girl's", "“I"
+            words.append(re.sub(r"(?:^[(“‘\"']*|(?<=-))[A-Za-zÀ-ɏ]+", lambda m: m.group(0)[:-len(m.group(0).lstrip("(“‘\"'"))]
+                                + m.group(0).lstrip("(“‘\"'").capitalize(), w.lower()))
     return " ".join(words)
 
 
@@ -659,11 +662,13 @@ def split_poems(body, mode):
           "speakers" - a heading used three times or more in the work ("BRIDE",
           "GHOST") names a speaker in the current poem, not a new poem; "lead" - a
           short block straight after a title that ends without punctuation ("felled
-          1879", "to a young child") is a subtitle or dedication, not verse. Number-only headings are
+          1879", "to a young child") is a subtitle or dedication, not verse;
+          "joinlong" - a line starting in lower case after a long line continues it
+          (long lines wrapped by the edition with no indent). Number-only headings are
           parts of the current poem if it starts with part 1; otherwise each
           is a separate untitled poem, known by its first line."""
     # Only known flags at the very end count: a "re:" pattern may itself contain "+".
-    m = re.match(r"^(.*?)((?:\+(?:col0|wraplc|wrap|apparatus|stars|capsub|numparts|speakers|lead))*)$", mode, re.S)
+    m = re.match(r"^(.*?)((?:\+(?:col0|wraplc|wrap|apparatus|stars|capsub|numparts|speakers|lead|joinlong))*)$", mode, re.S)
     mode, flags = m.group(1), set(filter(None, m.group(2).split("+")))
     blocks, col0, raws = [], set(), {}
     title_re = re.compile(mode[3:]) if mode.startswith("re:") else None
@@ -683,6 +688,16 @@ def split_poems(body, mode):
             if in_apparatus:
                 blocks.append(None)
                 continue
+        if "joinlong" in flags:
+            joined = [raw[0]]
+            for r in raw[1:]:
+                if len(joined[-1].rstrip()) >= 60 and r.strip()[:1].islower():
+                    joined[-1] = joined[-1].rstrip() + " " + r.strip()
+                else:
+                    joined.append(r)
+            if len(joined) < len(raw):
+                rejoined.add(len(blocks))
+            raw = joined
         if "wrap" in flags or "wraplc" in flags:
             # Long lines wrapped onto a deeper indent continue the line above.
             joined = [raw[0]]
@@ -773,6 +788,9 @@ def split_poems(body, mode):
 
     def new_title(text):
         nonlocal title, untitled, parts
+        if title and re.fullmatch(r"(?:l['’])?envo[iy]\.?", title_case(text), re.I):
+            stanzas.append(None)  # a ballade's envoy belongs to the ballade
+            return
         flush()
         title, untitled, parts = title_case(text), False, False
         if title.lower() in ("another", "the same", "another on the same", "the same continued"):
@@ -843,7 +861,7 @@ def split_poems(body, mode):
             if subtitles and title and not untitled and not any(stanzas):
                 # A heading straight after the title: "OR, THE POT OF BASIL." continues it;
                 # "A STORY FROM BOCCACCIO." is a subtitle and is not shown.
-                if re.search(r"[;,]$", heading_text) or re.match(r"^OR\b", text, re.I):
+                if re.search(r"[;,]$|\bOR$", heading_text, re.I) or re.match(r"^OR\b", text, re.I):
                     heading_text = heading_text + " " + text
                     title = title_case(heading_text)
                 continue

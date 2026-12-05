@@ -312,3 +312,13 @@ Crane,The Black Riders and Other Lines,40786,1895,Quoted from a 1905 reprint.,,^
 Yeats,The Wind Among the Reeds,32233,1899,Quoted from the fourth edition (1903).,,^THE HOSTING OF THE SIDHE\s*$,^NOTES\s*$,poetry,,
 Yeats,Responsibilities,36865,1914,"Quoted from the 1916 Macmillan edition, Responsibilities and Other Poems.",,"^  _Pardon, old fathers",^FROM THE GREEN HELMET AND OTHER POEMS\s*$,poetry,,+speakers
 Yeats,The Wild Swans at Coole,32491,1919,This enlarged edition followed a shorter one of 1917.,,^THE WILD SWANS AT COOLE\s*$,^NOTE\s*$,poetry,^THE SAINT AND THE HUNCHBACK\s*$ >> ^TWO SONGS OF A FOOL\s*$,+speakers
+Robinson,The Children of the Night,313,1897,Quoted from a 1905 printing.,,^The Children of the Night\s*$,,poetry,,+col0
+Robinson,The Man Against the Sky,1035,1916,,,^Flammonde\s*$,,poetry,,+col0
+Masters,Spoon River Anthology,1280,1915,"Quoted from the enlarged edition of 1916, which added further epitaphs.",,^The Hill\s*$,^The Spooniad\s*$,poetry,,"re:([A-Z][A-Za-z’'. ,-]{0,44}[A-Za-z])+joinlong"
+Frost,A Boy's Will,3021,1913,,,^Into My Own\s*$,,poetry,,+col0
+Frost,North of Boston,3026,1914,,,^THE PASTURE\s*$,,poetry,^CONTENTS\s*$ >> ^Mending Wall\s*$,+col0
+Frost,Mountain Interval,29345,1916,Quoted from a 1931 printing.,,^_THE ROAD NOT TAKEN_\s*$,^SOME RECENT POETRY\s*$,poetry,,sub
+Brooke,1914 and Other Poems,33902,1915,Published after Brooke's death.,,^I\. PEACE\s*$,^\s*PRINTED AT THE COMPLETE PRESS,poetry,,
+Owen,Poems,1034,1920,"Published after Owen's death, with an introduction by Siegfried Sassoon.",,^Strange Meeting\s*$,^Appendix\s*$,poetry,,+col0
+Sassoon,Counter-Attack and Other Poems,8930,1918,,,^^PRELUDE: THE TROOPS\s*$,,poetry,,
+Thomas,Poems,22423,1917,Published after Thomas's death.,,^THE TRUMPET\s*$,^THE END\s*$,poetry,,

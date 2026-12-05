@@ -83,6 +83,19 @@ NEW = [
  ("Yeats", "Responsibilities", "36865", "1914", P, "+speakers", r"^  _Pardon, old fathers", r"^FROM THE GREEN HELMET AND OTHER POEMS\s*$", "Quoted from the 1916 Macmillan edition, Responsibilities and Other Poems."),
  ("Yeats", "The Wild Swans at Coole", "32491", "1919", P, "+speakers", r"^THE WILD SWANS AT COOLE\s*$", r"^NOTE\s*$", "This enlarged edition followed a shorter one of 1917.",
      r"^THE SAINT AND THE HUNCHBACK\s*$ >> ^TWO SONGS OF A FOOL\s*$"),  # a dialogue under its speakers' names
+ # --- American and British poets, 1897-1929 ---
+ ("Robinson", "The Children of the Night", "313", "1897", P, "+col0", r"^The Children of the Night\s*$", "", "Quoted from a 1905 printing."),
+ ("Robinson", "The Man Against the Sky", "1035", "1916", P, "+col0", r"^Flammonde\s*$", "", ""),
+ # Titles (the speakers' names) stand alone on a line; the free verse is set flush left too.
+ ("Masters", "Spoon River Anthology", "1280", "1915", P, r"re:([A-Z][A-Za-z’'. ,-]{0,44}[A-Za-z])+joinlong", r"^The Hill\s*$", r"^The Spooniad\s*$",
+     "Quoted from the enlarged edition of 1916, which added further epitaphs."),
+ ("Frost", "A Boy's Will", "3021", "1913", P, "+col0", r"^Into My Own\s*$", "", ""),
+ ("Frost", "North of Boston", "3026", "1914", P, "+col0", r"^THE PASTURE\s*$", "", "", r"^CONTENTS\s*$ >> ^Mending Wall\s*$"),
+ ("Frost", "Mountain Interval", "29345", "1916", P, "sub", r"^_THE ROAD NOT TAKEN_\s*$", r"^SOME RECENT POETRY\s*$", "Quoted from a 1931 printing."),
+ ("Brooke", "1914 and Other Poems", "33902", "1915", P, "", r"^I\. PEACE\s*$", r"^\s*PRINTED AT THE COMPLETE PRESS", "Published after Brooke's death."),
+ ("Owen", "Poems", "1034", "1920", P, "+col0", r"^Strange Meeting\s*$", r"^Appendix\s*$", "Published after Owen's death, with an introduction by Siegfried Sassoon."),
+ ("Sassoon", "Counter-Attack and Other Poems", "8930", "1918", P, "", r"^^PRELUDE: THE TROOPS\s*$", "", ""),
+ ("Thomas", "Poems", "22423", "1917", P, "", r"^THE TRUMPET\s*$", r"^THE END\s*$", "Published after Thomas's death."),
 ]
 STATUS = {}
 # (author_key, author_id, display_name, birth_year, born_display, died_display, gutenberg_name, dates_status)
