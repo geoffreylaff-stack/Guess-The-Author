@@ -159,7 +159,7 @@
     const author = authors.get(work.author_id);
     const options = shuffle([author, ...distractorsFor(author)]);
 
-    els.count.textContent = `Passage ${index + 1} of ${round.length}`;
+    els.count.textContent = `Question ${index + 1} of ${round.length}`;
     els.score.textContent = `Score: ${score}`;
     els.excerpt.textContent = excerpt.text;
     els.choices.replaceChildren(...options.map((a, i) => {
@@ -206,7 +206,7 @@
     els.ansNote.textContent = work.note ? ` (${work.note})` : "";
     els.ansLink.href = `https://www.gutenberg.org/ebooks/${work.gutenberg_ids[0]}`;
     els.score.textContent = `Score: ${score}`;
-    els.next.textContent = index + 1 < round.length ? "Next passage" : "See results";
+    els.next.textContent = index + 1 < round.length ? "Next question" : "See results";
     els.reveal.hidden = false;
     els.next.focus();
   }
