@@ -322,3 +322,22 @@ Brooke,1914 and Other Poems,33902,1915,Published after Brooke's death.,,^I\. PEA
 Owen,Poems,1034,1920,"Published after Owen's death, with an introduction by Siegfried Sassoon.",,^Strange Meeting\s*$,^Appendix\s*$,poetry,,+col0
 Sassoon,Counter-Attack and Other Poems,8930,1918,,,^^PRELUDE: THE TROOPS\s*$,,poetry,,
 Thomas,Poems,22423,1917,Published after Thomas's death.,,^THE TRUMPET\s*$,^THE END\s*$,poetry,,
+Eliot (T. S.),Prufrock and Other Observations,1459,1917,,,^The Love Song of J. Alfred Prufrock\s*$,,poetry,^  _S’io credesse >> ^ Let us go then,+col0
+H. D.,Sea Garden,28665,1916,,,^SEA ROSE\s*$,^CHISWICK PRESS,poetry,,
+H. D.,Hymen,28666,1921,,,^^HYMEN\s*$,^_Printed in England,poetry,,
+Lowell,Sword Blades and Poppy Seed,1020,1914,,,^Sword Blades And Poppy Seed\s*$,^\[End of original text\.\],poetry,^The Basket\s*$ >> ^The Book of Hours of Sister Clotilde\s*$,+col0
+Lowell,"Men, Women and Ghosts",841,1916,,,^^FIGURINES IN OLD SAXE\s*$,^Some Books by Amy Lowell,poetry,^The Cross-Roads\s*$ >> ^A Roxbury Garden\s*$ ;; ^Malmaison\s*$ >> ^The Hammers\s*$ ;; ^The Allies\s*$ >> ^The Painter on Silk\s*$ ;; ^The Paper Windmill\s*$ >> ^The Red Lacquer Music-Stand\s*$ ;; ^Spring Day\s*$ >> ^The Dinner-Party\s*$ ;; ^ +I\s*\n\s*\n Red Slippers\s*$ >> ^ +II\s*$,+col0
+Teasdale,Rivers to the Sea,596,1915,,,^  I\s*$,,poetry,^  \.\s*$ >> ^  [A-Z],
+Teasdale,Flame and Shadow,591,1920,,,^^      I\s*$,^  \[End of original text,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])"
+Millay,Renascence and Other Poems,109,1917,,,^^  Renascence\s*$,,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])"
+Millay,A Few Figs from Thistles,4399,1920,"Quoted from the enlarged edition of 1922, which added several poems.",,^  First Fig\s*$,,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])"
+Millay,Second April,1247,1921,,,^SPRING\s*$,,poetry,,
+Stevens,Harmonium,78743,1923,,,^Earthy Anecdote\s*$,^THE END\s*$,poetry,,+col0
+Williams,Al Que Quiere!,51997,1917,,,^ +SUB TERRA\s*$,,poetry,^        (?:_A Rococo Study_|ADVENT|CLARITY|BROADWAY|PATERSON--THE STRIKE|ABROAD|SOOTHSAY|ST\. JAMES’ GROVE)\s*$ >> ^    \S,
+Williams,Sour Grapes,35667,1921,,,^THE LATE SINGER\s*$,,poetry,,
+Moore,Poems,62833,1921,Published in London by the Egoist Press.,,^PEDANTIC LITERALIST\s*$,^ +Printed at the Pelican Press,poetry,,+runon
+McKay,Harlem Shadows,64989,1922,,,^ +THE EASTER FLOWER\s*$,,poetry,,
+Johnson (James Weldon),Fifty Years and Other Poems,17884,1917,,,^FIFTY YEARS\s*$,,poetry,^SONNET\s+\(_From the Spanish >> ^BEFORE A PAINTING\s*$,+longverse
+Hughes,The Weary Blues,74745,1926,,,^^ +PROEM\s*$,^ +Transcriber’s Notes,poetry,^ +♦ “[^\n]*” replaced with “[^\n]*$ >> ^\s*$,+center
+Cullen,Color,70543,1925,,,^^_To You Who Read My Book_\s*$,^TRANSCRIBER’S NOTES,poetry,,+col0
+Cullen,The Black Christ and Other Poems,77442,1929,,,^^_Varia_\s*$,^Transcriber's Notes,poetry,,+col0
