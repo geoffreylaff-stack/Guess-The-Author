@@ -1,4 +1,4 @@
-"""Build site/data/quiz.json from the cached Gutenberg texts.
+"""Build docs/data/quiz.js from the cached Gutenberg texts.
 
 Pipeline per work:
   1. Strip the Project Gutenberg header/footer (between the *** START / *** END lines).
@@ -232,7 +232,7 @@ def main():
 
     data = {"authors": out_authors, "works": out_works, "excerpts": out_excerpts}
     # Written as a script so the site also works when opened straight from disk (file://).
-    dest = root / "site" / "data" / "quiz.js"
+    dest = root / "docs" / "data" / "quiz.js"
     dest.write_text("window.QUIZ_DATA = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     for title, p, c, k in report:
         flag = "  <-- few excerpts" if k < EXCERPTS_PER_WORK else ""

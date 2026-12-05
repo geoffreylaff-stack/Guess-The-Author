@@ -4,12 +4,18 @@ A static quiz website. Each question shows a short passage quoted word for word 
 English-language novel or story. The player picks the author from five options. After each answer
 the site shows the author's name and dates, plus the title and publication date of the work.
 
-The site is plain HTML, CSS and JavaScript (`site/`). It has no server and makes no network
+The site is plain HTML, CSS and JavaScript (`docs/`). It has no server and makes no network
 requests, so it can be hosted anywhere static, such as GitHub Pages, or opened straight from disk.
+
+## Publishing
+
+GitHub Pages serves the site from the `docs/` folder on `main`. In the repository's
+**Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/docs`.
+`docs/.nojekyll` tells Pages to serve the files exactly as they are, without running Jekyll.
 
 ## How the quiz data is made
 
-The quiz data (`site/data/quiz.js`) is generated once, offline, by the scripts in `build/`:
+The quiz data (`docs/data/quiz.js`) is generated once, offline, by the scripts in `build/`:
 
 1. **`fetch_texts.py`** downloads the plain-text editions listed in `works.csv` from the
    Project Gutenberg mirror at `gutenberg.pglaf.org`, waiting 2 seconds between requests. It also
@@ -23,7 +29,7 @@ The quiz data (`site/data/quiz.js`) is generated once, offline, by the scripts i
 3. **`build_excerpts.py`** strips the Gutenberg header and footer and cuts each text to the
    author's own words, starting at its opening words and skipping introductions by other people,
    contents pages and bundled extra material. It then picks 12 excerpts per work, spread evenly
-   through the book, and writes `site/data/quiz.js`.
+   through the book, and writes `docs/data/quiz.js`.
 
 ```bash
 cd build
@@ -58,7 +64,7 @@ except that whitespace is normalised and the underscores Gutenberg uses for ital
      at the first "Chapter I" heading. For multi-file works, give one marker per file, separated by
      ` || `.
    - `end_marker`: optional; a regular expression marking where the author's text ends.
-3. Run the three scripts, then read the new excerpts in `site/data/quiz.js` before publishing.
+3. Run the three scripts, then read the new excerpts in `docs/data/quiz.js` before publishing.
 
 For works still under copyright, which Gutenberg mostly does not carry, short fair-use excerpts
 would need to be entered by hand. That path is not built yet.
