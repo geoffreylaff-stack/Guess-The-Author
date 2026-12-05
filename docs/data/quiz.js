@@ -1236,8 +1236,8 @@ window.QUIZ_DATA = {
    "id": "w77",
    "author_id": "ashakespeare",
    "title": "Hamlet",
-   "published": "written c. 1599–1601",
-   "note": "first published 1603, in the First Quarto",
+   "published": "1603",
+   "note": "First Quarto; written c. 1599–1601",
    "form": "play",
    "gutenberg_ids": [
     "1524"
@@ -1247,8 +1247,8 @@ window.QUIZ_DATA = {
    "id": "w78",
    "author_id": "ashakespeare",
    "title": "Macbeth",
-   "published": "first performed c. 1606",
-   "note": "first published 1623, in the First Folio",
+   "published": "1623",
+   "note": "First Folio; first performed c. 1606",
    "form": "play",
    "gutenberg_ids": [
     "1533"
@@ -1258,8 +1258,8 @@ window.QUIZ_DATA = {
    "id": "w79",
    "author_id": "ashakespeare",
    "title": "The Tempest",
-   "published": "written c. 1610–11",
-   "note": "first published 1623, in the First Folio",
+   "published": "1623",
+   "note": "First Folio; written c. 1610–11",
    "form": "play",
    "gutenberg_ids": [
     "1540"
@@ -1269,8 +1269,8 @@ window.QUIZ_DATA = {
    "id": "w80",
    "author_id": "ashakespeare",
    "title": "Twelfth Night",
-   "published": "written c. 1601–02",
-   "note": "first recorded performance 1602; first published 1623, in the First Folio",
+   "published": "1623",
+   "note": "First Folio; written c. 1601–02, first recorded performance 1602",
    "form": "play",
    "gutenberg_ids": [
     "1526"
@@ -1280,8 +1280,8 @@ window.QUIZ_DATA = {
    "id": "w81",
    "author_id": "amarlowe",
    "title": "Doctor Faustus",
-   "published": "written c. 1592–93",
-   "note": "first published 1604",
+   "published": "1604",
+   "note": "written c. 1592–93",
    "form": "play",
    "gutenberg_ids": [
     "779"
@@ -1291,8 +1291,8 @@ window.QUIZ_DATA = {
    "id": "w82",
    "author_id": "amarlowe",
    "title": "The Jew of Malta",
-   "published": "written c. 1589–90",
-   "note": "earliest surviving edition 1633",
+   "published": "1633",
+   "note": "earliest surviving edition; written c. 1589–90",
    "form": "play",
    "gutenberg_ids": [
     "901"
@@ -1302,8 +1302,8 @@ window.QUIZ_DATA = {
    "id": "w83",
    "author_id": "ajonson",
    "title": "Volpone",
-   "published": "first performed 1606",
-   "note": "first published 1607",
+   "published": "1607",
+   "note": "first performed 1606",
    "form": "play",
    "gutenberg_ids": [
     "4039"
@@ -1313,8 +1313,8 @@ window.QUIZ_DATA = {
    "id": "w84",
    "author_id": "ajonson",
    "title": "The Alchemist",
-   "published": "first performed 1610",
-   "note": "first published 1612",
+   "published": "1612",
+   "note": "first performed 1610",
    "form": "play",
    "gutenberg_ids": [
     "4081"
@@ -1324,8 +1324,8 @@ window.QUIZ_DATA = {
    "id": "w85",
    "author_id": "awebster",
    "title": "The Duchess of Malfi",
-   "published": "first performed 1613–14",
-   "note": "first published 1623",
+   "published": "1623",
+   "note": "first performed 1613–14",
    "form": "play",
    "gutenberg_ids": [
     "2232"
@@ -1335,8 +1335,8 @@ window.QUIZ_DATA = {
    "id": "w86",
    "author_id": "awebster",
    "title": "The White Devil",
-   "published": "first performed 1612",
-   "note": "first published 1612",
+   "published": "1612",
+   "note": "first performed 1612",
    "form": "play",
    "gutenberg_ids": [
     "12915"
@@ -1346,8 +1346,8 @@ window.QUIZ_DATA = {
    "id": "w87",
    "author_id": "akyd",
    "title": "The Spanish Tragedy",
-   "published": "written c. 1582–92",
-   "note": "first published c. 1592",
+   "published": "c. 1592",
+   "note": "undated first quarto; written c. 1582–92",
    "form": "play",
    "gutenberg_ids": [
     "35330"
@@ -1357,8 +1357,8 @@ window.QUIZ_DATA = {
    "id": "w88",
    "author_id": "adryden",
    "title": "All for Love",
-   "published": "first performed 1677",
-   "note": "first published 1678",
+   "published": "1678",
+   "note": "first performed 1677",
    "form": "play",
    "gutenberg_ids": [
     "2062"
@@ -1368,8 +1368,8 @@ window.QUIZ_DATA = {
    "id": "w89",
    "author_id": "acongreve",
    "title": "The Way of the World",
-   "published": "first performed 1700",
-   "note": "first published 1700",
+   "published": "1700",
+   "note": "first performed 1700",
    "form": "play",
    "gutenberg_ids": [
     "1292"
@@ -1379,8 +1379,8 @@ window.QUIZ_DATA = {
    "id": "w90",
    "author_id": "acongreve",
    "title": "Love for Love",
-   "published": "first performed 1695",
-   "note": "first published 1695",
+   "published": "1695",
+   "note": "first performed 1695",
    "form": "play",
    "gutenberg_ids": [
     "1244"
@@ -1390,8 +1390,8 @@ window.QUIZ_DATA = {
    "id": "w91",
    "author_id": "afarquhar",
    "title": "The Beaux' Stratagem",
-   "published": "first performed 1707",
-   "note": "first published 1707",
+   "published": "1707",
+   "note": "first performed 1707",
    "form": "play",
    "gutenberg_ids": [
     "21334"
@@ -1401,8 +1401,8 @@ window.QUIZ_DATA = {
    "id": "w92",
    "author_id": "agoldsmith",
    "title": "She Stoops to Conquer",
-   "published": "first performed 1773",
-   "note": "first published 1773",
+   "published": "1773",
+   "note": "first performed 1773",
    "form": "play",
    "gutenberg_ids": [
     "383"
@@ -1412,8 +1412,8 @@ window.QUIZ_DATA = {
    "id": "w93",
    "author_id": "asheridan",
    "title": "The Rivals",
-   "published": "first performed 1775",
-   "note": "first published 1775",
+   "published": "1775",
+   "note": "first performed 1775",
    "form": "play",
    "gutenberg_ids": [
     "24761"
@@ -1423,8 +1423,8 @@ window.QUIZ_DATA = {
    "id": "w94",
    "author_id": "awilde",
    "title": "The Importance of Being Earnest",
-   "published": "first performed 1895",
-   "note": "first published 1899",
+   "published": "1899",
+   "note": "first performed 1895",
    "form": "play",
    "gutenberg_ids": [
     "844"
@@ -1434,8 +1434,8 @@ window.QUIZ_DATA = {
    "id": "w95",
    "author_id": "awilde",
    "title": "An Ideal Husband",
-   "published": "first performed 1895",
-   "note": "first published 1899",
+   "published": "1899",
+   "note": "first performed 1895",
    "form": "play",
    "gutenberg_ids": [
     "885"
@@ -1445,8 +1445,8 @@ window.QUIZ_DATA = {
    "id": "w96",
    "author_id": "awilde",
    "title": "Lady Windermere's Fan",
-   "published": "first performed 1892",
-   "note": "first published 1893",
+   "published": "1893",
+   "note": "first performed 1892",
    "form": "play",
    "gutenberg_ids": [
     "790"
@@ -1456,8 +1456,8 @@ window.QUIZ_DATA = {
    "id": "w97",
    "author_id": "ashaw",
    "title": "Arms and the Man",
-   "published": "first performed 1894",
-   "note": "first published 1898, in Plays Pleasant",
+   "published": "1898",
+   "note": "in Plays Pleasant; first performed 1894",
    "form": "play",
    "gutenberg_ids": [
     "3618"
@@ -1467,8 +1467,8 @@ window.QUIZ_DATA = {
    "id": "w98",
    "author_id": "ashaw",
    "title": "Major Barbara",
-   "published": "first performed 1905",
-   "note": "first published 1907",
+   "published": "1907",
+   "note": "first performed 1905",
    "form": "play",
    "gutenberg_ids": [
     "3790"
@@ -1478,8 +1478,8 @@ window.QUIZ_DATA = {
    "id": "w99",
    "author_id": "ashaw",
    "title": "Mrs. Warren's Profession",
-   "published": "written 1893",
-   "note": "published 1898, in Plays Unpleasant; first performed privately 1902",
+   "published": "1898",
+   "note": "in Plays Unpleasant; written 1893, first performed privately 1902",
    "form": "play",
    "gutenberg_ids": [
     "1097"
@@ -1489,8 +1489,8 @@ window.QUIZ_DATA = {
    "id": "w100",
    "author_id": "apinero",
    "title": "The Second Mrs. Tanqueray",
-   "published": "first performed 1893",
-   "note": "first published 1895",
+   "published": "1895",
+   "note": "first performed 1893",
    "form": "play",
    "gutenberg_ids": [
     "40736"
@@ -1500,8 +1500,8 @@ window.QUIZ_DATA = {
    "id": "w101",
    "author_id": "asynge",
    "title": "The Playboy of the Western World",
-   "published": "first performed 1907",
-   "note": "first published 1907",
+   "published": "1907",
+   "note": "first performed 1907",
    "form": "play",
    "gutenberg_ids": [
     "1240"
@@ -1511,8 +1511,8 @@ window.QUIZ_DATA = {
    "id": "w102",
    "author_id": "asynge",
    "title": "Riders to the Sea",
-   "published": "first performed 1904",
-   "note": "",
+   "published": "1905",
+   "note": "printed 1903 in Samhain; first performed 1904",
    "form": "play",
    "gutenberg_ids": [
     "994"
@@ -1522,8 +1522,8 @@ window.QUIZ_DATA = {
    "id": "w103",
    "author_id": "agalsworthy",
    "title": "Strife",
-   "published": "first performed 1909",
-   "note": "first published 1909",
+   "published": "1909",
+   "note": "in Plays; first performed 1909",
    "form": "play",
    "gutenberg_ids": [
     "2908"
@@ -1533,8 +1533,8 @@ window.QUIZ_DATA = {
    "id": "w104",
    "author_id": "agalsworthy",
    "title": "Justice",
-   "published": "first performed 1910",
-   "note": "first published 1910",
+   "published": "1910",
+   "note": "first performed 1910",
    "form": "play",
    "gutenberg_ids": [
     "2911"
@@ -1544,8 +1544,8 @@ window.QUIZ_DATA = {
    "id": "w105",
    "author_id": "abarrie",
    "title": "The Admirable Crichton",
-   "published": "first performed 1902",
-   "note": "",
+   "published": "1914",
+   "note": "first performed 1902",
    "form": "play",
    "gutenberg_ids": [
     "3490"
@@ -1555,8 +1555,8 @@ window.QUIZ_DATA = {
    "id": "w106",
    "author_id": "abarrie",
    "title": "What Every Woman Knows",
-   "published": "first performed 1908",
-   "note": "",
+   "published": "1918",
+   "note": "first performed 1908",
    "form": "play",
    "gutenberg_ids": [
     "5654"
@@ -1566,8 +1566,8 @@ window.QUIZ_DATA = {
    "id": "w107",
    "author_id": "aoneill",
    "title": "Beyond the Horizon",
-   "published": "first performed 1920",
-   "note": "first published 1920",
+   "published": "1920",
+   "note": "first performed 1920",
    "form": "play",
    "gutenberg_ids": [
     "58569"
@@ -1577,8 +1577,8 @@ window.QUIZ_DATA = {
    "id": "w108",
    "author_id": "aoneill",
    "title": "Anna Christie",
-   "published": "first performed 1921",
-   "note": "",
+   "published": "1922",
+   "note": "with The Hairy Ape and The First Man; first performed 1921",
    "form": "play",
    "gutenberg_ids": [
     "4025"
