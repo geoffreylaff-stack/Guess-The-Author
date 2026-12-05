@@ -696,6 +696,9 @@ def split_poems(body, mode):
                 rejoined.add(len(blocks))  # verse with long lines, whatever their length
             raw = joined
         lines = [clean_verse_line(l) for l in raw]
+        if not any(lines):
+            blocks.append(None)  # only a printed number ("          1887" reads as a line number)
+            continue
         capsub = False
         paren = next((i for i, l in enumerate(lines) if l.startswith("(")), None)
         if paren and not mode.startswith("re:") and len(lines) <= 4 and is_heading(lines[:paren]) \
@@ -802,6 +805,7 @@ def split_poems(body, mode):
         if not is_heading(lines):
             pass
         elif "speakers" in flags and title and heading_count[" ".join(lines).upper().strip(" .")] >= 3 \
+                and not NUMBER_HEADING.match(" ".join(lines).replace(" ", "")) \
                 and not GENERIC_TITLE_WORDS.issuperset(w.capitalize() for w in re.findall(r"[A-Za-z]+", " ".join(lines))):
             stanzas.append(None)  # a speaker's name: a break in the current poem
             continue

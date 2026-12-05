@@ -65,6 +65,24 @@ NEW = [
  ("Hardy", "Wessex Poems and Other Verses", "3167", "1898", P, "", r"^THE TEMPORARY THE ALL\s*$", "", "Quoted from a 1919 Macmillan printing."),
  ("Hardy", "Poems of the Past and the Present", "3168", "1901", P, "", r"^WAR POEMS\s*$", r"^FOOTNOTES\s*$", "Quoted from a 1919 Macmillan printing.",
      r"^IMITATIONS, ETC\.\s*$ >> ^RETROSPECT\s*$"),  # translations from Sappho, Catullus, Schiller, Heine, Hugo, Bembo
+ # Poe: only the poems of The Raven and Other Poems (1845), per the Poe Society's transcription
+ # of its contents (eapoe.org/works/editions/raopc.htm); Ingram's edition adds later poems.
+ ("Poe", "The Raven and Other Poems", "10031", "1845", P, "", r"^THE RAVEN\.\s*$", r"^\s*DOUBTFUL POEMS",
+     "Quoted from John H. Ingram's later edition of Poe's poems.",
+     r"^THE BELLS,\s*$ >> ^TO F--\s*$ ;; ^ELDORADO\.\s*$ >> ^EULALIE\. ;; ^A DREAM WITHIN A DREAM\. >> ^THE CITY IN THE SEA\. ;; "
+     r"^TO----\n(?=\s*I heed not) >> ^TO----\s*$ ;; ^SPIRITS OF THE DEAD\. >> ^A DREAM\.\s*$ ;; ^EVENING STAR\. >> ^NOTES\.\s*$ ;; "
+     r"^NOTES\.\s*$ >> ^\s*POEMS OF MANHOOD|^SONNET--TO SCIENCE|^\s*DOUBTFUL POEMS"),
+ ("Kipling", "Barrack-Room Ballads", "2819", "1892", P, "+col0", r"^Danny Deever\s*$", r"^Second Series \(1896\)", "The first series only; quoted from Project Gutenberg's text."),
+ ("Housman", "A Shropshire Lad", "5720", "1896", P, "", r"^\s+I\s*$", "", ""),
+ ("Housman", "Last Poems", "7848", "1922", P, "", r"^\s+We'll to the woods no more,\s*$", "", ""),
+ # Gutenberg gives two texts; "Version One" matches the first edition's wording (hunted thought,
+ # empty place, our guardsman, adder-bitten) as in CELT's transcription of the 1899 Smithers reprint.
+ ("Wilde", "The Ballad of Reading Gaol", "301", "1898", P, "single", r"^Version One\s*$", r"^Version Two\s*$", "Published under the name C.3.3."),
+ ("Crane", "The Black Riders and Other Lines", "40786", "1895", P, "firstline", r"^\s+I\s*$", "", "Quoted from a 1905 reprint."),
+ ("Yeats", "The Wind Among the Reeds", "32233", "1899", P, "", r"^THE HOSTING OF THE SIDHE\s*$", r"^NOTES\s*$", "Quoted from the fourth edition (1903)."),
+ ("Yeats", "Responsibilities", "36865", "1914", P, "+speakers", r"^  _Pardon, old fathers", r"^FROM THE GREEN HELMET AND OTHER POEMS\s*$", "Quoted from the 1916 Macmillan edition, Responsibilities and Other Poems."),
+ ("Yeats", "The Wild Swans at Coole", "32491", "1919", P, "+speakers", r"^THE WILD SWANS AT COOLE\s*$", r"^NOTE\s*$", "This enlarged edition followed a shorter one of 1917.",
+     r"^THE SAINT AND THE HUNCHBACK\s*$ >> ^TWO SONGS OF A FOOL\s*$"),  # a dialogue under its speakers' names
 ]
 STATUS = {}
 # (author_key, author_id, display_name, birth_year, born_display, died_display, gutenberg_name, dates_status)
