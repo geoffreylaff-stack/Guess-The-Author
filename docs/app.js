@@ -99,7 +99,6 @@
   function setRoundSize(n) {
     roundLength = n;
     for (const sel of sizeSelects) sel.value = String(n);
-    $("round-count").textContent = String(n);
     try { localStorage.setItem(ROUND_SIZE_KEY, String(n)); } catch { /* storage unavailable */ }
   }
   for (const sel of sizeSelects) {
