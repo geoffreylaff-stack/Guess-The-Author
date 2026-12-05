@@ -159,10 +159,10 @@ button.primary {
 }
 button.primary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 
-/* Next question on the left, Start Over on the right, same size and shape. */
-.reveal-actions { display: flex; align-items: center; gap: 0.75rem; }
-.reveal-actions #start-over-btn { margin-left: auto; }
-.reveal-actions button { white-space: nowrap; }
+/* Next question (or Play another round) on the left, Start Over on the right, same size and shape. */
+.reveal-actions, .summary-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+#start-over-btn, #summary-start-over-btn { margin-left: auto; }
+.reveal-actions button, .summary-actions button { white-space: nowrap; }
 /* Outlined variant: the border is drawn with an inset shadow so the box matches button.primary exactly. */
 button.primary.outline { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 button.primary.outline:hover { background: var(--paper); }
