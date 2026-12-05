@@ -28,7 +28,7 @@ The quiz data (`docs/data/quiz.js`) is generated once, offline, by the scripts i
    property P2034) and writes `wikidata_check.csv` for review.
 3. **`build_excerpts.py`** strips the Gutenberg header and footer and cuts each text to the
    author's own words, starting at its opening words and skipping introductions by other people,
-   contents pages and bundled extra material. It then picks 12 excerpts per work, spread evenly
+   contents pages and bundled extra material. It then picks 25 excerpts per work, spread evenly
    through the book, and writes `docs/data/quiz.js`.
 
 ```bash
@@ -43,15 +43,24 @@ python3 build_excerpts.py
 Excerpts are 1–4 whole sentences (150–380 characters) from a single paragraph. A passage is
 rejected if it:
 
-- contains dialogue (quotation marks);
-- contains a recurring proper noun (character or place names) or a word from the book's title;
+- contains a character or place name. This covers any capitalised word that recurs in the book as a
+  name, any word that starts with such a name ("Lilliputians" as well as "Lilliput"), and any
+  courtesy title followed by a name ("Mr. Darcy"). Pronouns are fine.
+- contains a word from the book's title or the author's name;
+- quotes speech that starts or ends outside the excerpt. Dialogue is allowed only when every
+  quotation opens and closes inside the passage;
 - comes from verse or a chapter epigraph (often written by someone else);
 - is mostly non-English, or contains headings, footnotes or illustration markers;
 - contains a racial or ethnic slur. This is an editorial choice; the passages are period text.
 
-Among the passages that survive, the script prefers narration with a varied vocabulary, so excerpts
+Each book is divided into 25 equal slices, and the best passage is taken from each slice. Every
+third slice prefers a passage with dialogue, so at most 8 of a work's 25 excerpts contain dialogue
+and they are spread through the book. The rest are narration, chosen for varied vocabulary so they
 reflect the author's style rather than plot details. Text is verbatim from the Gutenberg edition,
 except that whitespace is normalised and the underscores Gutenberg uses for italics are removed.
+
+Name filtering is automatic, so a name used only once or twice in a book can still slip through.
+Read new excerpts before publishing.
 
 ## Adding works
 
