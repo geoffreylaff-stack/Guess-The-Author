@@ -8,18 +8,24 @@ Pipeline per work:
   3. Split into paragraphs and sentences; form candidate excerpts of 1-4
      consecutive sentences, 150-380 characters, from a single paragraph.
   4. Reject candidates that would give the answer away or are not clean prose:
-     dialogue, recurring proper nouns (character and place names), words from
-     the title, non-English passages, headings, footnote/illustration debris.
+     recurring proper nouns (character and place names), a title such as
+     "Mr." followed by any name, words from the title, non-English passages,
+     headings, footnote/illustration debris. Dialogue is allowed only when
+     every quotation opens and closes inside the excerpt.
   5. Score the rest for "style" (narration, rich vocabulary, full sentences)
      and keep the best candidate from each of EXCERPTS_PER_WORK equal slices
-     of the book, so excerpts are spread across the whole work.
+     of the book, so excerpts are spread across the whole work. Every third
+     slice prefers a dialogue excerpt, up to MAX_DIALOGUE per work.
 
 The excerpt text is verbatim from the Gutenberg edition except for whitespace
 normalisation and removal of the underscores Gutenberg uses to mark italics.
 """
 import collections, csv, json, pathlib, re, unicodedata
 
-EXCERPTS_PER_WORK = 12
+EXCERPTS_PER_WORK = 25
+# At most this many excerpts per work may contain dialogue. Dialogue is offered
+# in every third slice of the book, so it is spread through the whole work.
+MAX_DIALOGUE = EXCERPTS_PER_WORK // 3
 MIN_CHARS, MAX_CHARS = 150, 380
 here = pathlib.Path(__file__).parent
 root = here.parent
@@ -99,7 +105,9 @@ def paragraphs(body):
             yield para
 
 
-SENTENCE_END = re.compile(r"(?<=[.!?])(?=\s+[A-Z])")
+# A sentence ends at . ! or ?, optionally followed by a closing quotation mark,
+# before whitespace and a capital (optionally after an opening quotation mark).
+SENTENCE_END = re.compile(r"(?:(?<=[.!?])|(?<=[.!?][”’\"]))(?=\s+[“‘\"]?[A-Z])")
 
 
 def sentences(para):
@@ -119,8 +127,8 @@ def banned_words(paras, title, author_name):
     at least 3 times and rarely appear in lower case."""
     caps, lower = collections.Counter(), collections.Counter()
     for p in paras:
-        for i, tok in enumerate(re.findall(r"[A-Za-zÀ-ɏ’']+", p)):
-            w = tok.strip("’'")
+        for i, tok in enumerate(re.findall(r"[A-Za-zÀ-ɏ]+", p)):
+            w = tok
             if not w:
                 continue
             if w[0].isupper():
@@ -142,25 +150,61 @@ SLURS = re.compile(r"\b(nigger|niggers|nigga|darkey|darkeys|darky|darkies|coon|c
                    r"jap|japs|kike|kikes|wop|wops|dago|dagoes|squaw|squaws|redskin|redskins|half-breed|"
                    r"sambo|pickaninny|pickaninnies|gook)\b", re.I)
 QUOTE_MARKS = re.compile(r"[\"“”]|(^|\s)[‘']")
+# "Mr. Darcy", "Miss Bates": a courtesy title followed by any capitalised word.
+TITLED_NAME = re.compile(r"\b(Mr|Mrs|Miss|Dr|Sir|Lady|Lord|Captain|Capt|Colonel|Col|Mme|Madame|Mlle|Monsieur)\.?\s+[A-Z]")
+
+
+def quotes_balanced(text):
+    """True if every quotation in text opens and closes inside it, in order.
+    Curly double quotes must nest properly; straight double quotes must pair up.
+    A curly single quote opens after whitespace or a dash, and a ’ closes only
+    while a single quotation is open; otherwise ’ is an apostrophe."""
+    if text.count('"') % 2:
+        return False
+    depth_double = depth_single = 0
+    for i, ch in enumerate(text):
+        if ch == "“":
+            depth_double += 1
+        elif ch == "”":
+            depth_double -= 1
+            if depth_double < 0:
+                return False
+        elif ch == "‘" and (i == 0 or text[i - 1] in " —(“"):
+            depth_single += 1
+        elif ch == "’" and depth_single and (i + 1 == len(text) or not text[i + 1].isalpha()):
+            depth_single -= 1
+    return depth_double == 0 and depth_single == 0
 DEBRIS = re.compile(r"\b(CHAPTER|Chapter|VOLUME|Transcriber|Gutenberg|Footnote|Illustration)\b|\[|\]|\*|\d{3,}|[A-Z]{4,}")
 
 
-def acceptable(text, names):
+def name_pattern(names):
+    """Match a banned name, or any word that starts with a banned name of five
+    or more letters ("Lilliput" also blocks "Lilliputians")."""
+    long_names = sorted((n for n in names if len(n) >= 5), key=len, reverse=True)
+    parts = [re.escape(n) + r"[A-Za-zÀ-ɏ]*" for n in long_names]
+    parts += [re.escape(n) + r"\b" for n in names if len(n) < 5]
+    return re.compile(r"\b(?:" + "|".join(parts) + r")") if parts else None
+
+
+def classify(text, names):
+    """Return "narration" or "dialogue" if text is a usable excerpt, else None."""
     if not (MIN_CHARS <= len(text) <= MAX_CHARS):
-        return False
-    if not re.match(r"^[A-Z]", text) or not re.search(r"[.!?]$", text):
-        return False
-    if QUOTE_MARKS.search(text) or DEBRIS.search(text) or SLURS.search(text):
-        return False
+        return None
+    if not re.match(r"^[“‘\"]?[A-Z]", text) or not re.search(r"[.!?][”’\"]?$", text):
+        return None
+    if DEBRIS.search(text) or SLURS.search(text) or TITLED_NAME.search(text):
+        return None
     words = re.findall(r"[A-Za-zÀ-ɏ]+", text)
     if len(words) < 20:
-        return False
-    if any(w in names for w in words):
-        return False
+        return None
+    if names.pattern is not None and names.pattern.search(text):
+        return None
     # Mostly-English check: share of common function words.
     if sum(w.lower() in STOPWORDS for w in words) / len(words) < 0.25:
-        return False
-    return True
+        return None
+    if not QUOTE_MARKS.search(text):
+        return "narration"
+    return "dialogue" if quotes_balanced(text) else None
 
 
 def style_score(text):
@@ -181,8 +225,32 @@ def candidates(paras, names):
                 text = " ".join(sents[i:j])
                 if len(text) > MAX_CHARS:
                     break
-                if acceptable(text, names):
-                    yield idx, text
+                kind = classify(text, names)
+                if kind:
+                    yield idx, kind, text
+
+
+def choose(paras, cands):
+    """Best candidate per slice; every third slice prefers dialogue (up to MAX_DIALOGUE)."""
+    slices = collections.defaultdict(lambda: {"narration": [], "dialogue": []})
+    for idx, kind, t in cands:
+        slices[idx * EXCERPTS_PER_WORK // len(paras)][kind].append(t)
+    chosen, dialogue = [], 0
+    for s in sorted(slices):
+        pools = slices[s]
+        if s % 3 == 1 and dialogue < MAX_DIALOGUE and pools["dialogue"]:
+            chosen.append(("dialogue", max(pools["dialogue"], key=style_score)))
+            dialogue += 1
+        elif pools["narration"]:
+            chosen.append(("narration", max(pools["narration"], key=style_score)))
+    return chosen[:EXCERPTS_PER_WORK]
+
+
+class Names(set):
+    """The banned names for one work, plus a compiled pattern to find them."""
+    def __init__(self, names):
+        super().__init__(names)
+        self.pattern = name_pattern(self)
 
 
 def display_name(catalog_name):
@@ -216,32 +284,32 @@ def main():
             errors.append(f"{w['title']}: {err}")
             continue
         paras = list(paragraphs(text))
-        names = banned_words(paras, w["title"], a["display_name"])
+        names = Names(banned_words(paras, w["title"], a["display_name"]))
         cands = list(candidates(paras, names))
-        slices = collections.defaultdict(list)
-        for idx, t in cands:
-            slices[idx * EXCERPTS_PER_WORK // len(paras)].append(t)
-        chosen = [max(slices[s], key=style_score) for s in sorted(slices)][:EXCERPTS_PER_WORK]
+        chosen = choose(paras, cands)
         work_id = f"w{n + 1}"
         out_works.append({"id": work_id, "author_id": a["author_id"], "title": w["title"],
                           "published": w["pub_display"], "note": w["pub_note"],
                           "gutenberg_ids": w["pg_ids"].split()})
-        for k, t in enumerate(chosen):
-            out_excerpts.append({"id": f"{work_id}e{k + 1}", "work_id": work_id, "text": t})
-        report.append((w["title"], len(paras), len(cands), len(chosen)))
+        for k, (kind, t) in enumerate(chosen):
+            out_excerpts.append({"id": f"{work_id}e{k + 1}", "work_id": work_id, "kind": kind, "text": t})
+        report.append((w["title"], len(paras), len(cands), len(chosen),
+                       sum(1 for kind, _ in chosen if kind == "dialogue")))
 
     data = {"authors": out_authors, "works": out_works, "excerpts": out_excerpts}
     # Written as a script so the site also works when opened straight from disk (file://).
     dest = root / "docs" / "data" / "quiz.js"
     dest.write_text("window.QUIZ_DATA = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
-    for title, p, c, k in report:
+    for title, p, c, k, d in report:
         flag = "  <-- few excerpts" if k < EXCERPTS_PER_WORK else ""
-        print(f"{title[:40]:40} paragraphs {p:5}  candidates {c:5}  kept {k:2}{flag}")
+        print(f"{title[:40]:40} paragraphs {p:5}  candidates {c:6}  kept {k:2} (dialogue {d}){flag}")
     for e in errors:
         print("ERROR", e)
     if errors:
         raise SystemExit(f"{len(errors)} works failed; quiz.json written without them")
-    print(f"\n{len(out_authors)} authors, {len(out_works)} works, {len(out_excerpts)} excerpts -> {dest}")
+    n_dialogue = sum(1 for e in out_excerpts if e["kind"] == "dialogue")
+    print(f"\n{len(out_authors)} authors, {len(out_works)} works, {len(out_excerpts)} excerpts "
+          f"({n_dialogue} with dialogue) -> {dest}")
 
 
 if __name__ == "__main__":
