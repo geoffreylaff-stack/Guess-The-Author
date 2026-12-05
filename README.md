@@ -54,7 +54,8 @@ rejected if it:
 - quotes speech that starts or ends outside the excerpt. Dialogue is allowed only when every
   quotation opens and closes inside the passage;
 - comes from verse or a chapter epigraph (often written by someone else);
-- is mostly non-English, or contains headings, footnotes or illustration markers;
+- is mostly non-English, or contains headings, footnotes or illustration markers. A footnote's own text
+  (a paragraph starting "{4}" or "[4]", and any indented paragraphs that continue it) is never quoted;
 - contains a racial or ethnic slur. This is an editorial choice; the passages are period text.
 
 Each book is divided into 25 equal slices, and the best passage is taken from each slice. Every
@@ -83,6 +84,10 @@ Plays (`form` = `play` in `works.csv`) are quoted from spoken lines only:
   counts as verse when at least 90% of its lines start with a capital and no line is longer than
   66 characters. Italic verse (songs and letters) is skipped. Prose speeches follow the same
   sentence rules as novels.
+- Lines for several speakers at once ("ALL.", "BOTH.") are not speaker labels, so a passage that
+  contains one is skipped rather than quoted with the label inside it.
+- Early 18th-century printings capitalise most nouns but italicise names ("a Man that wants Money",
+  "_Charles_"). When a play prints names this way, the italicised words are the banned names.
 - Banned names also include the words of speaker labels (unless they are roles such as "King" or
   are mostly used in lower case), the full names behind abbreviated labels ("CORB" → Corbaccio),
   and the names in the cast list.

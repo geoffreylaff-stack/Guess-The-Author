@@ -99,8 +99,17 @@ def is_verse(lines):
 def paragraphs(body):
     body = body.replace("\r\n", "\n")
     body = re.sub(r"\[(Illustration|Footnote|Sidenote)[^\]]*\]", " ", body, flags=re.S)
+    in_note = False
     for block in re.split(r"\n\s*\n", body):
         lines = [l.strip() for l in block.split("\n") if l.strip()]
+        indented = bool(re.match(r"^\s{2,}\S", block.lstrip("\n")))
+        # A footnote's text ("{4} These fairy-mounts are…"), and any further indented
+        # paragraphs of the same note. Kept as a placeholder that yields no excerpts,
+        # so paragraph positions (and slices) don't shift.
+        in_note = bool(lines) and (re.match(r"^[{\[]\d+[}\]]", lines[0]) is not None or (in_note and indented))
+        if in_note:
+            yield "[footnote]"
+            continue
         if is_verse(lines):
             continue  # verse, chapter epigraphs (often by other writers), tables
         para = " ".join(lines)
@@ -179,7 +188,7 @@ def quotes_balanced(text):
         elif ch == "’" and depth_single and (i + 1 == len(text) or not text[i + 1].isalpha()):
             depth_single -= 1
     return depth_double == 0 and depth_single == 0
-DEBRIS = re.compile(r"\b(CHAPTER|Chapter|VOLUME|Transcriber|Gutenberg|Footnote|Illustration)\b|\[|\]|\*|\d{3,}|[A-Z]{4,}")
+DEBRIS = re.compile(r"\b(CHAPTER|Chapter|VOLUME|Transcriber|Gutenberg|Footnote|Illustration)\b|\[|\]|[{}]|\*|\d{3,}|[A-Z]{4,}")
 
 
 def name_pattern(names):
@@ -253,7 +262,8 @@ COURTESY = r"(?:Mrs|Mr|Sir|Lady|Lord|Dr|St|Don|Dona|Doña|Monsieur|Madame)\.?\s+
 CAPS_LABEL = re.compile(rf"^_?((?:{COURTESY})?(?:\d\s+)?[A-Z][A-Z’'\-]+\.?(?:\s+(?:[A-Z][A-Z’'\-]+\.?|of|de|the|la|le)){{0,3}})_?"
                         r"(?=\s*$|\s*[.:]|\s*--|\s*—|\s+[\[(]|\s{2,})")
 # "Lodo.   Your sister…" / "_Arch_. Why…"
-TITLE_LABEL = re.compile(r"^_?([A-Z][a-z]+(?:\.\s?[A-Z][a-z]+)?)_?\.(?=\s{2,}|\s+\S|\s*$)")
+# Also "_Cha._ Ha!" (full stop inside the italics) and "Sir _Geo._ There…" (title before the label).
+TITLE_LABEL = re.compile(r"^(?:(?:Sir|Lady|Mrs?\.) )?_?([A-Z][a-z]+(?:\.\s?[A-Z][a-z]+)?)(?:_?\.|\._)(?=\s{2,}|\s+\S|\s*$)")
 DIRECTION_LINE = re.compile(r"^(?:\[|_?(?:Enter|Exit|Exeunt|Re-enter|Re-Enter|Manet|Manent|Flourish|Sennet|Alarum|Alarums|Trumpets?|"
                             r"Thunder|Music|Hautboys|They|He|She)\b)")
 
@@ -389,6 +399,12 @@ def play_names(body, labels, title, author_name, front=""):
                 lower[w] += 1
     names = {w for w, n in caps.items()
              if n >= 3 and lower[w.lower()] < n * 0.2 and w not in ALWAYS_OK_CAPS and len(w) > 1 and not w.isupper()}
+    # Early 18th-century printings capitalise most nouns ("a Man that wants Money")
+    # but italicise proper names ("_Charles_"). There, the italicised words are the names.
+    italic = collections.Counter(re.findall(r"_([A-Z][a-zà-ÿ]+)", text) +
+                                 re.findall(r"_[A-Z][a-zà-ÿ]+ ([A-Z][a-zà-ÿ]+)_", text))
+    if len(names) > 150 and sum(italic.values()) >= 50:
+        names = {w for w in italic if w not in ALWAYS_OK_CAPS and w not in ROLES}
     every_cap = collections.Counter(re.findall(r"\b[A-Z][a-zà-ÿ]+\b", text))
     lower_all = collections.Counter(re.findall(r"\b[a-zà-ÿ]+\b", text))
 
@@ -438,6 +454,11 @@ def is_play_verse(lines):
     return capitalised >= 0.9 and max(len(l) for l in lines) <= 66
 
 
+# Lines for several speakers ("ALL.", "BOTH.") are not treated as speaker labels,
+# so they can run on inside another speech. A passage containing one is skipped.
+GROUP_LABEL = re.compile(r"\b(?:ALL|BOTH|OMNES)[.:]")
+
+
 def play_candidates(pieces, names):
     """Verse: 3-10 whole lines from one piece, starting a sentence at a line
     start and ending a sentence at a line end. Prose: 1-4 whole sentences."""
@@ -458,7 +479,7 @@ def play_candidates(pieces, names):
                         break
                     if not re.search(r"[.!?][”’\"]?$", chunk[-1]):
                         continue
-                    if classify(flat, names):
+                    if classify(flat, names) and not GROUP_LABEL.search(flat):
                         yield idx, "verse", "\n".join(chunk)
         else:
             para = re.sub(r"\s+", " ", " ".join(lines).replace("_", "")).strip()
@@ -468,7 +489,7 @@ def play_candidates(pieces, names):
                     text = " ".join(sents[i:j])
                     if len(text) > MAX_CHARS:
                         break
-                    if classify(text, names):
+                    if classify(text, names) and not GROUP_LABEL.search(text):
                         yield idx, "speech", text
 
 
