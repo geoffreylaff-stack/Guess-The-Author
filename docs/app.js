@@ -178,6 +178,7 @@
       return li;
     }));
     els.reveal.hidden = true;
+    els.next.hidden = true;
     els.choices.querySelector("button").focus();
   }
 
@@ -208,6 +209,7 @@
     els.score.textContent = `Score: ${score}`;
     els.next.textContent = index + 1 < round.length ? "Next question" : "See results";
     els.reveal.hidden = false;
+    els.next.hidden = false;
     els.next.focus();
   }
 
@@ -234,13 +236,26 @@
     $("again-btn").focus();
   }
 
+  // Abandon the round and go back to the start screen (the round-size choice is kept).
+  function startOver() {
+    round = [];
+    index = 0;
+    score = 0;
+    results = [];
+    answered = false;
+    show(els.start);
+    window.scrollTo(0, 0);
+    $("start-btn").focus();
+  }
+
   document.addEventListener("keydown", (ev) => {
     if (els.question.hidden || ev.altKey || ev.ctrlKey || ev.metaKey) return;
     const n = Number(ev.key);
     if (!answered && n >= 1 && n <= CHOICES) {
       const btn = els.choices.querySelectorAll("button")[n - 1];
       if (btn) btn.click();
-    } else if (answered && ev.key === "Enter" && document.activeElement !== els.next) {
+    } else if (answered && ev.key === "Enter" && !(document.activeElement instanceof HTMLButtonElement)) {
+      // A focused button (Next, Start Over) handles Enter itself.
       next();
     }
   });
@@ -248,5 +263,6 @@
   setRoundSize(roundLength);
   $("start-btn").addEventListener("click", startRound);
   els.next.addEventListener("click", next);
+  $("start-over-btn").addEventListener("click", startOver);
   $("again-btn").addEventListener("click", startRound);
 })();
