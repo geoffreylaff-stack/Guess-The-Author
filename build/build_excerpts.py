@@ -63,9 +63,16 @@ def cut_body(text, start_marker, end_marker):
     start_marker is either literal opening words of the work (first
     occurrence is used; opening sentences never appear in contents pages) or,
     if it starts with "^", a regex whose last match inside the first 25% of
-    the text is used. Empty means DEFAULT_START (a "Chapter I" heading).
+    the text is used; if it starts with "^^", a regex whose last match anywhere
+    is used. Empty means DEFAULT_START (a "Chapter I" heading).
     end_marker (optional regex) cuts the text at its first match."""
-    if start_marker and not start_marker.startswith("^"):
+    if start_marker and start_marker.startswith("^^"):
+        # "^^regex": the last match anywhere (a section deep inside a larger volume).
+        starts = [m.start() for m in re.finditer(start_marker[1:], text, re.M)]
+        if not starts:
+            raise ValueError(f"start marker not found: {start_marker}")
+        body = text[starts[-1]:]
+    elif start_marker and not start_marker.startswith("^"):
         pos = text.find(start_marker)
         if pos < 0:
             raise ValueError(f"opening words not found: {start_marker!r}")
@@ -83,6 +90,26 @@ def cut_body(text, start_marker, end_marker):
             raise ValueError(f"end marker not found: {end_marker}")
         body = body[:100 + m.start()]
     return body
+
+
+def exclude_sections(text, spec):
+    """Remove sections written by someone else ("No. 97." of the Rambler is by
+    Richardson). spec is "START >> END", several joined by " ;; ": each section
+    runs from a line matching START to the next line matching END."""
+    for pair in filter(None, spec.split(" ;; ")):
+        start, _, end = pair.partition(" >> ")
+        start_re, end_re = re.compile(start, re.M), re.compile(end, re.M)
+        found = 0
+        while True:
+            m = start_re.search(text)
+            if not m:
+                break
+            e = end_re.search(text, m.end())
+            text = text[:m.start()] + (text[e.start():] if e else "")
+            found += 1
+        if not found:
+            raise ValueError(f"excluded section not found: {start}")
+    return text
 
 
 def is_verse(lines):
@@ -563,6 +590,7 @@ def main():
                 raw = (here / "cache" / f"pg{pg_id}.txt").read_text(encoding="utf-8-sig")
                 marker = starts[k] if k < len(starts) else ""
                 text += cut_body(strip_gutenberg(raw), marker, w.get("end_marker")) + "\n\n"
+            text = exclude_sections(text, w.get("exclude") or "")
         except ValueError as err:
             errors.append(f"{w['title']}: {err}")
             continue
@@ -577,6 +605,9 @@ def main():
             paras = list(paragraphs(text))
             names = Names(banned_words(paras, w["title"], a["display_name"]))
             found = candidates(paras, names)
+            if w.get("form") == "essay":
+                # Essays quote other writers; a passage with any quotation marks is never used.
+                found = [(idx, kind, t) for idx, kind, t in found if kind == "narration" and not QUOTE_MARKS.search(t)]
         cands = [(idx, kind, t) for idx, kind, t in found if excerpt_id(w["title"], t) not in dropped]
         if not paras:
             errors.append(f"{w['title']}: no text found")
