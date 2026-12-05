@@ -4111,7 +4111,7 @@ window.QUIZ_DATA = {
    "author_id": "adonne",
    "title": "Songs and Sonnets",
    "published": "1633",
-   "note": "First printed in Poems (1633), after Donne's death; quoted from Grierson's 1912 edition.",
+   "note": "First printed in Poems (1633), after Donne's death; the heading Songs and Sonets dates from the 1635 edition. Quoted from Grierson's 1912 edition.",
    "form": "poetry",
    "gutenberg_ids": [
     "48688"
@@ -4552,7 +4552,7 @@ window.QUIZ_DATA = {
    "author_id": "ahardy",
    "title": "Poems of the Past and the Present",
    "published": "1901",
-   "note": "Quoted from a 1919 Macmillan printing.",
+   "note": "The first edition is dated 1902 on its title page. Quoted from a 1919 Macmillan printing.",
    "form": "poetry",
    "gutenberg_ids": [
     "3168"
@@ -4650,8 +4650,8 @@ window.QUIZ_DATA = {
    "id": "w313",
    "author_id": "ayeats",
    "title": "The Wild Swans at Coole",
-   "published": "1919",
-   "note": "This enlarged edition followed a shorter one of 1917.",
+   "published": "1917",
+   "note": "First printed by the Cuala Press in 1917; quoted from the enlarged Macmillan edition of 1919, which added poems.",
    "form": "poetry",
    "gutenberg_ids": [
     "32491"
@@ -43201,7 +43201,7 @@ window.QUIZ_DATA = {
    "work_id": "w265",
    "kind": "verse",
    "text": "Some bless the cart, some kiss the sheaves,\nSome prank them up with oaken leaves:\nSome cross the fill-horse, some with great\nDevotion stroke the home-borne wheat:\nWhile other rustics, less attent\nTo prayers than to merriment,\nRun after with their breeches rent.",
-   "poem": "The Hock-Cart or Harvest Home. to the Right Honourable Mildmay, Earl of Westmoreland"
+   "poem": "The Hock-Cart or Harvest Home. To the Right Honourable Mildmay, Earl of Westmoreland"
   },
   {
    "id": "x0d858061f6",
@@ -44800,82 +44800,22 @@ window.QUIZ_DATA = {
    "text": "He went like one that hath been stunned,\nAnd is of sense forlorn:\nA sadder and a wiser man,\nHe rose the morrow morn."
   },
   {
-   "id": "x2cf250eef8",
+   "id": "xb88e412b66",
    "work_id": "w276",
    "kind": "verse",
-   "text": "\"The Bridegroom's doors are opened wide,\nAnd I am next of kin;\nThe guests are met, the feast is set:\nMay'st hear the merry din.\""
+   "text": "Is the night chilly and dark?\nThe night is chilly, but not dark.\nThe thin gray cloud is spread on high,\nIt covers but not hides the sky.\nThe moon is behind, and at the full;\nAnd yet she looks both small and dull.\nThe night is chill, the cloud is gray:\n'Tis a month before the month of May,\nAnd the Spring comes slowly up this way."
   },
   {
-   "id": "x6858b8538c",
+   "id": "x310c21ecbf",
    "work_id": "w276",
    "kind": "verse",
-   "text": "With sloping masts and dipping prow,\nAs who pursued with yell and blow\nStill treads the shadow of his foe,\nAnd forward bends his head,\nThe ship drove fast, loud roared the blast,\nAnd southward aye we fled."
+   "text": "She stole along, she nothing spoke,\nThe sighs she heaved were soft and low,\nAnd naught was green upon the oak\nBut moss and rarest misletoe:\nShe kneels beneath the huge oak tree,\nAnd in silence prayeth she."
   },
   {
-   "id": "x63dbe22c2b",
+   "id": "x11e05d9722",
    "work_id": "w276",
    "kind": "verse",
-   "text": "Nor, dim nor red, like God's own head,\nThe glorious Sun uprist:\nThen all averred, I had killed the bird\nThat brought the fog and mist.\n'Twas right, said they, such birds to slay,\nThat bring the fog and mist."
-  },
-  {
-   "id": "xaed599a273",
-   "work_id": "w276",
-   "kind": "verse",
-   "text": "With throats unslaked, with black lips baked,\nAgape they heard me call:\nGramercy! they for joy did grin,\nAnd all at once their breath drew in,\nAs they were drinking all."
-  },
-  {
-   "id": "xf1a458d4f0",
-   "work_id": "w276",
-   "kind": "verse",
-   "text": "We listened and looked sideways up!\nFear at my heart, as at a cup,\nMy life-blood seemed to sip!\nThe stars were dim, and thick the night,\nThe steersman's face by his lamp gleamed white;\nFrom the sails the dew did drip--\nTill clomb above the eastern bar\nThe horned Moon, with one bright star\nWithin the nether tip."
-  },
-  {
-   "id": "x22d8954709",
-   "work_id": "w276",
-   "kind": "verse",
-   "text": "O happy living things! no tongue\nTheir beauty might declare:\nA spring of love gushed from my heart,\nAnd I blessed them unaware:\nSure my kind saint took pity on me,\nAnd I blessed them unaware."
-  },
-  {
-   "id": "x4bf602f752",
-   "work_id": "w276",
-   "kind": "verse",
-   "text": "The helmsman steered, the ship moved on;\nYet never a breeze up blew;\nThe mariners all 'gan work the ropes,\nWhere they were wont to do;\nThey raised their limbs like lifeless tools--\nWe were a ghastly crew."
-  },
-  {
-   "id": "xff23d65012",
-   "work_id": "w276",
-   "kind": "verse",
-   "text": "Till noon we quietly sailed on,\nYet never a breeze did breathe:\nSlowly and smoothly went the ship,\nMoved onward from beneath."
-  },
-  {
-   "id": "x19c88570a5",
-   "work_id": "w276",
-   "kind": "verse",
-   "text": "All stood together on the deck,\nFor a charnel-dungeon fitter:\nAll fixed on me their stony eyes,\nThat in the Moon did glitter."
-  },
-  {
-   "id": "x7ff58152b7",
-   "work_id": "w276",
-   "kind": "verse",
-   "text": "A little distance from the prow\nThose crimson shadows were:\nI turned my eyes upon the deck--\nOh, Christ! what saw I there!"
-  },
-  {
-   "id": "xff7a5a53f3",
-   "work_id": "w276",
-   "kind": "verse",
-   "text": "Since then, at an uncertain hour,\nThat agony returns:\nAnd till my ghastly tale is told,\nThis heart within me burns."
-  },
-  {
-   "id": "x8e8cbac0e8",
-   "work_id": "w276",
-   "kind": "verse",
-   "text": "He went like one that hath been stunned,\nAnd is of sense forlorn:\nA sadder and a wiser man,\nHe rose the morrow morn."
-  },
-  {
-   "id": "xcfc5900dc0",
-   "work_id": "w276",
-   "kind": "verse",
-   "text": "They spurred amain, their steeds were white:\nAnd once we crossed the shade of night.\nAs sure as Heaven shall rescue me,\nI have no thought what men they be;\nNor do I know how long it is\n(For I have lain entranced I wis)\nSince one, the tallest of the five,\nTook me from the palfrey's back,\nA weary woman, scarce alive."
+   "text": "There she sees a damsel bright,\nDrest in a silken robe of white,\nThat shadowy in the moonlight shone:\nThe neck that made that white robe wan,\nHer stately neck, and arms were bare;\nHer blue-veined feet unsandal'd were,\nAnd wildly glittered here and there\nThe gems entangled in her hair.\nI guess, 'twas frightful there to see\nA lady so richly clad as she--\nBeautiful exceedingly!"
   },
   {
    "id": "xd27979d89e",
@@ -44896,16 +44836,52 @@ window.QUIZ_DATA = {
    "text": "The lady wiped her moist cold brow,\nAnd faintly said, \"'tis over now!\"\nAgain the wild-flower wine she drank:\nHer fair large eyes 'gan glitter bright,\nAnd from the floor whereon she sank,\nThe lofty lady stood upright:\nShe was most beautiful to see,\nLike a lady of a far countrée."
   },
   {
+   "id": "xa3973c4c1d",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "Again the wild-flower wine she drank:\nHer fair large eyes 'gan glitter bright,\nAnd from the floor whereon she sank,\nThe lofty lady stood upright:\nShe was most beautiful to see,\nLike a lady of a far countrée."
+  },
+  {
+   "id": "xb266d92e80",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "Deep from within she seems half-way\nTo lift some weight with sick assay,\nAnd eyes the maid and seeks delay;\nThen suddenly, as one defied,\nCollects herself in scorn and pride,\nAnd lay down by the Maiden's side!--\nAnd in her arms the maid she took,\nAh wel-a-day!"
+  },
+  {
+   "id": "xb50a5b6733",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "Amid the jagged shadows\nOf mossy leafless boughs,\nKneeling in the moonlight,\nTo make her gentle vows;\nHer slender palms together prest,\nHeaving sometimes on her breast;\nHer face resigned to bliss or bale--\nHer face, oh call it fair not pale,\nAnd both blue eyes more, bright than clear,\nEach about to have a tear."
+  },
+  {
    "id": "x8b86a16e3d",
    "work_id": "w276",
    "kind": "verse",
    "text": "Yea, she doth smile, and she doth weep,\nLike a youthful hermitess,\nBeauteous in a wilderness,\nWho, praying always, prays in sleep.\nAnd, if she move unquietly,\nPerchance,'tis but the blood so free\nComes back and tingles in her feet.\nNo doubt, she hath a vision sweet."
   },
   {
+   "id": "x9c52b4a912",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "And hence the custom and law began\nThat still at dawn the sacristan,\nWho duly pulls the heavy bell,\nFive and forty beads must tell\nBetween each stroke--a warning knell,\nWhich not a soul can choose but hear\nFrom Bratha Head to Wyndermere."
+  },
+  {
    "id": "x21c433fb8c",
    "work_id": "w276",
    "kind": "verse",
    "text": "For she belike hath drunken deep\nOf all the blessedness of sleep!\nAnd while she spake, her looks, her air,\nSuch gentle thankfulness declare,\nThat (so it seemed) her girded vests\nGrew tight beneath her heaving breasts."
+  },
+  {
+   "id": "xd166db92ba",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "And in low faltering tones, yet sweet,\nDid she the lofty lady greet\nWith such perplexity of mind\nAs dreams too lively leave behind."
+  },
+  {
+   "id": "xf94991e150",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "Each spake words of high disdain\nAnd insult to his heart's best brother:\nThey parted--ne'er to meet again!\nBut never either found another\nTo free the hollow heart from paining--\nThey stood aloof, the scars remaining,\nLike cliffs which had been rent asunder;\nA dreary sea now flows between."
   },
   {
    "id": "xb10c755d16",
@@ -44920,16 +44896,34 @@ window.QUIZ_DATA = {
    "text": "The touch, the sight, had passed away,\nAnd in its stead that vision blest,\nWhich comforted her after-rest,\nWhile in the lady's arms she lay,\nHad put a rapture in her breast,\nAnd on her lips and o'er her eyes\nSpread smiles like light!"
   },
   {
+   "id": "xb664116ed2",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "Which when I saw and when I heard,\nI wonder'd what might ail the bird;\nFor nothing near it could I see,\nSave the grass and green herbs underneath the old tree."
+  },
+  {
    "id": "xe9033c57c3",
    "work_id": "w276",
    "kind": "verse",
    "text": "Green as the herbs on which it couched,\nClose by the dove's its head it crouched;\nAnd with the dove it heaves and stirs,\nSwelling its neck as she swelled hers!\nI woke; it was the midnight hour,\nThe clock was echoing in the tower;\nBut though my slumber was gone by,\nThis dream it would not pass away--\nIt seems to live upon my eye!"
   },
   {
+   "id": "x34bd22b929",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "The maid, alas! her thoughts are gone,\nShe nothing sees--no sight but one!\nThe maid, devoid of guile and sin,\nI know not how, in fearful wise,\nSo deeply had she drunken in\nThat look, those shrunken serpent eyes,\nThat all her features were resigned\nTo this sole image in her mind:\nAnd passively did imitate\nThat look of dull and treacherous hate!"
+  },
+  {
    "id": "x5ab8868021",
    "work_id": "w276",
    "kind": "verse",
    "text": "The maid, devoid of guile and sin,\nI know not how, in fearful wise,\nSo deeply had she drunken in\nThat look, those shrunken serpent eyes,\nThat all her features were resigned\nTo this sole image in her mind:\nAnd passively did imitate\nThat look of dull and treacherous hate!"
+  },
+  {
+   "id": "xbd344578b2",
+   "work_id": "w276",
+   "kind": "verse",
+   "text": "O, by the pangs of her dear mother\nThink thou no evil of thy child!\nFor her, and thee, and for no other,\nShe prayed the moment ere she died:\nPrayed that the babe for whom she died,\nMight prove her dear lord's joy and pride!"
   },
   {
    "id": "x6d6b1360a6",

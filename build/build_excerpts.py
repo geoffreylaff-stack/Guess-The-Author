@@ -615,7 +615,8 @@ def title_case(heading):
     for k, w in enumerate(heading.split(" ")):
         if re.fullmatch(ROMAN + r"[.,:;]?", w) or re.fullmatch(r"[(“‘\"']?(?:[A-Z]\.){2,}[)”’\"',]?", w):
             words.append(w)  # "XIII.", "P.M."
-        elif k > 0 and w.lower().rstrip(",;:") in small and words[-1].lower() != "or," and not words[-1].endswith(":"):
+        elif k > 0 and w.lower().rstrip(",;:") in small and words[-1].lower() != "or," and not words[-1].endswith(":") \
+                and not re.search(r"[A-Za-z]{4,}\.$", words[-1]):  # "Harvest Home. To the Right Honourable", not "Mr. of"
             words.append(w.lower())
         else:
             # Capitals after opening punctuation and hyphens, not after an apostrophe: "Girl's", "“I"
