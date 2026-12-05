@@ -61,7 +61,7 @@ Melville,Moby-Dick,15,1851,,agree: wikidata + my list; no serialization known (n
 Melville,Typee,28656,1846,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel
 Twain,Adventures of Huckleberry Finn,76,1884,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel
 Twain,The Adventures of Tom Sawyer,74,1876,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel
-James,The Portrait of a Lady,2833 2834,1881,serialized 1880–81,verified: wikidata + web (Macmillan's Oct 1880–Nov 1881; Atlantic Nov 1880–Dec 1881),"Under certain circumstances there are few hours || On the morrow, in the evening, Lord Warburton",,novel
+James,The Portrait of a Lady,2833 2834,1881,serialized 1880–81; quoted from James's revised text of 1908,verified: wikidata + web (Macmillan's Oct 1880–Nov 1881; Atlantic Nov 1880–Dec 1881); text checked: Gutenberg #2833/#2834 is the 1908 New York Edition revision (preface present; wording differs from 1881 Boston and London first editions),"Under certain circumstances there are few hours || On the morrow, in the evening, Lord Warburton",,novel
 James,The Turn of the Screw,42486,1898,serialized 1898,"verified: wikidata + web (Collier's Weekly, Jan–Apr 1898; book Oct 1898)",The story had held us,^\s*COVERING END\s*$,novel
 Wharton,The Age of Innocence,541,1920,serialized 1920,"verified: wikidata + web (Pictorial Review, Jul–Oct 1920)",On a January evening of the early seventies,,novel
 Wharton,The House of Mirth,284,1905,serialized 1905,"verified: wikidata + web (Scribner's, Jan–Nov 1905; book 14 Oct 1905)",,,novel

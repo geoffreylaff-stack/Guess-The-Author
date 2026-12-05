@@ -1082,7 +1082,7 @@ window.QUIZ_DATA = {
    "author_id": "ajames",
    "title": "The Portrait of a Lady",
    "published": "1881",
-   "note": "serialized 1880–81",
+   "note": "serialized 1880–81; quoted from James's revised text of 1908",
    "form": "novel",
    "gutenberg_ids": [
     "2833",
