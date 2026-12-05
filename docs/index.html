@@ -15,9 +15,13 @@
     </header>
 
     <section id="start" class="panel">
-      <p>Each round has <strong>10 passages</strong>, quoted word for word from classic novels, stories, plays and essays written in English.
+      <p>Each round has <strong><span id="round-count">10</span> passages</strong>, quoted word for word from classic novels, stories, plays and essays written in English.
          Choose the author from five options. After each answer you'll see who wrote the passage, their dates,
          and the work it comes from.</p>
+      <p class="round-setting">
+        <label for="round-size">Passages per round</label>
+        <select id="round-size" class="round-size"></select>
+      </p>
       <button id="start-btn" class="primary">Start a round</button>
       <p class="hint">Tip: press keys <kbd>1</kbd>–<kbd>5</kbd> to answer and <kbd>Enter</kbd> to continue.</p>
     </section>
@@ -44,6 +48,10 @@
       <h2>Round complete</h2>
       <p id="final-score" class="final-score"></p>
       <ol id="review" class="review"></ol>
+      <p class="round-setting">
+        <label for="round-size-again">Passages per round</label>
+        <select id="round-size-again" class="round-size"></select>
+      </p>
       <button id="again-btn" class="primary">Play another round</button>
     </section>
 
