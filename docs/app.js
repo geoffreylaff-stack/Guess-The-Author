@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  // Passages per round: the player picks one of these; the choice is remembered.
+  // Questions per round: the player picks one of these; the choice is remembered.
   const ROUND_SIZES = [5, 10, 20, 30, 40, 50];
   const DEFAULT_ROUND_SIZE = 10;
   const ROUND_SIZE_KEY = "gta-round-size";
