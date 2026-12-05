@@ -262,7 +262,7 @@ Spenser,The Faerie Queene,15272,1590,Books I–III 1590; Books IV–VI 1596. Quo
 Sidney,Astrophel and Stella,56375,1591,Published after Sidney's death; written in the early 1580s.,,^SIR P\. S\. HIS ASTROPHEL AND _STELLA_\.\s*$,^Finis Syr P\. S\.,poetry,,single
 Shakespeare,Sonnets,1041,1609,,,^ *I\s*$,,poetry,,sonnet
 Marlowe,Hero and Leander,18781,1598,Published after Marlowe's death.,,^\s*FIRST SESTIAD,,poetry,,single
-Donne,Songs and Sonnets,48688,1633,"First printed in Poems (1633), after Donne's death; quoted from Grierson's 1912 edition.",,,^EPIGRAMS\.,poetry,,re:_([^_]+?)\.?_\.?
+Donne,Songs and Sonnets,48688,1633,"First printed in Poems (1633), after Donne's death; quoted from Grierson's 1912 edition.",,^SONGS _AND_ SONETS\.\s*$,^EPIGRAMS\.,poetry,,re:_([^_]+?)\.?_\.?+apparatus
 Herrick,Hesperides,22421,1648,,,^HESPERIDES\.\s*$,^NOTES\.\s*$,poetry,,
 Milton,Paradise Lost,20,1667,"Quoted from the first edition, in ten books; the second edition (1674) has twelve.",,^\s*BOOK I\.\s*$,,poetry,,single
 Milton,Paradise Regained,58,1671,,,^THE FIRST BOOK\s*$,,poetry,,single
@@ -272,7 +272,7 @@ Pope,An Essay on Man,2428,1733–34,,,^EPISTLE I\.\s*$,^THE UNIVERSAL PRAYER,poe
 Wheatley,"Poems on Various Subjects, Religious and Moral",409,1773,,,^\s*O N  V I R T U E\.,"^\s*A REBUS, by I\. B\.",poetry,,
 Cowper,The Task,3698,1785,,,^BOOK I\.\s*$,^THE DIVERTING HISTORY OF JOHN GILPIN,poetry,,single
 Blake,Songs of Innocence and of Experience,1934,1794,Songs of Innocence appeared alone in 1789.,,^SONGS OF INNOCENCE\s*$,,poetry,,
-Wordsworth,"Poems, in Two Volumes",8774 8824,1807,,,^TO THE DAISY\.\s*$ || ^POEMS _WRITTEN DURING A TOUR_ IN SCOTLAND\.,^NOTE I\.\s*$|^END OF THE FIRST VOLUME,poetry,,
+Wordsworth,"Poems, in Two Volumes",8774 8824,1807,,,^TO THE DAISY\.\s*$ || ^POEMS _WRITTEN DURING A TOUR_ IN SCOTLAND\.,^NOTE I\.\s*$|^END OF THE FIRST VOLUME,poetry,^10\. FROM THE ITALIAN OF MICHAEL ANGELO\. >> ^13\.\s*$,+stars+capsub
 Coleridge,The Rime of the Ancient Mariner,151,1798,First published in Lyrical Ballads (1798); quoted from Coleridge's later revised text.,,^PART THE FIRST\.\s*$,,poetry,,single
 Coleridge,Christabel,8208,1816,,,^CHRISTABEL\s*$,^KUBLA KHAN,poetry,,single
 Byron,Childe Harold's Pilgrimage,5131,1812–18,"Published in four cantos, 1812–18.",,^CANTO THE FIRST\.\s*$,^Footnotes:,poetry,,single

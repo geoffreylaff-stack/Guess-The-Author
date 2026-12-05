@@ -13,6 +13,7 @@ if 'poems' not in fields:
 for r in R.NEW:
     d = dict(zip(['author_key', 'title', 'pg_ids', 'pub_display', 'form', 'poems', 'start_marker', 'end_marker'], r[:8]))
     d['pub_note'] = r[8] if len(r) > 8 else ''
+    d['exclude'] = r[9] if len(r) > 9 else ''
     d['date_status'] = R.STATUS.get(d['title'], '')
     works.append(d)
 with open(B / 'works.csv', 'w', encoding='utf-8', newline='') as f:

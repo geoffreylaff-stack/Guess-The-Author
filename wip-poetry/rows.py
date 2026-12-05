@@ -6,7 +6,7 @@ NEW = [
  ("Sidney", "Astrophel and Stella", "56375", "1591", P, "single", r"^SIR P\. S\. HIS ASTROPHEL AND _STELLA_\.\s*$", r"^Finis Syr P\. S\.", "Published after Sidney's death; written in the early 1580s."),
  ("Shakespeare", "Sonnets", "1041", "1609", P, "sonnet", r"^ *I\s*$", "", ""),
  ("Marlowe", "Hero and Leander", "18781", "1598", P, "single", r"^\s*FIRST SESTIAD", "", "Published after Marlowe's death."),
- ("Donne", "Songs and Sonnets", "48688", "1633", P, r"re:_([^_]+?)\.?_\.?", "", r"^EPIGRAMS\.", "First printed in Poems (1633), after Donne's death; quoted from Grierson's 1912 edition."),
+ ("Donne", "Songs and Sonnets", "48688", "1633", P, r"re:_([^_]+?)\.?_\.?+apparatus", r"^SONGS _AND_ SONETS\.\s*$", r"^EPIGRAMS\.", "First printed in Poems (1633), after Donne's death; quoted from Grierson's 1912 edition."),
  ("Herrick", "Hesperides", "22421", "1648", P, "", r"^HESPERIDES\.\s*$", r"^NOTES\.\s*$", ""),
  ("Milton", "Paradise Lost", "20", "1667", P, "single", r"^\s*BOOK I\.\s*$", "", "Quoted from the first edition, in ten books; the second edition (1674) has twelve."),
  ("Milton", "Paradise Regained", "58", "1671", P, "single", r"^THE FIRST BOOK\s*$", "", ""),
@@ -16,7 +16,9 @@ NEW = [
  ("Wheatley", "Poems on Various Subjects, Religious and Moral", "409", "1773", P, "", r"^\s*O N  V I R T U E\.", r"^\s*A REBUS, by I\. B\.", ""),
  ("Cowper", "The Task", "3698", "1785", P, "single", r"^BOOK I\.\s*$", r"^THE DIVERTING HISTORY OF JOHN GILPIN", ""),
  ("Blake", "Songs of Innocence and of Experience", "1934", "1794", P, "", r"^SONGS OF INNOCENCE\s*$", "", "Songs of Innocence appeared alone in 1789."),
- ("Wordsworth", "Poems, in Two Volumes", "8774 8824", "1807", P, "", r"^TO THE DAISY\.\s*$ || ^POEMS _WRITTEN DURING A TOUR_ IN SCOTLAND\.", r"^NOTE I\.\s*$|^END OF THE FIRST VOLUME", ""),
+ ("Wordsworth", "Poems, in Two Volumes", "8774 8824", "1807", P, "+stars+capsub", r"^TO THE DAISY\.\s*$ || ^POEMS _WRITTEN DURING A TOUR_ IN SCOTLAND\.", r"^NOTE I\.\s*$|^END OF THE FIRST VOLUME", "",
+     # Three sonnets translated from Michelangelo: not Wordsworth's own.
+     r"^10\. FROM THE ITALIAN OF MICHAEL ANGELO\. >> ^13\.\s*$"),
 
  ("Coleridge", "The Rime of the Ancient Mariner", "151", "1798", P, "single", r"^PART THE FIRST\.\s*$", "", "First published in Lyrical Ballads (1798); quoted from Coleridge's later revised text."),
  ("Coleridge", "Christabel", "8208", "1816", P, "single", r"^CHRISTABEL\s*$", r"^KUBLA KHAN", ""),

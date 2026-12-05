@@ -14,6 +14,7 @@ for w in works:
     for k, pg in enumerate(w['pg_ids'].split()):
         raw = (here / 'cache' / f'pg{pg}.txt').read_text(encoding='utf-8-sig')
         text += B.cut_body(B.strip_gutenberg(raw), starts[k] if k < len(starts) else '', w.get('end_marker')) + '\n\n'
+    text = B.exclude_sections(text, w.get('exclude') or '')
     poems = B.split_poems(text, w.get('poems') or '')
     names = B.Names(B.poetry_names(text, w['title'], authors[w['author_key']]['display_name']))
     cands = list(B.poem_candidates(poems, names))

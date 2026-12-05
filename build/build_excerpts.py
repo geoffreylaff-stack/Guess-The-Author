@@ -644,19 +644,36 @@ def split_poems(body, mode):
           "" - capitalised headings are poem titles (the last of several in a row).
     Flags after "+": "col0" - lines set flush left above indented verse are
           titles; "wrap" - lines indented deeper than a stanza's first line
-          continue the line above (long lines wrapped by the edition). Number-only headings are
+          continue the line above (long lines wrapped by the edition); "apparatus" - a
+          block opening with "[" starts an editor's textual notes, which run to the
+          next title set flush left (needs a "re:" mode); "stars" - a row of asterisks
+          between poems starts a new poem, known by its first line (straight after a
+          title it is only an ornament). Without "stars" such a row is only a break;
+          "capsub" - a capitalised line set flush left with indented lines below it
+          in the same block is a title and its subtitle (the subtitle is not shown). Number-only headings are
           parts of the current poem if it starts with part 1; otherwise each
           is a separate untitled poem, known by its first line."""
     # Only known flags at the very end count: a "re:" pattern may itself contain "+".
-    m = re.match(r"^(.*?)((?:\+(?:col0|wrap))*)$", mode, re.S)
+    m = re.match(r"^(.*?)((?:\+(?:col0|wrap|apparatus|stars|capsub))*)$", mode, re.S)
     mode, flags = m.group(1), set(filter(None, m.group(2).split("+")))
     blocks, col0, raws = [], set(), {}
+    title_re = re.compile(mode[3:]) if mode.startswith("re:") else None
+    in_apparatus = False
     body = re.sub(r"\[(?:Picture|Decoration)[^\]]*\]", " ", strip_editorial(body.replace("\r\n", "\n")))
     body = re.sub(r"(?<=\S)\[(?:[A-Z]|\*)\]", "", body)  # note references: "thyrse[C]", "Knight[*]"
     for block in re.split(r"\n\s*\n", body):
         raw = [l for l in block.split("\n") if l.strip()]
         if not raw:
             continue
+        if "apparatus" in flags:
+            # Textual notes after each poem: variant readings, some of them verse.
+            if raw[0].lstrip().startswith("["):
+                in_apparatus = True
+            elif in_apparatus and len(raw) <= 3 and indent(raw[0]) == 0 and title_re.fullmatch("\n".join(r.strip() for r in raw)):
+                in_apparatus = False
+            if in_apparatus:
+                blocks.append(None)
+                continue
         if "wrap" in flags:
             # Long lines wrapped onto a deeper indent continue the line above.
             joined = [raw[0]]
@@ -667,9 +684,19 @@ def split_poems(body, mode):
                     joined.append(r)
             raw = joined
         lines = [clean_verse_line(l) for l in raw]
-        if (lines[0].startswith("[") and lines[-1].endswith("]")) or re.match(r"^\s*_[^_]+_,\s", raw[0]) \
+        capsub = False
+        if "capsub" in flags and 1 < len(raw) <= 5 and indent(raw[0]) == 0 and is_heading(lines[:1]) \
+                and all(indent(r) >= 2 for r in raw[1:]):
+            lines, raw = [lines[0].rstrip(",.;:")], raw[:1]  # "_LINES_," above "Composed at Grasmere..."
+            capsub = True
+        glossed = [r for r in raw if re.match(r"^\s*_[^_]+_,\s", r)]
+        gloss = not capsub and raw[0] in glossed and (len(raw) <= 2 or len(glossed) * 2 >= len(raw) or not is_poem_verse(lines))
+        if (lines[0].startswith("[") and lines[-1].endswith("]")) or gloss \
                 or re.match(r"^\[[\w:.]+\]", lines[0]):
             blocks.append(None)  # an editor's note or gloss ("_Hock-cart_, the last cart from the harvest-field.")
+            continue
+        if re.fullmatch(r"(?:\*\s*){3,}", "".join(raw).strip()):
+            blocks.append("stars" if "stars" in flags else None)  # a row of asterisks
             continue
         if is_epigraph(raw):
             # An epigraph (usually another writer's lines) and its source: never quoted.
@@ -728,6 +755,11 @@ def split_poems(body, mode):
     for k, lines in enumerate(blocks):
         if lines is None:
             stanzas.append(None)
+            continue
+        if lines == "stars":
+            if any(stanzas):
+                flush()               # an untitled poem follows
+                untitled = True
             continue
         if k in col0:
             new_title(" ".join(lines))
@@ -804,11 +836,15 @@ def verse_ok(lines, names):
 
 
 def poem_candidates(poems, names):
-    """Yield (stanza index, "verse", text, poem title) over the whole work."""
-    idx = -1
+    """Yield (line position, "verse", text, poem title) over the whole work.
+
+    Positions count lines (a prose block or break counts as one), so a long poem in
+    a few long verse paragraphs still spreads its excerpts over its whole length."""
+    pos = 0
     for title, stanzas in poems:
         for k, st in enumerate(stanzas):
-            idx += 1
+            idx = pos
+            pos += len(st) if st else 1
             if st is None:
                 continue
             prev = stanzas[k - 1] if k > 0 else None
@@ -832,7 +868,7 @@ def poem_candidates(poems, names):
                     if len("\n".join(st[i:j])) > POEM_MAX_CHARS:
                         break
                     if verse_ok(st[i:j], names):
-                        yield idx, "verse", "\n".join(st[i:j]), title
+                        yield idx + i, "verse", "\n".join(st[i:j]), title
 
 
 def poetry_names(text, title, author_name):
@@ -935,6 +971,7 @@ def main():
         elif w.get("form") == "poetry":
             poems = split_poems(text, w.get("poems") or "")
             paras = [st for _, sts in poems for st in sts]
+            positions = sum(len(st) if st else 1 for st in paras)  # poem_candidates counts lines
             names = Names(poetry_names(text, w["title"], a["display_name"]))
             found = []
             for idx, kind, t, poem in poem_candidates(poems, names):
@@ -951,7 +988,7 @@ def main():
         if not paras:
             errors.append(f"{w['title']}: no text found")
             continue
-        chosen = choose(paras, cands)
+        chosen = choose(range(positions) if w.get("form") == "poetry" else paras, cands)
         work_id = f"w{n + 1}"
         out_works.append({"id": work_id, "author_id": a["author_id"], "title": w["title"],
                           "published": w["pub_display"], "note": w["pub_note"], "form": w.get("form") or "novel",
