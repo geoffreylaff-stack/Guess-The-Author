@@ -9,6 +9,45 @@
   const NEAREST_POOL = 10;
   const SEEN_KEY = "gta-seen-excerpts";
 
+  // Verdicts are picked at random, never the same one twice in a row. Each
+  // "wrong" verdict ends by introducing the answer, which is shown beneath it.
+  const VERDICTS = {
+    right: [
+      "Correct!",
+      "Well read!",
+      "Spot on!",
+      "Exactly right!",
+      "Right you are!",
+      "Nicely done!",
+      "Bravo!",
+      "That's the one!",
+      "A keen eye!",
+      "You know your authors!",
+    ],
+    wrong: [
+      "Not quite. The answer is:",
+      "Not this time. The author is:",
+      "Close, but no. It was:",
+      "Alas, no. The answer is:",
+      "A fair guess, but it was:",
+      "Not quite right. This one belongs to:",
+      "So near. The author is:",
+      "Not this one. It was written by:",
+      "Good try, but the answer is:",
+      "Not so. The pen behind it:",
+    ],
+  };
+  const lastVerdict = { right: -1, wrong: -1 };
+
+  function pickVerdict(kind) {
+    const list = VERDICTS[kind];
+    let i = Math.floor(Math.random() * (list.length - 1));
+    if (i >= lastVerdict[kind]) i++;  // skip the one shown last time
+    if (lastVerdict[kind] < 0) i = Math.floor(Math.random() * list.length);
+    lastVerdict[kind] = i;
+    return list[i];
+  }
+
   const data = window.QUIZ_DATA;
   const authors = new Map(data.authors.map((a) => [a.id, a]));
   const works = new Map(data.works.map((w) => [w.id, w]));
@@ -134,7 +173,7 @@
       else if (btn.dataset.authorId === authorId) btn.classList.add("incorrect");
     }
 
-    els.verdict.textContent = right ? "Correct!" : "Not quite. The answer is:";
+    els.verdict.textContent = pickVerdict(right ? "right" : "wrong");
     els.verdict.className = "verdict " + (right ? "right" : "wrong");
     els.ansAuthor.textContent = author.name;
     els.ansDates.textContent = lifeDates(author);
