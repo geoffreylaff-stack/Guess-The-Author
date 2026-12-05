@@ -375,7 +375,7 @@ window.QUIZ_DATA = {
    "author_id": "aausten",
    "title": "Emma",
    "published": "1815",
-   "note": "",
+   "note": "title page dated 1816",
    "gutenberg_ids": [
     "158"
    ]
@@ -385,7 +385,7 @@ window.QUIZ_DATA = {
    "author_id": "aausten",
    "title": "Persuasion",
    "published": "1817",
-   "note": "",
+   "note": "title page dated 1818",
    "gutenberg_ids": [
     "105"
    ]
@@ -415,7 +415,7 @@ window.QUIZ_DATA = {
    "author_id": "adickens",
    "title": "Great Expectations",
    "published": "1861",
-   "note": "",
+   "note": "serialized 1860–61",
    "gutenberg_ids": [
     "1400"
    ]
@@ -425,7 +425,7 @@ window.QUIZ_DATA = {
    "author_id": "adickens",
    "title": "Bleak House",
    "published": "1853",
-   "note": "",
+   "note": "monthly parts 1852–53",
    "gutenberg_ids": [
     "1023"
    ]
@@ -435,7 +435,7 @@ window.QUIZ_DATA = {
    "author_id": "adickens",
    "title": "David Copperfield",
    "published": "1850",
-   "note": "",
+   "note": "monthly parts 1849–50",
    "gutenberg_ids": [
     "766"
    ]
@@ -525,7 +525,7 @@ window.QUIZ_DATA = {
    "author_id": "ahardy",
    "title": "Tess of the d'Urbervilles",
    "published": "1891",
-   "note": "",
+   "note": "serialized 1891",
    "gutenberg_ids": [
     "110"
    ]
@@ -535,7 +535,7 @@ window.QUIZ_DATA = {
    "author_id": "ahardy",
    "title": "Far from the Madding Crowd",
    "published": "1874",
-   "note": "",
+   "note": "serialized 1874",
    "gutenberg_ids": [
     "27"
    ]
@@ -615,7 +615,7 @@ window.QUIZ_DATA = {
    "author_id": "acollins",
    "title": "The Moonstone",
    "published": "1868",
-   "note": "",
+   "note": "serialized 1868",
    "gutenberg_ids": [
     "155"
    ]
@@ -635,7 +635,7 @@ window.QUIZ_DATA = {
    "author_id": "acarroll",
    "title": "Through the Looking-Glass",
    "published": "1871",
-   "note": "",
+   "note": "title page dated 1872",
    "gutenberg_ids": [
     "12"
    ]
@@ -645,7 +645,7 @@ window.QUIZ_DATA = {
    "author_id": "astevenson",
    "title": "Treasure Island",
    "published": "1883",
-   "note": "",
+   "note": "serialized 1881–82",
    "gutenberg_ids": [
     "120"
    ]
@@ -665,7 +665,7 @@ window.QUIZ_DATA = {
    "author_id": "astevenson",
    "title": "Kidnapped",
    "published": "1886",
-   "note": "",
+   "note": "serialized 1886",
    "gutenberg_ids": [
     "421"
    ]
@@ -685,7 +685,7 @@ window.QUIZ_DATA = {
    "author_id": "adoyle",
    "title": "The Hound of the Baskervilles",
    "published": "1902",
-   "note": "",
+   "note": "serialized 1901–02",
    "gutenberg_ids": [
     "2852"
    ]
@@ -715,7 +715,7 @@ window.QUIZ_DATA = {
    "author_id": "awells",
    "title": "The Time Machine",
    "published": "1895",
-   "note": "",
+   "note": "serialized 1895; an earlier version appeared in 1894",
    "gutenberg_ids": [
     "35"
    ]
@@ -735,7 +735,7 @@ window.QUIZ_DATA = {
    "author_id": "akipling",
    "title": "Kim",
    "published": "1901",
-   "note": "",
+   "note": "serialized 1900–01",
    "gutenberg_ids": [
     "2226"
    ]
@@ -745,7 +745,7 @@ window.QUIZ_DATA = {
    "author_id": "akipling",
    "title": "The Jungle Book",
    "published": "1894",
-   "note": "",
+   "note": "stories first published in magazines, 1893–94",
    "gutenberg_ids": [
     "236"
    ]
@@ -765,7 +765,7 @@ window.QUIZ_DATA = {
    "author_id": "aconrad",
    "title": "Lord Jim",
    "published": "1900",
-   "note": "",
+   "note": "serialized 1899–1900",
    "gutenberg_ids": [
     "5658"
    ]
@@ -915,7 +915,7 @@ window.QUIZ_DATA = {
    "author_id": "ajames",
    "title": "The Portrait of a Lady",
    "published": "1881",
-   "note": "",
+   "note": "serialized 1880–81",
    "gutenberg_ids": [
     "2833",
     "2834"
@@ -926,7 +926,7 @@ window.QUIZ_DATA = {
    "author_id": "ajames",
    "title": "The Turn of the Screw",
    "published": "1898",
-   "note": "",
+   "note": "serialized 1898",
    "gutenberg_ids": [
     "209"
    ]
@@ -936,7 +936,7 @@ window.QUIZ_DATA = {
    "author_id": "awharton",
    "title": "The Age of Innocence",
    "published": "1920",
-   "note": "",
+   "note": "serialized 1920",
    "gutenberg_ids": [
     "541"
    ]
@@ -946,7 +946,7 @@ window.QUIZ_DATA = {
    "author_id": "awharton",
    "title": "The House of Mirth",
    "published": "1905",
-   "note": "",
+   "note": "serialized 1905",
    "gutenberg_ids": [
     "284"
    ]
@@ -956,7 +956,7 @@ window.QUIZ_DATA = {
    "author_id": "awharton",
    "title": "Ethan Frome",
    "published": "1911",
-   "note": "",
+   "note": "serialized 1911",
    "gutenberg_ids": [
     "4517"
    ]
@@ -986,7 +986,7 @@ window.QUIZ_DATA = {
    "author_id": "alondon",
    "title": "The Call of the Wild",
    "published": "1903",
-   "note": "",
+   "note": "serialized 1903",
    "gutenberg_ids": [
     "215"
    ]
@@ -996,7 +996,7 @@ window.QUIZ_DATA = {
    "author_id": "alondon",
    "title": "White Fang",
    "published": "1906",
-   "note": "",
+   "note": "serialized 1906",
    "gutenberg_ids": [
     "910"
    ]
