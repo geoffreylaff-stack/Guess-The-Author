@@ -49,7 +49,7 @@ def possible_names(text):
     found = []
     for m in re.finditer(r"\b([A-Z][a-zà-ÿ]+)\b", text):
         before = text[:m.start()]
-        if not before.strip() or re.search(r"[.!?:;—][”’\"]?\s*[“‘\"]?$|[“‘\"(]\s*$", before):
+        if not before.strip() or re.search(r"[.!?:;—][”’\"]?\s*[“‘\"]?$|[“‘\"(]\s*$|\n\s*$", before):
             continue
         word = m.group(1)
         if word not in COMMON and word not in found:
@@ -86,12 +86,14 @@ def main():
         ("Reason (I): when you choose drop, say why. Pick from the list.", False),
         ("Notes (J): optional free text.", False),
         ("Do not edit columns A–G. Column A (ID) links your decision to the excerpt.", False),
+        ("Kind (E): narration or dialogue (novels and stories); verse or speech (plays).", False),
         ("", False),
         ("Possible names (G) lists capitalised words in the middle of a sentence. Most are harmless (places,", False),
         ("titles, exclamations), but check them: a character's name here gives the book away.", False),
         ("", False),
         ("Drop an excerpt if it: names a character or a telling place; gives away the book; quotes another", False),
-        ("writer at length; is garbled or cut off mid-thought; or is offensive or a weak prompt.", False),
+        ("writer at length; is garbled or cut off mid-thought; or is offensive or a weak prompt. For plays, also", False),
+        ("drop any excerpt that contains a stage direction or a speaker's name: only spoken lines belong.", False),
         ("", False),
         ("When you are done, send the file back. A dropped excerpt is replaced by the next-best passage", False),
         ("from the same part of the book, and replacements appear unreviewed in the next version of this sheet.", False),

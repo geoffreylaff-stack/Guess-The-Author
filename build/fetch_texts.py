@@ -22,9 +22,21 @@ if not catalog.exists():
         catalog.write_bytes(resp.read())
     print("fetched catalog", catalog.stat().st_size)
 
-ids = []
+# Every work must have been written and first published in English: no translations.
+# The catalog records each ebook's language and, for translations, a "[Translator]" credit.
+cat = {r["Text#"]: r for r in csv.DictReader(open(catalog, encoding="utf-8"))}
+ids, problems = [], []
 for row in csv.DictReader(open(here / "works.csv", encoding="utf-8")):
-    ids += row["pg_ids"].split()
+    for pg_id in row["pg_ids"].split():
+        entry = cat.get(pg_id)
+        if entry is None:
+            problems.append(f"{row['title']}: ebook {pg_id} is not in the catalog")
+        elif entry["Language"] != "en" or "Translator" in entry["Authors"]:
+            problems.append(f"{row['title']}: ebook {pg_id} is a translation or not in English "
+                            f"({entry['Language']}; {entry['Authors']})")
+        ids.append(pg_id)
+if problems:
+    raise SystemExit("Not downloaded:\n  " + "\n  ".join(problems))
 
 for pg_id in ids:
     dest = cache / f"pg{pg_id}.txt"
