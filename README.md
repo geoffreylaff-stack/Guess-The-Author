@@ -1,8 +1,10 @@
 # Guess the Author
 
 A static quiz website. Each question shows a short passage quoted word for word from a classic
-English-language novel or story. The player picks the author from five options. After each answer
-the site shows the author's name and dates, plus the title and publication date of the work.
+English-language novel, story or play. The player picks the author from five options. After each
+answer the site shows the author's name and dates, plus the title and date of the work.
+
+Every work was written and first published in English. Translations are excluded.
 
 The site is plain HTML, CSS and JavaScript (`docs/`). It has no server and makes no network
 requests, so it can be hosted anywhere static, such as GitHub Pages, or opened straight from disk.
@@ -19,7 +21,9 @@ The quiz data (`docs/data/quiz.js`) is generated once, offline, by the scripts i
 
 1. **`fetch_texts.py`** downloads the plain-text editions listed in `works.csv` from the
    Project Gutenberg mirror at `gutenberg.pglaf.org`, waiting 2 seconds between requests. It also
-   downloads Gutenberg's catalog CSV. Gutenberg's
+   downloads Gutenberg's catalog CSV. It refuses to download any work whose catalog entry is not in
+   English or credits a translator. (This check relies on Gutenberg's credits; a translation with
+   no credited translator would not be caught, so check new works by hand too.) Gutenberg's
    [robot-access policy](https://www.gutenberg.org/policy/robot_access.html) forbids automated
    access to www.gutenberg.org itself but permits mirrors and catalog downloads. Downloads are
    cached in `build/cache/` (not committed) and never fetched twice.
@@ -28,8 +32,8 @@ The quiz data (`docs/data/quiz.js`) is generated once, offline, by the scripts i
    property P2034) and writes `wikidata_check.csv` for review.
 3. **`build_excerpts.py`** strips the Gutenberg header and footer and cuts each text to the
    author's own words, starting at its opening words and skipping introductions by other people,
-   contents pages and bundled extra material. It then picks 25 excerpts per work, spread evenly
-   through the book, and writes `docs/data/quiz.js`.
+   contents pages and bundled extra material. It then picks up to 25 excerpts per work, spread
+   evenly through the book or play, and writes `docs/data/quiz.js`.
 
 ```bash
 cd build
@@ -62,6 +66,38 @@ except that whitespace is normalised and the underscores Gutenberg uses for ital
 Name filtering is automatic, so a name used only once or twice in a book can still slip through.
 Read new excerpts before publishing.
 
+### Play rules
+
+Plays (`form` = `play` in `works.csv`) are quoted from spoken lines only:
+
+- Speaker labels are found automatically. A label is a capitalised name at the start of a line
+  ("HAMLET.", "MRS. MAR.", "VOLP:", "ANNA--", "Mrs. MALAPROP", "VIVIE [decisively]") or, in some
+  editions, an abbreviation ("Lodo.", "_Arch_.") that recurs through the play.
+- Speaker labels, stage directions, act and scene headings, cast lists, prologues before the first
+  scene's opening words, and epilogues, notes or appendices after the play are never quoted.
+- A stage direction splits a speech into separate pieces, and an excerpt never joins two pieces,
+  so every excerpt is one continuous run of the printed text. Bracketed directions always split.
+  Parenthesised ones split too when they look like directions ("(To him.)", "(aside)") or when the
+  play uses parentheses for directions throughout.
+- Verse is 3–10 whole lines that start and end a sentence, shown with its line breaks. A speech
+  counts as verse when at least 90% of its lines start with a capital and no line is longer than
+  66 characters. Italic verse (songs and letters) is skipped. Prose speeches follow the same
+  sentence rules as novels.
+- Banned names also include the words of speaker labels (unless they are roles such as "King" or
+  are mostly used in lower case), the full names behind abbreviated labels ("CORB" → Corbaccio),
+  and the names in the cast list.
+
+Plays are dated by their first performance, or by when they were written if no first performance
+is recorded ("written c. 1599–1601"). `pub_display` holds that wording, and `pub_note` gives the
+first publication, when it could be verified.
+
+Spelling follows the standard reading editions. For Shakespeare that means modern spelling, as in
+the Folger, Arden and Oxford editions: spelling and punctuation are modernised but no word is
+changed. Gutenberg's modern-spelling Shakespeare files do not say which printed edition they
+follow. Some Gutenberg editions were rejected as non-standard: *The School for Scandal* (#1929)
+follows Sheridan's manuscripts, and *Pygmalion* (#3825) adds apostrophes that Shaw's printed text
+leaves out.
+
 ## Reviewing excerpts
 
 Excerpts are chosen automatically, so a person should read them before they go live.
@@ -84,13 +120,16 @@ passage across rebuilds.
 1. Find the work's ebook number in the Gutenberg catalog (`build/pg_catalog.csv`, created by
    `fetch_texts.py`).
 2. Add a row to `build/works.csv`. If the author is new, add a row to `build/authors.csv` too.
+   - `form` is `novel` for prose fiction (novels, novellas and story collections) or `play`.
    - `pub_display` is the year of first publication as a complete book. `pub_note` records earlier
-     serial publication, for example `serialized 1854–55`.
+     serial publication, for example `serialized 1854–55`. For plays, see "Play rules" above.
    - `start_marker`: the work's opening words, used to skip front matter. Leave it empty to start
      at the first "Chapter I" heading. For multi-file works, give one marker per file, separated by
      ` || `.
    - `end_marker`: optional; a regular expression marking where the author's text ends.
-3. Run the three scripts, then read the new excerpts in `docs/data/quiz.js` before publishing.
+3. Check that the work was written and first published in English, and that the Gutenberg file
+   follows a standard edition (its front matter usually names the source).
+4. Run the three scripts, then read the new excerpts in `docs/data/quiz.js` before publishing.
 
 For works still under copyright, which Gutenberg mostly does not carry, short fair-use excerpts
 would need to be entered by hand. That path is not built yet.

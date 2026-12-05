@@ -235,6 +235,243 @@ def candidates(paras, names):
                     yield idx, kind, text
 
 
+# --- Plays ---------------------------------------------------------------------
+# Plays are quoted from spoken lines only. Speaker labels, stage directions,
+# act and scene headings, and cast lists are never part of an excerpt. A stage
+# direction splits a speech into separate pieces, and an excerpt never joins
+# two pieces, so every excerpt is one continuous run of the printed text.
+# Verse keeps its line breaks; prose speeches follow the same sentence rules
+# as novels.
+
+VERSE_MIN_LINES, VERSE_MAX_LINES = 3, 10
+# Words that start a line in capitals but are headings or directions, not speakers.
+NOT_SPEAKERS = set("""ACT ACTUS ACTVS SCENE SCENA SCENES ENTER ENTERS EXIT EXEUNT EXEVNT EXEUNT. RE-ENTER MANET MANENT
+FINIS END CURTAIN PROLOGUE EPILOGUE PERSONS CHARACTERS DRAMATIS PERSONAE THE AND OF A AN TO IN ALL BOTH OMNES
+CONTENTS INTRODUCTION PREFACE NOTE NOTES FOOTNOTES TIME PLACE SONG""".split())
+COURTESY = r"(?:Mrs|Mr|Sir|Lady|Lord|Dr|St|Don|Dona|Doña|Monsieur|Madame)\.?\s+"
+# "HAMLET." / "FIRST MURDERER." / "MRS. MAR." / "1 AVOC:" / "Mrs. MALAPROP" / "ANNA--" / "VIVIE [decisively]"
+CAPS_LABEL = re.compile(rf"^_?((?:{COURTESY})?(?:\d\s+)?[A-Z][A-Z’'\-]+\.?(?:\s+(?:[A-Z][A-Z’'\-]+\.?|of|de|the|la|le)){{0,3}})_?"
+                        r"(?=\s*$|\s*[.:]|\s*--|\s*—|\s+[\[(]|\s{2,})")
+# "Lodo.   Your sister…" / "_Arch_. Why…"
+TITLE_LABEL = re.compile(r"^_?([A-Z][a-z]+(?:\.\s?[A-Z][a-z]+)?)_?\.(?=\s{2,}|\s+\S|\s*$)")
+DIRECTION_LINE = re.compile(r"^(?:\[|_?(?:Enter|Exit|Exeunt|Re-enter|Re-Enter|Manet|Manent|Flourish|Sennet|Alarum|Alarums|Trumpets?|"
+                            r"Thunder|Music|Hautboys|They|He|She)\b)")
+
+
+# A parenthesis that reads as a stage direction: italic, starting in lower case,
+# or starting with a typical direction word ("(To him.)", "(Aside.)").
+DIRECTION_PAREN = re.compile(r"\((?:_|[a-z]|(?:To|Aside|Exit|Exeunt|Enter|Reads|Reading|Going|Rising|Rises|Sits|Pause|After|"
+                             r"Pretending|Looking|Turning|Taking|Giving|Crossing|Laughing|Weeping|Kneeling|Aloud|"
+                             r"He|She|They|Both|All)\b)[^)]*\)")
+
+
+def label_of(line, style):
+    """The speaker label at the start of a line and the rest of the line, or (None, line)."""
+    s = line.strip()
+    m = (CAPS_LABEL if style == "caps" else TITLE_LABEL).match(s)
+    if not m:
+        return None, line
+    label = m.group(1).strip().rstrip(".")
+    if style == "caps" and (label.split()[0].rstrip(".") in NOT_SPEAKERS or label.rstrip(".") in NOT_SPEAKERS):
+        return None, line
+    rest = s[m.end():].lstrip()
+    rest = re.sub(r"^(?:_?\.|:|--|—)\s*", "", rest)
+    return label, rest
+
+
+def speaker_labels(lines):
+    """Labels that recur often enough to be speakers, and the label style the play uses."""
+    best = (0, "caps", set())
+    for style, minimum in (("caps", 3), ("title", 5)):
+        counts = collections.Counter(label_of(l, style)[0] for l in lines)
+        counts.pop(None, None)
+        labels = {k for k, n in counts.items() if n >= minimum}
+        total = sum(counts[k] for k in labels)
+        if total > best[0]:
+            best = (total, style, labels)
+    return best[1], best[2]
+
+
+def strip_editorial(text):
+    """Remove footnote references ("[16]"), page numbers ("{203}") and Gutenberg italics markers."""
+    text = re.sub(r"\[\d+\]|\{\d+\}", "", text)
+    return re.sub(r"\[(Illustration|Footnote|Sidenote)[^\]]*\]", " ", text, flags=re.S)
+
+
+def speech_pieces(body):
+    """Split a play into pieces of continuous spoken text (lists of lines).
+
+    A speech starts at a recurring speaker label. It runs until a blank line,
+    the next label or a stage-direction line; if the label stands alone, the
+    speech is the next paragraph. Bracketed directions (and parenthesised ones
+    in plays that use parentheses for directions) split the speech."""
+    lines = strip_editorial(body.replace("\r\n", "\n")).split("\n")
+    style, labels = speaker_labels(lines)
+    paren_directions = len(DIRECTION_PAREN.findall("\n".join(lines))) >= 5
+    speeches, current, waiting = [], None, False
+    for line in lines:
+        label, rest = label_of(line, style)
+        if label in labels:
+            if current:
+                speeches.append(current)
+            current, waiting = [], True
+            if rest.strip():
+                current.append(rest)
+                waiting = False
+            continue
+        if current is None:
+            continue
+        if not line.strip():
+            if waiting:
+                continue          # label alone on its line, speech follows a blank line
+            speeches.append(current)
+            current = None
+            continue
+        if DIRECTION_LINE.match(line.strip()) and not current:
+            waiting = False
+            current.append(line)  # leading direction, removed below
+            continue
+        if DIRECTION_LINE.match(line.strip()) and line.strip().startswith(("Enter", "Exit", "Exeunt", "Re-enter")):
+            speeches.append(current)
+            current = None
+            continue
+        current.append(line)
+        waiting = False
+    if current:
+        speeches.append(current)
+
+    direction = r"\[[^\]]*\]|\[[^\]\n]*$|" + DIRECTION_PAREN.pattern
+    if paren_directions:
+        direction += r"|\([^)]*\)"
+    pieces = []
+    for speech in speeches:
+        text = "\n".join(l.rstrip() for l in speech)
+        # A hyphenated compound broken across lines ("paper-" / "prisons") keeps its hyphen, not a space.
+        text = re.sub(r"(?<=[A-Za-z])-\n\s*(?=[a-z])", "-", text)
+        for part in re.split(direction, text, flags=re.M):
+            # A leading italic direction: "_In a low voice._—Where is she?"
+            part = re.sub(r"^\s*_[^_\n]+_\s*[—\-.:]*\s*", "", part)
+            plines = [l.strip() for l in part.split("\n") if l.strip()]
+            plines = [l for l in plines if not DIRECTION_LINE.match(l) or not l.startswith(("Enter", "Exit", "Exeunt", "Re-enter", "["))]
+            if plines:
+                pieces.append(plines)
+    return pieces, labels
+
+
+# Speaker labels that are roles, not names. They are not banned.
+ROLES = set("""King Queen Prince Princess Duke Duchess Earl Count Countess Lord Lady Sir Cardinal Bishop Pope Emperor
+Empress Witch Witches Ghost Clown Fool Nurse Captain Doctor Master Mistress Friar Knight Gentleman Gentlewoman
+Servant Servants Officer Officers Soldier Soldiers Sailor Sailors Messenger Page Porter Boy Girl Man Woman Old Young
+First Second Third Fourth Fifth Mrs Mr Miss Chorus Abbess Merchant Merchants Jew Turk Priest Mother Father Son
+Daughter Wife Husband Widow Maid Parson Judge Clerk Usher Jury Juryman Foreman Sergeant Lieutenant Colonel Major
+General Governor Chairman Secretary Butler Footman Parlourmaid Housemaid Cook Landlord Landlady Waiter Postman
+Bartender Blacksmith Shepherd Huntsman Murderer Murderers Lords Ladies Attendants Neighbour Neighbours""".split())
+
+
+def play_names(body, labels, title, author_name, front=""):
+    """Banned names for a play: recurring capitalised words that are not at the
+    start of a line or sentence (verse capitalises every line); the words of
+    the speaker labels, unless they are roles ("King", "Witch") or mostly used
+    in lower case; the full names behind abbreviated labels ("CORB" ->
+    Corbaccio); and the names in the cast list before the first scene."""
+    text = strip_editorial(body)
+    caps, lower = collections.Counter(), collections.Counter()
+    for line in text.split("\n"):
+        tokens = list(re.finditer(r"[A-Za-zÀ-ɏ]+", line))
+        for k, m in enumerate(tokens):
+            w = m.group(0)
+            if w[0].isupper():
+                before = line[:m.start()]
+                if k == 0 or re.search(r"[.!?:]['’”\"]?\s*$|^[\s_\[(]*$", before):
+                    continue
+                caps[w] += 1
+            else:
+                lower[w] += 1
+    names = {w for w, n in caps.items()
+             if n >= 3 and lower[w.lower()] < n * 0.2 and w not in ALWAYS_OK_CAPS and len(w) > 1 and not w.isupper()}
+    every_cap = collections.Counter(re.findall(r"\b[A-Z][a-zà-ÿ]+\b", text))
+    lower_all = collections.Counter(re.findall(r"\b[a-zà-ÿ]+\b", text))
+
+    def namelike(word):
+        return (word not in ROLES and word not in ALWAYS_OK_CAPS and word.upper() not in NOT_SPEAKERS
+                and every_cap[word] > lower_all[word.lower()])
+
+    for label in labels:
+        for w in re.findall(r"[A-Za-zÀ-ɏ]+", label):
+            w = w.capitalize()
+            if len(w) < 3 or w in ROLES or w in ALWAYS_OK_CAPS or w.upper() in NOT_SPEAKERS:
+                continue
+            if lower[w.lower()] < 3 or namelike(w):
+                names.add(w)
+            # An abbreviated label stands for the full names that start with it.
+            names.update(full for full in every_cap if full.startswith(w) and full != w and namelike(full))
+    for w in set(re.findall(r"\b[A-Z][a-zà-ÿ]{2,}\b", front)):
+        if every_cap[w] and namelike(w):
+            names.add(w)
+    for w in set(re.findall(r"\b[A-Z]{3,}\b", front)):
+        w = w.capitalize()
+        if every_cap[w] and namelike(w):
+            names.add(w)
+    for w in re.findall(r"[A-Za-zÀ-ɏ]+", title + " " + author_name):
+        if len(w) > 3 and w.lower() not in STOPWORDS:
+            names.add(w)
+            names.add(w.capitalize())
+    return names
+
+
+# Material after the play proper: epilogues (often by another writer), notes,
+# appendices and editors' glossaries. Searched for in the last 40% of the text.
+PLAY_END = re.compile(r"^\s*(EPILOGUE|Epilogue|THE END|The End|FINIS|Finis|END OF THE PLAY|NOTES|Notes|APPENDIX|GLOSSARY|FOOTNOTES)\b[.:]?\s*$", re.M)
+
+
+def cut_play_end(text):
+    m = PLAY_END.search(text, int(len(text) * 0.6))
+    return text[:m.start()] if m else text
+
+
+def is_play_verse(lines):
+    """Dramatic verse capitalises every line and keeps lines short. Some editions
+    wrap prose speeches at short widths, so prose fails one test or the other."""
+    if len(lines) < 2:
+        return False
+    capitalised = sum(1 for l in lines if re.match(r"^[“‘\"'(]?[A-Z]", l)) / len(lines)
+    return capitalised >= 0.9 and max(len(l) for l in lines) <= 66
+
+
+def play_candidates(pieces, names):
+    """Verse: 3-10 whole lines from one piece, starting a sentence at a line
+    start and ending a sentence at a line end. Prose: 1-4 whole sentences."""
+    for idx, lines in enumerate(pieces):
+        if is_play_verse(lines):
+            if any("_" in l for l in lines):
+                continue  # italic verse: songs and quoted letters
+            lines = [l.replace("_", "") for l in lines]
+            for i in range(len(lines)):
+                if not re.match(r"^[“‘\"']?[A-Z]", lines[i]):
+                    continue
+                if i > 0 and not re.search(r"[.!?][”’\"]?$", lines[i - 1]):
+                    continue
+                for j in range(i + VERSE_MIN_LINES, min(i + VERSE_MAX_LINES, len(lines)) + 1):
+                    chunk = [re.sub(r"\s+", " ", l) for l in lines[i:j]]
+                    flat = " ".join(chunk)
+                    if len(flat) > MAX_CHARS:
+                        break
+                    if not re.search(r"[.!?][”’\"]?$", chunk[-1]):
+                        continue
+                    if classify(flat, names):
+                        yield idx, "verse", "\n".join(chunk)
+        else:
+            para = re.sub(r"\s+", " ", " ".join(lines).replace("_", "")).strip()
+            sents = sentences(para)
+            for i in range(len(sents)):
+                for j in range(i + 1, min(i + 5, len(sents) + 1)):
+                    text = " ".join(sents[i:j])
+                    if len(text) > MAX_CHARS:
+                        break
+                    if classify(text, names):
+                        yield idx, "speech", text
+
+
 def excerpt_id(title, text):
     """Stable ID for an excerpt: the same work and text always give the same ID."""
     return "x" + hashlib.sha1(f"{title}\n{text}".encode("utf-8")).hexdigest()[:10]
@@ -249,14 +486,19 @@ def load_dropped():
 
 
 def choose(paras, cands):
-    """Best candidate per slice; every third slice prefers dialogue (up to MAX_DIALOGUE)."""
-    slices = collections.defaultdict(lambda: {"narration": [], "dialogue": []})
+    """Best candidate per slice. In prose works every third slice prefers dialogue
+    (up to MAX_DIALOGUE); in plays every passage is speech, so each slice simply
+    takes its best verse or prose passage."""
+    slices = collections.defaultdict(lambda: collections.defaultdict(list))
     for idx, kind, t in cands:
         slices[idx * EXCERPTS_PER_WORK // len(paras)][kind].append(t)
     chosen, dialogue = [], 0
     for s in sorted(slices):
         pools = slices[s]
-        if s % 3 == 1 and dialogue < MAX_DIALOGUE and pools["dialogue"]:
+        if pools["verse"] or pools["speech"]:
+            best = max(((k, t) for k in ("verse", "speech") for t in pools[k]), key=lambda kt: style_score(kt[1]))
+            chosen.append(best)
+        elif s % 3 == 1 and dialogue < MAX_DIALOGUE and pools["dialogue"]:
             chosen.append(("dialogue", max(pools["dialogue"], key=style_score)))
             dialogue += 1
         elif pools["narration"]:
@@ -302,19 +544,30 @@ def main():
         except ValueError as err:
             errors.append(f"{w['title']}: {err}")
             continue
-        paras = list(paragraphs(text))
-        names = Names(banned_words(paras, w["title"], a["display_name"]))
-        cands = [(idx, kind, t) for idx, kind, t in candidates(paras, names)
-                 if excerpt_id(w["title"], t) not in dropped]
+        if w.get("form") == "play":
+            text = cut_play_end(text)
+            paras, labels = speech_pieces(text)
+            full = strip_gutenberg((here / "cache" / f"pg{w['pg_ids'].split()[0]}.txt").read_text(encoding="utf-8-sig"))
+            front = full[:full.find(w["start_marker"])] if w.get("start_marker") else ""
+            names = Names(play_names(text, labels, w["title"], a["display_name"], front))
+            found = play_candidates(paras, names)
+        else:
+            paras = list(paragraphs(text))
+            names = Names(banned_words(paras, w["title"], a["display_name"]))
+            found = candidates(paras, names)
+        cands = [(idx, kind, t) for idx, kind, t in found if excerpt_id(w["title"], t) not in dropped]
+        if not paras:
+            errors.append(f"{w['title']}: no text found")
+            continue
         chosen = choose(paras, cands)
         work_id = f"w{n + 1}"
         out_works.append({"id": work_id, "author_id": a["author_id"], "title": w["title"],
-                          "published": w["pub_display"], "note": w["pub_note"],
+                          "published": w["pub_display"], "note": w["pub_note"], "form": w.get("form") or "novel",
                           "gutenberg_ids": w["pg_ids"].split()})
         for kind, t in chosen:
             out_excerpts.append({"id": excerpt_id(w["title"], t), "work_id": work_id, "kind": kind, "text": t})
         report.append((w["title"], len(paras), len(cands), len(chosen),
-                       sum(1 for kind, _ in chosen if kind == "dialogue")))
+                       sum(1 for kind, _ in chosen if kind in ("dialogue", "verse"))))
 
     data = {"authors": out_authors, "works": out_works, "excerpts": out_excerpts}
     # Written as a script so the site also works when opened straight from disk (file://).
@@ -322,7 +575,7 @@ def main():
     dest.write_text("window.QUIZ_DATA = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     for title, p, c, k, d in report:
         flag = "  <-- few excerpts" if k < EXCERPTS_PER_WORK else ""
-        print(f"{title[:40]:40} paragraphs {p:5}  candidates {c:6}  kept {k:2} (dialogue {d}){flag}")
+        print(f"{title[:40]:40} pieces {p:5}  candidates {c:6}  kept {k:2} (dialogue/verse {d}){flag}")
     for e in errors:
         print("ERROR", e)
     if errors:
