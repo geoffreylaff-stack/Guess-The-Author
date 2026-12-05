@@ -5,10 +5,42 @@ itself but permits mirrors; we use the PGLAF mirror and wait between requests.
 Files are cached in build/cache/ (git-ignored) and never re-downloaded.
 Also fetches the Gutenberg catalog CSV (used to look up IDs and author dates).
 """
-import csv, pathlib, time, urllib.request
+import csv, pathlib, time, urllib.error, urllib.request
 
 MIRROR = "https://gutenberg.pglaf.org/cache/epub/{id}/pg{id}.txt"
 DELAY_SECONDS = 2
+# Some books are missing from the mirror's cache/ tree. Its main tree keeps them at
+# 1/4/7/1473/1473-0.txt (UTF-8), 1473-8.txt (Latin-1) or 1473.txt (ASCII or Latin-1).
+TREE = "https://gutenberg.pglaf.org/{dirs}/{id}/{id}{suffix}.txt"
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "guess-the-author-build/0.1"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return resp.read()
+
+
+def download(pg_id):
+    """The ebook's text, decoded, from the cache tree or else the main tree."""
+    try:
+        return fetch(MIRROR.format(id=pg_id)).decode("utf-8")
+    except urllib.error.HTTPError as err:
+        if err.code != 404:
+            raise
+    dirs = "/".join(pg_id[:-1]) if len(pg_id) > 1 else "0"
+    for suffix, encoding in (("-0", "utf-8"), ("-8", "latin-1"), ("", "latin-1")):
+        time.sleep(DELAY_SECONDS)
+        try:
+            raw = fetch(TREE.format(dirs=dirs, id=pg_id, suffix=suffix))
+        except urllib.error.HTTPError as err:
+            if err.code == 404:
+                continue
+            raise
+        try:
+            return raw.decode("utf-8")
+        except UnicodeDecodeError:
+            return raw.decode(encoding)
+    raise SystemExit(f"ebook {pg_id} not found on the mirror")
 here = pathlib.Path(__file__).parent
 cache = here / "cache"
 cache.mkdir(exist_ok=True)
@@ -42,8 +74,6 @@ for pg_id in ids:
     dest = cache / f"pg{pg_id}.txt"
     if dest.exists():
         continue
-    req = urllib.request.Request(MIRROR.format(id=pg_id), headers={"User-Agent": "guess-the-author-build/0.1"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        dest.write_bytes(resp.read())
+    dest.write_text(download(pg_id), encoding="utf-8")
     print("fetched", pg_id, dest.stat().st_size)
     time.sleep(DELAY_SECONDS)

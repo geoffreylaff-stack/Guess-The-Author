@@ -25,8 +25,10 @@ The quiz data (`docs/data/quiz.js`) is generated once, offline, by the scripts i
    English or credits a translator. (This check relies on Gutenberg's credits; a translation with
    no credited translator would not be caught, so check new works by hand too.) Gutenberg's
    [robot-access policy](https://www.gutenberg.org/policy/robot_access.html) forbids automated
-   access to www.gutenberg.org itself but permits mirrors and catalog downloads. Downloads are
-   cached in `build/cache/` (not committed) and never fetched twice.
+   access to www.gutenberg.org itself but permits mirrors and catalog downloads. Some books are
+   missing from the mirror's `cache/` tree; for those the script falls back to the mirror's main
+   tree (`1/4/7/1473/1473-0.txt`, then `-8.txt`, then `.txt`). Downloads are cached in
+   `build/cache/` (not committed) and never fetched twice.
 2. **`verify_wikidata.py`** cross-checks each work's publication year, and each author's birth and
    death years, against Wikidata. It matches books by their Gutenberg ebook number (Wikidata
    property P2034) and writes `wikidata_check.csv` for review.
@@ -55,7 +57,9 @@ rejected if it:
   quotation opens and closes inside the passage;
 - comes from verse or a chapter epigraph (often written by someone else);
 - is mostly non-English, or contains headings, footnotes or illustration markers. A footnote's own text
-  (a paragraph starting "{4}" or "[4]", and any indented paragraphs that continue it) is never quoted;
+  (a paragraph starting "{4}" or "[4]", and any indented paragraphs that continue it) is never quoted.
+  Reference marks inside a passage ("[16]", page numbers such as "{203}", lettered notes such as
+  "{51a}") are removed;
 - contains a racial or ethnic slur. This is an editorial choice; the passages are period text.
 
 Each book is divided into 25 equal slices, and the best passage is taken from each slice. Every

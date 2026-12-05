@@ -2362,8 +2362,8 @@ window.QUIZ_DATA = {
    "id": "w145",
    "author_id": "apoe",
    "title": "The Fall of the House of Usher",
-   "published": "1839",
-   "note": "",
+   "published": "1840",
+   "note": "first printed in a magazine, 1839",
    "form": "novel",
    "gutenberg_ids": [
     "932"
@@ -2385,7 +2385,7 @@ window.QUIZ_DATA = {
    "author_id": "abierce",
    "title": "Can Such Things Be?",
    "published": "1893",
-   "note": "",
+   "note": "first edition 1893; quoted from the revised collected edition of 1909, whose contents differ",
    "form": "novel",
    "gutenberg_ids": [
     "4366"
@@ -2451,7 +2451,7 @@ window.QUIZ_DATA = {
    "author_id": "airving",
    "title": "The Sketch Book of Geoffrey Crayon, Gent.",
    "published": "1820",
-   "note": "issued in parts, 1819–20",
+   "note": "issued in parts, 1819–20; quoted from Irving's revised edition of 1848",
    "form": "novel",
    "gutenberg_ids": [
     "2048"
@@ -2506,7 +2506,7 @@ window.QUIZ_DATA = {
    "author_id": "acentlivre",
    "title": "The Busie Body",
    "published": "1709",
-   "note": "",
+   "note": "first performed 1709",
    "form": "play",
    "gutenberg_ids": [
     "16740"
@@ -2517,7 +2517,7 @@ window.QUIZ_DATA = {
    "author_id": "agranvillebarker",
    "title": "Waste",
    "published": "1909",
-   "note": "",
+   "note": "privately performed 1907; this is the original text, not the 1926 revision",
    "form": "play",
    "gutenberg_ids": [
     "15788"
@@ -2527,7 +2527,7 @@ window.QUIZ_DATA = {
    "id": "w160",
    "author_id": "afitch",
    "title": "The Climbers",
-   "published": "1906",
+   "published": "1905",
    "note": "first performed 1901",
    "form": "play",
    "gutenberg_ids": [
@@ -2550,10 +2550,726 @@ window.QUIZ_DATA = {
    "author_id": "agilbert",
    "title": "H.M.S. Pinafore",
    "published": "1878",
-   "note": "",
+   "note": "first performed 1878",
    "form": "play",
    "gutenberg_ids": [
     "808"
+   ]
+  },
+  {
+   "id": "w163",
+   "author_id": "aswift",
+   "title": "A Tale of a Tub",
+   "published": "1704",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "4737"
+   ]
+  },
+  {
+   "id": "w164",
+   "author_id": "asterne",
+   "title": "A Sentimental Journey",
+   "published": "1768",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "804"
+   ]
+  },
+  {
+   "id": "w165",
+   "author_id": "ashelley",
+   "title": "The Last Man",
+   "published": "1826",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "18247"
+   ]
+  },
+  {
+   "id": "w166",
+   "author_id": "ascott",
+   "title": "Waverley",
+   "published": "1814",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "5998"
+   ]
+  },
+  {
+   "id": "w167",
+   "author_id": "athackeray",
+   "title": "The History of Henry Esmond",
+   "published": "1852",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "2511"
+   ]
+  },
+  {
+   "id": "w168",
+   "author_id": "astoker",
+   "title": "The Snake's Pass",
+   "published": "1890",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "68966"
+   ]
+  },
+  {
+   "id": "w169",
+   "author_id": "aalcott",
+   "title": "Little Men",
+   "published": "1871",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "2788"
+   ]
+  },
+  {
+   "id": "w170",
+   "author_id": "acrane",
+   "title": "Maggie: A Girl of the Streets",
+   "published": "1893",
+   "note": "quoted from Crane's revised text of 1896",
+   "form": "novel",
+   "gutenberg_ids": [
+    "447"
+   ]
+  },
+  {
+   "id": "w171",
+   "author_id": "achopin",
+   "title": "Bayou Folk",
+   "published": "1894",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "46650"
+   ]
+  },
+  {
+   "id": "w172",
+   "author_id": "afarquhar",
+   "title": "The Recruiting Officer",
+   "published": "1706",
+   "note": "first performed 1706",
+   "form": "play",
+   "gutenberg_ids": [
+    "37012"
+   ]
+  },
+  {
+   "id": "w173",
+   "author_id": "asheridan",
+   "title": "The Critic",
+   "published": "1781",
+   "note": "first performed 1779",
+   "form": "play",
+   "gutenberg_ids": [
+    "7108"
+   ]
+  },
+  {
+   "id": "w174",
+   "author_id": "apinero",
+   "title": "Trelawny of the 'Wells'",
+   "published": "1898",
+   "note": "first performed 1898",
+   "form": "play",
+   "gutenberg_ids": [
+    "47561"
+   ]
+  },
+  {
+   "id": "w175",
+   "author_id": "arichardson",
+   "title": "Clarissa",
+   "published": "1748",
+   "note": "published in instalments, 1747–48",
+   "form": "novel",
+   "gutenberg_ids": [
+    "9296",
+    "9798",
+    "9881",
+    "10462",
+    "10799",
+    "11364",
+    "11889",
+    "12180",
+    "12398"
+   ]
+  },
+  {
+   "id": "w176",
+   "author_id": "asmollett",
+   "title": "Roderick Random",
+   "published": "1748",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "4085"
+   ]
+  },
+  {
+   "id": "w177",
+   "author_id": "aburney",
+   "title": "Cecilia",
+   "published": "1782",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "6346",
+    "7146",
+    "7152"
+   ]
+  },
+  {
+   "id": "w178",
+   "author_id": "awalpole",
+   "title": "Hieroglyphic Tales",
+   "published": "1785",
+   "note": "privately printed; published 1798",
+   "form": "novel",
+   "gutenberg_ids": [
+    "14098"
+   ]
+  },
+  {
+   "id": "w179",
+   "author_id": "aradcliffe",
+   "title": "The Romance of the Forest",
+   "published": "1791",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "64701"
+   ]
+  },
+  {
+   "id": "w180",
+   "author_id": "aedgeworth",
+   "title": "The Absentee",
+   "published": "1812",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "1473"
+   ]
+  },
+  {
+   "id": "w181",
+   "author_id": "ameredith",
+   "title": "The Ordeal of Richard Feverel",
+   "published": "1859",
+   "note": "quoted from a later text; Meredith condensed the opening chapters in 1878",
+   "form": "novel",
+   "gutenberg_ids": [
+    "4412"
+   ]
+  },
+  {
+   "id": "w182",
+   "author_id": "agissing",
+   "title": "The Odd Women",
+   "published": "1893",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "4313"
+   ]
+  },
+  {
+   "id": "w183",
+   "author_id": "abutler",
+   "title": "Erewhon",
+   "published": "1872",
+   "note": "quoted from Butler's revised and enlarged text of 1901",
+   "form": "novel",
+   "gutenberg_ids": [
+    "1906"
+   ]
+  },
+  {
+   "id": "w184",
+   "author_id": "abraddon",
+   "title": "Aurora Floyd",
+   "published": "1863",
+   "note": "serialized 1862–63",
+   "form": "novel",
+   "gutenberg_ids": [
+    "48020",
+    "48021",
+    "48022"
+   ]
+  },
+  {
+   "id": "w185",
+   "author_id": "alefanu",
+   "title": "Carmilla",
+   "published": "1872",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "10007"
+   ]
+  },
+  {
+   "id": "w186",
+   "author_id": "ahaggard",
+   "title": "She",
+   "published": "1887",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "3155"
+   ]
+  },
+  {
+   "id": "w187",
+   "author_id": "ajerome",
+   "title": "Three Men on the Bummel",
+   "published": "1900",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "2183"
+   ]
+  },
+  {
+   "id": "w188",
+   "author_id": "achesterton",
+   "title": "The Innocence of Father Brown",
+   "published": "1911",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "204"
+   ]
+  },
+  {
+   "id": "w189",
+   "author_id": "abennett",
+   "title": "Clayhanger",
+   "published": "1910",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "21249"
+   ]
+  },
+  {
+   "id": "w190",
+   "author_id": "aford",
+   "title": "Some Do Not...",
+   "published": "1924",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "64248"
+   ]
+  },
+  {
+   "id": "w191",
+   "author_id": "amaugham",
+   "title": "The Moon and Sixpence",
+   "published": "1919",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "222"
+   ]
+  },
+  {
+   "id": "w192",
+   "author_id": "awodehouse",
+   "title": "The Inimitable Jeeves",
+   "published": "1923",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "59254"
+   ]
+  },
+  {
+   "id": "w193",
+   "author_id": "abuchan",
+   "title": "Greenmantle",
+   "published": "1916",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "559"
+   ]
+  },
+  {
+   "id": "w194",
+   "author_id": "agrahame",
+   "title": "The Golden Age",
+   "published": "1895",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "291"
+   ]
+  },
+  {
+   "id": "w195",
+   "author_id": "aburnett",
+   "title": "A Little Princess",
+   "published": "1905",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "146"
+   ]
+  },
+  {
+   "id": "w196",
+   "author_id": "acooper",
+   "title": "The Deerslayer",
+   "published": "1841",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "3285"
+   ]
+  },
+  {
+   "id": "w197",
+   "author_id": "astowe",
+   "title": "The Minister's Wooing",
+   "published": "1859",
+   "note": "serialized 1858–59",
+   "form": "novel",
+   "gutenberg_ids": [
+    "47958"
+   ]
+  },
+  {
+   "id": "w198",
+   "author_id": "ahowells",
+   "title": "A Hazard of New Fortunes",
+   "published": "1890",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "4600"
+   ]
+  },
+  {
+   "id": "w199",
+   "author_id": "adreiser",
+   "title": "Jennie Gerhardt",
+   "published": "1911",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "28988"
+   ]
+  },
+  {
+   "id": "w200",
+   "author_id": "anorris",
+   "title": "The Octopus",
+   "published": "1901",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "268"
+   ]
+  },
+  {
+   "id": "w201",
+   "author_id": "asinclair",
+   "title": "Oil!",
+   "published": "1927",
+   "note": "serialized 1926–27",
+   "form": "novel",
+   "gutenberg_ids": [
+    "70379"
+   ]
+  },
+  {
+   "id": "w202",
+   "author_id": "alewis",
+   "title": "Babbitt",
+   "published": "1922",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "1156"
+   ]
+  },
+  {
+   "id": "w203",
+   "author_id": "atarkington",
+   "title": "Alice Adams",
+   "published": "1921",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "980"
+   ]
+  },
+  {
+   "id": "w204",
+   "author_id": "aglasgow",
+   "title": "Virginia",
+   "published": "1913",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "26316"
+   ]
+  },
+  {
+   "id": "w205",
+   "author_id": "achesnutt",
+   "title": "The House Behind the Cedars",
+   "published": "1900",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "472"
+   ]
+  },
+  {
+   "id": "w206",
+   "author_id": "adunbar",
+   "title": "The Uncalled",
+   "published": "1898",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "25171"
+   ]
+  },
+  {
+   "id": "w207",
+   "author_id": "ahemingway",
+   "title": "A Farewell to Arms",
+   "published": "1929",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "75201"
+   ]
+  },
+  {
+   "id": "w208",
+   "author_id": "apoe",
+   "title": "The Narrative of Arthur Gordon Pym",
+   "published": "1838",
+   "note": "opening chapters printed in a magazine, 1837",
+   "form": "novel",
+   "gutenberg_ids": [
+    "51060"
+   ]
+  },
+  {
+   "id": "w209",
+   "author_id": "aohenry",
+   "title": "Cabbages and Kings",
+   "published": "1904",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "2777"
+   ]
+  },
+  {
+   "id": "w210",
+   "author_id": "abierce",
+   "title": "In the Midst of Life",
+   "published": "1909",
+   "note": "first collected as Tales of Soldiers and Civilians (dated 1891); quoted from Bierce's revised collected edition of 1909",
+   "form": "novel",
+   "gutenberg_ids": [
+    "13334"
+   ]
+  },
+  {
+   "id": "w211",
+   "author_id": "asaki",
+   "title": "Beasts and Super-Beasts",
+   "published": "1914",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "269"
+   ]
+  },
+  {
+   "id": "w212",
+   "author_id": "amansfield",
+   "title": "Bliss, and Other Stories",
+   "published": "1920",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "44385"
+   ]
+  },
+  {
+   "id": "w213",
+   "author_id": "ajewett",
+   "title": "Deephaven",
+   "published": "1877",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "15985"
+   ]
+  },
+  {
+   "id": "w214",
+   "author_id": "agilman",
+   "title": "What Diantha Did",
+   "published": "1910",
+   "note": "serialized 1909–10",
+   "form": "novel",
+   "gutenberg_ids": [
+    "3016"
+   ]
+  },
+  {
+   "id": "w215",
+   "author_id": "aanderson",
+   "title": "Poor White",
+   "published": "1920",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "7414"
+   ]
+  },
+  {
+   "id": "w216",
+   "author_id": "airving",
+   "title": "Tales of a Traveller",
+   "published": "1824",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "13514"
+   ]
+  },
+  {
+   "id": "w217",
+   "author_id": "aschreiner",
+   "title": "Trooper Peter Halket of Mashonaland",
+   "published": "1897",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "1431"
+   ]
+  },
+  {
+   "id": "w218",
+   "author_id": "afranklin",
+   "title": "Some Everyday Folk and Dawn",
+   "published": "1909",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "21659"
+   ]
+  },
+  {
+   "id": "w219",
+   "author_id": "amontgomery",
+   "title": "The Blue Castle",
+   "published": "1926",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "67979"
+   ]
+  },
+  {
+   "id": "w220",
+   "author_id": "aleacock",
+   "title": "Arcadian Adventures with the Idle Rich",
+   "published": "1914",
+   "note": "",
+   "form": "novel",
+   "gutenberg_ids": [
+    "4020"
+   ]
+  },
+  {
+   "id": "w221",
+   "author_id": "acentlivre",
+   "title": "The Stolen Heiress",
+   "published": "1703",
+   "note": "first performed 1702",
+   "form": "play",
+   "gutenberg_ids": [
+    "36234"
+   ]
+  },
+  {
+   "id": "w222",
+   "author_id": "agranvillebarker",
+   "title": "The Voysey Inheritance",
+   "published": "1909",
+   "note": "first performed 1905",
+   "form": "play",
+   "gutenberg_ids": [
+    "35640"
+   ]
+  },
+  {
+   "id": "w223",
+   "author_id": "afitch",
+   "title": "The Girl with the Green Eyes",
+   "published": "1905",
+   "note": "first performed 1902",
+   "form": "play",
+   "gutenberg_ids": [
+    "19101"
+   ]
+  },
+  {
+   "id": "w224",
+   "author_id": "ajones",
+   "title": "Michael and His Lost Angel",
+   "published": "1896",
+   "note": "first performed 1896",
+   "form": "play",
+   "gutenberg_ids": [
+    "47331"
+   ]
+  },
+  {
+   "id": "w225",
+   "author_id": "agilbert",
+   "title": "The Mikado",
+   "published": "1885",
+   "note": "first performed 1885",
+   "form": "play",
+   "gutenberg_ids": [
+    "808"
+   ]
+  },
+  {
+   "id": "w226",
+   "author_id": "adryden",
+   "title": "Marriage A-la-Mode",
+   "published": "1673",
+   "note": "first performed 1672",
+   "form": "play",
+   "gutenberg_ids": [
+    "15349"
    ]
   }
  ],
@@ -25831,6 +26547,9228 @@ window.QUIZ_DATA = {
    "work_id": "w162",
    "kind": "speech",
    "text": "She is the figurehead of my ship of life—the bright beacon that guides me into my port of happiness—that the rarest, the purest gem that ever sparkled on a poor but worthy fellow's trusting brow!"
+  },
+  {
+   "id": "xb3ca3a1e4c",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "It is certain that in their own nature they were light enough to swim upon the surface for all eternity; therefore, the fault is in him who tied weights so heavy to their heels as to depress them to the centre. Is their very essence destroyed? Who has annihilated them?"
+  },
+  {
+   "id": "x920059b4c0",
+   "work_id": "w163",
+   "kind": "dialogue",
+   "text": "This parable was immediately mythologised; the Whale was interpreted to be Hobbes’s “Leviathan,” which tosses and plays with all other schemes of religion and government, whereof a great many are hollow, and dry, and empty, and noisy, and wooden, and given to rotation."
+  },
+  {
+   "id": "x630f92e094",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "I am just come from perusing some hundreds of prefaces, wherein the authors do at the very beginning address the gentle reader concerning this enormous grievance. Of these I have preserved a few examples, and shall set them down as near as my memory has been able to retain them."
+  },
+  {
+   "id": "x0e430fd35c",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "Now, I do here once for all declare, that in every encounter of this nature through the following treatise the form aforesaid is implied, which I mention to save the trouble of repeating it on so many occasions."
+  },
+  {
+   "id": "x8eab6d580f",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "For as to the Bar, though it be compounded of the same matter and designed for the same use, it cannot, however, be well allowed the honour of a fourth, by reason of its level or inferior situation exposing it to perpetual interruption from collaterals."
+  },
+  {
+   "id": "x97b69a37ea",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "This point, God knows, is very far from being fixed at present, for we are ready to produce a catalogue of some thousands which in all common justice ought to be entitled to our fraternity, but by the revolted and newfangled writers most perfidiously ascribed to the others."
+  },
+  {
+   "id": "xc655598722",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "This unknown author hath so exhausted the subject, that a penetrating reader will easily discover whatever has been written since upon that dispute to be little more than repetition. An abstract of this treatise has been lately published by a worthy member of our society."
+  },
+  {
+   "id": "x3bacb4ece3",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "The three brothers had acquired forty other qualifications of the like stamp too tedious to recount, and by consequence were justly reckoned the most accomplished persons in town. But all would not suffice, and the ladies aforesaid continued still inflexible."
+  },
+  {
+   "id": "x94c1e4ec7c",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "This another of the brothers disliked, because of that epithet silver, which could not, he humbly conceived, in propriety of speech be reasonably applied to a broom-stick; but it was replied upon him that this epithet was understood in a mythological and allegorical sense."
+  },
+  {
+   "id": "x6ae9b77af1",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "Now, if I can clearly make out, on the contrary, that the most ancient writers have particularly described both the person and the office of a true critic agreeable to the definition laid down by me, their grand objection—from the silence of authors—will fall to the ground."
+  },
+  {
+   "id": "x2b1560802b",
+   "work_id": "w163",
+   "kind": "dialogue",
+   "text": "A certain author, whose works have many ages since been entirely lost, does in his fifth book and eighth chapter say of critics that “their writings are the mirrors of learning.”"
+  },
+  {
+   "id": "xe56ec2ec3c",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "He must also duly confine his two eyes to the same object, and by no means break wind at both ends together without manifest occasion. These prescriptions diligently observed, the worms would void insensibly by perspiration ascending through the brain."
+  },
+  {
+   "id": "xbab8e28f7f",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "Though some who pretended to observe them curiously doubted the breed had not been kept entirely chaste, because they had degenerated from their ancestors in some qualities, and had acquired others very extraordinary, but a foreign mixture."
+  },
+  {
+   "id": "xd56832c6cf",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "The method he proposed was by a certain curious receipt, a nostrum, which after his untimely death I found among his papers, and do here, out of my great affection to the modern learned, present them with it, not doubting it may one day encourage some worthy undertaker."
+  },
+  {
+   "id": "x856b053bae",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "We freely acknowledge him to be the inventor of the compass, of gunpowder, and the circulation of the blood; but I challenge any of his admirers to show me in all his writings a complete account of the spleen."
+  },
+  {
+   "id": "xdb9b48d675",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "But after all that can be objected by these supercilious censors, it is manifest the society of writers would quickly be reduced to a very inconsiderable number if men were put upon making books with the fatal confinement of delivering nothing beyond what is to the purpose."
+  },
+  {
+   "id": "x161a6b8bbc",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "The whole course of things being thus entirely changed between us and the ancients, and the moderns wisely sensible of it, we of this age have discovered a shorter and more prudent method to become scholars and wits, without the fatigue of reading or of thinking."
+  },
+  {
+   "id": "x5605d80baa",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "For this reason the philosophers among them did in their schools deliver to their pupils all their doctrines and opinions by eructation, wherein they had acquired a wonderful eloquence, and of incredible variety."
+  },
+  {
+   "id": "x7e906c7d79",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "Of such mighty consequence is it where those exhalations fix, and of so little from whence they proceed. The same spirits which in their superior progress would conquer a kingdom descending upon the anus, conclude in a fistula."
+  },
+  {
+   "id": "x6fbfb9f52e",
+   "work_id": "w163",
+   "kind": "dialogue",
+   "text": "If you approach his grate in his familiar intervals, “Sir,” says he, “give me a penny and I’ll sing you a song; but give me the penny first” (hence comes the common saying and commoner practice of parting with money for a song)."
+  },
+  {
+   "id": "x724dee1627",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "If the reader fairly considers the strength of what I have advanced in the foregoing section, I am convinced it will produce a wonderful revolution in his notions and opinions, and he will be abundantly better prepared to receive and to relish the concluding part of this miraculous treatise."
+  },
+  {
+   "id": "x54d5815762",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "I shall therefore be extremely careful and exact in recounting such material passages of this nature as I have been able to collect either from undoubted tradition or indefatigable reading, and shall describe them as graphically as it is possible, and as far as notions of that height and latitude can be brought within the compass of a pen."
+  },
+  {
+   "id": "xedd148732d",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "He was also the first in these kingdoms who began to improve the Spanish accomplishment of braying; and having large ears perpetually exposed and erected, he carried his art to such a perfection, that it was a point of great difficulty to distinguish either by the view or the sound between the original and the copy."
+  },
+  {
+   "id": "xf897f201d0",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "And when he had by such earnest solicitations made a shift to procure a basting sufficient to swell up his fancy and his sides, he would return home extremely comforted, and full of terrible accounts of what he had undergone for the public good."
+  },
+  {
+   "id": "x7178113167",
+   "work_id": "w163",
+   "kind": "narration",
+   "text": "This I mention, because I am wonderfully well acquainted with the present relish of courteous readers, and have often observed, with singular pleasure, that a fly driven from a honey-pot will immediately, with very good appetite, alight and finish his meal on an excrement."
+  },
+  {
+   "id": "xf9c72f07d1",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "IT must have been observed by many a peripatetic philosopher, That nature has set up by her own unquestionable authority certain boundaries and fences to circumscribe the discontent of man; she has effected her purpose in the quietest and easiest manner by laying him under almost insuperable obligations to work out his ease, and to sustain his sufferings at home."
+  },
+  {
+   "id": "x2210aaa1fd",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "There is a fourth class, but their number is so small that they would not deserve a distinction, were it not necessary in a work of this nature to observe the greatest precision and nicety, to avoid a confusion of character."
+  },
+  {
+   "id": "x3d16ca92e7",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "When the situation is what we would wish, nothing is so ill-timed as to hint at the circumstances which make it so: you thank Fortune, continued she—you had reason—the heart knew it, and was satisfied; and who but an English philosopher would have sent notice of it to the brain to reverse the judgment?"
+  },
+  {
+   "id": "x296349e8de",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "I HAD never quitted the lady’s hand all this time, and had held it so long, that it would have been indecent to have let it go, without first pressing it to my lips: the blood and spirits, which had suffered a revulsion from her, crowded back to her as I did it."
+  },
+  {
+   "id": "xb5c8dc77b3",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "I should as soon think of making a genteel suit of clothes out of remnants:—and to do it—pop—at first sight, by declaration—is submitting the offer, and themselves with it, to be sifted with all their pours and contres, by an unheated mind."
+  },
+  {
+   "id": "xa80b7351ec",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "A poor tatter’d soul, without a shirt on, instantly withdrew his claim, by retiring two steps out of the circle, and making a disqualifying bow on his part. Had the whole parterre cried out, Place aux dames, with one voice, it would not have conveyed the sentiment of a deference for the sex with half the effect."
+  },
+  {
+   "id": "xc74a497ecd",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "He said, heaven had accepted the conditions; and that he had set out from his cottage with this poor creature, who had been a patient partner of his journey;—that it had eaten the same bread with him all the way, and was unto him as a friend."
+  },
+  {
+   "id": "x58f0249273",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "To see her weep! and, though I cannot dry up the fountain of her tears, what an exquisite sensation is there still left, in wiping them away from off the cheeks of the first and fairest of women, as I’m sitting with my handkerchief in my hand in silence the whole night beside her?"
+  },
+  {
+   "id": "xde418445b9",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "I own my first sensations, as soon as I was left solitary and alone in my own chamber in the hotel, were far from being so flattering as I had prefigured them."
+  },
+  {
+   "id": "x61e0f90da2",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "I think I can see the precise and distinguishing marks of national characters more in these nonsensical minutiæ than in the most important matters of state; where great men of all nations talk and stalk so much alike, that I would not give ninepence to choose amongst them."
+  },
+  {
+   "id": "x0b37c75378",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "The old officer was reading attentively a small pamphlet, it might be the book of the opera, with a large pair of spectacles. As soon as I sat down, he took his spectacles off, and putting them into a shagreen case, return’d them and the book into his pocket together."
+  },
+  {
+   "id": "xbadd7fbe47",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "It was a small tribute, I told her, which I could not avoid paying to virtue, and would not be mistaken in the person I had been rendering it to for the world;—but I see innocence, my dear, in your face,—and foul befall the man who ever lays a snare in its way!"
+  },
+  {
+   "id": "xce5727544e",
+   "work_id": "w164",
+   "kind": "dialogue",
+   "text": "I was interrupted in the heyday of this soliloquy, with a voice which I took to be of a child, which complained “it could not get out.”—I look’d up and down the passage, and seeing neither man, woman, nor child, I went out without farther attention."
+  },
+  {
+   "id": "xcc310a5ae3",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "THE bird in his cage pursued me into my room; I sat down close to my table, and leaning my head upon my hand, I began to figure to myself the miseries of confinement. I was in a right frame for it, and so I gave full scope to my imagination."
+  },
+  {
+   "id": "xc5e90ddac1",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "The Marquis and his whole family embarked the next day for Martinico, and in about nineteen or twenty years of successful application to business, with some unlook’d for bequests from distant branches of his house, return home to reclaim his nobility, and to support it."
+  },
+  {
+   "id": "xecaa3bb03e",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "I have something within me which cannot bear the shock of the least indecent insinuation: in the sportability of chit-chat I have often endeavoured to conquer it, and with infinite pain have hazarded a thousand things to a dozen of the sex together,—the least of which I could not venture to a single one to gain heaven."
+  },
+  {
+   "id": "x71a989f148",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "Mais vous plaisantez, said he, correcting his exclamation.—I laid my hand upon my breast, and with earnest gravity assured him it was my most settled opinion."
+  },
+  {
+   "id": "x8706641c61",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "If there is not a fund of honest gullibility in man, so much the worse;—my heart relented, and I gave up my second resolution as quietly as the first.—Why should I chastise one for the trespass of another?"
+  },
+  {
+   "id": "xe48064ecbd",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "Happy people! that once a week at least are sure to lay down all your cares together, and dance and sing and sport away the weights of grievance, which bow down the spirit of other nations to the earth."
+  },
+  {
+   "id": "x2b03d25310",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "At the end of it, towards the theatre, ’tis lighted by a small candle, the light of which is almost lost before you get half-way down, but near the door—’tis more for ornament than use: you see it as a fixed star of the least magnitude; it burns,—but does little good to the world, that we know of."
+  },
+  {
+   "id": "x3441288e45",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "The contest betwixt them and the poor supplicant was no more;—it was continued betwixt themselves, which of the two should give the twelve-sous piece in charity;—and, to end the dispute, they both gave it together, and the man went away."
+  },
+  {
+   "id": "x3c0b7df9e8",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "The story he had told of that disordered maid affected me not a little in the reading; but when I got within the neighbourhood where she lived, it returned so strong into the mind, that I could not resist an impulse which prompted me to go half a league out of the road, to the village where her parents dwelt, to enquire after her."
+  },
+  {
+   "id": "x1fc415ef91",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "It was not till the middle of the second dance, when, from some pauses in the movements, wherein they all seemed to look up, I fancied I could distinguish an elevation of spirit different from that which is the cause or the effect of simple jollity."
+  },
+  {
+   "id": "x84b353f2df",
+   "work_id": "w164",
+   "kind": "narration",
+   "text": "As there was no other bed-chamber in the house, the hostess,—without much nicety, led them into mine, telling them, as she usher’d them in, that there was nobody in it but an English gentleman;—that there were two good beds in it, and a closet within the room which held another."
+  },
+  {
+   "id": "x15a7859189",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "Our curiosity and enthusiasm were excited by this circumstance, and we insisted upon attempting the passage. As is usually the case in the prosecution of such enterprizes, the difficulties decreased on examination."
+  },
+  {
+   "id": "x7fead3ba03",
+   "work_id": "w165",
+   "kind": "dialogue",
+   "text": "This spirit gave a tone of irresistible persuasion to his intercourse with others, so that he seemed like an inspired musician, who struck, with unerring skill, the “lyre of mind,” and produced thence divine harmony."
+  },
+  {
+   "id": "x4246ca4155",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "He must have been astonished at our conclave, disturbed by it I should have thought; but nothing of this appeared; he saluted my companions, and addressed me with a cordial greeting."
+  },
+  {
+   "id": "xea8735ffa4",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "The nature of riches and influence forcibly confined the list of candidates to a few of the wealthiest; and it was much to be feared, that the ill-humour and contention generated by this triennial struggle, would counterbalance its advantages in impartial eyes."
+  },
+  {
+   "id": "x154ff4cec1",
+   "work_id": "w165",
+   "kind": "dialogue",
+   "text": "Surely the glorious twins of Latona were not more welcome, when, in the infancy of the world, they were brought forth to beautify and enlighten this “sterile promontory,” than were this angelic pair to my lowly dwelling and grateful heart."
+  },
+  {
+   "id": "x0a04723fb1",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "Her expectations had been strongly excited; she had urged nothing against our project, on the contrary, she was evidently pleased by it; but its evident ill success changed the current of her ideas."
+  },
+  {
+   "id": "x63c7d0e137",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "But her rights with regard to him, and her cherished independence, should not be injured by the idea of interest, or the intervention of the complicated feelings attendant on pecuniary obligation, and the relative situations of the benefactor, and benefited."
+  },
+  {
+   "id": "x161e3c71c8",
+   "work_id": "w165",
+   "kind": "dialogue",
+   "text": "“To my task,” she continued mentally, “my guests must not perceive the reality, either as it regards him or me. I obey; they shall not, though I die the moment they are gone. They shall behold the antipodes of what is real—for I will appear to live—while I am—dead.”"
+  },
+  {
+   "id": "x56aa0d0072",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "My productions however were sufficiently unpretending; they were confined to the biography of favourite historical characters, especially those whom I believed to have been traduced, or about whom clung obscurity and doubt."
+  },
+  {
+   "id": "xa6723d88f9",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "It gave ideality to that, from which, taken in naked truth, the soul would have revolted: it bestowed pictorial colours on misery and disease, and not unfrequently relieved me from despair in deplorable changes. This faculty, or instinct, was now rouzed."
+  },
+  {
+   "id": "xeeb38d61f0",
+   "work_id": "w165",
+   "kind": "dialogue",
+   "text": "An universal shudder and fearful whispering passed through the lines; not a soldier moved. “Cowards!” exclaimed their general, exasperated, “give me an hatchet! I alone will enter! I will plant your standard; and when you see it wave from yon highest minaret, you may gain courage, and rally round it!”"
+  },
+  {
+   "id": "x7f428d17c1",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "As night came on, her spirits, enlivened by my unexpected concession, regained an almost forgotten vivacity. I pretended to be alarmed by the feverish glow in her cheek; I entreated her to take a composing draught; I poured out the medicine, which she took docilely from me."
+  },
+  {
+   "id": "x037ffffa37",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "This appeared to him the primary step towards manhood, and he was proportionably pleased. Community of study and amusement developed the best parts of his character, his steady perseverance, generosity, and well-governed firmness."
+  },
+  {
+   "id": "x4bf237038b",
+   "work_id": "w165",
+   "kind": "dialogue",
+   "text": "At length it was mentioned in the newspapers. The paragraph was inserted in an obscure part: “We regret to state that there can be no longer a doubt of the plague having been introduced at Leghorn, Genoa, and Marseilles.” No word of comment followed; each reader made his own fearful one."
+  },
+  {
+   "id": "x632ef451d5",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "She hung over the patient in agony, which was not mitigated when her thoughts wandered towards her babes, for whom she feared infection. My arrival was like the newly discovered lamp of a lighthouse to sailors, who are weathering some dangerous point."
+  },
+  {
+   "id": "xa99e1f7ae2",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "It would have been useless to have opposed these impulses by barriers, which would only have driven those actuated by them to more pernicious indulgencies."
+  },
+  {
+   "id": "x46cb4d02d7",
+   "work_id": "w165",
+   "kind": "dialogue",
+   "text": "We met other families on the Long Walk, enjoying like ourselves the return of the genial season. At once, I seemed to awake; I cast off the clinging sloth of the past months; earth assumed a new appearance, and my view of the future was suddenly made clear. I exclaimed, “I have now found out the secret!”"
+  },
+  {
+   "id": "x79a5f71dd6",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "We were all equal now; magnificent dwellings, luxurious carpets, and beds of down, were afforded to all. Carriages and horses, gardens, pictures, statues, and princely libraries, there were enough of these even to superfluity; and there was nothing to prevent each from assuming possession of his share."
+  },
+  {
+   "id": "xb62019f36c",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "It was the peculiar and dreadful distinction of our visitation, that none who had been attacked by the pestilence had recovered. The first symptom of the disease was the death-warrant, which in no single instance had been followed by pardon or reprieve."
+  },
+  {
+   "id": "x172a5a606a",
+   "work_id": "w165",
+   "kind": "dialogue",
+   "text": "I entered the room, and my unexpected appearance at first drew a scream from the lone survivor of a dead nation; but she recognised me, and recovered herself, with the quick exercise of self-control habitual to her. “Did you not expect me?”"
+  },
+  {
+   "id": "x24dab64f38",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "If we had considered the preacher as sincere in a belief of his own denunciations, or only moderately actuated by kind feeling in the exercise of his assumed powers, we should have immediately addressed ourselves to him, and endeavoured with our best arguments to soften and humanize his views."
+  },
+  {
+   "id": "x3c6adf87f6",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "At a crisis, such as the one I had reached, it is very difficult to balance nicely opposing interests, and that towards which our inclinations lead us, obstinately assumes the appearance of selfishness, even when we meditate a sacrifice."
+  },
+  {
+   "id": "x65859b3f36",
+   "work_id": "w165",
+   "kind": "dialogue",
+   "text": "Music—the language of the immortals, disclosed to us as testimony of their existence—music, “silver key of the fountain of tears,” child of love, soother of grief, inspirer of heroism and radiant thoughts, O music, in this our desolation, we had forgotten thee!"
+  },
+  {
+   "id": "x32d85ec57c",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "Here we made laws for ourselves, dividing our day, and fixing distinct occupations for each hour. In the morning we rode in the adjoining country, or wandered through the palaces, in search of pictures or antiquities. In the evening we assembled to read or to converse."
+  },
+  {
+   "id": "x84845a6ca0",
+   "work_id": "w165",
+   "kind": "narration",
+   "text": "In pursuance of this scheme, I entered a painter’s shop, and procured myself the paint. It is strange that so trivial an occupation should have consoled, and even enlivened me. But grief renders one childish, despair fantastic."
+  },
+  {
+   "id": "xa8b9b896e3",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "Painters talk of the difficulty of expressing the existence of compound passions in the same features at the same moment; it would be no less difficult for the moralist to analyse the mixed motives which unite to form the impulse of our actions."
+  },
+  {
+   "id": "x21b0346f5a",
+   "work_id": "w166",
+   "kind": "dialogue",
+   "text": "“It was impossible,” he said, “for him to remember what a gentleman expressed his wish he had not uttered; and he willingly imputed what had passed to the exuberant festivity of the day.”"
+  },
+  {
+   "id": "xe0e6da7b50",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "And it was intimated, that, while his political principles were endangered by communicating with laymen of this description, he might also receive erroneous impressions in religion from the prelatic clergy, who so perversely laboured to set up the royal prerogative in things sacred."
+  },
+  {
+   "id": "xc83e1749ca",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "When he reached the small projecting platform on which the beacon had been established, he would have believed his further progress by land impossible, only that it was scarce probable but what the inhabitants of the cavern had some mode of issuing from it otherwise than by the lake."
+  },
+  {
+   "id": "xc0feedfb43",
+   "work_id": "w166",
+   "kind": "dialogue",
+   "text": "But the central dish was a yearling lamb, called “a hog in har’st,” roasted whole. It was set upon its legs, with a bunch of parsley in its mouth, and was probably exhibited in that form to gratify the pride of the cook, who piqued himself more on the plenty than the elegance of his master’s table."
+  },
+  {
+   "id": "x63e2542870",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "She was highly accomplished, and had acquired those elegant manners to be expected from one who, in early youth, had been the companion of a princess; yet she had not learned to substitute the gloss of politeness for the reality of feeling."
+  },
+  {
+   "id": "xa1a9d6c4cb",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "But that, without further inquiry into the circumstances of a necessary delay, the commanding officer, in contradiction to his known and established character, should have proceeded in so harsh and unusual a manner was a mystery which he could not penetrate."
+  },
+  {
+   "id": "xa89e345374",
+   "work_id": "w166",
+   "kind": "dialogue",
+   "text": "In this double capacity of dancer and musician he continued, until an idle piper, who observed his zeal, obeyed the unanimous call of“seid suas” (that is blow up), and relieved him from the latter part of his trouble. Young and old then mingled in the dance as they could find partners."
+  },
+  {
+   "id": "x8707669128",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "The pang attending this reflection was inexpressible; for her high-minded elevation of character, her self-devotion to the cause which she had embraced, united to her scrupulous rectitude as to the means of serving it, had vindicated to his judgment the choice adopted by his passions."
+  },
+  {
+   "id": "xf6765ec911",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "It arose, perhaps, from the shyness of his character in early youth, that he felt dislike at applying to a stranger even for casual information, without previously glancing at his physiognomy and appearance."
+  },
+  {
+   "id": "x6c1f8a7227",
+   "work_id": "w166",
+   "kind": "dialogue",
+   "text": "“There were some political treatises, into which I hardly looked. They had been sent to me by the officiousness of a kind friend, whose heart is more to be esteemed than his prudence or political sagacity; they seemed to be dull compositions.”"
+  },
+  {
+   "id": "xbedaca862d",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "He had neither sympathy with my innocence nor with my wretchedness; and the petrifying accuracy with which he attended to every form of civility, while he tortured me by his questions, his suspicions, and his inferences, was as tormenting as the racks of the Inquisition."
+  },
+  {
+   "id": "x712d0b6099",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "His mind wavered between these plans, and probably, if he had effected his escape in the manner he proposed, he would have been finally determined by the comparative facility by which either might have been executed. But his fortune had settled that he was not to be left to his option."
+  },
+  {
+   "id": "x2b08d25a05",
+   "work_id": "w166",
+   "kind": "dialogue",
+   "text": "“She and I had a quarrel about her not appearing to take leave of you. I am unwilling to renew it by soliciting her to receive you this morning; and perhaps my doing so might not only be ineffectual, but prevent your meeting this evening.”"
+  },
+  {
+   "id": "x52bcd15148",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "The conversation gradually assumed the tone best qualified for the display of his talents and acquisitions. The gaiety of the evening was exalted in character, rather than checked, by the approaching dangers of the morrow."
+  },
+  {
+   "id": "x7e8bbbab67",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "From the neighbouring hamlets the peasantry cautiously showed themselves, as if watching the issue of the expected engagement; and at no great distance in the bay were two square-rigged vessels, bearing the English flag, whose tops and yards were crowded with less timid spectators."
+  },
+  {
+   "id": "x35877db492",
+   "work_id": "w166",
+   "kind": "dialogue",
+   "text": "“I am not so inexperienced a soldier, sir,” answered the Englishman, “as to complain of the fortune of war. I am only grieved to see those scenes acted in our own island which I have often witnessed elsewhere with comparative indifference.”"
+  },
+  {
+   "id": "x6c89a48388",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "But I must request of the reader to suppose that this kind and disinterested purpose was concealed by the most cautious delicacy, studiously shunning the most distant approach to affectation."
+  },
+  {
+   "id": "xcf53155653",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "And to the more prudent their scanty numbers, apparent deficiency in discipline, and poverty of equipment seemed certain tokens of the calamitous termination of their rash undertaking."
+  },
+  {
+   "id": "x3d3a66bf92",
+   "work_id": "w166",
+   "kind": "dialogue",
+   "text": "He seemed to loiter, as if on purpose to meet with our hero. Yet, as he passed him, he only approached his stirrup and pronounced the single word “Beware!” and then walked swiftly on, shunning all further communication."
+  },
+  {
+   "id": "x58586d0028",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "Favoured by the night, one large body of dismounted dragoons attempted to force the enclosures, while another, equally strong, strove to penetrate by the highroad. Both were received by such a heavy fire as disconcerted their ranks and effectually checked their progress."
+  },
+  {
+   "id": "xc0f4f01157",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "The peculiar dress in which he had been attired in better days showed only miserable rags of its whimsical finery, the lack of which was oddly supplied by the remnants of tapestried hangings, window-curtains, and shreds of pictures with which he had bedizened his tatters."
+  },
+  {
+   "id": "x578955677f",
+   "work_id": "w166",
+   "kind": "dialogue",
+   "text": "As the cave was dry, and filled with clean straw and withered fern, “it made,” as he said, coiling himself up with an air of snugness and comfort which contrasted strangely with his situation, “unless when the wind was due north, a very passable gîte for an old soldier.”"
+  },
+  {
+   "id": "xd523658bf5",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "But yet it haunts me like a phantom; I know it is unsubstantial and vain; but it will be present; will intrude its horrors on my mind; will whisper that my brother, as volatile as ardent, would have divided his energies amid a hundred objects."
+  },
+  {
+   "id": "x94ae69557d",
+   "work_id": "w166",
+   "kind": "narration",
+   "text": "He alighted accordingly, as did the other gentlemen and ladies; he gave his arm to his daughter, and as they descended the avenue pointed out to her how speedily the Diva Pecunia of the Southron—their tutelary deity, he might call her—had removed the marks of spoliation."
+  },
+  {
+   "id": "xa13a9acd56",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "My children will never forget the appearance and figure of their revered grandfather; and I wish I possessed the art of drawing (which my papa had in perfection), so that I could leave to our descendants a portrait of one who was so good and so respected."
+  },
+  {
+   "id": "x18fe8a841f",
+   "work_id": "w167",
+   "kind": "dialogue",
+   "text": "“Le pauvre enfant, il n'a que nous,” says the lady, looking to her lord; and the boy, who understood her, though doubtless she thought otherwise, thanked her with all his heart for her kind speech."
+  },
+  {
+   "id": "x232b90df48",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "He wakened up from the listless and supine life which he had been leading; was always riding to and fro in consultation with this friend or that of the King's; the page of course knowing little of his doings, but remarking only his greater cheerfulness and altered demeanor."
+  },
+  {
+   "id": "x19ee3fc5fd",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "The curtains of her ladyship's room were down, and the chamber dark, and she was in bed with a nightcap on her head, and propped up by her pillows, looking none the less ghastly because of the red which was still on her cheeks, and which she could not afford to forego."
+  },
+  {
+   "id": "x82bff3467e",
+   "work_id": "w167",
+   "kind": "dialogue",
+   "text": "They live together, and they dine together, and they say “my dear” and “my love” as heretofore; but the man is himself, and the woman herself: that dream of love is over as everything else is over in life; as flowers and fury, and griefs and pleasures, are over."
+  },
+  {
+   "id": "xa034c94dbf",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "In her eagerness to please him she practised a hundred of those arts which had formerly charmed him, but which seemed now to have lost their potency. Her songs did not amuse him; and she hushed them and the children when in his presence."
+  },
+  {
+   "id": "x17b657b11b",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "She ruled over the house with little imperial ways, which her parents coaxed and laughed at. She had long learned the value of her bright eyes, and tried experiments in coquetry, in corpore vili, upon rustics and country squires, until she should prepare to conquer the world and the fashion."
+  },
+  {
+   "id": "x62a4477890",
+   "work_id": "w167",
+   "kind": "dialogue",
+   "text": "But certainly 'twas providential that a resolute person should have come in at that instant, or the child had been burned to death probably, my lord sleeping very heavily after drinking, and not waking so cool as a man should who had a danger to face."
+  },
+  {
+   "id": "x6d97794c31",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "And he kissed and embraced his wife and children before they went to their own chambers with more fondness than he was ordinarily wont to show, and with a solemnity and feeling of which they thought in after days with no small comfort."
+  },
+  {
+   "id": "x602ae74812",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "And with sacred Death waiting, as it were, at the bed-foot, as an awful witness of his words, the poor dying soul gasped out his last wishes in respect of his family;--his humble profession of contrition for his faults;--and his charity towards the world he was leaving."
+  },
+  {
+   "id": "xcff6180e99",
+   "work_id": "w167",
+   "kind": "dialogue",
+   "text": "“When I was denied by my own blood,” thought he, “these dearest friends received and cherished me. When I was a nameless orphan myself, and needed a protector, I found one in yonder kind soul, who has gone to his account repenting of the innocent wrong he has done.”"
+  },
+  {
+   "id": "xb5abf9bb31",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "She influenced her husband, very much more perhaps than my lord knew, who admired his wife prodigiously though he might be inconstant to her, and who, adverse to the trouble of thinking himself, gladly enough adopted the opinions which she chose for him."
+  },
+  {
+   "id": "x3370610563",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "Indeed, with respect to this young one, it was impossible not to love him, so frank and winning were his manners, his beauty, his gayety, the ring of his laughter, and the delightful tone of his voice. Wherever he went, he charmed and domineered."
+  },
+  {
+   "id": "xcb7763df3b",
+   "work_id": "w167",
+   "kind": "dialogue",
+   "text": "She closed the door very carefully behind her, and then leant against it, very pale, her hands folded before her, looking at the young man, who was kneeling over his work of packing. “Are you going so soon?” she said."
+  },
+  {
+   "id": "x602b750a62",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "If I may venture to question anything in such an admirable work, the catalogue of the ships in Homer hath always appeared to me as somewhat wearisome; what had the poem been, supposing the writer had chronicled the names of captains, lieutenants, rank and file?"
+  },
+  {
+   "id": "x5fe6272515",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "To this cross she brought them; for this heavenly bridegroom she exchanged the husband who had wooed her, the traitor who had left her. A thousand such hillocks lay round about, the gentle daisies springing out of the grass over them, and each bearing its cross and requiescat."
+  },
+  {
+   "id": "x28417bbc27",
+   "work_id": "w167",
+   "kind": "dialogue",
+   "text": "We are like sisters, and she the eldest sister, somehow. She tells me I have a mean spirit. I laugh, and say she adores a coach-and-six. I cannot reason her out of her ambition. 'Tis natural to her, as to me to love quiet, and be indifferent about rank and riches."
+  },
+  {
+   "id": "xe41d3f4b04",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "Will they ever have knelt to a woman who has listened to them, and played with them, and laughed with them--who beckoning them with lures and caresses, and with Yes smiling from her eyes, has tricked them on to their knees, and turned her back and left them."
+  },
+  {
+   "id": "x09fa672942",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "Then again he would be plagued with despair, at some impertinence or coquetry of his mistress. For days they would be like brother and sister, or the dearest friends--she, simple, fond, and charming--he, happy beyond measure at her good behavior."
+  },
+  {
+   "id": "x951bf55fea",
+   "work_id": "w167",
+   "kind": "dialogue",
+   "text": "From the loss of a tooth to that of a mistress there's no pang that is not bearable. The apprehension is much more cruel than the certainty; and we make up our mind to the misfortune when 'tis irremediable, part with the tormentor, and mumble our crust on t'other side of the jaws."
+  },
+  {
+   "id": "x0ef3c2b440",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "She must have her picture by Kneller, a duchess not being complete without a portrait, and a noble one he made, and actually sketched in, on a cushion, a coronet which she was about to wear."
+  },
+  {
+   "id": "x85fbf91744",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "The chamber was ornamented with flowers; the bed covered with the very finest of linen; the two ladies insisting on making it themselves, and kneeling down at the bedside and kissing the sheets out of respect for the web that was to hold the sacred person of a King."
+  },
+  {
+   "id": "x8d58530865",
+   "work_id": "w167",
+   "kind": "dialogue",
+   "text": "And when she looked up again, as she did in a moment, and after a sigh, her eyes, as they gazed at her cousin, wore that melancholy and inscrutable look which 'twas always impossible to sound."
+  },
+  {
+   "id": "x6b785a85ff",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "She swept out of the room with the air of an empress, flinging glances of defiance at us all, and leaving us conquerors of the field, but scared, and almost ashamed of our victory. It did indeed seem hard and cruel that we three should have conspired the banishment and humiliation of that fair creature."
+  },
+  {
+   "id": "xed691d9049",
+   "work_id": "w167",
+   "kind": "narration",
+   "text": "In our Transatlantic country we have a season, the calmest and most delightful of the year, which we call the Indian summer: I often say the autumn of our life resembles that happy and serene weather, and am thankful for its rest and its sweet sunshine."
+  },
+  {
+   "id": "xf9a32edc31",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "I was the ward of a Great Aunt, who was wealthy and eccentric and of a sternly uncompromising disposition. When my father and mother were lost at sea, leaving me, an only child, quite unprovided for, she undertook to pay for my schooling and to start me in a profession if I should show sufficient aptitude for any."
+  },
+  {
+   "id": "xdcf9c7f39a",
+   "work_id": "w168",
+   "kind": "dialogue",
+   "text": "“Thrue for ye!” murmured an old woman with a cutty pipe. “For why, indeed? There’s some people what won’t believe nothin’ altho’ it’s undher their eyes!” and she puffed away in silent rebuke to the spirit of scepticism—which, by the way, had not been manifested by any person present."
+  },
+  {
+   "id": "x33333abf71",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "No doubt there have been some strange matters regarding this mountain that they’ve been talking about—the Shifting Bog, for instance; and as the people could not account for it in any way that they can understand, they knocked up a legend about it."
+  },
+  {
+   "id": "xf164463e5e",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "I do not know if philosophers have ever undertaken to say whether it is possible for a human being to be in love in the abstract—whether the something which the heart has a tendency to send forth needs a concrete objective point!"
+  },
+  {
+   "id": "xb37e8992ea",
+   "work_id": "w168",
+   "kind": "dialogue",
+   "text": "Under the circumstances I could only say “yes,” as it would have been a churlish thing to refuse. Accordingly I gave permission with seeming cheerfulness, but when I was alone my true feelings found vent in muttered grumbling:—“I ought to travel in an ambulance instead of a car.”"
+  },
+  {
+   "id": "x2dd863b970",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "I hurried up the boreen and caught up with him, for his progress was slow along the rough laneway. In reality I felt that it would be far less awkward having him with me; but I pretended that my only care was for his sprained ankle. Some emotions make hypocrites of us all!"
+  },
+  {
+   "id": "x6744fe5823",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "I doffed my hat and made some kind of stammering salutation as one would to a stranger—the stammering not being, of course, in the routine of such occasions, but incidental to the special circumstances. She made me a graceful curtsey, and a blush overspread her cheeks."
+  },
+  {
+   "id": "x847eb08eed",
+   "work_id": "w168",
+   "kind": "dialogue",
+   "text": "“It makes me angry,” said he, “to think that that human-shaped wolf should get hold of such a lovely spot, and oust such a good fellow as the man whom he has robbed—yes! it is robbery, and nothing short of it. I feel something like a criminal myself for working for such a wretch at all.”"
+  },
+  {
+   "id": "x39a0353f03",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "I had consumed a vast amount of paper—consumed literally, for what lover was ever yet content to trust his unsuccessful poetic efforts to the waste basket?—and my grate was thickly strewn with filmy ashes. Hitherto the Muse had persistently and successfully evaded me."
+  },
+  {
+   "id": "xdc5496b3ca",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "An’ sure enough they was married on the Sunday next four weeks; an’ there she is now dhrivin’ him about the counthry in her pony-shay, an’ all the quality comin’ to tay in the garden, an’ she as affable as iver to all the farmers round."
+  },
+  {
+   "id": "x47fa769aae",
+   "work_id": "w168",
+   "kind": "dialogue",
+   "text": "“Whisht! Don’t appear to notice him, or ye’ll dhrive him mad. Me opinion is that he’s been wandherin’ on the mountain too long, an’ tamperin’ wid the rings on the grass—you know—an’ that he has seen the fairies!”"
+  },
+  {
+   "id": "x776c5f5f2c",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "This belief was emphasized by the tendency of certain of his remarks to the effect that marriages between persons of unequal social status were inadvisable—he, dear old fellow, seemingly in his transparent honesty unaware that he was laying himself out with all his power to violate his own principles."
+  },
+  {
+   "id": "xd034431f16",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "Here I halted to collect my thoughts—a moment sufficed. I was too much in earnest to need any deliberation, and there was no choice of ways. I only waited to be sure that I would not create any alarm by unnecessary violence."
+  },
+  {
+   "id": "x4012f86fc5",
+   "work_id": "w168",
+   "kind": "dialogue",
+   "text": "“Was it on my account that you, a rich man, purchased the home that she loved; whilst I, a poor one, had to stand by and see her father despoiled day by day, and, because of my poverty, had to go on with a hateful engagement, which placed me in a false position in her eyes?”"
+  },
+  {
+   "id": "x191f84b939",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "There is, however, in man some wholesome fear of running away, which at times either takes the place of resolution, or else initiates the mechanical action of guiding his feet in the right direction—of prompting his speech and regulating his movement."
+  },
+  {
+   "id": "x16c3d7d2dc",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "There seems to be some process of silting, or choking, or damming up the walls of what I imagine to be the different sections or reservoirs of the bog."
+  },
+  {
+   "id": "xf2a72e4bdf",
+   "work_id": "w168",
+   "kind": "dialogue",
+   "text": "My heart was more touched than even my passion gave me words to tell—and I tried, and tried hard, to tell her what I felt—and in my secret heart a remorseful thought went up: “What have I done in my life to be worthy of so much love!”"
+  },
+  {
+   "id": "x787a785a2f",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "She had not been idle in the afternoon. The room, which was always tidy, was as prettily arranged as the materials would allow. There were some flowers, and flag-leaves, and grasses tastefully placed about; and on the table, in a tumbler, was a bunch of scarlet poppies."
+  },
+  {
+   "id": "xf21ebf9dd5",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "It seemed to me that I was awake all the night—and yet I knew I must have slept for I had distinct recollections of dreams in which all the persons and circumstances lately present to my mind were strangely jumbled together."
+  },
+  {
+   "id": "xf83562db2f",
+   "work_id": "w168",
+   "kind": "dialogue",
+   "text": "I began my eastward journey with my inner man in a most comfortable condition. Indeed, I concluded that there was no preparation for a journey like a bottle of ‘Sneyd’s 47’ between two."
+  },
+  {
+   "id": "xef7f43fa36",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "The rain fell in torrents, and the men passed down the boreen stumbling and slipping. I followed on the other side of the hedge, and I can tell you I felt grateful to the original Mackintosh, or Golosh, or whatever was the name of the Johnny who invented waterproof."
+  },
+  {
+   "id": "xe1da178cf3",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "I lit a candle and put on some clothes; as it was of no use trying to sleep again after such an experience, I got a book and resolutely set to reading. The effort was successful, as such efforts always are, and I quite forgot the cause of my disturbance in what I read."
+  },
+  {
+   "id": "x91c0a21311",
+   "work_id": "w168",
+   "kind": "dialogue",
+   "text": "“Oh no! God help us! Wirrastru! wirrastru!” The poor woman was in such a state of agitation and abject terror that it was with some difficulty we could learn from her enough to understand what had occurred."
+  },
+  {
+   "id": "x9696ca8cdb",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "I was only just able to support myself, for there was a strange dragging power in the viscous mass that held me, and greatly taxed my strength, already exhausted in the terrible struggle for life. The bog was beginning to move!"
+  },
+  {
+   "id": "x84e94ec532",
+   "work_id": "w168",
+   "kind": "narration",
+   "text": "The discovery of the limestone had, as he had conjectured, created possibilities in the way of building and of waterworks of which at first we had not dreamed."
+  },
+  {
+   "id": "x8597de15a7",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "One landing was devoted to marbles, the other to checkers, while the stairs were occupied by a boy reading, a girl singing a lullaby to her doll, two puppies, a kitten, and a constant succession of small boys sliding down the banisters, to the great detriment of their clothes and danger to their limbs."
+  },
+  {
+   "id": "xd2dbb3b26f",
+   "work_id": "w169",
+   "kind": "dialogue",
+   "text": "Cleanliness in itself was a new and delightful sensation; flannel gowns were unknown comforts in his world; sips of “good stuff” soothed his cough as pleasantly as kind words did his lonely heart; and the feeling that somebody cared for him made that plain room seem a sort of heaven to the homeless child."
+  },
+  {
+   "id": "xeef2357927",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "There were several others on the walls, but the boy thought there must be something peculiar about this one, for it had a graceful frame of moss and cones about it, and on a little bracket underneath stood a vase of wild flowers freshly gathered from the spring woods."
+  },
+  {
+   "id": "xeb3aca2f96",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "But his garden was his best medicine, and he worked away like a beaver, preparing his little farm, sowing his beans, watching eagerly to see them grow, and rejoicing over each green leaf and slender stock that shot up and flourished in the warm spring weather."
+  },
+  {
+   "id": "x8136ec8b70",
+   "work_id": "w169",
+   "kind": "dialogue",
+   "text": "Then she turned up her cuffs, and with a sigh of satisfaction began to stir about her kitchen, having little raptures now and then over the “sweet rolling pin,” the “darling dish-tub,” or the “cunning pepper-pot.”"
+  },
+  {
+   "id": "xe51ac6eb60",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "It was not time for the party to begin, but he begged so hard to come in and help that he was allowed privileges few visitors enjoy, for he kindled the fire, ran errands, and watched the progress of his supper with intense interest."
+  },
+  {
+   "id": "xc3dc3dd648",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "He whistled briskly in his room, so that no one should think he cared a bit; but while he waited to know his fate, the longing to stay grew stronger and stronger, the more he recalled the comfort and kindness he had known here, the hardship and neglect he had felt elsewhere."
+  },
+  {
+   "id": "xd9bd474d7f",
+   "work_id": "w169",
+   "kind": "dialogue",
+   "text": "“The poor little hand! what has it been doing to get those blisters?” he asked, drawing it from behind her back, where she had put it with a look which made him think she had been in mischief."
+  },
+  {
+   "id": "x9f15d01089",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "The members of the Cosy Club were invited to adorn the rival establishment on certain evenings, and to the surprise of the gentlemen their presence was not found to be a restraint upon the conversation or amusement of the regular frequenters; which could not be said of all Clubs, I fancy."
+  },
+  {
+   "id": "xc3baf930d5",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "Meanwhile the battle raged among the gentlemen, for, when the two defenders of innocence fell upon the foe, that hardened youth intrenched himself behind a table and pelted them with the stolen tarts, which were very effective missiles, being nearly as hard as bullets."
+  },
+  {
+   "id": "x4bdec66f03",
+   "work_id": "w169",
+   "kind": "dialogue",
+   "text": "“Yes'm,” was all the boys said, but they stole a shamefaced look at one another, as they meekly shouldered their kites and walked home, thinking of another party where the guests had not behaved themselves, and things had gone badly on account of it."
+  },
+  {
+   "id": "xa62cd3c2aa",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "The boys answered with one of the looks which said much, for it showed that he felt and understood her wish and words, although he did not know how to express his interest and gratitude for such care and kindness."
+  },
+  {
+   "id": "xe9fca76170",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "Hearing of this fearful subject for a composition quite reconciled the boys to the thought of writing about familiar things. Wednesday afternoon was appointed for the lectures, as they preferred to call them, for some chose to talk instead of write."
+  },
+  {
+   "id": "x209af729e6",
+   "work_id": "w169",
+   "kind": "dialogue",
+   "text": "“I guess it's going to be night pretty soon,” he observed, as if to himself, as a mosquito bit him, and the frogs in a neighboring marsh began to pipe up for the evening concert."
+  },
+  {
+   "id": "x0aed17b9bd",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "Loud voices displeased her and quarrelling frightened her; so gentler tones came into the boyish voices as they addressed her, and squabbles were promptly suppressed in her presence by lookers-on if the principles could not restrain themselves."
+  },
+  {
+   "id": "x4962e8168e",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "She asked him to help her with her lessons, she cooked him marvelous messes in her kitchen, which he ate manfully, no matter what they were, for gratitude gave a sweet flavor to the most distasteful. She proposed impossible games of cricket and ball, when she found that he shrank from joining the other boys."
+  },
+  {
+   "id": "xe6db54f410",
+   "work_id": "w169",
+   "kind": "dialogue",
+   "text": "“I'm afraid you'll be disappointed, but I do try,” he said, shutting the book with no sign of pleasure in the page that he usually liked so much to read over and talk about."
+  },
+  {
+   "id": "x6db5b1d70b",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "They laughed at her, hustled her out of the way, and protested against her meddling with their affairs. But she would not be quenched and she would be heard, for her will was strong, and she had the spirit of a rampant reformer."
+  },
+  {
+   "id": "xa51e36c0aa",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "No honor that he might earn hereafter would ever be half so precious as the right to teach his few virtues and small store of learning to the child whom he most respected; and no more powerful restraint could have been imposed upon him than the innocent companion confided to his care."
+  },
+  {
+   "id": "x0f9414d93d",
+   "work_id": "w169",
+   "kind": "dialogue",
+   "text": "“I shall coax him to bear it, and not mind a few tumbles at first. He has never been harshly treated, so, though he will be surprised at the new performance, I think he won't be frightened, and his antics will do no harm.”"
+  },
+  {
+   "id": "x7f3cff529a",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "All kinds were there, for he ranged the woods for miles round, climbed the tallest trees, and forced his way into the thickest hedges for his plunder. Walnuts, chestnuts, hazelnuts, and beechnuts lay in separate compartments, getting brown, and dry, and sweet, ready for winter revels."
+  },
+  {
+   "id": "xdf5fc3e2ee",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "He simply did his duty in all things, and did it so cheerfully, so faithfully, that it kept him patient and brave, and happy through poverty and loneliness and years of hard work. He was a good son, and gave up his own plans to stay and live with his mother while she needed him."
+  },
+  {
+   "id": "x840c1847b0",
+   "work_id": "w169",
+   "kind": "dialogue",
+   "text": "“No, there they were, but some one had stolen all the fruit out of them by lifting up the upper crust and then putting it down after the gooseberry had been scraped out.”"
+  },
+  {
+   "id": "x23e633cfac",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "The boys hovered on the outskirts of the forbidden ground, sniffing the savory odors, peeping in at the mysterious performances, and occasionally being permitted to taste some delicacy in the process of preparation."
+  },
+  {
+   "id": "x8d54f7039e",
+   "work_id": "w169",
+   "kind": "narration",
+   "text": "An early and light tea was followed by more brushing of hair and washing of hands; then the flock waited impatiently for the company to come. Only the family was expected; for these small revels were strictly domestic, and such being the case, sorrow was not allowed to sadden the present festival."
+  },
+  {
+   "id": "x937b80a172",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "From a window of an apartment house that upreared its form from amid squat, ignorant stables, there leaned a curious woman. Some laborers, unloading a scow at a dock at the river, paused for a moment and regarded the fight. The engineer of a passive tugboat hung lazily to a railing and watched."
+  },
+  {
+   "id": "x12d6f9658a",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "Formidable women, with uncombed hair and disordered dress, gossiped while leaning on railings, or screamed in frantic quarrels. Withered persons, in curious postures of submission to something, sat smoking pipes in obscure corners."
+  },
+  {
+   "id": "xfacdaef9be",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "In the quarrel between husband and wife, the woman was victor. The man grabbed his hat and rushed from the room, apparently determined upon a vengeful drunk. She followed to the door and thundered at him as he made his way down stairs."
+  },
+  {
+   "id": "xb1f4287972",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "Each day she took a position upon the stones of Fifth Avenue, where she crooked her legs under her and crouched immovable and hideous, like an idol. She received daily a small sum in pennies. It was contributed, for the most part, by persons who did not make their homes in that vicinity."
+  },
+  {
+   "id": "xa34cfe1957",
+   "work_id": "w170",
+   "kind": "dialogue",
+   "text": "He clad his soul in armor by means of happening hilariously in at a mission church where a man composed his sermons of \"yous.\" While they got warm at the stove, he told his hearers just where he calculated they stood with the Lord."
+  },
+  {
+   "id": "xe91df9f920",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "Once he had been arrested for assaulting a Chinaman. Two women in different parts of the city, and entirely unknown to each other, caused him considerable annoyance by breaking forth, simultaneously, at fateful intervals, into wailings about marriage and support and infants."
+  },
+  {
+   "id": "x2a743393af",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "She spent some of her week's pay in the purchase of flowered cretonne for a lambrequin. She made it with infinite care and hung it to the slightly-careening mantel, over the stove, in the kitchen. She studied it with painful anxiety from different points in the room."
+  },
+  {
+   "id": "xaf8b7af65a",
+   "work_id": "w170",
+   "kind": "dialogue",
+   "text": "A carefully prepared crisis was reached in the last line of the last verse, where the singer threw out her arms and cried, \"The star-spangled banner.\" Instantly a great cheer swelled from the throats of the assemblage of the masses. There was a heavy rumble of booted feet thumping the floor."
+  },
+  {
+   "id": "x4b9377bd9b",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "The girl thought the arrogance and granite-heartedness of the magnate of the play was very accurately drawn. She echoed the maledictions that the occupants of the gallery showered on this individual when his lines compelled him to expose his extreme selfishness."
+  },
+  {
+   "id": "xfc37e13877",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "The loud gallery was overwhelmingly with the unfortunate and the oppressed. They encouraged the struggling hero with cries, and jeered the villain, hooting and calling attention to his whiskers. When anybody died in the pale-green snow storms, the gallery mourned."
+  },
+  {
+   "id": "x84661dc8f6",
+   "work_id": "w170",
+   "kind": "dialogue",
+   "text": "It was deh funnies' t'ing I ever saw,\" she cried, coming close to him and leering. She was trembling with eagerness to tell her tale. \"I was by me door las' night when yer sister and her jude feller came in late, oh, very late. An' she, the dear, she was a-cryin' as if her heart would break, she was."
+  },
+  {
+   "id": "xeb51fb81db",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "His mother sat down in a chair, but a moment later sprang erect and delivered a maddened whirl of oaths. Her son turned to look at her as she reeled and swayed in the middle of the room, her fierce face convulsed with passion, her blotched arms raised high in imprecation."
+  },
+  {
+   "id": "x5562933ddc",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "A shining bar of counterfeit massiveness extended down the side of the room. Behind it a great mahogany-appearing sideboard reached the ceiling. Upon its shelves rested pyramids of shimmering glasses that were never disturbed. Mirrors set in the face of the sideboard multiplied them."
+  },
+  {
+   "id": "x158b11168d",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "They bristled like three roosters. They moved their heads pugnaciously and kept their shoulders braced. The nervous muscles about each mouth twitched with a forced smile of mockery."
+  },
+  {
+   "id": "x886710b24e",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "She received another enthusiastic encore. She reappeared in still less gown and danced. The deafening rumble of glasses and clapping of hands that followed her exit indicated an overwhelming desire to have her come on for the fourth time, but the curiosity of the audience was not gratified."
+  },
+  {
+   "id": "xb42055d05d",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "Grey-headed men, wonderfully pathetic in their dissipation, stared at her through clouds. Smooth-cheeked boys, some of them with faces of stone and mouths of sin, not nearly so pathetic as the grey heads, tried to find the girl's eyes in the smoke wreaths."
+  },
+  {
+   "id": "x7584b3ca9d",
+   "work_id": "w170",
+   "kind": "dialogue",
+   "text": "\"Den I'll take 'er in, won't I, deh beast. She kin cry 'er two eyes out on deh stones of deh street before I'll dirty deh place wid her. She abused an' ill-treated her own mudder--her own mudder what loved her an' she'll never git anodder chance dis side of hell.\""
+  },
+  {
+   "id": "xd912fe8175",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "But he recovered himself when the woman turned to renew her smilings. He beamed upon her with an expression that was somewhat tipsy and inexpressibly tender."
+  },
+  {
+   "id": "xf2d8224989",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "She loitered near the doors of saloons and watched men emerge from them. She scanned furtively the faces in the rushing stream of pedestrians. Hurrying men, bent on catching some boat or train, jostled her elbows, failing to notice her, their thoughts fixed on distant dinners."
+  },
+  {
+   "id": "x7f0091f881",
+   "work_id": "w170",
+   "kind": "dialogue",
+   "text": "\"What deh hell do dey wanna raise such a smoke about it fer?\" demanded he of himself, disgusted with the attitude of the family. He saw no necessity for anyone's losing their equilibrium merely because their sister or their daughter had stayed away from home."
+  },
+  {
+   "id": "xb425ca21dd",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "Soon the girl discovered that if she walked with such apparent aimlessness, some men looked at her with calculating eyes. She quickened her step, frightened. As a protection, she adopted a demeanor of intentness as if going somewhere."
+  },
+  {
+   "id": "x4a1243505c",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "His countenance shone with the true spirit of benevolence. He was in the proper mode of missionaries. He would have fraternized with obscure Hottentots. And above all, he was overwhelmed in tenderness for his friends, who were all illustrious."
+  },
+  {
+   "id": "xf08011fd4a",
+   "work_id": "w170",
+   "kind": "dialogue",
+   "text": "\"Yessir,\" he cried, with deep earnestness, as if someone disputed him. \"I'm damn goo' f'ler, an' w'en anyone trea's me ri', I allus trea's--le's have nozzer drink.\""
+  },
+  {
+   "id": "xf43b6b0428",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "The smoke from the lamps settled heavily down in the little compartment, obscuring the way out. The smell of oil, stifling in its intensity, pervaded the air. The wine from an overturned glass dripped softly down upon the blotches on the man's neck."
+  },
+  {
+   "id": "x68efd82b90",
+   "work_id": "w170",
+   "kind": "narration",
+   "text": "The neighbors began to gather in the hall, staring in at the weeping woman as if watching the contortions of a dying dog. A dozen women entered and lamented with her. Under their busy hands the rooms took on that appalling appearance of neatness and order with which death is greeted."
+  },
+  {
+   "id": "xec811bcd55",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "Above all, he would keep clear of the maelstroms of sordid work and senseless pleasure in which the average American business man may be said alternately to exist, and which reduce him, naturally, to a rather ragged condition of soul."
+  },
+  {
+   "id": "xf0a0a4ccad",
+   "work_id": "w171",
+   "kind": "dialogue",
+   "text": "\"But it was n' anything ver' important,\" she interposed; and they both laughed, and got safely over a situation that would soon have been strained, if not critical."
+  },
+  {
+   "id": "xc88ceb36fd",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "He abandoned himself completely to his passion, and dreamed of the girl by day and thought of her by night. How delicious had been the scent of her hair, the warmth of her breath, the nearness of her body, that rainy day when they stood close together upon the veranda!"
+  },
+  {
+   "id": "xce14775c85",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "He established himself with a few belongings in the best cabin he could find on the place, and, without further ado, proceeded to supervise the building of house, of gin, of this, that, and the other, and to look into the hundred details that go to set a neglected plantation in good working order."
+  },
+  {
+   "id": "x8fbe4119de",
+   "work_id": "w171",
+   "kind": "dialogue",
+   "text": "\"Quite right, my cousin; when I might have been saying how charming you are this morning. But don't think that I have n't noticed it,\" and he looked at her with a deliberation that quite unsettled her. She took a letter from her pocket and handed it to him."
+  },
+  {
+   "id": "xa772303b1e",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "He did not weary her with attentions during the time they were together. He sat apart from her, conversing for the most time with friends and acquaintances who belonged in the sugar district through which they traveled in the early part of the day."
+  },
+  {
+   "id": "xdcbf9ad237",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "The mud daubing had fallen out here and there from between the logs of the cabin; and into the largest of these apertures had been thrust pieces of ragged bagging and wisps of cotton. A tin basin outside on the gallery offered the only bathing facilities to be seen."
+  },
+  {
+   "id": "x45f9eb5ef1",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "They thumped upon it, and listened. They scraped upon it, and listened. They walked into the house with it, and out of the house with it, and into remote corners with it. All this with much putting of heads together, and talking together in familiar and unfamiliar languages."
+  },
+  {
+   "id": "xd8d5957854",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "She sat before him with her hands pressed down into her lap, and with an eagerness and pretty air of being confidential that were extremely engaging, explained the reasons for her grandfather's singular behavior."
+  },
+  {
+   "id": "x62e89be90c",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "In walking they trod upon the violet borders that grew rank and sprawling, and the subtle perfume of the crushed flowers scented the air deliciously. They stooped and plucked handfuls of them."
+  },
+  {
+   "id": "xa402a929d2",
+   "work_id": "w171",
+   "kind": "dialogue",
+   "text": "\"Yes, an' I know right 'way how dem mule was git frighten' w'en de boat w'istle fu stop, an' pitch me plumb on de groun'. An' I rememba it was one mulâtresse w'at call herse'f one chembamed, all de time aside me.\""
+  },
+  {
+   "id": "x03dc7b3f81",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "It had only been a disquieting suggestion; an air of mystery among the blacks; unexpected visits from far-off neighbors who could hardly account for their coming. Then a strange, an awful change in her husband's manner, which she dared not ask him to explain."
+  },
+  {
+   "id": "xf84b48eb64",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "All afternoon the searching party kept returning, singly and in couples, and in a more or less bedraggled condition. All brought unfavorable reports. Nothing could be seen of the missing fowls."
+  },
+  {
+   "id": "xef7f3cd940",
+   "work_id": "w171",
+   "kind": "dialogue",
+   "text": "Twice already a handsome, stalwart young man in quest of the priest had entered the yard, and penetrated to where she sat. At first they had exchanged the uncompromising \"howdy\" of strangers, and nothing more."
+  },
+  {
+   "id": "xbd192b84da",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "She touched his fingers with the tips of her own, making a slight inclination as she did so; and after a deep genuflection before the Blessed Sacrament, passed on to the side. He was not sure if she had known him. He knew she had not looked into his eyes, for he would have felt it."
+  },
+  {
+   "id": "x79edfc15e9",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "She felt she must die if she could not get back to them, and to her vagabond life. Was there anything to hinder her? She stooped and unlaced the brogans that were chafing her feet, removed them and her stockings, and threw the things away from her."
+  },
+  {
+   "id": "x6b6dfdc364",
+   "work_id": "w171",
+   "kind": "dialogue",
+   "text": "They could well afford shoes now, for they had saved many a picayune through their industry of selling wild grapes, blackberries, and \"socoes\" to ladies in the village who \"put up\" such things."
+  },
+  {
+   "id": "xf700b124a9",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "But now she was suffering in a hopeless, common, exasperating way for the small comforts of life. People had told him so. And somehow, to-day, he could not stand the knowledge passively. He felt he must see those things they spoke of with his own eyes."
+  },
+  {
+   "id": "x2147b9dcf7",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "His presence outside the gate aroused the frantic barking of dogs that dashed down the steps as if to attack him. Two little brown barefooted children, a boy and girl, stood upon the gallery staring stupidly at him."
+  },
+  {
+   "id": "x11349ee203",
+   "work_id": "w171",
+   "kind": "dialogue",
+   "text": "She sat, when the breakfast was over, with a pail of warm suds before her that 'Cindy had brought to her, with an abundance of soft linen cloths. Her little granddaughter stood beside her playing, as babies will, with the bright spoons and forks, and ranging them in rows on the polished mahogany."
+  },
+  {
+   "id": "x3ac7ea2343",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "Not with the moonlight, for that is faint beside the other one--the sparkle from the crystal candelabra, which negroes, moving noiselessly and respectfully about, are lighting, one after the other. How the gleam of them reflects and glances from the polished marble pillars!"
+  },
+  {
+   "id": "xe3a2f43bb3",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "But her impatience and anxiety would not be held in check. Hastily unbolting the shutters of her door that opened upon the gallery, she stepped outside and called softly to the old negro."
+  },
+  {
+   "id": "xcb1f4de8ea",
+   "work_id": "w171",
+   "kind": "dialogue",
+   "text": "In the distance they heard the rapid discharge of pistol-shots; but it did not disturb them. They knew it was only the negro musicians who had gone into the yard to fire their pistols into the air, as the custom is, and to announce \"le bal est fini.\""
+  },
+  {
+   "id": "x83d92f270a",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "She did not go to the store as she had intended, but walked with a dragging step back to her home. The silver dollars clicked in her pocket as she walked. She felt like flinging them across the field; they seemed to her somehow the price of shame."
+  },
+  {
+   "id": "x7853f79389",
+   "work_id": "w171",
+   "kind": "narration",
+   "text": "So beautiful, that she found much diversion in sitting for hours before the mirror, contemplating her own loveliness; admiring the brilliancy of her golden hair, the sweet languor of her blue eyes, the graceful contours of her figure, and the peach-like bloom of her flesh."
+  },
+  {
+   "id": "x4cfe836553",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Sir, the mob are so pleased with your honour, and the justices and better sort of people, are so delighted with me, that we shall soon do your business----But, sir, you have got a recruit here, that you little think of."
+  },
+  {
+   "id": "x9309b9473e",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "I have been constant to fifteen at a time, but never melancholy for one: and can the love of one bring you into this condition? Pray, who is this wonderful Helen?"
+  },
+  {
+   "id": "x3a947ea68a",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "I did make one general assault, but was so vigorously repulsed, that, despairing of ever gaining her for a mistress, I have altered my conduct, given my addresses the obsequious, and distant turn, and court her now for a wife."
+  },
+  {
+   "id": "x4279db0660",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Thou poor romantic Quixote!--hast thou the vanity to imagine that a young sprightly officer, that rambles o'er half the globe in half a year, can confine his thoughts to the little daughter of a country justice, in an obscure part of the world?"
+  },
+  {
+   "id": "xa98de50771",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "You may, when 'tis backed by private insurance; for I swear, madam, by the honour of my profession, that whatever dangers I went upon, it was with the hope of making myself more worthy of your esteem; and if ever I had thoughts of preserving my life, 'twas for the pleasure of dying at your feet."
+  },
+  {
+   "id": "x4dc099a6e0",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Her maid gave me the history of part of the battle just now, as she overheard it: but I hope, sir, your daughter has suffered nothing upon the account."
+  },
+  {
+   "id": "x1400bf1758",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "A crown! never talk of buying; 'tis the same thing among friends, you know; I'll present them to ye both: you shall give me as good a thing. Put them up, and remember your old friend when I am over the hills and far away."
+  },
+  {
+   "id": "x5c7f0dd0a0",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "I desire no man to go with me but as I went myself; I went a volunteer, as you or you may do; for a little time carried a musket, and now I command a company."
+  },
+  {
+   "id": "x718b78913c",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "I cannot forbear admiring the equality of our fortunes: we love two ladies, they meet us half way, and just as we were upon the point of leaping into their arms, fortune drops in their laps, pride possesses their hearts, a maggot fills their heads, madness takes them by the tails; they snort, kick up their heels, and away they run."
+  },
+  {
+   "id": "xc735f53521",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Lord, sir, I thought no more of her going than I do of the day I shall die: but this gentleman here, not suspecting any hurt neither, I believe--you thought no harm, friend, did you?"
+  },
+  {
+   "id": "x47a86d80db",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "I have known another acquire so much by travel as to tell you the names of most places in Europe, with their distances of miles, leagues, or hours, as punctually as a postboy; but for any thing else as ignorant as the horse that carries the mail."
+  },
+  {
+   "id": "xf0c3b6e88a",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Some of us, madam; but there are brutes among us too, very sad brutes; for my own part, I have always had the good luck to prove agreeable. I have had very considerable offers, madam--I might have married a German princess, worth fifty thousand crowns a-year, but her stove disgusted me."
+  },
+  {
+   "id": "x296ef377b8",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Don't mind him, madam--if he were not so well dressed, I should take him for a poet; but I'll show you the difference presently. Come, madam, we'll place you between us, and now the longest sword carries her."
+  },
+  {
+   "id": "x701edade5d",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "How dare you contend for any thing, and not dare to draw your sword? But you are a young fellow, and have not been much abroad; I excuse that; but pr'ythee, resign the man, pr'ythee do: you are a very honest fellow."
+  },
+  {
+   "id": "x00be9be88b",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Had I but a commission in my pocket, I fancy my breeches would become me as well as any ranting fellow of them all; for I take a bold step, a rakish toss, and an impudent air, to be the principal ingredients in the composition of a captain. What's here?"
+  },
+  {
+   "id": "xcf568007e2",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "You must know, that hearing of a famous fortune-teller in town, I went disguised to satisfy a curiosity which has cost me dear. The fellow is certainly the devil, or one of his bosom-favourites: he has told me the most surprising things of my past life."
+  },
+  {
+   "id": "x46147ad56f",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Don't frown so, man; she's your own, I'll tell you: I saw the fury of her love in the extremity of her passion. The wildness of her anger is a certain sign that she loves you to madness."
+  },
+  {
+   "id": "xbddf8431f4",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Let me see--About the hour of ten to-morrow morning you will be saluted by a gentleman who will come to take his leave of you, being designed for travel; his intention of going abroad is sudden, and the occasion a woman."
+  },
+  {
+   "id": "x1ff55f901c",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "But 'twas barbarous to conceal this so long, and to continue me so many hours in the pernicious heresy of believing that angelic creature could change."
+  },
+  {
+   "id": "x32985ddb03",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "A baker, a tailor, a smith, butchers, carpenters, and journeymen shoemakers, in all thirty-nine--I believe the first colony planted in Virginia had not more trades in their company than I have in mine."
+  },
+  {
+   "id": "x1f9f7970cb",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "I fancy, sir, that your employment and mine are much the same; for my business is to keep people in order, and, if they disobey, to knock them down; and then we are both staff officers."
+  },
+  {
+   "id": "xa36517b82c",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Right, and had we an order of government for't, we could raise you in this and the neighbouring county of Stafford, five hundred colliers, that would run you under ground like moles, and do more service in a siege, than all the miners in the army."
+  },
+  {
+   "id": "x8f0a14b557",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "But consider my father, sir; he's as good, as generous, as brave, as just a man as ever served his country; I'm his only child; perhaps the loss of me may break his heart."
+  },
+  {
+   "id": "xee338a6e3c",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "No, I shall never pardon him the villany, first, of robbing me of my daughter, and then the mean opinion he must have of me, to think that I could be so wretchedly imposed upon: her extravagant passion might encourage her in the attempt, but the contrivance must be his."
+  },
+  {
+   "id": "x0b067cb240",
+   "work_id": "w172",
+   "kind": "speech",
+   "text": "Do you think it strange, cousin, that a woman should change; but I hope you'll excuse a change that has proceeded from constancy: I altered my outside, because I was the same within, and only laid by the woman, to make sure of my man: that's my history."
+  },
+  {
+   "id": "x5c52e0e8be",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "If we may allow ourselves to give credit to the report of the performers, who, truth to say, are in general but indifferent judges, this piece abounds with the most striking and received beauties of modern composition.--So!"
+  },
+  {
+   "id": "x050b9029f3",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "Now, egad, I think the worst alteration is in the nicety of the audience!--No double-entendre, no smart innuendo admitted; even Vanbrugh and Congreve obliged to undergo a bungling reformation!"
+  },
+  {
+   "id": "x026d3b8c53",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "Then his affected contempt of all newspaper strictures; though, at the same time, he is the sorest man alive, and shrinks like scorched parchment from the fiery ordeal of true criticism: yet he is so covetous of popularity, that he had rather be abused than not mentioned at all."
+  },
+  {
+   "id": "x83040c99ca",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "With most authors it is just so, indeed; they are in general strangely tenacious! But, for my part, I am never so well pleased as when a judicious critic points out any defect to me; for what is the purpose of showing a work to a friend, if you don't mean to profit by his opinion?"
+  },
+  {
+   "id": "x1093b5648b",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "In your more serious efforts, he says, your bombast would be less intolerable, if the thoughts were ever suited to the expression; but the homeliness of the sentiment stares through the fantastic encumbrance of its fine language, like a clown in one of the new uniforms!"
+  },
+  {
+   "id": "x3f3302a653",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "In short, that even the finest passages you steal are of no service to you; for the poverty of your own language prevents their assimilating; so that they lie on the surface like lumps of marl on a barren moor, encumbering what it is not in their power to fertilize!"
+  },
+  {
+   "id": "x71c5e9d99b",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "Besides, we look on that as an encroachment, and so take the opposite side. I dare say, now, you conceive half the very civil paragraphs and advertisements you see to be written by the parties concerned, or their friends? No such thing: nine out of ten manufactured by me in the way of business."
+  },
+  {
+   "id": "x25ae47527e",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "In November last?--O no; I was at that time a close prisoner in the Marshalsea, for a debt benevolently contracted to serve a friend. I was afterwards twice tapped for a dropsy, which declined into a very profitable consumption."
+  },
+  {
+   "id": "x8b5f7f548e",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "But, above all, it is a great dealer in reports and suppositions. It has the earliest intelligence of intended preferments that will reflect honour on the patrons; and embryo promotions of modest gentlemen, who know nothing of the matter themselves."
+  },
+  {
+   "id": "x6b4bafd3ac",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "I open with a clock striking, to beget an awful attention in the audience: it also marks the time, which is four o'clock in the morning, and saves a description of the rising sun, and a great deal about gilding the eastern hemisphere. Pang. But pray, are the sentinels to be asleep?"
+  },
+  {
+   "id": "x98482ab907",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "And now, I think, you shall hear some better language: I was obliged to be plain and intelligible in the first scene, because there was so much matter of fact in it; but now, i'faith, you have trope, figure, and metaphor, as plenty as noun-substantives."
+  },
+  {
+   "id": "x5056459e10",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "What the plague! three morning guns! there never is but one!--Ay, this is always the way at the theatre: give these fellows a good thing, and they never know when to have done with it.--You have no more cannon to fire?"
+  },
+  {
+   "id": "xf5d912242d",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "Now, pray, gentlemen, mind. This is one of the most useful figures we tragedy writers have, by which a hero or heroine, in consideration of their being often obliged to overlook things that are on the stage, is allowed to hear and see a number of things that are not."
+  },
+  {
+   "id": "x8df1ba4a66",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "Ha! thrust in tierce a title!--parried by honour. Ha! a pension over the arm!--put by by conscience. Then flankonade with a thousand pounds--and a palpable hit, egad!"
+  },
+  {
+   "id": "x524982fb51",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "Attends the youth, whose most opprobrious fame And clear convicted crimes have stamp'd him soldier? Const. He waits your pleasure; eager to repay The best reprieve that sends him to the fields Of glory, there to raise his branded hand In honour's cause."
+  },
+  {
+   "id": "xa71f24ffca",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "Heaven forbid they should not in a free country!-- Sir, I am not for making slavish distinctions, and giving all the fine language to the upper sort of people."
+  },
+  {
+   "id": "xc13ab276c0",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "You are to leave one chair, you know.--But it is always awkward in a tragedy, to have your fellows coming in in your play-house liveries to remove things.--I wish that could be managed better.--So now for my mysterious yeoman."
+  },
+  {
+   "id": "xa8fbcf7d7c",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "By Heaven! there's witchcraft in't.--He could not else Have gain'd their hearts.--But see where they approach Some horrid purpose lowering on their brows!"
+  },
+  {
+   "id": "x0a9a92fcf6",
+   "work_id": "w173",
+   "kind": "speech",
+   "text": "To be sure she is: the confidant is always to do whatever her mistress does; weep when she weeps, smile when she smiles, go mad when she goes mad.--Now, Madam Confidant--but keep your madness in the background, if you please."
+  },
+  {
+   "id": "x51d87e3415",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "I have, and have left my companions still toiling. My share in the interpretation of Sheridan Knowles's immortal work did not necessitate my remaining after the first act."
+  },
+  {
+   "id": "xa078f1e749",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "I believe I couldn't spout my few lines now in silence; my unaccompanied voice would sound so strange to me. Besides, I often think those gallery-boys are really fond of me, at heart. You can't laugh as they do--rock with laughter sometimes!--at what you dislike."
+  },
+  {
+   "id": "xb0862b7612",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "Fate ordains that I shall be a well-to-do fashionable lady, instead of a popular but toiling actress. Mother often used to stare into my face, when I was little, and whisper, \"Rosie, I wonder what is to be your--fate.\""
+  },
+  {
+   "id": "x7c415fb2f8",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "At any rate, the next thing was he began sending bouquets and coming to the stage-door. Of course, I never spoke to him, never glanced at him. Poor mother brought me up in that way, not to speak to anybody, nor look."
+  },
+  {
+   "id": "x13510dc2d6",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "With my young friend's chariot at the door, his horses pawing restlessly and fretfully upon the stones, I am prevented from enlarging, from expatiating, upon the merits of this toast."
+  },
+  {
+   "id": "xfa2e536b90",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "A gentleman of probity, a gentleman of honor, and a gentleman of wealth and station. That gentleman, with the modesty of youth,--for I may tell you at once that 'e is not an old man,--comes to us and asks us to give him this gyirl to wife. And, friends, we have done so."
+  },
+  {
+   "id": "xf78e088b56",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "I was reprimandin' the organ, miss, when I observed them lollin' against the square railin's examinin' h'our premises, and they wentured for to beckon me."
+  },
+  {
+   "id": "xf0491b0a98",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "But I've seen enough of your life, my dear boy, to know that I'm no wife for you. I should only be wretched, and would make you wretched; and the end, when it arrived, as it very soon would, would be much as it is to-night-!"
+  },
+  {
+   "id": "x174ba5e4c7",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "It's the pantomime. I'm always stark mad as the pantomime approaches. I don't grudge letting the rest of the company have their fling at other times--but with the panto comes my turn."
+  },
+  {
+   "id": "xd7b551e68a",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "\"They have not many more years in this world,\" he said--dear boy!--\"and anything we can do to make them happy----\" And what did I do? There was a chance for me--to be patient, and womanly; and I proved to them that I was nothing but--an actress."
+  },
+  {
+   "id": "x0c932bab04",
+   "work_id": "w174",
+   "kind": "speech",
+   "text": "Was one that I was pledged to keep as long as it was possible to do so. And pray remember that your attendance here this morning is entirely your own act."
+  },
+  {
+   "id": "x2e381f9d59",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "The world, as I have often thought, ill-natured as it is said to be, is generally more just in characters (speaking by what it feels) than is usually apprehended: and those who complain most of its censoriousness, perhaps should look inwardly for the occasion oftener than they do."
+  },
+  {
+   "id": "x4f6cb01e33",
+   "work_id": "w175",
+   "kind": "dialogue",
+   "text": "Never was there a booby 'squire that more wanted it. Contrive it, did I say? I have already contrived it; could I but put it in execution without being suspected to have a hand in it. This I am resolved upon; if I have not his sister, I will have him."
+  },
+  {
+   "id": "xc7f7855674",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "At worst, will he confine me prisoner to my chamber? Will he deny me the visits of my dearest friend, and forbid me to correspond with her? Will he take from me the mistressly management, which I had not faultily discharged? Will he set a servant over me, with license to insult me?"
+  },
+  {
+   "id": "x31a325e8a0",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "So, my dear, you will find, from these acknowledgements, that you must justify me to those laws of friendship, which require undisguised frankness of heart; although you justification of me in that particular, will perhaps be at the expense of my prudence."
+  },
+  {
+   "id": "xe04cc00305",
+   "work_id": "w175",
+   "kind": "dialogue",
+   "text": "But she will not explain herself. 'Suppose this pretty business ends in murder! she says. I may rue my opposition as long as I live, for aught she knows. Parents will not be baffled out of their children by imprudent gentlemen; nor is it fit they should."
+  },
+  {
+   "id": "x803309cc96",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "What may not be apprehended from the invincible temper of a father so positive, to a daughter so dutiful?--Fainting will not save you: they will not, perhaps, be sorry for such an effect of their barbarity. What will signify expostulations against a ceremony performed?"
+  },
+  {
+   "id": "x5443c6f5bb",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "It began with his telling me, that he had just received intelligence that my friends were on a sudden come to a resolution to lay aside all thoughts of pursuing me, or of getting me back: and that therefore he attended me to know of my pleasure; and what I would do, or have him do?"
+  },
+  {
+   "id": "x48a47cfcfe",
+   "work_id": "w175",
+   "kind": "dialogue",
+   "text": "Why rises it to my throat in such half-choking flutters, when I think of what this removal may do for me? I am hitherto resolved to be honest, and that increases my wonder at these involuntary commotions. 'Tis a plotting villain of a heart: it ever was--and ever will be, I doubt."
+  },
+  {
+   "id": "x4b718b310d",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "What I have thus in general touched upon, will account to you why I could not more particularly relate what passed in this evening's conversation: which, as may be gathered from what I have written, abounded with approbatory accusations, and supposed witty retorts."
+  },
+  {
+   "id": "x56aa9de593",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "But as I was not prepared to enter upon the subject of his proposals, (intending to consider them maturely,) and was not highly pleased with his conclusion, I desired to be excused seeing him till morning; and the rather, as there is hardly any getting from him in tolerable time overnight."
+  },
+  {
+   "id": "x7de4f0e7a8",
+   "work_id": "w175",
+   "kind": "dialogue",
+   "text": "But I will refer this subject to its proper season. Thou knowest, that I never absolutely conclude upon a project, till 'tis time for execution; and then lightning strikes not quicker than I."
+  },
+  {
+   "id": "xa8817fd6a8",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "Ill will and passion were dreadful misrepresenters. It was amazing to him, that animosity could be carried so high against a man capable of views so pacific and so honourable, and who had shown such a command of his temper, in this whole transaction, as I had done."
+  },
+  {
+   "id": "x0876b254cc",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "But mind, moreover, how plausibly she accounts by this billet, (supposing she should not find an opportunity of eloping before I returned,) for the resolution of not seeing me for a week; and for the bread and butter expedient!--So childish as we thought it!"
+  },
+  {
+   "id": "x78da0f3b1b",
+   "work_id": "w175",
+   "kind": "dialogue",
+   "text": "I was decent, though I had her at such advantage.--Greater liberties have I taken with girls of character at a common romping 'bout, and all has been laughed off, and handkerchief and head-clothes adjusted, and petticoats shaken to rights, in my presence."
+  },
+  {
+   "id": "x0cfb59011c",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "But what prince thinks himself obliged any longer to observe the articles of treaties, the most sacredly sworn to, than suits with his interest or inclination; although the consequence of the infraction must be, as he knows, the destruction of thousands."
+  },
+  {
+   "id": "xc71c8b4706",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "She was to have had several bedchamber-women to assist to undress her upon occasion: but from the moment she entered the dining-room with so much intrepidity, it was absolutely impossible to think of prosecuting my villanous designs against her."
+  },
+  {
+   "id": "xb38804265d",
+   "work_id": "w175",
+   "kind": "dialogue",
+   "text": "‘If a single woman there prosecutes a single man for a rape, the ecclesiastical judges impannel a jury; and, if this jury find him guilty, he is returned guilty to the temporal courts: where if he be convicted, the deemster, or judge, delivers to the woman a rope, a sword, and a ring; and she has it in her choice to have him hanged, beheaded, or to marry him.’"
+  },
+  {
+   "id": "xa44d4b463d",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "The ladies might, possibly, dispense with her going back to the house to which she had such an antipathy. Then the compassionate gentleman, who was inclined to make it up with her creditors on her own bond--it was very strange to them she hearkened not to so generous a proposal."
+  },
+  {
+   "id": "xf7105012b6",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "She submitted therefore to the penalty she had incurred. If they had any fault, it was only that they would not inform themselves of such circumstances, which would alleviate a little her misdeed; and that supposing her a more guilty creature than she was, they punished her without a hearing."
+  },
+  {
+   "id": "x07269c17bf",
+   "work_id": "w175",
+   "kind": "dialogue",
+   "text": "I, not needing their reproaches to be stung to the heart with my own reflections, and with the rage of disappointment; and as sincerely as any of them admiring her-- 'What the devil,' cried I, 'is all this for? Is it not enough to be despised and rejected?"
+  },
+  {
+   "id": "xdf25184bd4",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "My beloved mistakes me, if she thinks I proposed her writing to me as an alternative that should dispense with my attendance upon her. That it shall not do, nor did I intend it should, unless she pleased me better in the contents of her letter than she has done."
+  },
+  {
+   "id": "x0d4edb37ac",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "I assured her of the most particular attention to this and to all her commands; and that in a manner so agreeable to her, that she invoked a blessing upon me for my goodness, as she called it, to a desolate creature who suffered under the worst of orphanage; those were her words."
+  },
+  {
+   "id": "x2bbd6a3097",
+   "work_id": "w175",
+   "kind": "dialogue",
+   "text": "He tells her, 'That the Thursday before he had procured a general meeting of her principal relations, at her father's; though not without difficulty, her haughty brother opposing it, and, when met, rendering all his endeavours to reconcile them to her ineffectual."
+  },
+  {
+   "id": "xb6ad6eeca8",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "In the beginning of this tedious writing, I referred to the latter part of it, the naming of the subject of the discourse which I wished might be delivered at my funeral, if permitted to be interred with my ancestors. I think the following will be suitable to my case."
+  },
+  {
+   "id": "xb8f53345cb",
+   "work_id": "w175",
+   "kind": "narration",
+   "text": "She never therefore promoted their being called for; and often insensibly diverted the company from them, by starting some entertaining subject, when she could do it without incurring the imputation of particularity."
+  },
+  {
+   "id": "x47ed70f6bc",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "Far from being subdued by this informal usage, my indignation triumphed over that slavish awe which had hitherto enforced my obedience; and the more my years and knowledge increased, the more I perceived the injustice and barbarity of his behaviour."
+  },
+  {
+   "id": "xa9efbe4024",
+   "work_id": "w176",
+   "kind": "dialogue",
+   "text": "Whereupon I recounted the conversation; and, when I repeated the answer I made to his ungenerous remonstrance with regard to my leaving his house, this pretended friend affected a stare, and exclaimed, “Is it possible you could behave so ill to the man who had treated you so kindly all along?”"
+  },
+  {
+   "id": "xd3e13d7a63",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "She forced a smile at the ignorance and timidity of my comrade; but I could perceive, not without great concern, that this account was not at all satisfactory to her."
+  },
+  {
+   "id": "xd0280707f0",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "As he was very inquisitive about our affairs, we made no scruple of acquainting him with our situation, which when he had learned, he enriched us with advices how to behave in the world, telling us that he was no stranger to the deceits of mankind."
+  },
+  {
+   "id": "x2682e75367",
+   "work_id": "w176",
+   "kind": "dialogue",
+   "text": "At these words my frighted comrade started up, and, at one spring, bounced against me with such force that I thought he was the supposed son of Anak, who intended to press me to death. In the meantime a female voice cried, “Bless me! what is the matter, my dear?”"
+  },
+  {
+   "id": "x957a2c5da0",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "This was no time for him to tamper with my disposition, already mad with my loss, and inflamed with resentment against him for having refused me a little money to attempt to retrieve it. I therefore turned towards him with a stern countenance, and asked, who he called fool?"
+  },
+  {
+   "id": "x7b85264b88",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "But my heart was so steeled against her charms by pride and resentment, which were two chief ingredients in my disposition, that I remained insensible to all her arts; and notwithstanding some advances she made, could not be prevailed upon to yield her the least attention."
+  },
+  {
+   "id": "x9c4ae7164f",
+   "work_id": "w176",
+   "kind": "dialogue",
+   "text": "I had not power to utter one word in my own vindication, but stood motionless and silent, while everybody present made their respective remarks on what appeared against me. The servants said they were sorry for my misfortune, and went away repeating, “Who would have thought it?”"
+  },
+  {
+   "id": "xb2055e7779",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "I approved of this scheme, towards the execution of which my companion clubbed her wardrobe, and undertook to live with me in quality of my maid, with the proviso that she should be reimbursed and handsomely considered out of the profits of my success."
+  },
+  {
+   "id": "xd9d9207ed3",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "Then he acquainted us with the dialogue that passed between them, as I have already related it: and had no sooner finished this narration than he received a message from the surgeon, to bring the sick-list to the quarter-deck, for the captain had ordered all the patients thither to be reviewed."
+  },
+  {
+   "id": "x2f3a43f8f6",
+   "work_id": "w176",
+   "kind": "dialogue",
+   "text": "When I was about to perform the ceremony, the captain cried with some emotion, “No, no, d—me! I’ll have no profanation neither. But go on with your interrogations.” “Well then,” proceeded my examiner, “how many sacraments are there?”"
+  },
+  {
+   "id": "xf7ad356bff",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "This reply disconcerted him a little; however, he explained away his meaning, in making learned distinctions between what was absolutely necessary and what was only convenient; then proceeded to ask what religion I professed."
+  },
+  {
+   "id": "xb8413bedf8",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "Next day, however, instead of profiting by this self-condemnation, I yielded still more to the dictates of the principle I had endeavoured to chastise, and if fortune had not befriended me more than prudence could expect, I should have been treated with the contempt it deserved."
+  },
+  {
+   "id": "xbd45256ea6",
+   "work_id": "w176",
+   "kind": "dialogue",
+   "text": "I thought I perceived a great deal of sweetness and good-nature in his countenance; therefore he had no sooner alighted than I accosted him, and, in a few words, explained my situation: he listened with great politeness, and, when I made an end of my story, said, “Well, monsieur, what would you have me to do?”"
+  },
+  {
+   "id": "x2bd5c5ea9e",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "I could not imagine why he was so shy of explaining one of the most simple terms of fortification, which I forthwith described as a side-work composed of earth, gabions, or fascines; but I was very much surprised when I afterwards understood that his reserve proceeded from his ignorance."
+  },
+  {
+   "id": "x5dca7b1d1d",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "I was alarmed by his discourse, while I resented the freedom of it, and expressed my disgust by telling him, he was mistaken in my intentions, and desiring he would give me leave to regulate my conduct according to the dictates of my own reason."
+  },
+  {
+   "id": "x5ce67edf3d",
+   "work_id": "w176",
+   "kind": "dialogue",
+   "text": "That my declaration might have the better effect, I took notice of his deshabille, and, professing sorrow at seeing a gentleman reduced, slipped two guineas into his hand, at sight of which he threw away his pistols, and hugging me in his arms, cried, “Arrah, by Jasus, now, you are the best friend I have met with these seven long years!”"
+  },
+  {
+   "id": "x87ab2af96b",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "As for the interview I desired, she assured me, that I could not be more eager for such an occasion than she; but she must not only sacrifice a little more to decorum, but be satisfied of my honourable intentions, before she could grant that request."
+  },
+  {
+   "id": "x35e7a1fc28",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "Everything, that was soft, sensible, and engaging, in the character of that dear creature recurred to my remembrance, and every favourable circumstance of my own qualifications appeared in all the aggravation of self-conceit, to heighten my expectation!"
+  },
+  {
+   "id": "xf09b4bb0de",
+   "work_id": "w176",
+   "kind": "dialogue",
+   "text": "She interrupted me, when I had finished that period, with, “Good God! is it possible?” and then begged I would be so good as to continue my relation; which I did as briefly as I could, burning with impatience to know the cause of her surprise, about which I had already formed a very interesting conjecture."
+  },
+  {
+   "id": "x8a6efd1ac2",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "Notwithstanding the perplexity I was in, I had reflection enough to foresee that my passion might suffer greatly by the presence of this lady, who, in all probability, would revenge herself upon me, for having formerly disgraced her, by spreading reports to my prejudice."
+  },
+  {
+   "id": "x0d01ee8c80",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "I was startled at this proposal, which I thought savoured a little of fraud; he rendered it palatable, by observing that, in a few months, I might be in a condition to do everybody justice; and, in the meantime, I was acquitted by the honesty of my intention."
+  },
+  {
+   "id": "x0e0aecc862",
+   "work_id": "w176",
+   "kind": "dialogue",
+   "text": "“Well, then,” said he, “write another fair copy with the alterations I have proposed, and bring it to me as soon as possible; for I am resolved to have it brought on the stage this winter.”"
+  },
+  {
+   "id": "x424a8e9085",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "The gentleman approved of his discretion, and telling him that there would be no difficulty in obtaining the connivance of the governor, who was his good friend, shifted the conversation to another subject."
+  },
+  {
+   "id": "xfe0543b658",
+   "work_id": "w176",
+   "kind": "narration",
+   "text": "Finding her immovable on this subject, I insisted on her accepting a present of thirty guineas, and took my leave, resolving to accommodate her with the same sum annually, for the more comfortable support of the infirmities of old age."
+  },
+  {
+   "id": "xe71a232a39",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "This being her situation, he had long looked upon her as his future property; as such he had indulged his admiration, and as such he had already appropriated her estate, though he had not more vigilantly inspected into her sentiments, than he had guarded his own from a similar scrutiny."
+  },
+  {
+   "id": "xed675343d9",
+   "work_id": "w177",
+   "kind": "dialogue",
+   "text": "That gentleman, advancing to her with a smile of the extremest self-complacency, after hoping, in a low voice, he had the honour of seeing her well, exclaimed, “How wretchedly empty is the town! petrifying to a degree! I believe you do not find yourself at present obsede by too much company?”"
+  },
+  {
+   "id": "xd5394da821",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "This was not a pleasant conjecture, however little weight he allowed to it; and he resolved, by outstaying all the company, to have a few minutes' private discourse with her upon the subject."
+  },
+  {
+   "id": "x67b7119ec6",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "She was uncertain, indeed, whether he had remarked what had passed, but she had reason to think that, so circumstanced, to have changed her purpose, would have been construed into an encouragement that might have authorised his future presumption of her favour."
+  },
+  {
+   "id": "x8a8603fbd1",
+   "work_id": "w177",
+   "kind": "dialogue",
+   "text": "“Not enough, perhaps,” answered he, “to coolly justify my praise; but he is one of those whose first appearance takes the mind by surprise, and leaves the judgment to make afterwards such terms as it can. Will you, madam, when he is recovered, permit me to introduce him to you?”"
+  },
+  {
+   "id": "x84ffa34db6",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "And by this method, which he constantly practised, of avoiding any private conversation, he frustrated all her schemes of remonstrating upon his delay, since her resentment, however great, could never urge her to the indelicacy of dunning him in presence of a third person."
+  },
+  {
+   "id": "xa28bfd8556",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "Her heart, deeply wounded of late by unexpected indifference, and unreserved mortification, was now, perhaps, more than usually susceptible of those penetrating and exquisite pleasures which friendship and kindness possess the highest powers of bestowing."
+  },
+  {
+   "id": "x80b40ac2c2",
+   "work_id": "w177",
+   "kind": "dialogue",
+   "text": "“Their purpose, therefore,” he continued, “is to, secure through his means your fortune, which they will no sooner obtain, than, to my certain knowledge, they mean instantly, and most unmercifully, to employ it in repairing all their dilapidated estates.”"
+  },
+  {
+   "id": "x46749d005f",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "She made not, however, the least impression upon his mind; he assured her he doubted not giving her shortly a good account of himself, and that living in the country was a resource of desperation which need not be anticipated."
+  },
+  {
+   "id": "xb2acf204d6",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "She knew not, indeed, how to account for the strangeness of his conduct; but in seeing it was strange, she was convinced it was unfavourable; he had evidently avoided her while it was in his power, and when, at last, he was obliged to meet her, he was formal, distant, and reserved."
+  },
+  {
+   "id": "x4a2c24e3b2",
+   "work_id": "w177",
+   "kind": "dialogue",
+   "text": "“I fear so! I have tried what is possible to dissuade him, and my poor sister has wept without ceasing. Indeed, if she will take no consolation, I believe I shall do what she pleases, for I cannot bear the sight of her in such distress.”"
+  },
+  {
+   "id": "x2d1cbe88fe",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "So great at this time was the general confusion of the place, that for some minutes their particular distress was unknown, and their situation unnoticed; till at length an elderly gentleman came up to the box, and humanely offered his assistance."
+  },
+  {
+   "id": "xcbe8c955dd",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "The grandeur of its former inhabitants was every where visible, but the decay into which it was falling rendered such remains mere objects for meditation and melancholy; while the evident struggle to support some appearance of its ancient dignity, made the dwelling and all in its vicinity wear an aspect of constraint and austerity."
+  },
+  {
+   "id": "x9f6c46fd3e",
+   "work_id": "w177",
+   "kind": "dialogue",
+   "text": "“I will not, madam, fatigue you,” he returned, “by tracing the progress of my unfortunate admiration; will endeavour to be more brief, for I see you are already wearied.”"
+  },
+  {
+   "id": "xce9cb93d3b",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "Though the motive for this conduct was now no longer unknown to her, she neither thought it satisfactory nor necessary; yet, while she censured his flight, she bewailed his loss, and though his inducement was repugnant to her opinion, his command over his passions she admired and applauded."
+  },
+  {
+   "id": "xbd88758c37",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "She painted him, therefore, to herself, as glowing with indignation, accusing her of inconsistency, and perhaps suspecting her of coquetry, and imputing her change of conduct to motives the most trifling and narrow, till with resentment and disdain, he drove her wholly from his thoughts."
+  },
+  {
+   "id": "xc757ed7a2c",
+   "work_id": "w177",
+   "kind": "dialogue",
+   "text": "“I have told it you, Sir, already; whatever is clandestine carries a consciousness of evil, and so repugnant do I find it to my disposition and opinions, that till you give me back the promise I so unworthily made, I must be a stranger to peace, because at war with my own actions and myself.”"
+  },
+  {
+   "id": "xb055df8062",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "There is commonly something pitiful in a complaint; and though oppression in a general sense provokes the wrath of mankind, the investigation of its minuter circumstances excites nothing but derision."
+  },
+  {
+   "id": "x19736d026b",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "My fellow students attacked her; she was assaulted by all the arts of seduction; flattery, bribery, supplication, all were employed, yet all failed; she was wholly my own; and with sincerity so attractive, I determined to marry her in defiance of all worldly objections."
+  },
+  {
+   "id": "x9b13a175b1",
+   "work_id": "w177",
+   "kind": "dialogue",
+   "text": "“No, ma'am,” answered the Bookseller, “nothing of any consequence; he is known, however, to have written several things that have appeared as anonymous; and I fancy, now, soon, we shall see something considerable from him.”"
+  },
+  {
+   "id": "x9423029e77",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "His determination not to hear her shewed the inflexibility of his character; and it was evident, notwithstanding his parading pretensions of wishing her welfare, that his inordinate pride was inflamed, at the very supposition he could be mistaken or deceived for a moment."
+  },
+  {
+   "id": "x360d503371",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "Calls upon her attention so soothing, and avocations so various for her time, had answered the great purpose for which originally she had planned them, in almost forcing from her thoughts those sorrows which, if indulged, would have rested in them incessantly."
+  },
+  {
+   "id": "xc645b894d7",
+   "work_id": "w177",
+   "kind": "dialogue",
+   "text": "“I have!” said he; “nor does he yet know I am married: in so much wrath there was no room for narration; I only pledged myself by all I held sacred, never to rest till I had cleared your fame, by the detection of this villainy, and then left him without further explanation.”"
+  },
+  {
+   "id": "x5ca7c03412",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "To make such an arrangement with a servant who knew not her connection with his young master, was extremely repugnant to her; but the exigence was too urgent for scruples, and there was nothing to which she would not have consented, to prevent the fatal catastrophe she apprehended."
+  },
+  {
+   "id": "x027211ba83",
+   "work_id": "w177",
+   "kind": "narration",
+   "text": "But though her donations were circumscribed by prudence, and their objects were selected with discrimination, she gave to herself all her former benevolent pleasure, in solacing his afflictions, while she softened his asperity, by restoring to him his favourite office of being her almoner and monitor."
+  },
+  {
+   "id": "xc5afb7cb9f",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "Notwithstanding this my zeal for good letters, and the ardour of my universal citizenship, (for I declare I design this present for all nations) there are some small difficulties in the way, that prevent my conferring this my great benefaction on the world compleatly and all at once."
+  },
+  {
+   "id": "xa51746657b",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "It is more difficult to ascertain the true author. We might ascribe them with great probability to Kemanrlegorpikos, son of Quat; but besides that we are not certain that any such person ever existed, it is not clear that he ever wrote any thing but a book of cookery, and that in heroic verse."
+  },
+  {
+   "id": "x1e248a54fd",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "The goats of Hirgonqúu might be oviparous, and lay their eggs to be hatched by the sun. This is my supposition; no matter whether I believe it myself or not. I will write against and abuse any man that opposes my hypothesis."
+  },
+  {
+   "id": "x67722d4ae2",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "The princess had strayed into the confines of Cucurucu, when she suddenly found herself seized by the guards of the prince that reigned in that country. They told her in few words that she must be conveyed to the capital and married to the giant their lord and emperor."
+  },
+  {
+   "id": "xf420cc16a7",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "Your majesty asks a vey shrewd question, said she, which I cannot resolve on a sudden; but I will step home to my library, and consult five or six thousand volumes of modern history, an hundred or two dictionaries, and an abridgment of geography in forty volumes in folio, and be back in an instant."
+  },
+  {
+   "id": "xa5b1c297bc",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "Accordingly she espoused a new husband every night, but dispensed with their telling her stories, and was graciously pleased also, upon their good behaviour, to remit the subsequent execution."
+  },
+  {
+   "id": "x6ad84c8775",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "But there was one great obstacle to this settlement, though so important to the peace of the kingdom. The king insisted that his eldest daughter should be married first, and as there was no such person, it was very difficult to fix upon a proper husband for her."
+  },
+  {
+   "id": "xed71fbd59c",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "The clergy in general were devoted to this, which was styled the first party. The physicians embraced the second; and the lawyers declared for the third, or the faction of the youngest princess, because it seemed best calculated to admit of doubts and endless litigation."
+  },
+  {
+   "id": "x388f47deaa",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "Throwing his arms about the prince-skeleton's neck and watering his hollow cheeks with warm tears, he granted his request, and added, that he would immediately resign his crown to him and his favourite daughter."
+  },
+  {
+   "id": "x55243a9ab3",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "The former believed in nothing but grace; and they had a high-priest of their own, who pretended that he was master of the whole fee-simple of grace, and by that possession could cause every thing to have been that never had been, and could prevent every thing that had been from ever having been."
+  },
+  {
+   "id": "xd814c122c2",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "The elephant, who was very dry with his fatigue, and who had not much taste, immediately sucked up all the medicines with his proboscis, which occasioned such a variety of effects in his bowels, that it was well he had such a strong constitution, or he must have died of it."
+  },
+  {
+   "id": "x08cbfe4916",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "The archbishop, however, who became pope by the name of Innocent the 3d. having afterwards a son by his sister, named the child Fitzpatrick, as having some of the royal blood in its veins; and from him are descended all the younger branches of the Fitzpatricks of our time."
+  },
+  {
+   "id": "xc2078213e4",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "This tale was written for Anne Liddel countess of Offory, wife of John Fitzpatrick earl of Offory. They had a daughter Anne, the subject of this story."
+  },
+  {
+   "id": "x6cdf710b93",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "Said the prince--This youthful impetuosity told the governor that there was something more in the question than he had apprehended; and though he could be very solemn about nothing, he was ten times more so when there was something he did not comprehend."
+  },
+  {
+   "id": "xc25012987d",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "He would have been chopped as small as rice, for it is death in China to mislead the heir of the crown through ignorance. To do it knowingly is no crime, any more than in other countries."
+  },
+  {
+   "id": "xec0b9f7675",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "Accordingly turning to the left, he led the prince along the banks of the river, which glittered through the opening fallows, while on the other hand a wilderness of shrubs climbed up the pendent cliffs of chalk, and contrasted with the verdant meads and fields of corn beyond the stream."
+  },
+  {
+   "id": "x8a0396c854",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "She was content with indulging her own passions, seldom restrained those of others; and though good offices rarely presented themselves to her imagination, she was ready to exert them when applied to, and always talked charitably of the unhappy at her cards, if it was not a very unlucky deal."
+  },
+  {
+   "id": "xc7e001c252",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "Impotent menaces of revenge were repeated with emphasis, and as nobody in the convent dared to contradict her, she gratified her anger and love of prating with endless tautologies."
+  },
+  {
+   "id": "xe0388bebec",
+   "work_id": "w178",
+   "kind": "narration",
+   "text": "They deserve at most to be considered as an attempt to vary the stale and beaten class of stories and novels, which, though works of invention, are almost always devoid of imagination."
+  },
+  {
+   "id": "xbb16de47e2",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "Early in life he had married Constance Valentia, a beautiful and elegant woman, attached to her family and beloved by them. Her birth was equal, her fortune superior to his; and their nuptials had been celebrated under the auspices of an approving and flattering world."
+  },
+  {
+   "id": "xf67c85a1bb",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "As he walked over the floor, he thought he felt one part of it shake beneath his steps, and, examining, found a trap-door. Curiosity prompted him to explore further, and with some difficulty he opened it. It disclosed a staircase which terminated in darkness."
+  },
+  {
+   "id": "x20953b1888",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "She described the serenity of a monastic life--its security from the seductive charms, restless passions, and sorrowful vicissitudes of the world--the rapturous delights of religion, and the sweet reciprocal affection of the sisterhood."
+  },
+  {
+   "id": "xd43cb00fe4",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "The security which the place he had just quitted seemed to promise, was of too much importance to be slightly rejected, and he determined immediately to make another experiment with the light:--having now fixed it in a lantern, he descended a second time to the passage."
+  },
+  {
+   "id": "xca355fa259",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "However, for the present he determined to dismiss all painful thoughts, and endeavour to enjoy the comfort which the presence of his son had brought him. The furniture was removed to a more habitable part of the abbey, and the cells were again abandoned to their own glooms."
+  },
+  {
+   "id": "x5f6495df6b",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "He advanced to the ruin and called him. No answer was returned; and he repeated the call, but all was yet still as the grave. He then went up to the archway and endeavoured to examine the place where he had disappeared, but the shadowy obscurity rendered the attempt fruitless."
+  },
+  {
+   "id": "x99cca2886b",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "My mother's behaviour is too mysterious to be accounted for, but it is not difficult to perceive she labours under some mistake. What I have to request is, that whenever I can be of service to you, you will command me."
+  },
+  {
+   "id": "x4be1980127",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "She recollected the serious earnestness of his voice and manner when he entreated her to meet him; and as they convinced her of the importance of the subject, she shuddered at a danger which she could not comprehend, looking forward to the morrow with anxious impatience."
+  },
+  {
+   "id": "xd85d1cf409",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "It was her father only of whom she thought. She doubted not that he had pursued and discovered her retreat; and though this conduct appeared very inconsistent with his former behaviour in abandoning her to strangers, her fears suggested that it would terminate in some new cruelty."
+  },
+  {
+   "id": "x5823ebc871",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "Her imagination was now strongly impressed, and to her distempered senses the suggestions of a bewildered mind appeared with the force of reality. Again she started and listened, and thought she heard Here distinctly repeated by a whisper immediately behind her."
+  },
+  {
+   "id": "xf2257f867d",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "I know not which circumstance most excites my surprise, that a man of his rank and consequence should solicit a marriage with a person without fortune or ostensible connexions, or that a person so circumstanced should even for a moment reject the advantages just offered her."
+  },
+  {
+   "id": "x344538e025",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "She implored support and protection, and committed herself to the care of the God of mercies. Having done this, she quitted her chamber, and passed with cautious steps down the winding staircase. No person appeared, and she proceeded through the door of the tower into the forest."
+  },
+  {
+   "id": "xd519a8d932",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "The hangings were of straw-coloured silk, adorned with a variety of landscapes and historical paintings, the subjects of which partook of the voluptuous character of the owner; the chimney-piece, of Parian marble, was ornamented with several reposing figures from the antique."
+  },
+  {
+   "id": "x79a17232cb",
+   "work_id": "w179",
+   "kind": "dialogue",
+   "text": "\"In your present condition, you have need of every comfort that can be procured you; and surely there is no cordial more valuable in illness than the presence of a friend. Suffer me, therefore, to acquaint your family with your situation: it will be a satisfaction to me, and, I doubt not, a consolation to you.\""
+  },
+  {
+   "id": "x871e0d2040",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "He could not for a moment consider this opposition, which was in some respects successful, without feeling an excess of indignation and inveteracy, such as the prospect of a speedy revenge could alone enable him to support."
+  },
+  {
+   "id": "xc148bc79bc",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "The physician and surgeon, neither of whom he would dismiss nor suffer to leave the village, proceeded upon contrary principles; and the good effect of what the one prescribed, was frequently counteracted by the injudicious treatment of the other."
+  },
+  {
+   "id": "x4ed003b33a",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "Even the polished Italian, distracted by jealousy, or tempted by a strong circumstance of advantage, draws his stiletto, and accomplishes his purpose. It is the first proof of a superior mind to liberate itself from prejudices of country or of education."
+  },
+  {
+   "id": "x17430f4008",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "His native village, indeed, was an exception to the general character of the country, and to the usual effects of an arbitrary government; it was flourishing, healthy, and happy; and these advantages it chiefly owed to the activity and attention of the benevolent clergyman whose cure it was."
+  },
+  {
+   "id": "x82d1aad083",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "Her affectionate attention and judicious conduct anticipated the effect of time in softening the poignancy of his distress; and her unremitted care of his children, while it proved the goodness of her own heart, attracted her more closely to his."
+  },
+  {
+   "id": "xdc21b2d0f1",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "Her illness had yet left her weak and languid, and the perpetual anxiety of her mind contributed to prolong this state. She endeavoured by strong and almost continual efforts to abstract her thoughts from their mournful subject, and was often successful."
+  },
+  {
+   "id": "xc87f6bdc75",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "And perhaps our happiness may be permitted to consist very much in the society of our friends, purified from the frailties of mortality, with the finer affections more sweetly attuned, and with the faculties of mind infinitely more elevated and enlarged."
+  },
+  {
+   "id": "x2001a529ed",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "She then, as now, had watched the fall of evening and the fading prospect, and she remembered what a desolate feeling had accompanied the impression which those objects made. She had then no friends--no asylum--no certainty of escaping the pursuit of her enemy."
+  },
+  {
+   "id": "xa4cb4d200d",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "On examining the portrait he discovered the resemblance; and believing that his hand had deprived the original of life, he gazed upon the picture with unutterable anguish. To the horrors of remorse succeeded the perplexities of fear."
+  },
+  {
+   "id": "x34f3284341",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "The triumph of passion, however, was transient; soothed by the indulgence she promised herself, her grief subsided; reason resumed its influence; she again saw the necessity of her immediate departure, and recollected sufficient resolution to submit."
+  },
+  {
+   "id": "xb9c6888686",
+   "work_id": "w179",
+   "kind": "narration",
+   "text": "The indigent and unhappy rejoiced in their benevolence, the virtuous and enlightened in their friendship, and their children in parents whose example impressed upon their hearts, the precepts offered to their understandings."
+  },
+  {
+   "id": "x68495e0b34",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "Incapable of the meanness of voluntarily listening to a conversation not intended for him to hear, he had, however, been compelled, by the pressure of the crowd, to remain a few minutes stationary, where he could not avoid hearing the remarks of the fashionable friends."
+  },
+  {
+   "id": "x18c801ff4b",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "He was alarmed by the prospect of new and unbounded expense; provoked, almost past enduring, by the jargon and impertinence of this upholsterer; mortified and vexed to the heart to see his mother the dupe, the sport of such a coxcomb."
+  },
+  {
+   "id": "xab3bfa1952",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "Beautiful--in elegant and dignified simplicity--thoughtless of herself--yet with a look of thought, and with an air of melancholy, which accorded exactly with his own feelings, and which he believed to arise from the same reflections that had passed in his own mind."
+  },
+  {
+   "id": "xe742713377",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "Her slings and arrows, numerous as they were and outrageous, were directed against such petty objects, and the mischief was so quick, in its aim and its operation, that, felt but not seen, it is scarcely possible to register the hits, or to describe the nature of the wounds."
+  },
+  {
+   "id": "x682bc91481",
+   "work_id": "w180",
+   "kind": "dialogue",
+   "text": "Ask half the men you are acquainted with why they married, and their answer, if they speak truth, will be: \"Because I met Miss such-a-one at such a place, and we were continually together.\""
+  },
+  {
+   "id": "x5149a541cc",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "She was safe from the witty raillery, the sly innuendo, the insolent mimicry; but she was kept at a cold, impassable distance, by ceremony--'So far shalt thou go, and no farther' was expressed in every look, in every word, and in a thousand different ways."
+  },
+  {
+   "id": "x800a1d3f01",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "The power and habit which she had learned from him she applied on a far larger scale; with him, it was confined to speculations for the acquisition of money; with her, it extended to the attainment of happiness. He was calculating and mercenary: she was estimative and generous."
+  },
+  {
+   "id": "x6ef6a74cf0",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "But, after all, things were not of a piece; there was a disparity between the entertainment and the attendants; there was no proportion or fitness of things--a painful endeavour at what could not be attained, and a toiling in vain to conceal and repair deficiencies and blunders."
+  },
+  {
+   "id": "xcddb533150",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "She in general affected to be ill-bred, and inattentive to the feelings and opinions of others; careless whom she offended by her wit or by her decided tone. There are some persons in so high a region of fashion, that they imagine themselves above the thunder of vulgar censure."
+  },
+  {
+   "id": "x27dd059a22",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "Then heartily did he drink of the count's excellent Hungarian wines; and, by the common bond of sympathy between those who have no other tastes but eating and drinking, the colonel, the major, and the captain were now all the best companions possible for one another."
+  },
+  {
+   "id": "x511739fbda",
+   "work_id": "w180",
+   "kind": "dialogue",
+   "text": "He observed, that 'as the suspicion of ill-will never fails to produce it,' so he had often found, that taking it for granted that no ill-will exists has the most conciliating effect."
+  },
+  {
+   "id": "x22d3650c38",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "And tenants are, by this means, as they take the road by contract, at the price given by the county, able to pay all they get by the job, over and above potatoes and salt, back again to the agent, for the arrear on the land."
+  },
+  {
+   "id": "x47720e58e3",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "Scarcely had he uttered these words, and scarcely was the informer out of sight, when across the same bog, and over the ditch, came another man, a half kind of gentleman, with a red silk handkerchief about his neck, and a silver-handled whip in his hand."
+  },
+  {
+   "id": "xec4439c9a6",
+   "work_id": "w180",
+   "kind": "dialogue",
+   "text": "These words uttered with difficulty, he hurried out of the house, and into his carriage. 'Go back to them,' said he to the postillion; 'go back and ask whether, if I should stay a day or two longer in this country, they would let me return at night and lodge with them."
+  },
+  {
+   "id": "xc5f9454c83",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "Some faint reminiscence from his childhood made him feel or fancy that he knew the place. It was a fine castle, spacious park; but all about it, from the broken piers at the great entrance, to the messy gravel and loose steps at the hall-door, had an air of desertion and melancholy."
+  },
+  {
+   "id": "x7dd2e5d997",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "I have marked the rise and progress of their attachment; and it has been founded on the perception of such excellent qualities on each side, that I have no fear for its permanence."
+  },
+  {
+   "id": "xf968d76ffc",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "We have forced our way into their frozen circles; we have been permitted to breathe in these elevated regions of fashion; we have it to say, that the duke of this, and my lady that, are of our acquaintance."
+  },
+  {
+   "id": "xe82e2a17e5",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "He was dismissed with disgrace, which perhaps he might not have felt, if it had not been accompanied by pecuniary loss, and followed by the fear of losing his other agencies, and by the dread of immediate bankruptcy."
+  },
+  {
+   "id": "x37cfa70a55",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "He had consolation--he had done what was honourable--he had transgressed no duty, abandoned no principle--he had not injured the happiness of any human being--he had not, to gratify himself, hazarded the peace of the woman he loved--he had not sought to win her heart."
+  },
+  {
+   "id": "x0b0085a764",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "He rather too studiously avoided speaking of himself; and this fear of egotism diminished the peculiar interest he might have inspired: it disappointed curiosity, and deprived those with whom he conversed of many entertaining and instructive anecdotes."
+  },
+  {
+   "id": "xd0a46759a3",
+   "work_id": "w180",
+   "kind": "dialogue",
+   "text": "His body was sent over to me in a lead coffin; and I saw it and I was asked--and I answered, \"in the family vault.\" But the shock is over,' said he; 'and, gentlemen, if the business of your visit relates to that subject, I trust I am now sufficiently composed to attend to you."
+  },
+  {
+   "id": "x1d8a99af5b",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "I have explained my reasons to my dear aunt--Could I have any concealment from her, to whom, from my earliest childhood, I owe everything that kindness and affection could give?"
+  },
+  {
+   "id": "x8a88b610d6",
+   "work_id": "w180",
+   "kind": "narration",
+   "text": "She could scarcely think of him with complaisancy; yet, when his age, his sufferings, his desolate state, were represented, she pitied him; and, faithful to her strong sense of duty, would have gone instantly to offer him every assistance and attention in her power."
+  },
+  {
+   "id": "x69e7b37ee4",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "When he selected Denzil Somers from among his college chums, it was not on account of any similarity of disposition between them, but from his intense worship of genius, which made him overlook the absence of principle in his associate for the sake of such brilliant promise."
+  },
+  {
+   "id": "x9c4579f727",
+   "work_id": "w181",
+   "kind": "dialogue",
+   "text": "“I believe he pleaded the feelings of his family in his excuse, and tried every means to get the man off. I have read also in the confessions of a celebrated philosopher, that in his youth he committed some act of pilfering, and accused a young servant-girl of his own theft, who was condemned and dismissed for it, pardoning her guilty accuser.”"
+  },
+  {
+   "id": "xc1b9b516f5",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "Feelings he had never known streamed in upon him as from an ethereal casement, an unwonted tenderness, an embracing humour, a consciousness of some ineffable glory, an irradiation of the features of humanity."
+  },
+  {
+   "id": "x9b7b8586c3",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "At this period an insatiate appetite is accompanied by a fastidious palate. Nothing but the quintessences of existence, and those in exhaustless supplies, will satisfy this craving, which is not to be satisfied! Hence his bitterness. Life can furnish no food fitting for him."
+  },
+  {
+   "id": "x32ed2c1b26",
+   "work_id": "w181",
+   "kind": "dialogue",
+   "text": "Strange, that now she was released she should linger by him. Strange, that his audacity, instead of the executioner, brought blushes and timid tenderness to his side, and the sweet words, “You are not angry with me?”"
+  },
+  {
+   "id": "xda82d30b0c",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "Now I require not only that my son should obey; I would have him guiltless of the impulse to gainsay my wishes—feeling me in him stronger than his undeveloped nature, up to a certain period, where my responsibility ends and his commences. Man is a self-acting machine."
+  },
+  {
+   "id": "x7e98d7db70",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "However, he did not plead verbally against the impeachment, though the lady’s decisive insight astonished him. He began to respect her, relishing her exquisite contempt, and he reflected that widows could be terrible creatures."
+  },
+  {
+   "id": "x1465250f3d",
+   "work_id": "w181",
+   "kind": "dialogue",
+   "text": "“It has given you appetite for dinner, I hope,” said the baronet, not so well pleased to find that it was not simple obedience that had brought the youth to him in such haste."
+  },
+  {
+   "id": "x530e0c6b2d",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "I dislike the sneering essence of his writings. I keep referring to his face, until the dislike seems to become personal. How different is it with Wordsworth! And yet I cannot escape from the thought that he is always solemnly thinking of himself (but I do reverence him)."
+  },
+  {
+   "id": "x4767fa89c1",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "But he could bear him, or anything, now. It was such ineffable relief to find himself looking out upon the world of mortals instead of into the black phantasmal abysses of his own complicated frightful structure."
+  },
+  {
+   "id": "x3aabb48134",
+   "work_id": "w181",
+   "kind": "dialogue",
+   "text": "She, too, made the remark that everybody seemed to look happy, and he heard it with thrills of joy. “So everybody is, where you are!” he would have wished to say, if he dared, but was restrained by fears that his burning eloquence would commit him."
+  },
+  {
+   "id": "xce6f315cd0",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "They were certainly rather monotonous and spiritless. The baronet did not complain. That cold dutiful tone assured him there was no internal trouble or distraction."
+  },
+  {
+   "id": "x7167de09fb",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "Chickens offered their breasts: pies hinted savoury secrets: things mystic, in a mash, with Gallic appellatives, jellies, creams, fruits, strewed the table: as a tower in the midst, the cake colossal: the priestly vesture of its nuptial white relieved by hymeneal splendours."
+  },
+  {
+   "id": "x9866e1977d",
+   "work_id": "w181",
+   "kind": "dialogue",
+   "text": "It was amusing to watch the manly coolness with which the announcement was taken. Nothing was heard more energetic than, “Deuce he has!” and, “A dairymaid!”"
+  },
+  {
+   "id": "x6243191dab",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "He took him into his bosom at once, as if he had been ripe for him, and received his suggestions and bowed to his dictates. Because he suffered, and decreed that he would suffer silently, and be the only sufferer, it seemed to him that he was great-minded in his calamity."
+  },
+  {
+   "id": "x14270c7415",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "For what is it to be just to whom we love! He knew it was not magnanimous, but the cry of the world somehow fortified him in the conceit that in dealing perfect justice to his son he was doing all that was possible, because so much more than common fathers would have done."
+  },
+  {
+   "id": "x6a302fb777",
+   "work_id": "w181",
+   "kind": "dialogue",
+   "text": "That picture of Woman, ‘Drawn by Reverence and coloured by Love,’ she thinks beautiful, and repeats it, tossing up pretty eyes. Also the lover’s petition: ‘Give me purity to be worthy the good in her, and grant her patience to reach the good in me.’ ’Tis quite taking to hear her lisp it."
+  },
+  {
+   "id": "xe1000b9b0b",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "He was not one to suspect anybody positively. He was timid of fixing a suspicion. It hovered indefinitely, and clouded people, without stirring him to any resolve."
+  },
+  {
+   "id": "x7f5bc81dc2",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "He thought of all he had sacrificed for this woman—the comfortable quarters, the friend, the happy flights. He could not but accuse her of unfaithfulness in leaving him in his old age. Habit had legalized his union with her."
+  },
+  {
+   "id": "x31a0d0b28e",
+   "work_id": "w181",
+   "kind": "dialogue",
+   "text": "“There’s nothing better for me!” he groaned. His great ambition must be covered by a house-top: he and the cat must warm themselves on the domestic hearth! The hero was not aware that his heart moved him to this. His heart was not now in open communion with his mind."
+  },
+  {
+   "id": "x9e96bd47b8",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "There is something impressive in a great human hulk writhing under the unutterable torments of a mastery he cannot contend with, or account for, or explain by means of intelligible words. At first he took refuge in the depths of his contempt for women."
+  },
+  {
+   "id": "x83bf7453e2",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "Their views on the junction of the sexes were undoubtedly akin. To be lectured on his prime subject, however, was slightly disagreeable, and to be obliged mentally to assent to this old lady’s doctrine was rather humiliating, when it could not be averred that he had latterly followed it out."
+  },
+  {
+   "id": "x0799f1041d",
+   "work_id": "w181",
+   "kind": "dialogue",
+   "text": "I can only remember certain words. ‘Clari,’ and ‘Don Ricardo,’ and his laugh. He used to be full of fun. Once we laughed all day together tumbling in the hay."
+  },
+  {
+   "id": "x60d481638d",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "The consequence was that he was forthwith enrolled in her train. It soothed him to be near a woman. Did she venture her guess as to the cause of his conduct, she blotted it out with a facility women have, and cast on it a melancholy hue he was taught to participate in."
+  },
+  {
+   "id": "x2f95df6d94",
+   "work_id": "w181",
+   "kind": "narration",
+   "text": "All the people of position that he was acquainted with would have fought it, and that without feeling it so peculiarly. But while the baronet thought this, he did not think of the exceptional education his son had received."
+  },
+  {
+   "id": "x62ca54add3",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "Her face would not have been disagreeable but for its spoilt complexion; the homely features, if health had but rounded and coloured them, would have expressed pleasantly enough the gentleness and sincerity of her character."
+  },
+  {
+   "id": "x5cbe8e3c9f",
+   "work_id": "w182",
+   "kind": "dialogue",
+   "text": "“And now to God the Father.” The bustle throughout the church wakened her from reverie so complete that she knew not a syllable of the sermon. After all she must deceive her sisters by inventing a text, and perhaps a comment."
+  },
+  {
+   "id": "x2231762163",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "But for cheek-bones that were too prominent and nostrils rather too large, he was not ill-featured. No particular force of character declared itself in his countenance, and his mode of speech did not suggest a very active brain."
+  },
+  {
+   "id": "x35511baa3f",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "According to circumstances, she bore herself as the lady of aristocratic tastes, as a genial woman of the world, or as a fervid prophetess of female emancipation, and each character was supported with a spontaneity, a good-natured confidence, which inspired liking and respect."
+  },
+  {
+   "id": "xe5dc81e011",
+   "work_id": "w182",
+   "kind": "dialogue",
+   "text": "“She had made more of me than any one else could have done. When I first met her, three years ago, I was a simpleton; I thought myself ill-used because I had to work hard for next to no payment and live in solitude. Now I should be ashamed to complain of what falls to the lot of thousands of girls.”"
+  },
+  {
+   "id": "xd7558df83c",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "Ten or twelve of these handmaidens were marshalled before our imagination; their names, their ages, their antecedents, the wages they received, were carefully specified. We listened to a catalogue raisonne of the plates, cups, and other utensils that they had broken."
+  },
+  {
+   "id": "xb6b4e158f4",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "They lunched joyously. The mathematician drank a bottle of excellent hock, and did corresponding justice to the dishes. His eyes gleamed with happiness; again he enlarged upon the benevolence of mankind, and the admirable ordering of the world."
+  },
+  {
+   "id": "x1bbba866be",
+   "work_id": "w182",
+   "kind": "dialogue",
+   "text": "“That completes the system. Unless you like to add that no engagement is permitted except between people who have passed a certain examination; equivalent, let us say, to that which confers a university degree.”"
+  },
+  {
+   "id": "x451a8a4d85",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "The narrative hung together but awkwardly, and in truth gave a very indistinct notion of how she had comported herself at the various stages of the irregular courtship. Her behaviour had been marked by far more delicacy and scruple than she succeeded in representing."
+  },
+  {
+   "id": "xc879557350",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "Not if he really meant it. Uttered insincerely, such words would be insult; she would see through his pretence of earnestness, and then farewell to her for ever. But if his intellectual sympathy became tinged with passion—and did he discern no possibility of that?"
+  },
+  {
+   "id": "x88e4292e33",
+   "work_id": "w182",
+   "kind": "dialogue",
+   "text": "“Questions of marriage,” she went on to say, “don’t interest me much; but this particular reform doesn’t seem very practical. It is trying to bring about an ideal state of things whilst we are yet struggling with elementary obstacles.”"
+  },
+  {
+   "id": "x32c68556fd",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "Nor was his study of them affectation. For the poets he had little taste; the novelists he considered only profitable in intervals of graver reading; but history, political economy, even metaphysics, genuinely appealed to him."
+  },
+  {
+   "id": "xbc48935956",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "Not his ideal; but very beautiful amid the vulgarities and vileness of ordinary experience. It was the old fashion in its purest presentment; the consecrated form of domestic happiness, removed beyond reach of satire, only to be touched, if touched at all, with the very gentlest irony."
+  },
+  {
+   "id": "x8bb205bade",
+   "work_id": "w182",
+   "kind": "dialogue",
+   "text": "“Only one more word.” She assumed a quiet dignity which he could not disregard. “We have spoken in this way for the last time. You will not oblige me to take all sorts of trouble merely to avoid useless and painful conversations?”"
+  },
+  {
+   "id": "x787ac7cd6d",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "As soon as she began to converse, his impression of a change in her was confirmed; the girlishness so pleasantly noticeable when first he knew her had disappeared, and the gravity substituted for it was suggestive of disillusion, of trouble."
+  },
+  {
+   "id": "xbd8345375f",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "A husband’s misdirected jealousy excites in the wife derision and a sense of superiority; more often than not, it fosters an unsuspected attachment, prompts to a perverse pleasure in misleading."
+  },
+  {
+   "id": "xcf9b6bc3a2",
+   "work_id": "w182",
+   "kind": "dialogue",
+   "text": "“But what I couldn’t help fearing, after I saw her last, was that she might almost be tempted to leave her husband. She spoke so much of freedom—and of a woman’s right to release herself if she found her marriage was a mistake.”"
+  },
+  {
+   "id": "x859ad5f269",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "The unmanliness of his tone was so dreadful a disillusion. She had expected something so entirely different—swift, virile passion, eagerness even to anticipate her desire of flight, a strength, a courage to which she could abandon herself, body and soul."
+  },
+  {
+   "id": "xf997a20095",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "The address she had not given him, but doubtless he had obtained it from his cousin. Perhaps he would prefer to meet her unexpectedly—not a difficult thing in this little place, with its handful of residents and visitors. Certain it was she desired his arrival."
+  },
+  {
+   "id": "xc4a4923090",
+   "work_id": "w182",
+   "kind": "dialogue",
+   "text": "“No. That is the reasonable understanding between man and wife. If I exact fidelity from you, and certainly I should, I must consider myself under the same obligation.”"
+  },
+  {
+   "id": "xb4f37f3552",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "In the half-delirium of sleeplessness, she revolved wild, impossible schemes for revenging herself, or, as the mood changed, all but resolved to sacrifice everything to her love, to accuse herself of ignoble jealousy and entreat forgiveness."
+  },
+  {
+   "id": "xd76b8c5b13",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "Will! Purpose! Was she not in danger of forgetting these watchwords, which had guided her life out of youth into maturity? That poor creature’s unhappiness was doubtless in great measure due to the conviction that in missing love and marriage she had missed everything."
+  },
+  {
+   "id": "x7a3bac8cad",
+   "work_id": "w182",
+   "kind": "dialogue",
+   "text": "“They have been forced upon my attention, and perhaps I regard them from a wrong point of view. Unless you have come to defend yourself against a false accusation, is there any profit in our talking of these things?”"
+  },
+  {
+   "id": "x3c0a22e65b",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "Of course he had deeply offended her by his persistent silence. He had intended to do so first of all; and afterwards—had thought it might be as well. Now that he had got over the difficulty of the meeting he enjoyed his sense of security."
+  },
+  {
+   "id": "x7bd0394c19",
+   "work_id": "w182",
+   "kind": "narration",
+   "text": "Alone in his compartment, he did not sit down, but stamped backwards and forwards on the floor, and before the train stopped he jumped out. No cab was procurable; he left his bag at the station, and hastened with all speed in the direction that he remembered."
+  },
+  {
+   "id": "x0cfa8d1083",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "It is true, I imagine myself to have made a discovery which, if I can be the first to profit by it, will bring me a recompense beyond all money computation, and secure me a position such as has not been attained by more than some fifteen or sixteen persons, since the creation of the universe."
+  },
+  {
+   "id": "x6f4c59c33b",
+   "work_id": "w183",
+   "kind": "dialogue",
+   "text": "He who wrote, “O fortunatos nimium sua si bona nôrint agricolas,” might have written quite as truly, “O infortunatos nimium sua si mala nôrint”; and there are few of us who are not protected from the keenest pain by our inability to see what it is that we have done, what we are suffering, and what we truly are."
+  },
+  {
+   "id": "x0dc02d984c",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "I had fought against this feeling hitherto, and had conquered it; but the intense silence and gloom of this rocky wilderness were too much for me, and I felt that my power of collecting myself was beginning to be impaired."
+  },
+  {
+   "id": "xe3e552fdf6",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "Then one of them pointed to the mountain, in the direction of the statues, and made a grimace in imitation of one of them. I laughed and shuddered expressively, whereon they all burst out laughing too, and chattered hard to one another."
+  },
+  {
+   "id": "xcb88a97229",
+   "work_id": "w183",
+   "kind": "dialogue",
+   "text": "He at length asked me a single short question, which I supposed meant “Who are you?” I answered in English quite composedly as though he would understand me, and endeavoured to be my very most natural self as well as I could. He appeared more and more puzzled, and then retired, returning with two others much like himself."
+  },
+  {
+   "id": "xb548e708b5",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "It had been whispered (but my informant assured me untruly) that centuries ago they had even offered up some of their own people who were ugly or out of health, in order to make examples of them; these detestable customs, however, had been long discontinued; neither was there any present observance of the statues."
+  },
+  {
+   "id": "x17a74add18",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "Indeed, that dislike and even disgust should be felt by the fortunate for the unfortunate, or at any rate for those who have been discovered to have met with any of the more serious and less familiar misfortunes, is not only natural, but desirable for any society, whether of man or brute."
+  },
+  {
+   "id": "xda06c87bf5",
+   "work_id": "w183",
+   "kind": "dialogue",
+   "text": "“Young man,” said the judge sternly, “do not talk nonsense. People have no right to be young, inexperienced, greatly in awe of their guardians, and without independent professional advice. If by such indiscretions they outrage the moral sense of their friends, they must expect to suffer accordingly.”"
+  },
+  {
+   "id": "x68e01fbe3a",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "These evils had long been apparent and recognised; yet people were too indolent, and too indifferent to suffering not their own, to bestir themselves about putting an end to them, until at last a benevolent reformer devoted his whole life to effecting the necessary changes."
+  },
+  {
+   "id": "xcb55850953",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "Against these the condemnation of society is inexorable, and if it is believed that the illness has been dangerous and protracted, it is almost impossible for a woman to recover her former position in society."
+  },
+  {
+   "id": "x66e6743c39",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "If the outside had been impressive the inside was even more so. It was very lofty and divided into several parts by walls which rested upon massive pillars; the windows were filled with stained glass descriptive of the principal commercial incidents of the bank for many ages."
+  },
+  {
+   "id": "xbe5eee1c87",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "They were idolaters, though of a comparatively enlightened kind; but here, as in other things, there was a discrepancy between their professed and actual belief, for they had a genuine and potent faith which existed without recognition alongside of their idol worship."
+  },
+  {
+   "id": "xf6b7c09e66",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "These formulae are printed on common paper at a moderate cost for the poor; but the rich have them written on parchment and handsomely bound, so that the getting up of a person’s birth formula is a test of his social position. They commence by setting forth, That whereas A."
+  },
+  {
+   "id": "x9a96e18fe9",
+   "work_id": "w183",
+   "kind": "dialogue",
+   "text": "If the scales were good to start with, and if they have not been outrageously tampered with in childhood, and if the combinations into which you enter are average ones, you may come off well; but there are too many ‘ifs’ in this, and with the failure of any one of them your misery is assured."
+  },
+  {
+   "id": "xd10e842293",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "Finding, therefore, that they can do no more, the friends follow weeping to the courthouse of the chief magistrate, where the one who wishes to be born declares solemnly and openly that he accepts the conditions attached to his decision."
+  },
+  {
+   "id": "x945d73162e",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "In some respects, however, he was thought to hold somewhat radical opinions, for he was President of the Society for the Suppression of Useless Knowledge, and for the Completer Obliteration of the Past."
+  },
+  {
+   "id": "x08fb30e195",
+   "work_id": "w183",
+   "kind": "dialogue",
+   "text": "I heard of his having plucked one poor fellow for want of sufficient vagueness in his saving clauses paper. Another was sent down for having written an article on a scientific subject without having made free enough use of the words “carefully,” “patiently,” and “earnestly.”"
+  },
+  {
+   "id": "xbafe1c178e",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "In this case there is no à priori improbability in the descent of conscious (and more than conscious) machines from those which now exist, except that which is suggested by the apparent absence of anything like a reproductive system in the mechanical kingdom."
+  },
+  {
+   "id": "xecfca896b2",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "He pointed out tendencies to reversion, and the presence of rudimentary organs which existed in many machines feebly developed and perfectly useless, yet serving to mark descent from an ancestor to whom the function was actually useful."
+  },
+  {
+   "id": "x84ac6c31ae",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "I have the same feeling with regard to my descendants, and believe it to be one that will be felt so generally that the country will resolve upon putting an immediate stop to all further mechanical progress, and upon destroying all improvements that have been made for the last three hundred years."
+  },
+  {
+   "id": "xbde511cc24",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "The one serious danger which this writer apprehended was that the machines would so equalise men’s powers, and so lessen the severity of competition, that many persons of inferior physique would escape detection and transmit their inferiority to their descendants."
+  },
+  {
+   "id": "xb7b479cae8",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "He contended, therefore, that animals and plants were cousins, and would have been seen to be so, all along, if people had not made an arbitrary and unreasonable division between what they chose to call the animal and vegetable kingdoms."
+  },
+  {
+   "id": "xfd4b1a37ea",
+   "work_id": "w183",
+   "kind": "dialogue",
+   "text": "Is that so? “Toil not?” Perhaps not, now that the method of procedure is so well known as to admit of no further question—but it is not likely that lilies came to make themselves so beautifully without having ever taken any pains about the matter. “Neither do they spin?”"
+  },
+  {
+   "id": "xf9c62fd99e",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "What can be in store for him on emerging? Surely something even wilder and more desolate than that which he has seen already; yet his imagination is paralysed, and can suggest no fancy or vision of anything to surpass the reality which he had just witnessed."
+  },
+  {
+   "id": "x54605417ba",
+   "work_id": "w183",
+   "kind": "narration",
+   "text": "When the money had been subscribed, it would be our duty to charter a steamer of some twelve or fourteen hundred tons burden, and with accommodation for a cargo of steerage passengers. She should carry two or three guns in case of her being attacked by savages at the mouth of the river."
+  },
+  {
+   "id": "xab72bae40a",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "Temptations resisted; insidious proffers of jewels and gewgaws indignantly declined; graceful acts of gentle womanly charity done in secret; independence preserved through all poverty and trial;--they told him a hundred stories of her goodness, that brought the blood to his face with proud and generous emotion."
+  },
+  {
+   "id": "x2b9aafe77c",
+   "work_id": "w184",
+   "kind": "dialogue",
+   "text": "It would have been far pleasanter to the captain to dawdle away the day in his own rooms, lolling over those erudite works which his brother-officers described by the generic title of \"heavy reading,\" or, according to the popular belief of those hare-brained young men, employed in squaring the circle in the solitude of his chamber."
+  },
+  {
+   "id": "xd174673d6e",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "Yes, undeserved and unnecessary torture--there is the special charm of the entertainment. If the man who was weak enough to send his wife to Camberwell had crushed a baby behind a chest of drawers, his sufferings wouldn't be half so delightful to an intellectual audience."
+  },
+  {
+   "id": "x6d6a23e919",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "She looked at him for a moment; steadily, unflinchingly, with a thoughtful expression in that ever-changing countenance; looked as if she were mentally debating some point. Then rising suddenly, she gathered her shawl about her, and walked towards the door."
+  },
+  {
+   "id": "x4aff35531a",
+   "work_id": "w184",
+   "kind": "dialogue",
+   "text": "Fancy the octogenarian looking round the national theatre, and seeing himself, through an endless vista of dim years, a young man again, paying his court to a \"goat-faced cardinal,\" and being beaten by De Rohan's lackeys in broad daylight."
+  },
+  {
+   "id": "x435378bf40",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "If she lectured him, she arose to the sublimity of a priestess, and he listened to her and worshipped her as the most noble of living creatures. And with all this, his innate manliness of character preserved him from any taint of that quality our argot has christened spooneyism."
+  },
+  {
+   "id": "xcda46581ae",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "He may be moodily meditating inevitable bankruptcy or coming ruin, holding imaginary meetings with his creditors, and contemplating prussic acid upon the refusal of his certificate, while his eldest daughter is crying with Pauline Deschappelles."
+  },
+  {
+   "id": "x0e5d436de9",
+   "work_id": "w184",
+   "kind": "dialogue",
+   "text": "\"Because my lady had horsewhipped him. Servants'-hall justice all the world over,\" said the trainer, laughing, and lighting a second cigar from a metal fusee-box in his waistcoat pocket."
+  },
+  {
+   "id": "x0913e5520b",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "The evening was sunless but sultry; there was a lowering darkness in the leaden sky, and an unnatural stillness in the atmosphere that prophesied the coming of a storm. The elements were taking breath for the struggle, and lying silently in wait against the breaking of their fury."
+  },
+  {
+   "id": "x4e52e69003",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "The trainer was the first to speak after this pause in the dialogue within the cottage. He had quietly smoked out his pipe, and had emptied the ashes of his tobacco upon the table before he took up the thread of the conversation at the point at which he had dropped it."
+  },
+  {
+   "id": "xb9006476ad",
+   "work_id": "w184",
+   "kind": "dialogue",
+   "text": "She did not prefer Landseer's dog-pictures above all other examples of modern art. She might have walked down Regent Street a hundred times without being once tempted to loiter upon the curb-stone and bargain with suspicious-looking merchants for a \"noice leetle dawg.\""
+  },
+  {
+   "id": "x6bc29ea2b1",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "Amongst these passengers there was a certain broad-shouldered and rather bull-necked individual, who attracted considerable attention during the journey, and was an object of some interest to his fellow-travellers and the railway officials at the two or three stations where the train stopped."
+  },
+  {
+   "id": "xab3ec018ca",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "To drink spirituous liquors and play all-fours in the sanded taproom of a sporting public is no doubt a very delicious occupation, and would be altogether Elysian and unobjectionable if one could always be drinking spirits and playing all-fours."
+  },
+  {
+   "id": "x9ab46a8aba",
+   "work_id": "w184",
+   "kind": "dialogue",
+   "text": "She repeated the hard phrase, as if there were some pleasure and delight in uttering it, which in her ungovernable anger she could not deny herself. \"What other words do you expect from me?\" she cried, with a low mocking laugh, which had a tone of deeper misery, and more utter hopelessness than any outbreak of womanly weeping."
+  },
+  {
+   "id": "x16a99580a7",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "Half a dozen servants were clustered round a roughly-dressed, seafaring-looking man, who, with his hat off and his disordered hair falling about his white face, was telling in broken sentences, scarcely intelligible for the speaker's agitation, that a murder had been done in the wood."
+  },
+  {
+   "id": "xc3e08c55fc",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "Heaven keep us from too much credence in that horrible fatalism! Is a man's destiny here and hereafter to depend upon bulbous projections scarcely perceptible to uneducated fingers, and good and evil propensities which can be measured by the compass or weighed in the scale?"
+  },
+  {
+   "id": "x6f0d651d2a",
+   "work_id": "w184",
+   "kind": "dialogue",
+   "text": "He could tell them nothing except that the business was as dark a mystery to him as it could be to them, and that he had no hope of finding any solution to the ghastly enigma. They one and all asked him the same question: \"Had any one a motive for killing this man?\""
+  },
+  {
+   "id": "x3ffe966cd5",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "By what hellish witchcraft had she been ensnared into the degrading alliance, recorded in this miserable scrap of paper? The pride of five unsullied centuries arose, fierce and ungovernable, in the breast of the country gentleman, to resent this outrage upon the woman he loved."
+  },
+  {
+   "id": "xcf72606f19",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "He spoke in the pitying tone with which he might have comforted her had she been a child. He was thinking of her in her childish ignorance, exposed to the insidious advances of an unscrupulous schemer, and his heart bled for the motherless girl."
+  },
+  {
+   "id": "x5e4ccaeb24",
+   "work_id": "w184",
+   "kind": "dialogue",
+   "text": "The captain, dressed in \"Our aristocratic tourist,\" which suit was of the ultra cut-away and peg-toppy order, and with his sleeves and trousers inflated by any chance summer's breeze, had perhaps more of the appearance of a tombola than is quite in accordance with a strictly artistic view of the human figure."
+  },
+  {
+   "id": "x638c4e31b4",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "She had known him as a liar, a schemer, a low and paltry swindler, a selfish spendthrift, extravagant to wantonness upon himself, but meaner than words could tell towards others; a profligate, a traitor, a glutton, a drunkard."
+  },
+  {
+   "id": "x3cbb2eee21",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "He was transformed out of himself by some great trouble that was preying upon his mind; and being of a transparent and childishly truthful disposition, was unable to disguise his anguish."
+  },
+  {
+   "id": "x18cbdcbfa8",
+   "work_id": "w184",
+   "kind": "dialogue",
+   "text": "\"Anybody; the pathway through the wood is a public thoroughfare. Your conversation with the murdered man may have been overheard. You talked about the money, I suppose?\""
+  },
+  {
+   "id": "xfccb73fedc",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "His existence is a perpetual peril to innocent women and honourable men; and the detective who beguiles him to his end does such a service to society as must doubtless counterbalance the treachery of the means by which it is done."
+  },
+  {
+   "id": "x5cae471c82",
+   "work_id": "w184",
+   "kind": "narration",
+   "text": "He looked up at the windows of the lodge, as he passed, half involuntarily; but he stopped with a suppressed exclamation of surprise, at the sight of a feeble glimmer, which was not the moonlight, in the window of that upper chamber in which the murdered man had slept."
+  },
+  {
+   "id": "xca69c3a08f",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "The first occurrence in my existence, which produced a terrible impression upon my mind, which, in fact, never has been effaced, was one of the very earliest incidents of my life which I can recollect. Some people will think it so trifling that it should not be recorded here."
+  },
+  {
+   "id": "xb8b807b8c3",
+   "work_id": "w185",
+   "kind": "dialogue",
+   "text": "“The moon, this night,” she said, “is full of idyllic and magnetic influence—and see, when you look behind you at the front of the schloss how all its windows flash and twinkle with that silvery splendor, as if unseen hands had lighted up the rooms to receive fairy guests.”"
+  },
+  {
+   "id": "x83ee2e65d6",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "There was something in this lady’s air and appearance so distinguished and even imposing, and in her manner so engaging, as to impress one, quite apart from the dignity of her equipage, with a conviction that she was a person of consequence."
+  },
+  {
+   "id": "x4460362bee",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "It is not too stately to be extremely comfortable; and here we had our tea, for with his usual patriotic leanings he insisted that the national beverage should make its appearance regularly with our coffee and chocolate."
+  },
+  {
+   "id": "xec7a87be37",
+   "work_id": "w185",
+   "kind": "dialogue",
+   "text": "“There is no particular reason why I should not tell you. She expressed a reluctance to trouble us with the care of her daughter, saying she was in delicate health, and nervous, but not subject to any kind of seizure—she volunteered that—nor to any illusion; being, in fact, perfectly sane.”"
+  },
+  {
+   "id": "xe6dccbd805",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "You are not to suppose that I worried her incessantly on these subjects. I watched opportunity, and rather insinuated than urged my inquiries. Once or twice, indeed, I did attack her more directly. But no matter what my tactics, utter failure was invariably the result."
+  },
+  {
+   "id": "x7ac181a839",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "It was unmistakably the momentary breaking out of suppressed instinct and emotion. Was she, notwithstanding her mother’s volunteered denial, subject to brief visitations of insanity; or was there here a disguise and a romance? I had read in old storybooks of such things."
+  },
+  {
+   "id": "x92f67d70e5",
+   "work_id": "w185",
+   "kind": "dialogue",
+   "text": "All her energies seemed strained to suppress a fit, with which she was then breathlessly tugging; and at length a low convulsive cry of suffering broke from her, and gradually the hysteria subsided. “There! That comes of strangling people with hymns!” she said at last."
+  },
+  {
+   "id": "xc99721743f",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "The cases remained in the hall, and the messenger was taken charge of by the servants till he had eaten his supper. Then with assistants, and armed with hammer, ripping chisel, and turnscrew, he met us in the hall, where we had assembled to witness the unpacking of the cases."
+  },
+  {
+   "id": "x4fd293876f",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "The young lady did not acknowledge this pretty speech, did not seem to hear it. She was leaning back in her seat, her fine eyes under their long lashes gazing on me in contemplation, and she smiled in a kind of rapture."
+  },
+  {
+   "id": "x9b0c5b687a",
+   "work_id": "w185",
+   "kind": "dialogue",
+   "text": "“I cannot tell,” she answered ambiguously, “but I have been thinking of leaving you; you have been already too hospitable and too kind to me. I have given you an infinity of trouble, and I should wish to take a carriage tomorrow, and post in pursuit of her; I know where I shall ultimately find her, although I dare not yet tell you.”"
+  },
+  {
+   "id": "x2d5ca1b1de",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "I should have told papa, but for two opposite reasons. At one time I thought he would laugh at my story, and I could not bear its being treated as a jest; and at another I thought he might fancy that I had been attacked by the mysterious complaint which had invaded our neighborhood."
+  },
+  {
+   "id": "xa40b381649",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "I felt myself a changed girl. A strange melancholy was stealing over me, a melancholy that I would not have interrupted. Dim thoughts of death began to open, and an idea that I was slowly sinking took gentle, and, somehow, not unwelcome, possession of me."
+  },
+  {
+   "id": "x1c6383879e",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "I say that mine were extremely alarming. Had I been capable of comprehending my condition, I would have invoked aid and advice on my knees. The narcotic of an unsuspected influence was acting upon me, and my perceptions were benumbed."
+  },
+  {
+   "id": "xc2ba819b11",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "My sleep was uninterrupted, and, so far as I know, dreamless; but I woke just now on the sofa in the dressing room there, and I found the door between the rooms open, and the other door forced. How could all this have happened without my being wakened?"
+  },
+  {
+   "id": "x9d9e490006",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "We were standing, he and I, in the recess of one of the windows, facing one another. When my statement was over, he leaned with his shoulders against the wall, and with his eyes fixed on me earnestly, with an interest in which was a dash of horror."
+  },
+  {
+   "id": "x237b8c854b",
+   "work_id": "w185",
+   "kind": "dialogue",
+   "text": "“And—recollect as well as you can—the same point was a kind of center of that thrill which you described just now, like the current of a cold stream running against you?”"
+  },
+  {
+   "id": "x59f8dfaadc",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "No sylvan drive can be fancied prettier. The ground breaks into gentle hills and hollows, all clothed with beautiful wood, totally destitute of the comparative formality which artificial planting and early culture and pruning impart."
+  },
+  {
+   "id": "xfff2a2cbe4",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "She parried my attempts to discover very adroitly and pleasantly. The knowledge she showed of many passages in my life seemed to me all but unaccountable; and she appeared to take a not unnatural pleasure in foiling my curiosity, and in seeing me flounder in my eager perplexity, from one conjecture to another."
+  },
+  {
+   "id": "xa41d3b536f",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "I must set out now, and travel by a devious route, nearly a hundred miles, with all the dispatch I can possibly make. My perplexities multiply. I am only deterred by the compulsory reserve I practice as to my name from making a very singular request of you."
+  },
+  {
+   "id": "x6b89924d5f",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "She was repeatedly seen from the windows of the schloss, in the first faint grey of the morning, walking through the trees, in an easterly direction, and looking like a person in a trance. This convinced me that she walked in her sleep. But this hypothesis did not solve the puzzle."
+  },
+  {
+   "id": "x457f0c3083",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "You may guess how strangely I felt as I heard my own symptoms so exactly described in those which had been experienced by the poor girl who, but for the catastrophe which followed, would have been at that moment a visitor at my father’s chateau."
+  },
+  {
+   "id": "x1119da82d9",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "Having seen my poor ward together, they withdrew to my library to confer and discuss. I, from the adjoining room, where I awaited their summons, heard these two gentlemen’s voices raised in something sharper than a strictly philosophical discussion. I knocked at the door and entered."
+  },
+  {
+   "id": "x7fc892ff8d",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "I was just about to rise and speak, and nodded smiling, in answer to her peculiarly engaging smile; when with a cry, the old man by my side caught up the woodman’s hatchet, and started forward. On seeing him a brutalized change came over her features."
+  },
+  {
+   "id": "xae09b3e946",
+   "work_id": "w185",
+   "kind": "narration",
+   "text": "My father has a copy of the report of the Imperial Commission, with the signatures of all who were present at these proceedings, attached in verification of the statement. It is from this official paper that I have summarized my account of this last shocking scene."
+  },
+  {
+   "id": "x059f2ae0cf",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "Indeed I remember laughing, and remarking to my friend at the time that he was not the sort of man whom it would be desirable to introduce to the lady one was going to marry, since it was exceedingly probable that the acquaintance would end in a transfer of her affections."
+  },
+  {
+   "id": "x55ab28cb16",
+   "work_id": "w186",
+   "kind": "dialogue",
+   "text": "“Now are you both ready?” I said, as people do when they are going to fire a mine. There was no answer, so I took the big key, rubbed some salad oil into the wards, and after one or two bad shots, for my hands were shaking, managed to fit it, and shoot the lock."
+  },
+  {
+   "id": "xb05172e023",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "Indeed his rendering is so excellent an example of mediæval learning and latinity that, even at the risk of sating the learned reader with too many antiquities, I have made up my mind to give it in fac-simile, together with an expanded version for the benefit of those who find the contractions troublesome."
+  },
+  {
+   "id": "xe353e4bf76",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "I am not a man of many ties or affections. Circumstances have been against me in this respect, and men and women shrink from me, or at least, I fancy that they do, which comes to the same thing, thinking, perhaps, that my somewhat forbidding exterior is a key to my character."
+  },
+  {
+   "id": "xb071ff9153",
+   "work_id": "w186",
+   "kind": "dialogue",
+   "text": "Then there were the Babylonians and the Phœnicians, and the Persians, and all manner of people, all more or less civilised, to say nothing of the Jews whom everybody ‘wants’ nowadays. It is possible that they, or any one of them, may have had colonies or trading stations about here."
+  },
+  {
+   "id": "xa29c9fc271",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "By the time that we had done laughing as heartily as our swollen lips would allow, it was daylight, and the morning breeze was coming up from the sea, cutting lanes through the dense marsh mists, and here and there rolling them before it in great balls of fleecy vapour."
+  },
+  {
+   "id": "x2eceec8019",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "At first I could not imagine what this strange spot could be, but presently it flashed upon me that it must represent the crater of some long-extinct volcano which had afterwards been a lake, and was ultimately drained in some unexplained way."
+  },
+  {
+   "id": "x7f2de6807b",
+   "work_id": "w186",
+   "kind": "dialogue",
+   "text": "“It is a goat without horns, and more than a goat, and we shall slay it,” they answered with one voice, and turning half round they one and all grasped the handles of their spears with the right hand, and then simultaneously let them go."
+  },
+  {
+   "id": "x3e7e9a7113",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "I explained to him as well as I could, but very shortly—for I was terribly wearied, and only persuaded to talk at all through fear of offending one so powerful if I refused to do so—what were the properties of gunpowder, and he instantly suggested that I should illustrate what I said by operating on the person of one of the prisoners."
+  },
+  {
+   "id": "xc2fa416962",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "Undoubtedly, however, the worst feature of the swamp was the awful smell of rotting vegetation that hung about it, which was at times positively overpowering, and the malarious exhalations that accompanied it, which we were of course obliged to breathe."
+  },
+  {
+   "id": "x118b7ffcb6",
+   "work_id": "w186",
+   "kind": "dialogue",
+   "text": "“Why art thou so frightened, stranger?” asked the sweet voice again—a voice which seemed to draw the heart out of me, like the strains of softest music. “Is there that about me that should affright a man? Then surely are men changed from what they used to be!”"
+  },
+  {
+   "id": "x3bdd9fd9da",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "What, too, was to be said of the figures on the water, of the woman’s extraordinary acquaintance with the remote past, and her ignorance, or apparent ignorance, of any subsequent history? What, too, of her wonderful and awful loveliness?"
+  },
+  {
+   "id": "xe09adedb25",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "I took up the lamp and examined it; the aperture led to a passage. Now, I was still sufficiently sensible to remember that it is not pleasant, in such a situation as ours was, to have passages running into one’s bed-chamber from no one knows where."
+  },
+  {
+   "id": "x85f773a017",
+   "work_id": "w186",
+   "kind": "dialogue",
+   "text": "“Ye have heard,” said She at length, in a cold, clear voice, very different from her usual tones—indeed, it was one of the most remarkable things about this extraordinary creature that her voice had the power of suiting itself in a wonderful manner to the mood of the moment."
+  },
+  {
+   "id": "xd5e2caa64d",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "How little chance, then, should I have against one whose brain was supernaturally sharpened, and who had two thousand years of experience, besides all manner of knowledge of the secrets of Nature at her command!"
+  },
+  {
+   "id": "xa418f3ae1d",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "I felt it was hopeless to argue against casuistry of this nature, which, if it were carried to its logical conclusion, would absolutely destroy all morality, as we understand it."
+  },
+  {
+   "id": "x13144b5ec6",
+   "work_id": "w186",
+   "kind": "dialogue",
+   "text": "“Right glad am I to see thee upon thy feet. Believe me, had I not saved thee at the last, never wouldst thou have stood upon those feet again. But the danger is done, and it shall be my care”—and she flung a world of meaning into the words—“that it doth return no more.”"
+  },
+  {
+   "id": "x289ed162ee",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "Alas, that I should have to confess that at that very moment I was rent by mad and furious jealousy. I could have flown at him, shame upon me! The woman had confounded and almost destroyed my moral sense, as she was bound to confound all who looked upon her superhuman loveliness."
+  },
+  {
+   "id": "xd2d88475bd",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "They fell upon the white form stretched there beneath its wrappings upon its bed of stone, upon the fretted carving of the tomb, and upon another shelf of stone opposite the one on which the body lay, and separated from it by the breadth of the cave."
+  },
+  {
+   "id": "xe88ff11fdb",
+   "work_id": "w186",
+   "kind": "dialogue",
+   "text": "And yet methinks that but now didst thou talk of ‘that Unknown’ from which the winding-sheet doth curtain us. But perchance, thou seest with the eye of Faith, gazing on that brightness, that is to be, through the painted-glass of thy imagination."
+  },
+  {
+   "id": "x811a773814",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "It is, indeed, so far as my experience goes, an unequalled instance of what man can do in the face of nature, for in my opinion such achievements as the Suez Canal or even the Mont Cenis Tunnel do not approach this ancient undertaking in magnitude and grandeur of conception."
+  },
+  {
+   "id": "x78c852e360",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "This settled me; it is better to fall down a precipice and die than be laughed at by such a woman; so I clenched my teeth, and in another instant I was on that horrible, narrow, bending plank, with bottomless space beneath and around me."
+  },
+  {
+   "id": "x200a3f7b85",
+   "work_id": "w186",
+   "kind": "dialogue",
+   "text": "“Oh, my love, my love!” she murmured, “wilt thou ever know how I have loved thee?” and she kissed him on the forehead, and then went and stood in the pathway of the flame of Life."
+  },
+  {
+   "id": "xa939590783",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "For some minutes I lay faintly turning these terrors over in my mind, while my physical strength came back to me, which it quickly did in that buoyant atmosphere. Then I bethought me of the others, and staggered to my feet, to see if I could arouse them."
+  },
+  {
+   "id": "x8609bfe716",
+   "work_id": "w186",
+   "kind": "narration",
+   "text": "Clearly all that we could do was to trust to our sense of feeling, and attempt the passage in the dark, so in we crept, fearing that if we delayed to do so our exhaustion would overcome us, and we should probably lie down and die where we were."
+  },
+  {
+   "id": "x396567d57d",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "Two specks near the frame of the picture, which at first I had taken for moths, represented, it appeared, the second and third winners in this celebrated race. A photograph of the yacht at anchor off Gravesend was less impressive, but suggested more stability."
+  },
+  {
+   "id": "xd8dbf44470",
+   "work_id": "w187",
+   "kind": "dialogue",
+   "text": "If it is a fixture,\" I continued, \"tell me so frankly, then we will get some ivy in boxes and train over the port-holes, stick some flowers and an awning on deck, and make the thing look pretty."
+  },
+  {
+   "id": "xf5ab01cd9f",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "I wonder sometimes whether the saints in heaven do not occasionally feel the continual serenity a burden. To myself a life of endless bliss, uninterrupted by a single contrasting note, would, I feel, grow maddening."
+  },
+  {
+   "id": "x0545b39651",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "Thirdly, why had he lost her? With the aid of a hotel-keeper, however, who spoke a little English, he overcame their scruples. They promised to act, and in the evening they brought her to him in a covered wagon, together with a bill for expenses. The meeting was not a tender one."
+  },
+  {
+   "id": "xa8a02e8bed",
+   "work_id": "w187",
+   "kind": "dialogue",
+   "text": "The air at the top of the hill will do it good, and it will suddenly come right again. Going downhill it will start reflecting what a nuisance it has been. This will lead to remorse, and finally to despair. It will say to itself: 'I'm not fit to be a brake."
+  },
+  {
+   "id": "x6e18f46b66",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "Now he would be standing flushed with victory, the bicycle firmly fixed between his legs. But his triumph would be short-lived. By a sudden, quick movement it would free itself, and, turning upon him, hit him sharply over the head with one of its handles."
+  },
+  {
+   "id": "x7a189d1ed7",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "Nothing is where you put it overnight, the articles most essential have disappeared entirely; and meanwhile the murder, or revolution, or whatever it is, continues unchecked."
+  },
+  {
+   "id": "xc001a53eb8",
+   "work_id": "w187",
+   "kind": "dialogue",
+   "text": "\"Heven money on the Purple Hemperor!\"--a nickname bestowed by a youth of entomological tastes upon a certain retired military neighbour of my uncle's,--a gentleman of imposing appearance when stationary, but apt to colour highly under exercise."
+  },
+  {
+   "id": "xb578510f71",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "It was not a happy selection; it was a speech that would have been superfluous made to any bootmaker. Under the present circumstances, threatened and stifled as we were on every side by boots, it possessed the dignity of positive imbecility."
+  },
+  {
+   "id": "xf0116be056",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "As regards the question, there also lingers in my memory very distinctly a hot school afternoon. The class was for English literature, and the proceedings commenced with the reading of a certain lengthy, but otherwise unobjectionable, poem."
+  },
+  {
+   "id": "xca8540bf0e",
+   "work_id": "w187",
+   "kind": "dialogue",
+   "text": "I could not at the time, I cannot now, understand why the top boy's summary was not sufficient. With all due deference to the poet, whoever he may have been, one cannot but acknowledge that his wood was, and could not be otherwise than, \"the usual sort of a wood.\""
+  },
+  {
+   "id": "x34aa16b436",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "But at present we appear to agree with the foreigner that it is a quantity neglectable. English pronunciation is the stumbling-block to our progress. English spelling would seem to have been designed chiefly as a disguise to pronunciation."
+  },
+  {
+   "id": "x6f3a5e1b0b",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "All the stones that were impeding the course of the water they were carefully picking out and carting away. The bank on either side they were bricking up and cementing. The overhanging trees and bushes, the tangled vines and creepers they were rooting up and trimming down."
+  },
+  {
+   "id": "x7f0dc88672",
+   "work_id": "w187",
+   "kind": "dialogue",
+   "text": "Our interest should be surely in the living world; in the maidens with their flowing tresses, or the flowing tresses they might have, by judicious use of \"Kophkeo,\" in the young men with their fierce moustaches--as pictured on the label."
+  },
+  {
+   "id": "x0560747ed3",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "Instead of the usual sword or baton, the man was holding, stretched out in his hand, his own plumed hat; and the horse, instead of the usual waterfall for a tail, possessed a somewhat attenuated appendage that somehow appeared out of keeping with his ostentatious behaviour."
+  },
+  {
+   "id": "x4d34a4ac85",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "I spoke on this subject one day with our senior churchwarden. It was the morning of the 10th of November, and we were both of us glancing, somewhat anxiously, through the police reports."
+  },
+  {
+   "id": "x8a57b4995e",
+   "work_id": "w187",
+   "kind": "dialogue",
+   "text": "We did not succeed in carrying out our programme in its entirety, for the reason that human performance lags ever behind human intention. It is easy to say and believe at three o'clock in the afternoon that: \"We will rise at five, breakfast lightly at half-past, and start away at six.\""
+  },
+  {
+   "id": "xa005dac562",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "In ordinary cases the object of the artist is to convince the hesitating neophyte that the sport of bicycling consists in sitting on a luxurious saddle, and being moved rapidly in the direction you wish to go by unseen heavenly powers."
+  },
+  {
+   "id": "xe9a4d1d539",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "The animal bore the torrent with exemplary patience for awhile; then it did the best thing possible to do under the circumstances. Without losing its own temper, it moved quietly away. The lady returned to her washing, and the man followed it up the street, still abusing it."
+  },
+  {
+   "id": "xe9e3381e59",
+   "work_id": "w187",
+   "kind": "dialogue",
+   "text": "\"If you walk steadily round a village it is only natural that now and then you get a glimpse of it. Myself, I am glad to see it. It proves to me that we are not utterly lost.\""
+  },
+  {
+   "id": "x9ba8d3116f",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "Evidently to them it appeared a short and convenient cut. I should not have been surprised had the man suggested our strapping ourselves in, and then rolling over and over, carriage and all, to the bottom."
+  },
+  {
+   "id": "x982a2dc47c",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "Yet it was an elegant and fine-sounding language. The landlord stared at him blankly; the landlady shook her head. He sighed, and tried another, which somehow recalled to me forgotten memories, though, at the time, I could not fix it. But again nobody understood him."
+  },
+  {
+   "id": "x8a4f95eba1",
+   "work_id": "w187",
+   "kind": "dialogue",
+   "text": "He was quite right; I did. \"I want you to say it from down here,\" and with a fat forefinger he would indicate the region from where I was to start. After painful efforts, resulting in sounds suggestive of anything rather than a place of worship, I would excuse myself."
+  },
+  {
+   "id": "x7b4085cd2f",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "They explained their intention, and were applauded, and each proceeded to write his address upon his card, and pin it to the tablecloth in front of him. That was the mistake they made. They should, as I have advised, have pinned it carefully to their coats."
+  },
+  {
+   "id": "xda13217214",
+   "work_id": "w187",
+   "kind": "narration",
+   "text": "Indeed, throughout the country the absence of all ostentation is to English eyes quite refreshing. Private carriages are few and far between, and even the droschke is made use of only when the quicker and cleaner electric car is not available."
+  },
+  {
+   "id": "x866befce37",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "It is due to him to say that his fantastic physical strength was generally employed in such bloodless though undignified scenes; his real crimes were chiefly those of ingenious and wholesale robbery."
+  },
+  {
+   "id": "x0b54df4279",
+   "work_id": "w188",
+   "kind": "dialogue",
+   "text": "By these ungainly ingenuities the hunters even came close enough to the quarry to hear the murmur of the discussion, but no word could be distinguished except the word “reason” recurring frequently in a high and almost childish voice."
+  },
+  {
+   "id": "x25e88fab2d",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "Perhaps such scientific natures have some psychic prevision of the most tremendous problem of their lives. From any such occult mood, at least, he quickly recovered, for he knew he was late, and that his guests had already begun to arrive."
+  },
+  {
+   "id": "x39a57e5bc0",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "As a soldier, he loathed all this secretive carnage; where were these extravagant amputations going to stop? First one head was hacked off, and then another; in this case (he told himself bitterly) it was not true that two heads were better than one."
+  },
+  {
+   "id": "x288fcc9066",
+   "work_id": "w188",
+   "kind": "dialogue",
+   "text": "It was that topsy-turvy product--an “exclusive” commercial enterprise. That is, it was a thing which paid not by attracting people, but actually by turning people away. In the heart of a plutocracy tradesmen become cunning enough to be more fastidious than their customers."
+  },
+  {
+   "id": "x4a316bcfbc",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "It could not be any servant or messenger waiting for directions. It did not sound like it. The poorer orders (in an oligarchy) sometimes lurch about when they are slightly drunk, but generally, and especially in such gorgeous scenes, they stand or sit in constrained attitudes."
+  },
+  {
+   "id": "xfb87b8fbe8",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "It was committed at Christmas. As an artist I had always attempted to provide crimes suitable to the special season or landscapes in which I found myself, choosing this or that terrace or garden for a catastrophe, as if for a statuary group."
+  },
+  {
+   "id": "xa084e7f52d",
+   "work_id": "w188",
+   "kind": "dialogue",
+   "text": "The clown at the piano played the constabulary chorus in the “Pirates of Penzance,” but it was drowned in the deafening applause, for every gesture of the great comic actor was an admirable though restrained version of the carriage and manner of the police."
+  },
+  {
+   "id": "xdf856299d5",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "The girl marched to that article, removed it with some clatter, and put it back in the shop window; she then returned, and, putting her elegant elbows on the table, regarded the young man not unfavourably but with considerable exasperation."
+  },
+  {
+   "id": "x8b14f84f3c",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "Not content with this, he captured the floating policeman and induced him to stand opposite the entrance and watch it; and finally paused an instant for a pennyworth of chestnuts, and an inquiry as to the probable length of the merchant’s stay in the neighbourhood."
+  },
+  {
+   "id": "xf1eb471127",
+   "work_id": "w188",
+   "kind": "dialogue",
+   "text": "But suppose a doctor inquiring into an epidemic asks, ‘Who is staying in the house?’ then the lady will remember the butler, the parlourmaid, and the rest. All language is used like that; you never get a question answered literally, even when you get it answered truly."
+  },
+  {
+   "id": "x25ac8aaf7e",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "These religious pictures are not just dirtied or torn or scrawled over, which might be done in idleness or bigotry, by children or by Protestants. These have been treated very carefully--and very queerly."
+  },
+  {
+   "id": "x59ed3ba0b2",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "This it was that had turned his genius so wholly to eastern art and imagery; to those bewildering carpets or blinding embroideries in which all the colours seem fallen into a fortunate chaos, having nothing to typify or to teach."
+  },
+  {
+   "id": "x6f621bf9b4",
+   "work_id": "w188",
+   "kind": "dialogue",
+   "text": "As they went back through the study he stopped by the table and picked up a small pair of nail scissors. “Ah,” he said, with a sort of relief, “this is what he did it with. But yet--” And he knitted his brows."
+  },
+  {
+   "id": "xd079b0166c",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "I felt just as if I had done something wrong. I think my brain is breaking up; I feel some sort of desperate pleasure in thinking I have told the thing to somebody; that I shall not have to be alone with it if I marry and have children. What is the matter with me?..."
+  },
+  {
+   "id": "x1b7aa12c8b",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "He had that knack of friendly silence which is so essential to gossip; and saying scarcely a word, he probably obtained from his new acquaintances all that in any case they would have told. The butler indeed was naturally uncommunicative."
+  },
+  {
+   "id": "x5acbbe81ae",
+   "work_id": "w188",
+   "kind": "dialogue",
+   "text": "Stuck stubbornly in his sub-consciousness (which was an unusually lively one) was an unspeakable certainty that there was something still unexplained. This sense that had clung to him all day could not be fully explained by his fancy about “looking-glass land.”"
+  },
+  {
+   "id": "xf276026fa1",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "The latter was speaking to her, indeed, very rapidly, in an undertone, as she, a magnificent woman with red-gold hair, was sobbing blindly on a bench. Between these two groups, and just clear of the main heap of hammers, lay a man in evening dress, spread-eagled and flat on his face."
+  },
+  {
+   "id": "x3edac7e2c6",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "Details of stone, enormous by their proximity, were relieved against a pattern of fields and farms, pygmy in their distance. A carved bird or beast at a corner seemed like some vast walking or flying dragon wasting the pastures and villages below."
+  },
+  {
+   "id": "xb285fafa1f",
+   "work_id": "w188",
+   "kind": "dialogue",
+   "text": "She was already in the rapids of an ethical tirade about the “sickly medical notions” and the morbid admission of weakness implied in such an apparatus. She dared her sister to bring such artificial, unhealthy rubbish into the place again."
+  },
+  {
+   "id": "x095adb8160",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "Her will, or faith, must have failed her at the crucial instant, and the lower law of matter had its horrible revenge. There is the whole story, gentlemen, very sad and, as you think, very presumptuous and wicked, but certainly not criminal or in any way connected with me."
+  },
+  {
+   "id": "xf909db9e80",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "I cannot resist saying that few finer sights can have been seen in history than the last stand of this extraordinary regiment; wounded officers picking up the rifles of dead soldiers, and the general himself facing us on horseback bareheaded and with a broken sword.’"
+  },
+  {
+   "id": "xade2ec2f64",
+   "work_id": "w188",
+   "kind": "dialogue",
+   "text": "He, at any rate, was not responsible for that ridiculous raid; it must have been imposed on him by the general. His last edifying words, according to my informant, were these: ‘And there goes the damned old donkey with the end of his sword knocked off. I wish it was his head.’"
+  },
+  {
+   "id": "x59798217c3",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "Yet his wide white beard, cherubic face, and sparkling spectacles, at the numberless dinners and congresses where they appeared, made it hard to believe, somehow, that he had ever been anything so morbid as either a dram-drinker or a Calvinist."
+  },
+  {
+   "id": "xf42ee41fbe",
+   "work_id": "w188",
+   "kind": "narration",
+   "text": "At last, to keep up his hilarious public level, he fell back on that dram-drinking he had abandoned long ago. But there is this horror about alcoholism in a sincere teetotaler: that he pictures and expects that psychological inferno from which he has warned others."
+  },
+  {
+   "id": "xdaaab24bb3",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "When he collected his thoughts into a sentence and uttered it in his weak, quavering voice, he did something wonderful; he listened closely, as though to an imperfectly acquired foreign language; and when he was not otherwise employed, he gave attention to the serious business of breathing."
+  },
+  {
+   "id": "xb3ce51ac9b",
+   "work_id": "w189",
+   "kind": "dialogue",
+   "text": "He said to himself: \"Now, if there is anything in me, I ought really to be interested in this, and I must be interested in it.\" And he was. He glanced carelessly at the clock, which was hung above the shelves of exercise-books and notebooks, exactly opposite the door."
+  },
+  {
+   "id": "x209482ef2f",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "But he seemed never to seek to do so. He was without ambition; and, though curiously careful sometimes about preserving his own dignity, and beyond question sensitive by temperament, he showed marked respect, and even humility, to the worldly-successful."
+  },
+  {
+   "id": "xde63653a3e",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "And although he had incontestably done something which was very wonderful and very heroic, and which proved in him the most extraordinary presence of mind, he could not honestly glorify himself in his own heart, because it appeared to him that he had acted exactly like an automaton."
+  },
+  {
+   "id": "xeab35e1efc",
+   "work_id": "w189",
+   "kind": "dialogue",
+   "text": "His voice left him. Thus his fear was physical as well as moral. He reflected: \"Well, I expected a row, but I didn't expect it would be as bad as this!\" And once more he was completely puzzled and baffled by the enigma of his father."
+  },
+  {
+   "id": "x7829bc8a61",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "The unskilled spectator might have assumed that anxiety for the success of the window would endanger her sleep at nights. She was perfectly sincere. Her power of emotional sympathy was all-embracing and inexhaustible."
+  },
+  {
+   "id": "x3cad652b19",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "It was as if he were gazing at a stage in gloom, but lighted momentarily by fleeting rays that revealed a lovely detail and were bafflingly cut off. Occasionally he thought he noticed a recurrence of the same fragment. Murmurs came from behind the piano. He looked cautiously."
+  },
+  {
+   "id": "x880c03f45a",
+   "work_id": "w189",
+   "kind": "dialogue",
+   "text": "\"Well, that's an eye-opener, that is!\" he murmured, and thereby expressed the situation. \"Of all the damned impudence!\" He somewhat overstated his feelings, because he was posing a little to himself: an accident that sooner or later happens to every man!"
+  },
+  {
+   "id": "x133b8d5ee9",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "They were connected in his memory with atrocious tedium, pietistic insincerity, and humiliating contacts. At the bottom of his mind he still regarded them as a malicious device of parents for wilfully harassing and persecuting inoffensive, helpless children."
+  },
+  {
+   "id": "xdccbad24fa",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "He fancied what he would have been doing, and where he would have been then, if his appalling father had not made it impossible for him to be an architect. He pitied himself. But he saw the material of happiness ahead, in the faithful execution of his resolves for self-perfecting."
+  },
+  {
+   "id": "xa59521d9d4",
+   "work_id": "w189",
+   "kind": "dialogue",
+   "text": "He knew that he was not emerging creditably from this portion of the episode. But he did not care. The whole of his body went hot and then cold as his mind presented the simple question: \"Why had she been reading the history of printing?\" Could the reason be any other than her interest in himself?"
+  },
+  {
+   "id": "x67b5d4bd84",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "He determined to telegraph to her on the Monday morning. His loyalty, though valorous, needed aid against all those pricking battalions of ephemeral doubts. On the Sunday evening he suddenly had the idea of strengthening himself by a process that resembled boat-burning."
+  },
+  {
+   "id": "xf60f41f820",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "But they would easily explain it to themselves by saying that his face had a naturally melancholy cast--a sort of accident that had happened to him in the beginning! He had a considerable reputation, of which he was imperfectly aware, for secretiveness, timidity, gentleness, and intellectual superiority."
+  },
+  {
+   "id": "xca86e4a8db",
+   "work_id": "w189",
+   "kind": "dialogue",
+   "text": "\"I know,\" he said, meaning that he knew he had cut himself, and he pressed his handkerchief to his chin. Within, he was blasphemously fuming. The sentimental accent with which she had finally murmured `the only son' irritated him extremely. What in the name of God was she driving at?"
+  },
+  {
+   "id": "x6a50c60e4c",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "He desired the comfort, the distraction, and the pleasant ideal longings which they aroused. But they were a medicine which he discovered he was not in a condition to absorb, a medicine therefore useless. There was no effective medicine for his trouble."
+  },
+  {
+   "id": "xbf489a9608",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "And even so, he could see, or he could feel, that the comparison was not going to be favourable to the regent. It grew plainer that the volume of business had barely been maintained, and it was glaringly evident that the expenses, especially wages, had sensibly increased."
+  },
+  {
+   "id": "xa43fbf1f79",
+   "work_id": "w189",
+   "kind": "dialogue",
+   "text": "It was not that his father lacked the strength, but he would somehow lose himself in the maze of his garments, and apparently he could never remember the proper order of doffing or donning them. Sometimes he would ask, \"Am I dressing or undressing?\""
+  },
+  {
+   "id": "x078f06006b",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "His features combined the expression of intense fatigue with the sinister liveliness of an acute tragic apprehension. His failing faculties were kept horribly alert by the fear of what was going to happen to him next. So much that was appalling had already happened to him!"
+  },
+  {
+   "id": "x4998cbb111",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "It was useless to recall her duplicities, her mendacities, her hypocrisies, her meannesses. At any rate she could be generous at moments, and the splendour of her vitality sometimes, as now, hid all her faults."
+  },
+  {
+   "id": "x0916e4b625",
+   "work_id": "w189",
+   "kind": "dialogue",
+   "text": "Amid the crowd, stamping and tapping his way monotonously along with the assured obstinacy of a mendicant experienced and hardened, came a shabby man bearing on his breast a large label with these words: \"Blind through boy throwing mortar. Discharged from four hospitals. Incurable.\""
+  },
+  {
+   "id": "x33f6076106",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "The tinkle of the music appeared exquisitely tedious in its superficiality. He could not remain in the hall because of the incorrectness of his attire, and the staircase was blocked, to a timid man, by elegant couples apparently engaged in the act of flirtation."
+  },
+  {
+   "id": "x6266795d35",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "It was instinctive. And yet why should she desire to interfere with the course of the friendship? How could it react unpleasantly on her? There obviously did not exist between mother and son one of those passionate attachments which misfortune and sorrow sometimes engender."
+  },
+  {
+   "id": "xab6c15ece0",
+   "work_id": "w189",
+   "kind": "dialogue",
+   "text": "Her voice showed apprehension, and she was not at all convincing when she added: \"But it's nothing serious. I shall put him straight to bed and let him eat there.\""
+  },
+  {
+   "id": "x946a53f579",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "The next day was full of strange suspense; it was coloured throughout with that quality of strangeness which puts a new light on all quotidian occupations and exposes their fundamental unimportance."
+  },
+  {
+   "id": "x2e763b14b0",
+   "work_id": "w189",
+   "kind": "narration",
+   "text": "It was with the most agreeable sensations that he awakened. His melancholy was passing; it had not entirely gone, but he could foresee the end of it as of an eclipse. He made the discovery that he had only been tired. Now he was somewhat reposed."
+  },
+  {
+   "id": "xdcd02c9066",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "There was a sprinkling, too--it was beginning to be a large one--of young men who had obtained their entry by merit or by sheer industry. These watched promotions jealously, discerning nepotic increases of increment and clamouring amongst themselves at favouritisms."
+  },
+  {
+   "id": "xf8183bd147",
+   "work_id": "w190",
+   "kind": "dialogue",
+   "text": "He was to take the mass next day for the local priest, and mass must be said fasting from midnight, and without cards played. Bridge was his only passion; a fortnight every year was what, in his worn-out life, he got of it. On his holiday he rose at ten. At eleven it was: \"A four for the Father.\""
+  },
+  {
+   "id": "xfe62379f72",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "If the woman, as the Church directs, would have children by her husband and live decent, she would have no such feelings. It's unnatural living and unnatural practises that cause these complexes."
+  },
+  {
+   "id": "x1d6a800b53",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "But that's what I mean by immorality. He'll profess that murderers ought to be preserved in order to breed from because they're bold fellows, and innocent little children executed because they're sick . . ."
+  },
+  {
+   "id": "x092296c6ab",
+   "work_id": "w190",
+   "kind": "dialogue",
+   "text": "\"Sit down I tell you. . . . Have some whisky. . . .\" He filled himself out another long tumbler and, holding it, dropped into a too low-seated, reddish wicker arm-chair that had cretonne fixings."
+  },
+  {
+   "id": "x05caa1ed92",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "He listened deferentially to one of his secretaries, resting his hand on the young man's shoulder, smiling a little, rather sleepily. No doubt he was overworked. And then, letting himself go in a side-shaking laugh. Putting on flesh!"
+  },
+  {
+   "id": "x7ba63f5e9a",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "When it had enough it classified them: not for any purpose, but because to know things was agreeable and gave a feeling of strength, of having in reserve something that the other fellow would not suspect. . . . He passed a long, quiet, abstracted afternoon."
+  },
+  {
+   "id": "x2d8b0c2edf",
+   "work_id": "w190",
+   "kind": "dialogue",
+   "text": "We used to say you could do it on five hundred a year as a younger son. . . . And then this girl too. . . .\" His voice took on a more agitated note of shyness--pain. . . . \"It probably hadn't occurred to you. . . ."
+  },
+  {
+   "id": "x44623b0150",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "If she heard of a reviewer within driving distance she called on him with eggs as a present. The moment the daily help had arrived, she had set out and walked to the rectory. No consideration of danger from the police would have stopped her; besides, she had forgotten all about the police."
+  },
+  {
+   "id": "x7aba1fa5f7",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "As she should be! In the early decades of the twentieth century however else can a woman keep clean and wholesome! Ranting from platforms, splendid for the lungs: bashing in policemen's helmets. . . . No!"
+  },
+  {
+   "id": "xdc0820e464",
+   "work_id": "w190",
+   "kind": "dialogue",
+   "text": "And she had named the name that she most respected. \"And that's the truth,\" she had added. Nevertheless, even over lunch, she had fallen into abstractions, heavily and deeply, and made fantastic mis-statements, mostly about public affairs. . . . It all meant a tremendous record. . . ."
+  },
+  {
+   "id": "x5acd359e97",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "From clear observation: from exact thought: from knocking over all the skittles of the exactitudes of others: from the suppression of emotions. . . . From all the wearinesses that made him intolerable to himself. . . . He felt his limbs lengthen, as if they too had relaxed."
+  },
+  {
+   "id": "x57b681a01c",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "They agreed that neither of them could be responsible for losing the way; in the circumstances that was impossible. Fortunately the horse would take them somewhere; it had belonged to a local higgler: a man that used the roads buying poultry for re-sale. . . ."
+  },
+  {
+   "id": "x97906590c2",
+   "work_id": "w190",
+   "kind": "dialogue",
+   "text": "She practiced every kind of \"turning down\" on these creatures: the really nice ones, with the Kitchener moustaches, the seal's brown eyes, the honest, thrilling voices, the clipped words, the straight backs and the admirable records--as long as you didn't enquire too closely."
+  },
+  {
+   "id": "xfba1631065",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "Usually she remembered conversations pretty well; but on this occasion her mad fury, her feeling of nausea, the pain of her own nails in her palms, an unrecoverable sequence of emotions had overwhelmed her."
+  },
+  {
+   "id": "x46fa076053",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "When they fire me out. The real reason will be that I've served. But they'll pretend it's because I've no more general knowledge than is to be found in the Encyclopædia: or two-thirds or more or less--according to the duration of the war. . . ."
+  },
+  {
+   "id": "x1e7e938bba",
+   "work_id": "w190",
+   "kind": "dialogue",
+   "text": "\"That's right . . . and you'll have Father . . . Father . . . the priest that was with us for a fortnight before he was born to give him his teachings. He was the best man I ever met and one of the most intelligent. It's been a great comfort to me to think of the boy as in his hands. . . .\""
+  },
+  {
+   "id": "x49db4608f9",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "It was that that caused his final incarceration. She was not only temporarily disfigured, but she suffered serious internal injuries and, of course, great mental disturbance. It was absolutely necessary that she should have change of scene. . . ."
+  },
+  {
+   "id": "x2b6cf04e31",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "He believed implicitly in the great book--which has been believed in by several generations of country gentlemen: he perceived that his brilliant son had made no advancement commensurate with either his brilliance or his influence: he suspected that brilliance was synonymous with reprehensible tendencies."
+  },
+  {
+   "id": "x877ab9918a",
+   "work_id": "w190",
+   "kind": "dialogue",
+   "text": "You might need uncounted thousands to keep you straight. You were to have 'em. You were to be as debauched as you wanted, but on clean money. I was to see how much in all probability that would be and arrange the other legacies to scale. . . ."
+  },
+  {
+   "id": "xbc98cd379b",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "It was the impossible complication. It might not be true; but, whether or no, the best thing for him was to go and get wiped out as soon as possible. He meant, nevertheless, fiercely, to have his night with the girl who was crying downstairs. . . ."
+  },
+  {
+   "id": "xc275698321",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "The simplicity of his revelation seemed to her to put to shame any of the glibnesses she had heard. It appeared to her as if a child were speaking. He described the disillusionment it had cost him personally as soon as this country had come into the war."
+  },
+  {
+   "id": "xcef06b5720",
+   "work_id": "w190",
+   "kind": "dialogue",
+   "text": "\"He's worked out some calculations to prove that losses in the devastated districts, if you ignore machinery, coal output, orchard trees, harvests, industrial products and so on, don't amount to more than a year's household dilapidations for the . . .\""
+  },
+  {
+   "id": "xbccd78aaee",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "She had been brought up by her father--who, perhaps, was wiser than appeared on the surface--to admire athleticism, and she was aware that proficiency of the body calls for chastity, sobriety, cleanliness and the various qualities that group themselves under the heading of abnegation."
+  },
+  {
+   "id": "x79ab06862f",
+   "work_id": "w190",
+   "kind": "narration",
+   "text": "He had stood at the hall door, she looking out at him with a pitiful face. Then from the sofa within the brother had begun to snore; enormous, grotesque sounds, like the laughter of unknown races from darkness. He had turned and walked down the path, she following him."
+  },
+  {
+   "id": "x8cfd1e5871",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "It seizes with avidity upon any incidents, surprising or mysterious, in the career of those who have at all distinguished themselves from their fellows, and invents a legend to which it then attaches a fanatical belief. It is the protest of romance against the commonplace of life."
+  },
+  {
+   "id": "x3711794ab9",
+   "work_id": "w191",
+   "kind": "dialogue",
+   "text": "When at last we were all assembled, waiting for dinner to be announced, I reflected, while I chatted with the woman I had been asked to “take in,” that civilised man practises a strange ingenuity in wasting on tedious exercises the brief span of his life."
+  },
+  {
+   "id": "xdd53ade573",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "She went on, talking somewhat at random, now of the recent past, then of their first meeting and their marriage; but presently I began to form a fairly coherent picture of their lives; and it seemed to me that my surmises had not been incorrect."
+  },
+  {
+   "id": "x2cd6b05d9d",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "She was very unhappy, but to excite my sympathy she was able to make a show of her unhappiness. It was evident that she had been prepared to weep, for she had provided herself with a sufficiency of handkerchiefs; I admired her forethought, but in retrospect it made her tears perhaps less moving."
+  },
+  {
+   "id": "x0915e2a3a1",
+   "work_id": "w191",
+   "kind": "dialogue",
+   "text": "“At all events, you can be forced to support your wife and children,” I retorted, somewhat piqued. “I suppose the law has some protection to offer them.”"
+  },
+  {
+   "id": "x2511c0bafe",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "Generally they mean only that they will do as they choose, in the confidence that no one will know their vagaries; and at the utmost only that they are willing to act contrary to the opinion of the majority because they are supported by the approval of their neighbours."
+  },
+  {
+   "id": "xeb73c44423",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "It’s as though someone had cast a spell over him. I’m reminded of those strange stories one sometimes hears of another personality entering into a man and driving out the old one. The soul lives unstably in the body, and is capable of mysterious transformations."
+  },
+  {
+   "id": "x45cd621a93",
+   "work_id": "w191",
+   "kind": "dialogue",
+   "text": "“Several people have suggested that she should go on the stage, but of course I couldn’t consent to that, I know all the chief dramatists, and I could get her a part to-morrow, but I shouldn’t like her to mix with all sorts of people.”"
+  },
+  {
+   "id": "x433d5085cb",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "He gave me an extraordinary impression as he sat there, his attention riveted on his game—an impression of great strength; and I could not understand why it was that his emaciation somehow made it more striking."
+  },
+  {
+   "id": "x5699186cc8",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "She was pleasant and simple, but she remained always rather silent, and I knew not why, gave me the impression that she was concealing something. But I thought that was perhaps no more than a natural reserve accentuated by the verbose frankness of her husband."
+  },
+  {
+   "id": "x8adf074205",
+   "work_id": "w191",
+   "kind": "dialogue",
+   "text": "“It’s disappointing to find that at heart you are sentimental. I should have liked you better if you hadn’t made that ingenuous appeal to my sympathies.”"
+  },
+  {
+   "id": "x802e208e95",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "He had something in mind which he would not tell me, but he insisted that it was very necessary for me to accompany him. Since I did not think a doctor could at the moment do any more than we had done, I consented."
+  },
+  {
+   "id": "xbeb7854bd3",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "He was dexterous to make him comfortable, and he exercised a cunning of which I should never have thought him capable to induce him to take the medicines prescribed by the doctor. Nothing was too much trouble for him."
+  },
+  {
+   "id": "x391be4e6f7",
+   "work_id": "w191",
+   "kind": "dialogue",
+   "text": "“I’ve worshipped you as no woman was ever worshipped before. If in anything I did I displeased you, why didn’t you tell me, and I’d have changed. I’ve done everything I could for you.”"
+  },
+  {
+   "id": "x69aef499b3",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "It was not strange that he should so heartlessly have betrayed his friends’ confidence, nor that he hesitated not at all to gratify a whim at the cost of another’s misery. That was in his character. He was a man without any conception of gratitude. He had no compassion."
+  },
+  {
+   "id": "x5ec00bb561",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "I looked at him quickly. He lowered his eyes. That answer of his seemed to me strangely humiliating. He was conscious that she regarded him with an indifference so profound that the sight of his handwriting would have not the slightest effect on her."
+  },
+  {
+   "id": "xea2a9a4627",
+   "work_id": "w191",
+   "kind": "dialogue",
+   "text": "“The dear soul thought she was doing a wonderful thing for me when she made me an artist, but perhaps, after all, it would have been better for me if my father’s will had prevailed and I were now but an honest carpenter.”"
+  },
+  {
+   "id": "xffa18e3a85",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "I recognised my moral weakness, but saw that my disapprobation had in it already something of a pose; and I knew that if I felt it, his own keen instinct had discovered it, too. He was certainly laughing at me up his sleeve."
+  },
+  {
+   "id": "x3d49f8534f",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "He recognises in himself an artistic satisfaction in the contemplation of evil which a little startles him; but sincerity forces him to confess that the disapproval he feels for certain actions is not nearly so strong as his curiosity in their reasons."
+  },
+  {
+   "id": "x57fb91a8d6",
+   "work_id": "w191",
+   "kind": "dialogue",
+   "text": "“It may be a lack of sympathy in myself if it does not make any great difference to me that she is dead. Life had a great deal to offer her. I think it’s terrible that she should have been deprived of it in that cruel way, and I am ashamed because I do not really care.”"
+  },
+  {
+   "id": "x20751d2862",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "They look upon conversation as the great pleasure of life, thereby proving the excellence of their civilisation, and for the most part they are entertaining talkers. The extent of their experience is pleasantly balanced by the fertility of their imagination."
+  },
+  {
+   "id": "x9a62059f2c",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "In a few weeks the authorities received his resignation of the coveted position on the staff. It created profound astonishment, and wild rumours were current. Whenever a man does anything unexpected, his fellows ascribe it to the most discreditable motives."
+  },
+  {
+   "id": "x64a911dfad",
+   "work_id": "w191",
+   "kind": "dialogue",
+   "text": "“It is not strange that I, at all events, should have had sympathy for him,” he said at last, “for, though perhaps neither of us knew it, we were both aiming at the same thing.”"
+  },
+  {
+   "id": "xa8ca082240",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "He knew nothing of pictures, but there was something about these that extraordinarily affected him. From floor to ceiling the walls were covered with a strange and elaborate composition. It was indescribably wonderful and mysterious."
+  },
+  {
+   "id": "x1071085dd4",
+   "work_id": "w191",
+   "kind": "narration",
+   "text": "She held herself upright. She had not yielded for an instant to the enervating charm of the tropics, but contrariwise was more active, more worldly, more decided than anyone in a temperate clime would have thought it possible to be."
+  },
+  {
+   "id": "xef42d5d27c",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "It wasn’t likely that anything which he described as a matter of importance would turn out to be really so frightfully important. I took it that he had discovered some new brand of cigarette which he wanted me to try, or something like that, and didn’t spoil my breakfast by worrying."
+  },
+  {
+   "id": "x359dbbd4b7",
+   "work_id": "w192",
+   "kind": "dialogue",
+   "text": "“The method which I advocate is what, I believe, the advertisers call Direct Suggestion, sir, consisting as it does of driving an idea home by constant repetition. You may have had experience of the system?”"
+  },
+  {
+   "id": "xd306ef90d5",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "The drive that afternoon was about as mouldy as I had expected. The curate chappie prattled on of this and that; the girl admired the view; and I got a headache early in the proceedings which started at the soles of my feet and got worse all the way up."
+  },
+  {
+   "id": "xb171e3235e",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "I’m free to confess that, though I realised by this time that all this was leading up to a touch and that my ear was shortly going to be bitten in no uncertain manner, my heart warmed to the poor prune. Indeed, I gazed at him with no little interest and admiration."
+  },
+  {
+   "id": "x8fcc59ccc8",
+   "work_id": "w192",
+   "kind": "dialogue",
+   "text": "“And this unfortunate girl, what about her? Where does she get off? You’ve accused her of stealing the things on absolutely no evidence. I think she would be jolly well advised to bring an action for--for whatever it is and soak you for substantial damages.”"
+  },
+  {
+   "id": "xe898298992",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "I suppose the distance between the kid and me at this juncture was about five yards, but I got the impression that it was nearer a hundred. And, as I started to toddle across the intervening space, I had a rummy feeling that I’d done this very thing before. Then I remembered."
+  },
+  {
+   "id": "x4def7ff8f1",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "I had read solid literature till my eyes bubbled; we had legged it together through miles of picture-galleries; and I had been compelled to undergo classical concerts to an extent you would hardly believe."
+  },
+  {
+   "id": "x3cce17b521",
+   "work_id": "w192",
+   "kind": "dialogue",
+   "text": "“I say,” he said apologetically, “awfully sorry to bother you, but those weren’t my cats I met just now legging it downstairs, were they? They looked like my cats.”"
+  },
+  {
+   "id": "xcd97b43175",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "He lugged them out of the drawer as if he were a vegetarian fishing a caterpillar out of the salad. You could see he was feeling deeply. Deuced painful and all that, this sort of thing, but a chappie has got to assert himself every now and then. Absolutely."
+  },
+  {
+   "id": "xb557b7288d",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "My own idea is that he thinks the kid has exactly the amount of intelligence of the average member of the audience, and that what makes a hit with him will please the general public. While, conversely, what he doesn’t like will be too rotten for anyone."
+  },
+  {
+   "id": "xd214894a86",
+   "work_id": "w192",
+   "kind": "dialogue",
+   "text": "“Indeed? Well, I trust the animal will justify your confidence. I know little of these matters myself, but my wife tells me that it is regarded in knowledgeable circles as what I believe is termed a snip.”"
+  },
+  {
+   "id": "x1e8586f37b",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "In fact, if she had knocked off starchy foods and done Swedish exercises for a bit, she might have been quite tolerable. But there was too much of her. Billowy curves. Well-nourished, perhaps, expresses it best."
+  },
+  {
+   "id": "x21164e6f94",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "It’s never pleasant to be caught in the machinery when a favourite comes unstitched, and in the case of this particular dashed animal, one had come to look on the running of the race as a pure formality, a sort of quaint, old-world ceremony to be gone through before one sauntered up to the bookie and collected."
+  },
+  {
+   "id": "xefc298c58d",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "Considering that she had only about a second and a half to do it in, I must say it was a jolly fine exhibition. She opened her mouth and eyes pretty wide and let her jaw drop sideways, and managed to look so like a dyspeptic calf that I recognised the symptoms immediately."
+  },
+  {
+   "id": "x39bbe1cd0e",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "His habit of stopping dead and looking round the church at intervals was worth minutes to us, and in the home stretch we gained no little advantage owing to his dropping his pince-nez and having to grope for them. At the twenty-minute mark he had merely settled down."
+  },
+  {
+   "id": "xbf894bd916",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "Like betting on the Grand National. Fathers’ Hat-Trimming Contest--another speculative event. That’s all, except for the Choir Boys’ Hundred Yards Handicap, for a pewter mug presented by the vicar--open to all whose voices have not broken before the second Sunday in Epiphany."
+  },
+  {
+   "id": "x9edac460e3",
+   "work_id": "w192",
+   "kind": "dialogue",
+   "text": "“I do not credit a word of your story, wretched boy! I have warned you before, and now the time has come to act. You cease from this moment to be a member of my choir. Go, miserable child!”"
+  },
+  {
+   "id": "x66a1f85888",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "I will merely say that before the race was run a stranger in our midst, the manservant of one of the guests at the Hall--I will not specify with more particularity--approached several of the competitors and presented each of them with five shillings on condition that they--er--finished."
+  },
+  {
+   "id": "x6e2dfd90db",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "As always on these occasions, the first few rows were occupied by the Nibs--consisting of the Squire, a fairly mauve old sportsman with white whiskers, his family, a platoon of local parsons and perhaps a couple of dozen of prominent pew-holders."
+  },
+  {
+   "id": "x942a9d7ab0",
+   "work_id": "w192",
+   "kind": "dialogue",
+   "text": "“It was soda-water. The dear old thing happened to be standing just under our window while I was leaning out with a siphon in my hand. He looked up, and--well, it would have been chucking away the opportunity of a lifetime if I hadn’t let him have it in the eyeball.”"
+  },
+  {
+   "id": "x75a0b61682",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "I was feeling more or less like something the Pure Food Committee had rejected, but there was one bright thought which cheered me up, and that was that about now the twins would be leaning on the rail of the liner, taking their last glimpse of the dear old homeland."
+  },
+  {
+   "id": "x9748ecc856",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "And with an eloquence which rather surprised me, I hauled up my slacks for perhaps ten minutes on the subject of his duty to his family and what not. I appealed to his sense of decency."
+  },
+  {
+   "id": "x0d91903591",
+   "work_id": "w192",
+   "kind": "dialogue",
+   "text": "“I’ve seen it all over the place. The shop windows and bookstalls are full of nothing but it. It looks to me from the picture on the jacket the sort of book any chappie would be proud to have written. Of course, he will want to discuss it with you.”"
+  },
+  {
+   "id": "x930a78c7a3",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "This is remarkable. This is most cheering. I had not given the boy credit for such tenacity of purpose. An excellent trait in him which I had not hitherto suspected."
+  },
+  {
+   "id": "xc58f8e83dd",
+   "work_id": "w192",
+   "kind": "narration",
+   "text": "Called her an impostor. They both started talking at once at the top of their voices, and the thing ended with the little woman buzzing off to her publishers to collect proofs as a preliminary to getting a written apology from the old boy."
+  },
+  {
+   "id": "x890f1a0930",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "I was asked to go off into the enemy’s lands on a quest for which I believed I was manifestly unfitted—a business of lonely days and nights, of nerve-racking strain, of deadly peril shrouding me like a garment. Looking out on the bleak weather I shivered."
+  },
+  {
+   "id": "x9d627aad5f",
+   "work_id": "w193",
+   "kind": "dialogue",
+   "text": "“I have talked to him, and he has given me to understand that there’s a deal ahead which you’re going to boss. There are no flies on that big man, and if he says it’s good business then you can count me in.”"
+  },
+  {
+   "id": "x773a27f5b1",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "He was out of the Old Colony—Burgersdorp, I think—but he had come to the Transvaal when the Lydenburg goldfields started. He was prospector, transport-rider, and hunter in turns, but principally hunter. In those early days he was none too good a citizen."
+  },
+  {
+   "id": "xc053b531bf",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "It was mostly about regimental details, though one chap, who was in better spirits than the rest, observed that this was the last Christmas of misery, and that next year he would be holidaying at home with full pockets. The others assented, but without much conviction."
+  },
+  {
+   "id": "x221a9cd107",
+   "work_id": "w193",
+   "kind": "dialogue",
+   "text": "“This is none of your ragged commandos.” In two strides he was above me and had lifted me out of my seat. His great hands clutched my shoulders, and his thumbs gouged my armpits. I felt as if I were in the grip of a big ape."
+  },
+  {
+   "id": "x0efd3d7456",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "I was moving along, listening with half an ear to the lieutenant’s prattle and the loud explanations of the deputy-commandant, when I pitchforked into what might have been the end of my business. We were going through a sort of convalescent room, where people were sitting who had been in hospital."
+  },
+  {
+   "id": "xc8a7e8268a",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "Before this he had cross-examined me, but now he wanted to draw me into ordinary conversation. He had no notion how to do it. He was either peremptory and provocative, like a drill-sergeant, or so obviously diplomatic that any fool would have been put on his guard."
+  },
+  {
+   "id": "xb5bdfc4f16",
+   "work_id": "w193",
+   "kind": "dialogue",
+   "text": "When we had finished, he rang for the old man and told him that we should be in the study for the rest of the evening. “You can lock up and go to bed when you like,” he said, “but see you have coffee ready at seven sharp in the morning.”"
+  },
+  {
+   "id": "xc6a7b5f259",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "There was no chance of getting across unobserved. As I lay there with my heart sinking, I had the horrible feeling that the pursuit might be following me from behind, and that at any moment I would be enclosed between two fires."
+  },
+  {
+   "id": "x1c5d454ba9",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "On the first road I had struck on leaving the cottage there were men on bicycles moving rapidly. They seemed to wear uniform. On the next parallel road, the one that ran through the village, I could see others. I noticed, too, that several figures appeared to be beating the intervening fields."
+  },
+  {
+   "id": "xf243271dd7",
+   "work_id": "w193",
+   "kind": "dialogue",
+   "text": "I shrugged my shoulders. “It is my profession. It is my business to go unrecognized often by my own servants.” I could see that I was becoming rather a figure in the captain’s eyes."
+  },
+  {
+   "id": "x204bb13c39",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "We plunged into it, and it was the filthiest place of all. The wind whistled up it and stirred the garbage. It seemed densely inhabited, for at all the doors there were groups of people squatting, with their heads covered, though scarcely a window showed in the blank walls."
+  },
+  {
+   "id": "xc3bd71a5d1",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "We were not looking for any trouble with demoniacs. Up the steep, narrow lane we ran with that bedlamite crowd at our heels. The torches seemed to have gone out, for the place was black as pitch, and we tumbled over heaps of offal and splashed through running drains."
+  },
+  {
+   "id": "xb3568cf15f",
+   "work_id": "w193",
+   "kind": "dialogue",
+   "text": "He laughed till he cried, and as we moved off shouted to me in the same language to ‘pit a stoot hert tae a stey brae’. I hope to Heaven he had the sense not to tell my father, or the old man will have had a fit. He never much approved of my wanderings, and thought I was safely anchored in the battalion."
+  },
+  {
+   "id": "x34c2f20653",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "A big fellow appeared running towards us, shouting wildly. I guessed he was the dog’s owner, and proposed to pay no attention. But his cries summoned two other fellows—soldiers by the look of them—who closed in on us, unslinging their rifles as they ran."
+  },
+  {
+   "id": "x2b3eed2944",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "She was sizing me up as a man. I cannot describe that calm appraising look. There was no sex in it, nothing even of that implicit sympathy with which one human being explores the existence of another. I was a chattel, a thing infinitely removed from intimacy."
+  },
+  {
+   "id": "xb97af1b4d8",
+   "work_id": "w193",
+   "kind": "dialogue",
+   "text": "“The woman has been here tonight,” I said. “She asked me what I stood for, and I invented some infernal nonsense which she approved of. But I can see one thing. She and her prophet may run for different stakes, but it’s the same course.”"
+  },
+  {
+   "id": "xd4335aae78",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "I didn’t reflect that we were among those enemies, and would probably share their downfall if we were not shot earlier. The truth is, I had got out of the way of regarding the thing as a struggle between armies and nations. I hardly bothered to think where my sympathies lay."
+  },
+  {
+   "id": "x828d1b32bf",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "The lieutenant did the guiding. We had to present our passports, and I anticipated no more difficulty than in landing from the boat at Boulogne. But I wanted to get it over, for my hunger pinched me and it was fearsome cold."
+  },
+  {
+   "id": "xdfe739ae52",
+   "work_id": "w193",
+   "kind": "dialogue",
+   "text": "“That news is worth many a million pounds,” said he, wrinkling his brows, and scratching delicately the tip of his left ear. It was a way he had when he was startled."
+  },
+  {
+   "id": "xd0fec50ea8",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "In ten minutes he found one, a new-made thing of trestles, broad enough to take transport wagons. It was guarded, for he heard the tramp of a sentry, and as he pulled himself up the bank he observed a couple of long wooden huts, obviously some kind of billets."
+  },
+  {
+   "id": "x4a491b0547",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "They were manning the parapets and waiting tensely for something else than the shelling. They paid no attention to him, for I fancy in that trench units were pretty well mixed up, and under a bad bombardment no one bothers about his neighbour. He found himself free to move as he pleased."
+  },
+  {
+   "id": "x4010abe3f8",
+   "work_id": "w193",
+   "kind": "dialogue",
+   "text": "“This accursed mist is from Eblis.” But I knew long before we reached it that it was no trickle. It was a hill stream coming down in spate, and, as I soon guessed, in a deep ravine. Presently we were at its edge, one long whirl of yeasty falls and brown rapids."
+  },
+  {
+   "id": "x14c3dc6c3d",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "She climbed up the kranz and stepped over the edge as lightly as a deer. Her clothes were strange—spurred boots and breeches over which fell a short green kirtle. A little cap skewered with a jewelled pin was on her head, and a cape of some coarse country cloth hung from her shoulders."
+  },
+  {
+   "id": "xfac8cb5f5f",
+   "work_id": "w193",
+   "kind": "narration",
+   "text": "We found a hollow in the glacis a little south of the castrol, and, working very quietly, managed to enlarge it and cut a kind of shallow cave in the hill. It would be no use against a direct hit, but it would give some cover from flying fragments."
+  },
+  {
+   "id": "xca9fa63c9b",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "To be sure, there was an exception in the curate, who would receive unblenching the information that the meadow beyond the orchard was a prairie studded with herds of buffalo, which it was our delight, moccasined and tomahawked, to ride down with those whoops that announce the scenting of blood."
+  },
+  {
+   "id": "x8a9df3e65a",
+   "work_id": "w194",
+   "kind": "dialogue",
+   "text": "Nature might at least have paused to shed one tear over this rough jacketed little son of hers, for his wasted aims, his cancelled ambitions, his whole career of usefulness cut suddenly short. But not a bit of it! Jubilant as ever, her song went bubbling on, and “Death-in-Life,” and again, “Life-in-Death,” were its alternate burdens."
+  },
+  {
+   "id": "x323bdd329f",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "Now, we were anxious that he should have a perfectly fair trial; so in the tool-house, between breakfast and lessons, we discussed and examined all his witticisms, one by one, calmly, critically, dispassionately. It was no good; we could not discover any salt in them."
+  },
+  {
+   "id": "xa5b79372eb",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "Every cottage, I pointed out to my companions, ought to have been loopholed, and strongly held. But no opposition was offered to the soldiers, who, indeed, conducted themselves with a recklessness and a want of precaution that seemed simply criminal."
+  },
+  {
+   "id": "x74864bf3ad",
+   "work_id": "w194",
+   "kind": "dialogue",
+   "text": "Wasps we knew well and disdained, storming them in their fastnesses. But these great Beasts, vestured in angry orange, three stings from which--so 't was averred--would kill a horse, these were of a different kidney, and their warning drone suggested prudence and retreat."
+  },
+  {
+   "id": "x6c00d92d82",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "Conditions declared her presence patently as trumpets; without this centre such surroundings could not exist. A pavilion, gold topped, wreathed with lush jessamine, beckoned with a special significance over close-set shrubs. There, if anywhere, She should be enshrined."
+  },
+  {
+   "id": "x0d5991a8c4",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "It may be thought that the affair was none of our business; and indeed we cared little as individuals. We were only concerned as members of a corporation, for each of whom the mental or physical ailment of one of his fellows might have far-reaching effects."
+  },
+  {
+   "id": "x70eca50dfb",
+   "work_id": "w194",
+   "kind": "dialogue",
+   "text": "During the singing of the Benedictus the impatient one made several false starts, and at last he slewed fairly round before “As it was in the beginning, is now, and ever shall be” was half finished. The evidence was conclusive: a court of law could have desired no better."
+  },
+  {
+   "id": "xfa4b37c66e",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "On the lawn stood an incensed curate, grasping our small brother by a large ear, which--judging from the row he was making--seemed on the point of parting company with the head it adorned. The gruesome noise he was emitting did not really affect us otherwise than aesthetically."
+  },
+  {
+   "id": "xcdd1189819",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "This overland route had been revealed to us one day by the domestic cat, when hard pressed in the course of an otter-hunt, in which the cat--somewhat unwillingly--was filling the title role; and it had proved distinctly useful on occasions like the present."
+  },
+  {
+   "id": "xdbf5c1dfde",
+   "work_id": "w194",
+   "kind": "dialogue",
+   "text": "“Precisely,” he cried, delighted. “To you, who possess the natural scholar's faculty in so happy a degree, there is no difficulty at all. But to this Schrumpffius--” But here, luckily for me, in came the housekeeper, a clean-looking woman of staid aspect."
+  },
+  {
+   "id": "x9366514258",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "The dew was falling, the dusk closing, as I trotted briskly homewards down the road. Lonely spaces everywhere, above and around. Only Hesperus hung in the sky, solitary, pure, ineffably far-drawn and remote; yet infinitely heartening, somehow, in his valorous isolation."
+  },
+  {
+   "id": "x43fef9315f",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "And they had to get a fresh bottle up. The funny part was, though, I looked in his glass afterwards, when it was brought out into the passage, and there wasn't any cork in it at all!"
+  },
+  {
+   "id": "xc01a008e10",
+   "work_id": "w194",
+   "kind": "dialogue",
+   "text": "“Confidence,” says somebody, “is a plant of slow growth;” and these stately dark-haired demi-gods, with names hard to master and strange accoutrements, had to win a citadel already strongly garrisoned with a more familiar soldiery."
+  },
+  {
+   "id": "x7343227844",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "Flowers there were, everywhere; but they drooped and sprawled in an overgrowth hinting at indifference; the scent of heliotrope possessed the place, as if actually hung in solid festoons from tall untrimmed hedge to hedge."
+  },
+  {
+   "id": "xde0fd1b3d9",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "ALL the roads of our neighbourhood were cheerful and friendly, having each of them pleasant qualities of their own; but this one seemed different from the others in its masterful suggestion of a serious purpose, speeding you along with a strange uplifting of the heart."
+  },
+  {
+   "id": "xbb1ca92ad4",
+   "work_id": "w194",
+   "kind": "dialogue",
+   "text": "“And you'd ask your friends,” I went on, warming to my subject,--“only those you really like, of course,--and they'd each have a house to themselves,--there'd be lots of houses,--and no relations at all, unless they promised they'd be pleasant, and if they weren't they'd have to go.”"
+  },
+  {
+   "id": "x5eb7d02c5f",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "The shadows had lengthened uncannily, a tide of golden haze was flooding the grey-green surface of the downs, and the artist began to put his traps together, preparatory to a move. I felt very low; we would have to part, it seemed, just as we were getting on so well together."
+  },
+  {
+   "id": "xa0b0b076e3",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "It pricked my ebbing courage, this blended strain of music and colour, and I turned for a last effort; and Fortune thereupon, as if half-ashamed of the unworthy game she had been playing with me, relented, opening her clenched fist."
+  },
+  {
+   "id": "x841131d3cd",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "I trusted he would be equally appreciative. As I opened the door to go, I could hear from the nursery at the end of the passage shouts and yells, telling that the hunt was up. Bears, apparently, or bandits, were on the evening bill of fare, judging by the character of the noises."
+  },
+  {
+   "id": "xaadebb1c49",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "It was therefore evident that I would have to be spokesman and purveyor of hollow civilities, and I was none the more amiable on that account; all courtesies, welcomes, explanations, and other court-chamberlain kind of business, being my special aversion."
+  },
+  {
+   "id": "xcc6dabcb0b",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "It reminded me of the butcher in the Arabian Nights, whose common joints, displayed on the shop-front, took to a startled public the appearance of dismembered humanity. This man seemed to see the strangest things in our dull, familiar surroundings."
+  },
+  {
+   "id": "x71f4be0e98",
+   "work_id": "w194",
+   "kind": "dialogue",
+   "text": "“Well, you won't get the chance,” rejoined our sister, claiming her right of the last word. There was no heat about these little amenities, which made up--as we understood it--the art of polite conversation."
+  },
+  {
+   "id": "x326006a0da",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "A fairly accurate description of the house followed, with details that were unmistakable; but to this there succeeded a flood of meaningless drivel about apparitions, nightly visitants, and the like, writ in a manner betokening a disordered mind, coupled with a feeble imagination."
+  },
+  {
+   "id": "xe04dc74c67",
+   "work_id": "w194",
+   "kind": "narration",
+   "text": "It was a very happy hostess who dispensed hospitality that evening to a glassy-eyed stiff-kneed circle; and many a dollish gaucherie, that would have been severely checked on ordinary occasions, was as much overlooked as if it had been a birthday."
+  },
+  {
+   "id": "xcfb1c258de",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "She had known that she would be obliged to go also, and though sometimes her father's stories of the voyage and the new country had attracted her, she had been troubled by the thought that he could not stay with her."
+  },
+  {
+   "id": "x720c42f4a6",
+   "work_id": "w195",
+   "kind": "dialogue",
+   "text": "\"I never saw anything like them--sable and ermine on her coats, and real Valenciennes lace on her underclothing. You have seen some of her clothes. What DO you think of them?\""
+  },
+  {
+   "id": "x4b5b9f07ff",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "She was treated more as if she were a distinguished guest at the establishment than as if she were a mere little girl. If she had been a self-opinionated, domineering child, she might have become disagreeable enough to be unbearable through being so much indulged and flattered."
+  },
+  {
+   "id": "xb546185e3d",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "She blacked boots and grates, and carried heavy coal-scuttles up and down stairs, and scrubbed floors and cleaned windows, and was ordered about by everybody. She was fourteen years old, but was so stunted in growth that she looked about twelve."
+  },
+  {
+   "id": "x1f41dcc66e",
+   "work_id": "w195",
+   "kind": "dialogue",
+   "text": "It is true that any other business scheme, however magnificent, would have had but small attraction for her or for the schoolroom; but \"diamond mines\" sounded so like the Arabian Nights that no one could be indifferent."
+  },
+  {
+   "id": "x1c8b7c877e",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "How the morning passed nobody quite knew, because there seemed such preparations to be made. The schoolroom was being decked with garlands of holly; the desks had been moved away, and red covers had been put on the forms which were arrayed round the room against the wall."
+  },
+  {
+   "id": "xa9e4952f1e",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "His attention seemed attracted by the Last Doll and the things which surrounded her. He settled his eyeglasses and looked at them in nervous disapproval. The Last Doll herself did not seem to mind this in the least. She merely sat upright and returned his gaze indifferently."
+  },
+  {
+   "id": "xaab748899a",
+   "work_id": "w195",
+   "kind": "dialogue",
+   "text": "\"You had better not pay for anything more, ma'am,\" he remarked, \"unless you want to make presents to the young lady. No one will remember you. She hasn't a brass farthing to call her own.\""
+  },
+  {
+   "id": "x7f0a04d166",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "There was no one who would have understood. It was, indeed, well for her that as she lay awake in the darkness her mind was forcibly distracted, now and then, by the strangeness of her surroundings. It was, perhaps, well for her that she was reminded by her small body of material things."
+  },
+  {
+   "id": "x4f93d72c90",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "Someone had, indeed, lighted a candle, and it was not burning in the kitchen candlestick she was expected to use, but in one of those belonging to the pupils' bedrooms. The someone was sitting upon the battered footstool, and was dressed in her nightgown and wrapped up in a red shawl."
+  },
+  {
+   "id": "x89c2a85d57",
+   "work_id": "w195",
+   "kind": "dialogue",
+   "text": "\"Chimneys--quite close to us--with smoke curling up in wreaths and clouds and going up into the sky--and sparrows hopping about and talking to each other just as if they were people--and other attic windows where heads may pop out any minute and you can wonder who they belong to. And it all feels as high up--as if it was another world.\""
+  },
+  {
+   "id": "x8912416317",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "She had begun to grow very fast, and, as she was dressed only in such clothes as the plainer remnants of her wardrobe would supply, she knew she looked very queer, indeed. All her valuable garments had been disposed of, and such as had been left for her use she was expected to wear so long as she could put them on at all."
+  },
+  {
+   "id": "xf64045d32f",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "The greater number of her evenings she was supposed to spend at study, and at various indefinite intervals she was examined and knew she would have been severely admonished if she had not advanced as was expected of her."
+  },
+  {
+   "id": "x156ef73570",
+   "work_id": "w195",
+   "kind": "dialogue",
+   "text": "But she did not know that. She hurried on, trying to make her mind think of something else. It was really very necessary. Her way of doing it was to \"pretend\" and \"suppose\" with all the strength that was left in her."
+  },
+  {
+   "id": "x1469e0d276",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "She picked her way as carefully as she could, but she could not save herself much; only, in picking her way, she had to look down at her feet and the mud, and in looking down--just as she reached the pavement--she saw something shining in the gutter."
+  },
+  {
+   "id": "x3aa899b04c",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "A brougham stood before the door, and a big portmanteau had been strapped upon it. The children were dancing about, chattering and hanging on to their father. The pretty rosy mother was standing near him, talking as if she was asking final questions."
+  },
+  {
+   "id": "xbb96f84a3e",
+   "work_id": "w195",
+   "kind": "dialogue",
+   "text": "She took off her hat and coat and hung them on a nail against the wall, and she changed her wet shoes for an old pair of slippers. Then she jumped on the bed, and drawing the coverlet about her shoulders, sat with her arms round her knees. \"Now, listen,\" she said."
+  },
+  {
+   "id": "x24afc7868f",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "It had not been put in the attic for her benefit, but because there was no room for it elsewhere. Nothing had been left in it but rubbish. But she knew she should find something. The Magic always arranged that kind of thing in one way or another."
+  },
+  {
+   "id": "x7711ab872b",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "She started back with an exclamation of joy. To enter from the chill darkness outside, and find one's self confronted by a totally unanticipated festal board, draped with red, adorned with white napery, and wreathed with flowers, was to feel that the preparations were brilliant indeed."
+  },
+  {
+   "id": "x343c2fa1c5",
+   "work_id": "w195",
+   "kind": "dialogue",
+   "text": "\"It does not--melt away,\" she panted. \"Oh, I never had such a dream before.\" She scarcely dared to stir; but at last she pushed the bedclothes aside, and put her feet on the floor with a rapturous smile."
+  },
+  {
+   "id": "x5b129d2365",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "Could it be that she had made a mistake, after all, and that the neglected child had some powerful though eccentric friend in the background--perhaps some previously unknown relation, who had suddenly traced her whereabouts, and chose to provide for her in this mysterious and fantastic way?"
+  },
+  {
+   "id": "x67f0d493d0",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "They had been allowed to come in to perform this office because he had specially invited them. He had been living in a state of suspense for some time, and today he was waiting for a certain event very anxiously."
+  },
+  {
+   "id": "xc5320ab753",
+   "work_id": "w195",
+   "kind": "dialogue",
+   "text": "\"Your monkey ran away again,\" she said, in her pretty voice. \"He came to my garret window last night, and I took him in because it was so cold. I would have brought him back if it had not been so late. I knew you were ill and might not like to be disturbed.\""
+  },
+  {
+   "id": "xddb8837405",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "And she was in danger of making so much noise with her hysterical chokes and gurgles that her sister was obliged to go to her and apply salts and sal volatile to quiet her, instead of pouring forth her indignation at her audacity."
+  },
+  {
+   "id": "xaf17a0abff",
+   "work_id": "w195",
+   "kind": "narration",
+   "text": "Never had they dreamed of such delights as resulted from an intimate acquaintance with the little-girl-who-was-not-a-beggar. The mere fact of her sufferings and adventures made her a priceless possession. Everybody wanted to be told over and over again the things which had happened to her."
+  },
+  {
+   "id": "xb8cf91e8f7",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "This question produced a singular collision between mortification and correct feeling, in the bosom of the youth, that was easily to be traced in the workings of his ingenuous countenance. The struggle was short, however; uprightness of heart soon getting the better of false pride and frontier boastfulness."
+  },
+  {
+   "id": "x75ba6ec86a",
+   "work_id": "w196",
+   "kind": "dialogue",
+   "text": "The interior of the “castle” was as faultlessly neat as its exterior was novel. The entire space, some twenty feet by forty, was subdivided into several small sleeping-rooms; the apartment into which he first entered, serving equally for the ordinary uses of its inmates, and for a kitchen."
+  },
+  {
+   "id": "x4b2184bb71",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "Nothing angered him sooner than to deny his proposition, more especially if the denial were accompanied by a show of plausible argument; and he did not listen to his companion's remarks with much composure of either manner or feeling."
+  },
+  {
+   "id": "x4572ebdb90",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "The reader, however, can have no difficulty in comprehending the morality that presided over their conference. It was, in truth, that which, in some form or other, rules most of the acts of men, and in which the controlling principle is that one wrong will justify another."
+  },
+  {
+   "id": "x2e0dff3c5f",
+   "work_id": "w196",
+   "kind": "dialogue",
+   "text": "“Mother was good, if she was handsome,” returned the girl, the tears starting to her eyes, as usually happened when she adverted to her deceased parent."
+  },
+  {
+   "id": "x65ab896ac3",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "The girls listened with profound attention, but neither betrayed that feminine apprehension and concern which would have followed such a communication when made to those who were less accustomed to the hazards and accidents of a frontier life."
+  },
+  {
+   "id": "xf0f5257752",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "She was scarcely forward in her manner, though there was sometimes a freedom in her glances that it required all the aid of her exceeding beauty to prevent from awakening suspicions unfavorable to her discretion, if not to her morals."
+  },
+  {
+   "id": "x2e2be9d060",
+   "work_id": "w196",
+   "kind": "dialogue",
+   "text": "“Six--” he said, holding up all the fingers of one hand, and the thumb of the other, “besides this.” The last number denoted his betrothed, whom, with the poetry and truth of nature, he described by laying his hand on his own heart."
+  },
+  {
+   "id": "x5d672facf5",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "Contrary to what a civilized man would have expected, the admission of the motives and of the errands of their prisoners produced no visible effect on either the countenances or the feelings of the listeners."
+  },
+  {
+   "id": "x42604d788f",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "Least of all had his authority been exercised in a way to embolden his child to venture on the liberty she was about to take, without many misgivings of the consequences, although the liberty proceeded from a desire to serve himself."
+  },
+  {
+   "id": "x22a8ca4109",
+   "work_id": "w196",
+   "kind": "dialogue",
+   "text": "But the elephants gave him the greatest pleasure. The “Hughs!” that he uttered, as he passed his fingers over their trunks, and ears, and tails, were very distinct, nor did he fail to note the pawns, which were armed as archers."
+  },
+  {
+   "id": "x9707a5cf76",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "Instead of directly answering the proposal of his friend, he began to soliloquize, a circumstance however that in no manner rendered his words more true, as he was remarkable for saying what he thought, whether the remarks were addressed to himself, or to any one else."
+  },
+  {
+   "id": "x366dc91a64",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "The two ransomed prisoners felt humbled and discoloured, but their humility partook of the rancour of revenge. They were far more disposed to remember the indignity with which they had been treated during the last few hours of their captivity, than to feel grateful for the previous indulgence."
+  },
+  {
+   "id": "x77ec63f75d",
+   "work_id": "w196",
+   "kind": "dialogue",
+   "text": "I am Christian born, and them that come of such a stock, and that listen to the words that were spoken to their fathers and will be spoken to their children, until 'arth and all it holds perishes, can never lend themselves to such wickedness."
+  },
+  {
+   "id": "x7f34548984",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "Her movements were so natural, and so perfectly devoid of any of the stealthiness of cunning or deception, that he imagined she had merely arisen on account of the coolness of the night, a common occurrence in a bivouac, and the one of all others, perhaps, the least likely to excite suspicion."
+  },
+  {
+   "id": "xb94719c7c8",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "At first he laughed, in reckless and rude-minded exultation; and then conscience, that monitor planted in our breasts by God, and which receives its more general growth from the training bestowed in the tillage of childhood, shot a pang to his heart."
+  },
+  {
+   "id": "x0ffff519f2",
+   "work_id": "w196",
+   "kind": "dialogue",
+   "text": "She had it in her power to quote one of his speeches, in which he himself had called the lake the “family burying ground,” and luckily this was done without the knowledge of her sister, who would have opposed the plan, had she known it, with unconquerable disgust."
+  },
+  {
+   "id": "x1c00460430",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "As soon as the Ark was properly secured, the different members of the party occupied themselves in their several peculiar manners, haste in council, or in decision, no more characterizing the proceedings of these border whites, than it did those of their red neighbors."
+  },
+  {
+   "id": "x2772e8a3ad",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "It is no wonder, therefore, that his answer partook equally of his intention, and of the reliance he so boastingly placed on his gigantic strength, which if it did not always make him outrageous, usually made him impudent, as respects those with whom he conversed."
+  },
+  {
+   "id": "x3b4e86ccb7",
+   "work_id": "w196",
+   "kind": "dialogue",
+   "text": "Young as I am, I've lived long enough to l'arn there's two sorts of characters in the world--them that is 'arned by deeds, and them that is 'arned by tongues, and so I prefar to see and judge for myself, instead of letting every jaw that chooses to wag become my judgment."
+  },
+  {
+   "id": "x61b75a485d",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "As this proposition served to relieve the thoughts of the whole party, by giving them a new direction, while it was likely to produce no unpleasant results, every one was willing to enter into it; the girls bringing forth the firearms with an alacrity bordering on cheerfulness."
+  },
+  {
+   "id": "x8f96471a63",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "These precautions did not proceed from a failure of confidence, but from the circumstance that the prisoner had now complied with all the required conditions of his parole, and it would have been considered a commendable and honorable exploit to escape from his foes."
+  },
+  {
+   "id": "x19f11640a7",
+   "work_id": "w196",
+   "kind": "dialogue",
+   "text": "The grim old warriors uttered their favorite exclamation “hugh!” The younger men were still more sensibly overcome, and even the women were not backward in letting open manifestations of pleasure escape them."
+  },
+  {
+   "id": "x8837913a42",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "To attempt to impose a daughter of the Muskrat on the savages as a princess, or a great lady, she knew would be idle, and she saw her bold and ingenious expedient for liberating the captive fail, through one of the simplest and most natural causes that could be imagined."
+  },
+  {
+   "id": "x0c32d64ba1",
+   "work_id": "w196",
+   "kind": "narration",
+   "text": "The departure of this detachment had greatly simplified the duty of the succeeding day, disencumbering its march of its baggage and wounded, and otherwise leaving him who had issued the order greater liberty of action."
+  },
+  {
+   "id": "x17f445c010",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "But where theorists and philosophers tread with sublime assurance, woman often follows with bleeding footsteps;—women are always turning from the abstract to the individual, and feeling where the philosopher only thinks."
+  },
+  {
+   "id": "xf21cf49374",
+   "work_id": "w197",
+   "kind": "dialogue",
+   "text": "He smiled a kind of conscious, benignant smile, which adorned his high cheek-bones and hard features as sunshine adorns the side of a rock, and said, kindly, ‘Ah, well, child, I understand now; I’ll be out in a moment.’"
+  },
+  {
+   "id": "x75fd85c79d",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "No one had a clearer estimate of the material and outward life, or could more minutely manage its smallest item; but then a tremendous, eternal future had so weighed down and compacted the fibres of her very soul, that all earthly things were but as dust in comparison to it."
+  },
+  {
+   "id": "xf3ea9b6242",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "Had it not been for the childlike, unconscious simplicity of her manners, the young people of her age would have shrunk away from her, as from one entirely out of their line of thought and feeling; but a certain natural and innocent playfulness and amiable self-forgetfulness made her a general favourite."
+  },
+  {
+   "id": "x0bb554d615",
+   "work_id": "w197",
+   "kind": "dialogue",
+   "text": "Could a mysterious foresight unveil to us this resurrection form of the friends with whom we daily walk, compassed about with mortal infirmity, we should follow them with faith and reverence through all the disguises of human faults and weaknesses, ‘waiting for the manifestation of the sons of God.’"
+  },
+  {
+   "id": "xbdec89baae",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "And, depositing his cocked hat in a chair, he settled himself into one of the leathern easy chairs, and, dropping his hands upon his knees, looked fixedly before him, like a man who is studying how to enter upon an inwardly absorbing subject."
+  },
+  {
+   "id": "xcea18ddd97",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "Not that he was in the least discouraged or hesitating in regard to his own course. When he had made up his mind to perform a duty, the question of success no more entered his thoughts than those of the granite boulder to which we have before compared him."
+  },
+  {
+   "id": "x5966637f5c",
+   "work_id": "w197",
+   "kind": "dialogue",
+   "text": "In all his relations with womanhood he was delicate and reverential, forming his manners by that old precept, ‘The elder women entreat as mothers, the younger as sisters,’—which rule, short and simple as it is, is nevertheless the most perfect résumé of all true gentlemanliness."
+  },
+  {
+   "id": "x335cbf33f0",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "What was this purpose? to win the regard, the esteem, the tenderness of a religious exalted nature, shrined in a beautiful form—to gain and hold ascendency: it was a life-long habit; one of those forms of refined self-indulgence which he pursued, reckless of consequences."
+  },
+  {
+   "id": "x1df761cf47",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "She never tried to improve herself till since she knew him: and he is so considerate too; so respectful; so thoughtful and kind; so manly and honourable; and has such a tender friendship for her; such a brotherly, fatherly solicitude."
+  },
+  {
+   "id": "xa41a805354",
+   "work_id": "w197",
+   "kind": "dialogue",
+   "text": "But, ladies,’ he added, starting up with animation, ‘I must improve this fine weather to ask you to show me the view of the sea from this little hill beyond your house, it is evidently so fine;—I trust I am not intruding too far on your morning?’"
+  },
+  {
+   "id": "x80bd0c1ec3",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "Everything about this woman showed an ardent soul, repressed by timidity and by a certain dumbness in the faculties of outward expression; but her eyes had, at times, that earnest, appealing language which is so pathetic in the silence of inferior animals."
+  },
+  {
+   "id": "x9ddb44d36f",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "The position, at once accorded to him, of her instructor in the English language and literature, gave him a thousand daily opportunities to touch and stimulate all that class of finer faculties, so restless and so perilous, and which a good man approaches always with a certain awe."
+  },
+  {
+   "id": "x4bb598ff58",
+   "work_id": "w197",
+   "kind": "dialogue",
+   "text": "‘There is no healing for such troubles except in unconditional submission to Infinite Wisdom and Goodness. The Lord reigneth, and will at last bring infinite good out of evil, whether our small portion of existence be included or not.’"
+  },
+  {
+   "id": "x08fe1a473c",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "All questions of internal experience, all delicate shadings of the spiritual history, with which his pastoral communings in his flock made him conversant, he brought to her to be resolved with the purest simplicity of trust."
+  },
+  {
+   "id": "xe192c2a4e4",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "If he had been all that, I would have been proud to have been even a poor little flower that should exhale away, to give him an hour’s pleasure; I would have offered my whole life to God as a sacrifice for such a glorious soul; and all this time, what was he thinking of me?"
+  },
+  {
+   "id": "x4bbb7a61c6",
+   "work_id": "w197",
+   "kind": "dialogue",
+   "text": "They seemed to say to her, ‘Fulfil thy mission; life is made for sacrifice; the flower must fall before fruit can perfect itself.’ A vague shuddering of mystery gave intensity to her reverie."
+  },
+  {
+   "id": "x0ad4e08405",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "Scarcely conscious, she lay in that dim clairvoyant state, when the half-sleep of the outward senses permits a delicious dewy clearness of the soul; that perfect ethereal rest and freshness of faculties, comparable only to what we imagine of the spiritual state."
+  },
+  {
+   "id": "x4c73bedfb4",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "Of course the conversation took a general turn, somewhat in unison with the spirit of the occasion; and whenever it flagged, some allusion to a forthcoming wedding, or some sly hint to the future young Madam of the parish, was sufficient to awake the dormant animation of the company."
+  },
+  {
+   "id": "xeeff81dea3",
+   "work_id": "w197",
+   "kind": "dialogue",
+   "text": "‘Girls a’n’t what they used to be in my day,’ sententiously remarked an elderly lady. ‘I remember my mother told me when she was thirteen she could knit a long cotton stocking in a day.’"
+  },
+  {
+   "id": "x31afb2519c",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "Almost all who listened to him had made up their minds that he was an utterly faithless, unprincipled man; and yet, such was his singular and peculiar personal power, that his short farewell address melted the whole assembly into tears; and his most embittered adversaries were charmed into a momentary enthusiasm of admiration."
+  },
+  {
+   "id": "x28d6838598",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "In particular had she been brought up within a superstitious tenacity in regard to the sacredness of a promise, and in this case the promise involved so deeply the happiness of a friend whom she had loved and revered all her life, that she never thought of any way of escape from it."
+  },
+  {
+   "id": "xf636198660",
+   "work_id": "w197",
+   "kind": "dialogue",
+   "text": "But nevertheless she was inwardly resolved, that picturesque as this ‘sublime of duty’ was, it must not be allowed to pass beyond the limits of a fine art, and so she recommenced."
+  },
+  {
+   "id": "x7ddc61bbf0",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "Is it not possible that He who made the world may have established laws for prayer, as invariable as those for the sowing of seed and raising of grain? Is it not as legitimate a subject of inquiry when petitions are not answered, which of these laws has been neglected?"
+  },
+  {
+   "id": "x05007e1887",
+   "work_id": "w197",
+   "kind": "narration",
+   "text": "Patient, gentle, and grateful he was, as to all his inner history, entirely silent and impenetrable. He died with the request, which has a touching significance, that he might be buried at the feet of those parents whose sainted lives had finished so differently from his own."
+  },
+  {
+   "id": "x75468fd4f0",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "After many years' experiment of a mustache and whiskers, he now wore his grizzled beard full, but cropped close; it gave him a certain grimness, corrected by the gentleness of his eyes."
+  },
+  {
+   "id": "x2bb2a9dcea",
+   "work_id": "w198",
+   "kind": "dialogue",
+   "text": "\"But I've got my eye on a little house round in West Eleventh Street that I'm going to fit up for my bachelor's hall in the third story, and adapt for 'The Lone Hand' in the first and second, if this thing goes through; and I guess we'll be pretty comfortable. It's right on the Sand Strip--no malaria of any kind.\""
+  },
+  {
+   "id": "xd7b066280c",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "March absently lifted his eyes to it. It was suddenly strange after so many years' familiarity, and so was the well-known street in its Saturday-evening solitude. He asked himself, with prophetic homesickness, if it were an omen of what was to be."
+  },
+  {
+   "id": "xb9d304d79a",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "March outlined it for her, and his wife seized its main features with the intuitive sense of affairs which makes women such good business-men when they will let it."
+  },
+  {
+   "id": "x66f45ba7de",
+   "work_id": "w198",
+   "kind": "dialogue",
+   "text": "March smiled reassuringly, and waited to give himself the pleasure of the sensation he meant to give her. \"If I'll make striking phrases for it and edit it, too, he'll give me four thousand dollars.\""
+  },
+  {
+   "id": "xf4d5e50efe",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "But I do appreciate it, my dear; I've no more desire to leave it than you have. You may be sure that if you don't want to take the children out of the Friday afternoon class, I don't want to leave my library here, and all the ways I've got set in. We'll keep on."
+  },
+  {
+   "id": "xa97ea826c9",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "He thought that he was not arrogant about it, because he did full justice to the good qualities of those other people; he congratulated himself upon the democratic instincts which enabled him to do this; and neither he nor his wife supposed that they were selfish persons."
+  },
+  {
+   "id": "x4db870d3c1",
+   "work_id": "w198",
+   "kind": "dialogue",
+   "text": "\"No, I won't take you away from the only safe place on the planet and plunge you into the most perilous, and then have you say in your revulsion of feeling that you were all against it from the first, and you gave way because you saw I had my heart set on it.\""
+  },
+  {
+   "id": "xf5aee82032",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "Things had always gone so smoothly that he had sometimes fancied a peculiar regard for him in the management, which he had the weakness to attribute to an appreciation of what he occasionally did in literature, though in saner moments he felt how impossible this was."
+  },
+  {
+   "id": "x2907f1ad05",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "They thought well of themselves now that they could be both critical and tolerant of flavors not very sharply distinguished from one another in their dinner, and they lingered over their coffee and watched the autumn landscape through the windows."
+  },
+  {
+   "id": "xea0ae50951",
+   "work_id": "w198",
+   "kind": "dialogue",
+   "text": "The friendly door-boy let them into the street, and the clear October evening air brightened her so that as she tucked her hand under her husband's arm and began to pull him along she said, \"If we find something right away--and we're just as likely to get the right flat soon as late; it's all a lottery--we'll go to the theatre somewhere.\""
+  },
+  {
+   "id": "x22b30f8197",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "The apartment which the janitor unlocked for them, and lit up from those chandeliers and brackets of gilt brass in the form of vine bunches, leaves, and tendrils in which the early gas-fitter realized most of his conceptions of beauty, had rather more of the ugliness than the dignity of the hall."
+  },
+  {
+   "id": "x8b1f629cd4",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "The Buttons brought him--a Yankee of browbeating presence in plain clothes--almost before they had time to exchange a frightened whisper in recognition of the fact that there could be no doubt of the steam heat and elevator in this case."
+  },
+  {
+   "id": "x928bddf571",
+   "work_id": "w198",
+   "kind": "dialogue",
+   "text": "The Wagram, the Esmeralda, the Jacinth, advertised them for forty dollars and sixty dollars, \"with steam heat and elevator,\" rent free till November. Others, attractive from their air of conscientious scruple, announced \"first-class flats; good order; reasonable rents.\""
+  },
+  {
+   "id": "x7fc1be70dc",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "She had the help of the landlord, who was present to urge forward the workmen apparently; he lent a hopeful fancy to the solution of all her questions."
+  },
+  {
+   "id": "x92d1289e3a",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "In their search they were obliged, as March complained, to the acquisition of useless information in a degree unequalled in their experience. They came to excel in the sad knowledge of the line at which respectability distinguishes itself from shabbiness."
+  },
+  {
+   "id": "x34c900167f",
+   "work_id": "w198",
+   "kind": "dialogue",
+   "text": "He craned his neck out of the window for a better look, and the children of discomfort cheered him, out of sheer good feeling and high spirits. \"I didn't know I was so popular. Perhaps it's a recognition of my humane sentiments.\""
+  },
+  {
+   "id": "xa62fa25286",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "He convinced her of the absurdity of her position, and even of its selfishness; but she said that her mind was quite made up irrespective of what had happened, that she had been away from the children long enough; that she ought to be at home to finish up the work of leaving it."
+  },
+  {
+   "id": "x02bc0adc48",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "I wouldn't live in that junk-shop if you gave it to me. But who would have thought she was that kind of looking person? Though of course I might have known if I had stopped to think once. It's because the place doesn't express her at all that it's so unlike her."
+  },
+  {
+   "id": "x7636e674b3",
+   "work_id": "w198",
+   "kind": "dialogue",
+   "text": "\"Well, we must see what can be done. I supposed you would be all settled by this time, or I should have humped myself to find you something. None of those places I gave you amounts to anything?\""
+  },
+  {
+   "id": "x50e8a683ea",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "March took his fingers off the quarter, and went down-stairs and out of the door without another word. It would be wrong, it would be impossible, to give the man anything after such insolence. He reflected, with shame, that it was also cheaper to punish than forgive him."
+  },
+  {
+   "id": "x363e03af66",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "He'd got together the largest and handsomest farm anywhere around there; and he was making money on it, just like he was in some business somewhere; he was a very intelligent man; he took the papers and kept himself posted; but he was awfully old-fashioned in his ideas."
+  },
+  {
+   "id": "x932402853a",
+   "work_id": "w198",
+   "kind": "dialogue",
+   "text": "March's dormant allegiance to his wife's wishes had been roused by his decision in favor of good social usage. \"I don't think I shall take the flat,\" he said."
+  },
+  {
+   "id": "x920a42267e",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "The old man took his hand, and made a mechanical movement with his mutilated arm, as if he would have taken it in a double clasp. He laughed at himself."
+  },
+  {
+   "id": "xdaf280d933",
+   "work_id": "w198",
+   "kind": "narration",
+   "text": "In this he found not only escape, but reassurance, for it became more and more apparent that whatever was nominally the structure of the business, a man of his qualifications and his instincts could not have an insignificant place in it."
+  },
+  {
+   "id": "xfc9b13c1c3",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "When he had reached the upper landing an impulsive sidewise glance assured him, more clearly than before, of her uncommonly prepossessing appearance. He noted the high, white forehead, with its smoothly parted and plaited hair. The eyes he saw were blue and the complexion fair."
+  },
+  {
+   "id": "x0b6902c974",
+   "work_id": "w199",
+   "kind": "dialogue",
+   "text": "In the same way, he had been guilty of some very questionable, and one or two actually unsavory, appointments. Whenever his conscience pricked him too keenly he would endeavor to hearten himself with his pet phrase, \"All in a lifetime.\""
+  },
+  {
+   "id": "x8b589b6b7f",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "He looked at her, and the playful, companionable directness of her answering gaze thrilled him through and through. He studied her face in silence while she turned and twisted, feeling, but scarcely understanding, the deep import of his scrutiny."
+  },
+  {
+   "id": "x729b656847",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "To his amazement he discovered that a great railroad corporation, which had always been friendly, was secretly throwing its strength in behalf of an already too powerful candidate. Shocked by this defection, he was thrown alternately into the deepest gloom and into paroxysms of wrath."
+  },
+  {
+   "id": "xffa29326d1",
+   "work_id": "w199",
+   "kind": "dialogue",
+   "text": "She paused, for it seemed impossible to tell a deliberate falsehood. There was a strained silence; then she said, with a voice that had too much of a sob in it for him not to suspect the truth, \"No, sir.\" He persisted, and she confessed everything."
+  },
+  {
+   "id": "xebd6ad9ad8",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "In accordance with this, he took occasion to come up from his factory on three different evenings, each time carefully surveying the house, in order to discover whether any visitor was being entertained."
+  },
+  {
+   "id": "x5a4b79fc44",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "She was not conscious as yet of that shock which the possibility of maternity, even under the most favorable conditions, must bring to the average woman. Her present attitude was one of surprise, wonder, uncertainty; and at the same time she experienced a genuine feeling of quiet happiness."
+  },
+  {
+   "id": "x518656224a",
+   "work_id": "w199",
+   "kind": "dialogue",
+   "text": "She was referring to the mortgage on the house, which fell due the next September and which unquestionably could not be met. \"If we could move away from here before then, I guess we could get along.\""
+  },
+  {
+   "id": "x64663be09b",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "The great situation which had forced her into this anomalous position was from one point of view a tribute to her individual capacity. It proved her courage, the largeness of her sympathy, her willingness to sacrifice for what she considered a worthy cause."
+  },
+  {
+   "id": "x2c0b52ab44",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "His was a naturally observing mind, Rabelaisian in its strength and tendencies, but confused by the multiplicity of things, the vastness of the panorama of life, the glitter of its details, the unsubstantial nature of its forms, the uncertainty of their justification."
+  },
+  {
+   "id": "x4fb65bfdb3",
+   "work_id": "w199",
+   "kind": "dialogue",
+   "text": "\"Yes,\" she said, a sense of compulsion to do his bidding seizing her. She explained to herself afterward that she ought to talk to him, that she must tell him finally of her decision not to see him again, and this was as good an opportunity as any."
+  },
+  {
+   "id": "xc7abd80d25",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "Accordingly, when it still lacked a quarter of an hour of the time, he went down into the parlor. Great was his delight when he beheld her sitting in a chair and waiting--the outcome of her acquiescence. He walked briskly up, a satisfied, gratified smile on his face."
+  },
+  {
+   "id": "x22dddcd1ff",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "From the way she said it he judged there must be some bond of sympathy between her and her mother which would permit of a confidence such as this. He was by no means a hard man, and the thought touched him. But he would not relinquish his purpose."
+  },
+  {
+   "id": "x73c5f0521e",
+   "work_id": "w199",
+   "kind": "dialogue",
+   "text": "He turned to some other topic, while she looked out of the window, the realization that one impulse to tell him had proved unavailing dwelling in her mind. \"I'll have to do it shortly,\" she thought, and consoled herself with the idea that she would surely find courage before long."
+  },
+  {
+   "id": "xfdc7b73937",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "He was a little irritated and grumbled on her return, but his annoyance was as nothing to her astonishment and fright when she found him there. She blanched at the thought of his suspecting something, and explained as best she could. She had gone to see her washerwoman."
+  },
+  {
+   "id": "xf6b1db46cb",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "The condition of unquestioned liberty, so far as all his old social relationships were concerned, coupled with the privilege of quiet, simplicity, and affection in the home was too inviting. He lingered on, and began to feel that perhaps it would be just as well to let matters rest as they were."
+  },
+  {
+   "id": "x050675e09e",
+   "work_id": "w199",
+   "kind": "dialogue",
+   "text": "\"It's unfortunate,\" was all that he thought to himself, and therewith turned from what he considered senseless brooding to the consideration of what, if anything, was to be done."
+  },
+  {
+   "id": "xb76481b38f",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "She did not say that she was married, but left it to be inferred. She descanted on the beauty of the neighborhood, the size of the yard, and the manifold conveniences of the establishment."
+  },
+  {
+   "id": "x66491f244e",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "He preferred, of course, that such comments should cease, but he also thought that if he made any effort to have them stopped he might make matters worse. So he did nothing. Naturally, the paragraph in the Budget attracted the attention of other newspapers."
+  },
+  {
+   "id": "x9d1b113a40",
+   "work_id": "w199",
+   "kind": "dialogue",
+   "text": "\"Now I believe we are all here,\" he said, finally, extracting a pair of large horn reading-glasses from his coat pocket and looking sagely about. \"Very well. We might as well proceed to business. I will just read the will without any preliminary remarks.\""
+  },
+  {
+   "id": "xf47afd1059",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "He showed his competitors how much greater profits could be made through consolidation than through a mutually destructive rivalry. So convincing were his arguments that one by one the big carriage manufacturing companies fell into line."
+  },
+  {
+   "id": "xad34a07e22",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "He suspected that Woods, the coachman, was not looking after the horses and harnesses as well as he should, that the newspaper carrier was getting negligent in his delivery of the papers, that the furnace man was wasting coal, or was not giving them enough heat."
+  },
+  {
+   "id": "x8b474e2fa8",
+   "work_id": "w199",
+   "kind": "dialogue",
+   "text": "She had not intended to propound this leading question so quickly, but it came out as a natural climax to the situation. She realized instantly that if he were really in love with her he would answer with an emphatic \"no.\""
+  },
+  {
+   "id": "xf28e3e7ff8",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "She was possessed of everything she could possibly want outside of himself. She had herself deemed it advisable for him to leave. By such figments of the brain, in the face of unsettled and disturbing conditions, he was becoming used to the idea of a new alliance."
+  },
+  {
+   "id": "x5c170a40bc",
+   "work_id": "w199",
+   "kind": "narration",
+   "text": "He suffered great pain, and the usual remedies in that case were applied. There were bandages of red flannel with a mustard dressing, and specifics were also administered. He experienced some relief, but he was troubled with a sense of impending disaster."
+  },
+  {
+   "id": "xffb8addd07",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "He still remained one of the people, rough almost to insolence, direct in speech, intolerant in his opinions, relying upon absolutely no one but himself; yet, with all this, of an astonishing degree of intelligence, and possessed of an executive ability little short of positive genius."
+  },
+  {
+   "id": "x0c304f89e7",
+   "work_id": "w200",
+   "kind": "dialogue",
+   "text": "His indifference to “style,” to elegant English, was a positive affront. His savage abuse and open ridicule of the neatly phrased rondeaux and sestinas and chansonettes of the little magazines was to her mind a wanton and uncalled-for cruelty."
+  },
+  {
+   "id": "x39cd92c963",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "Politics interested him. He told himself he was a born politician, was diplomatic, approachable, had a talent for intrigue, a gift of making friends easily and, most indispensable of all, a veritable genius for putting influential men under obligations to himself."
+  },
+  {
+   "id": "xfeb1351016",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "Evidently he had been dressing himself with the most headlong rapidity; he had not yet put on his coat and vest, but carried them over his arm, while with his disengaged hand he kept hitching his suspenders over his shoulders with a persistent and hypnotic gesture."
+  },
+  {
+   "id": "xbebf323366",
+   "work_id": "w200",
+   "kind": "dialogue",
+   "text": "She wrinkled her nose with a little expression of aversion. “I hate a mystery. Maybe that's why I am afraid in the dark--or was. I shouldn't like to think that anything could happen around me that I couldn't see or understand or explain.”"
+  },
+  {
+   "id": "xd9138ea638",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "For a moment, he saw himself controlling the situation, the foremost figure in his State, feared, respected, thousands of men beneath him, his ambition at length gratified; his career, once apparently brought to naught, completed; success a palpable achievement."
+  },
+  {
+   "id": "x5d553e4ea3",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "The pair, stupefied in their headgear, stood rigid and bewildered in their tracks, clucking uneasily. Their tails were closely sheared. Their legs, thickly muscled, and extraordinarily long, were furnished with enormous cruel-looking spurs. The breed was unmistakable."
+  },
+  {
+   "id": "x6e8fa3e2d4",
+   "work_id": "w200",
+   "kind": "dialogue",
+   "text": "The music, the weaving colours, the heat of the air, by now a little oppressive, the monotony of repeated sensation, even the pain of physical fatigue had exalted all her senses. She was in a dreamy lethargy of happiness. It was her “first ball.”"
+  },
+  {
+   "id": "xd185289919",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "The clearer the assembly of ranchers understood the significance of this move on the part of the Railroad, the more terrible it appeared, the more flagrant, the more intolerable. Was it possible, was it within the bounds of imagination that this tyranny should be contemplated?"
+  },
+  {
+   "id": "x185f405935",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "Below him the city swarmed tumultuous through its grooves, the cable-cars starting and stopping with a gay jangling of bells and a strident whirring of jostled glass windows. Drays and carts clattered over the cobbles, and an incessant shuffling of thousands of feet rose from the pavement."
+  },
+  {
+   "id": "x00da5fdc4f",
+   "work_id": "w200",
+   "kind": "dialogue",
+   "text": "She spent her days in one quiver of excitement and jubilation. She was “in the movement.” The people of the city were awakening to a Realisation of the Beautiful, to a sense of the higher needs of life. This was Art, this was Literature, this was Culture and Refinement."
+  },
+  {
+   "id": "x4499fb9cc8",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "Advice, suggestion, even offers of financial aid had been showered upon him from all directions. Friends were not wanting who heatedly presented to his consideration all manner of ingenious plans, wonderful devices. They were worthless. The tentacle held fast."
+  },
+  {
+   "id": "x030abc6c02",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "It was all ephemeral, filmy, dreamy, the mystic forming of the Vision--the invisible developing a concrete nucleus, the starlight coagulating, the radiance of the flowers thickening to something actual; perfume, the most delicious fragrance, becoming a tangible presence."
+  },
+  {
+   "id": "xcb8b90d2d0",
+   "work_id": "w200",
+   "kind": "dialogue",
+   "text": "To further his ends, disinterested, public-spirited, even philanthropic as those were, he had connived with knavery, he, the politician of the old school, of such rigorous integrity, who had abandoned a “career” rather than compromise with honesty."
+  },
+  {
+   "id": "xa04a5ec265",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "All at once he grew wrathful, his face purpling. He withdrew his head angrily, buttoning his curtains together in a fury. The cause of his rage was inexplicable, but they could hear him resettling himself upon his pillows with exasperated movements of his head and shoulders."
+  },
+  {
+   "id": "x3d5872b0a1",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "Yet we have so insisted upon the probity of our position as opposed to Railroad chicanery, that I believe it advisable to quell this distant suspicion at once; to publish a denial of these rumoured charges would only be to give them too much importance."
+  },
+  {
+   "id": "x50e20af887",
+   "work_id": "w200",
+   "kind": "dialogue",
+   "text": "He even wondered how it was the saloon-keeper had not put his theories into practice, and adjusted his ancient wrong with his “six inches of plugged gas-pipe.”"
+  },
+  {
+   "id": "x2fe1c0193b",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "Conscious dignity, a new element in her character, developed. The shrinking, the timidity of the girl just awakening to the consciousness of sex, passed away from her. The confusion, the troublous complexity of the woman, a mystery even to herself, disappeared."
+  },
+  {
+   "id": "xb1da62da1f",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "It was the feeding of the People, elemental, gross, a great appeasing of appetite, an enormous quenching of thirst. Quarters of beef, roasts, ribs, shoulders, haunches were consumed, loaves of bread by the thousands disappeared, whole barrels of wine went down the dry and dusty throats of the multitude."
+  },
+  {
+   "id": "x4bf9c29812",
+   "work_id": "w200",
+   "kind": "dialogue",
+   "text": "And from all this multitude there rose an indefinable murmur. As yet, there was no menace in it, no anger. It was confusion merely, bewilderment, the first long-drawn “oh!” that greets the news of some great tragedy. The people had taken no thought as yet."
+  },
+  {
+   "id": "x68de55cc84",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "He found himself suddenly at his table, the candle burning at his elbow, his journal before him, writing swiftly, the desire for expression, the craving for outlet to the thoughts that clamoured tumultuous at his brain, never more insistent, more imperious."
+  },
+  {
+   "id": "x7fd7bae215",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "Then the never-to-be-forgotten night that ensued, when he descended into the pit, horrified at what he supposed he had done, at one moment ridden with remorse, at another raging against his own feebleness, his lack of courage, his wretched, vacillating spirit."
+  },
+  {
+   "id": "x0201988f9c",
+   "work_id": "w200",
+   "kind": "dialogue",
+   "text": "It was Wealth, in all its outward and visible forms, the signs of an opulence so great that it need never be husbanded. It was the home of a railway “Magnate,” a Railroad King. For this, then, the farmers paid. It was for this that S."
+  },
+  {
+   "id": "xf3cd5aa9fd",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "There was in them instead, the expression of one to whom a contingency, long dreaded, has arrived and passed. The stolidity of a settled grief, of an irreparable calamity, of a despair from which there was no escape was in her look, her manner, her voice."
+  },
+  {
+   "id": "xf9dd7165a3",
+   "work_id": "w200",
+   "kind": "narration",
+   "text": "The roses, the lilies, the carnations, the hyacinths, the poppies, the violets, the mignonette, all these had vanished, the little valley was without colour; where once it had exhaled the most delicious perfume, it was now odourless."
+  },
+  {
+   "id": "x0202990630",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "His dwelling amounted to nothing, nevertheless he had been the one who had clamored most strenuously that the houses should be moved at the lessor’s expense; he had even tried to put in a provision for compensation for the rows of beans and tomatoes he had planted on his lot."
+  },
+  {
+   "id": "x8d077719bc",
+   "work_id": "w201",
+   "kind": "dialogue",
+   "text": "The “lease-hounds” were on their trail, besieging their homes, ringing the telephone, following them in automobiles. But each new proposition, instead of satisfaction, brought worry, suspicion and hate."
+  },
+  {
+   "id": "x21597a6567",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "She refused his money, at the same time thinking what a shame her own fortune had not been made earlier in life, so that her children could have worn such lovely clothes, and learned to express themselves with old-fashioned elegance!"
+  },
+  {
+   "id": "x46eae22568",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "He learned to measure the tilt of the strata, and what that told the geologist about the shape of things down below, and the probable direction of the anticline. When there were traces of oil, there had to be chemical analyses, and he learned to interpret these reports."
+  },
+  {
+   "id": "x0ac5ea529e",
+   "work_id": "w201",
+   "kind": "dialogue",
+   "text": "They drove back to camp, and it was coming on to sunset again, and the quail were calling all over the hills. They passed the horseman bringing in the cattle, and he stopped and had a chat about the earthquake, and then he rode on, his saddle and stirrup-straps going “Squnch, squnch.”"
+  },
+  {
+   "id": "x188d0addbf",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "It was all practice for the later and more real glories of college and university, where the financially and athletically more powerful students would be taken up by the great fraternities, and would perform their social and athletic functions with skill and grace made perfect."
+  },
+  {
+   "id": "xbd5dbfec12",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "It was on his ranch, you understand, that all this activity was taking place; the carpenters’ hammers were thumping all day, and up near the head of the arroyo the artesian well was flowing, and a gang of men and horses were leveling a road up to the drilling site."
+  },
+  {
+   "id": "xd5300a8d0b",
+   "work_id": "w201",
+   "kind": "dialogue",
+   "text": "There was a group of men—really big capitalists—who wanted to go in with him, and turn this into one of the monster oil fields, with a company capitalized at sixty million dollars; there would be a “tank-farm,” and several distilleries, and a chain of distributing stations."
+  },
+  {
+   "id": "x30b96682d9",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "It was an impossible situation, they reported, the guards were deliberately making trouble, they were drunk part of the time, and didn’t know what they were doing or had done. Therefore the union had put up some more tents, and the men in the bunk-house were about to move out."
+  },
+  {
+   "id": "xaa060bf2b0",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "You went about in this prosperous and fashionable society, and on the surface everything was decorous and proper, fitting the marital formulas laid down in the laws and preached in the churches."
+  },
+  {
+   "id": "x8c36b37f8c",
+   "work_id": "w201",
+   "kind": "dialogue",
+   "text": "More and more there was discontent with the program of keeping our soldiers abroad after the war was over. “Radical” newspapers and magazines continued to be circulated, and in the big cities at any rate it was not possible to prevent mass-meetings."
+  },
+  {
+   "id": "xb8f907854d",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "And wasn’t it a fact that the country had an attorney-general who was intriguing to get the nomination for president at the next Democratic convention, and was basing his claim to that distinction upon his valiant campaign to put down the red menace?"
+  },
+  {
+   "id": "xdded1a6a09",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "It was rather comical; underneath the indignation he was officially obliged to feel, the old gentleman had an unholy curiosity about these strange new ideas that had seduced his prize millionaire sophomore."
+  },
+  {
+   "id": "xdba8b31153",
+   "work_id": "w201",
+   "kind": "dialogue",
+   "text": "That was a new word, and a dreadful one, it appeared. The question was whether the tottering capitalist system could be propped up for another ten years or so; and the “right-wingers” would take office under the capitalists, and help to save them."
+  },
+  {
+   "id": "x019c63eaa5",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "Whatever he wanted, they would yield to him, the superior being, and content themselves with the places he had left. The green-white seas splashed over him, and underneath their surface was a garden of strange plants, with anemones and abalones clinging, too tightly to be pried off by fingers."
+  },
+  {
+   "id": "x5d91d0702c",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "All summer long his job had been interviewing leaders and sympathizers, and trying to get them together on a program. He had managed to get the college started, with three teachers and about fifty pupils, mostly coming at night; but it was all precarious—the difficulties seemed overwhelming."
+  },
+  {
+   "id": "x44030529c9",
+   "work_id": "w201",
+   "kind": "dialogue",
+   "text": "They drank in booze-dens, and grabbed women by the arms and man-handled them, right out before one another. There was no wickedness these creatures did not do, and their leader, with the face of a rat and the arms of a gorilla, made evident to the dullest mind why the picture was called “The Devil’s Deputy.”"
+  },
+  {
+   "id": "x982472f693",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "And with all that free advertising for the hotel, was any officious clerk or house detective going to concern himself with the question of whether or not the connecting door between two suites was kept locked? And with a personage of such magnificent authority as J."
+  },
+  {
+   "id": "x637dd2a3cc",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "U. was a glorious college, and had splendid teams, and won victories that resounded up and down the coast. And presently there was a stadium, and a vast business of athletics, that resulted in infinite applause and free advertising for your alma mater."
+  },
+  {
+   "id": "x04be321c67",
+   "work_id": "w201",
+   "kind": "dialogue",
+   "text": "“Orange-pickers” was the contemptuous name the real oil workers applied to this new element, and their lack of familiarity with their jobs was a cause of endless trouble; they would slip from greasy derricks, or get crushed by the heavy pipe, and the company had had to build an addition to the hospital."
+  },
+  {
+   "id": "x6b969ac3e2",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "But the perverse committee sent one of its members to Florida and put the publisher on the witness stand, and in the presence of half a hundred newspaper reporters pinned him down and made him admit that his story had been a friendly fairy-tale."
+  },
+  {
+   "id": "x252d3774b4",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "And the miracles of which he had to tell were real. First of all a spiritual miracle—a hundred million people proclaiming their own sovereignty, and the downfall of masters and exploiters, kings, priests, capitalists, the whole rabble of parasites."
+  },
+  {
+   "id": "x252e7fb6b2",
+   "work_id": "w201",
+   "kind": "dialogue",
+   "text": "But she would have nothing to do with the Third International, and no talk about dictatorships—unless it was her own dictatorship, that was going to see to it that “The Young Student” didn’t give the post-office authorities or the district attorney’s office any pretext for a raid!"
+  },
+  {
+   "id": "x9d0851e694",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "However hostile the leaders of labor might be, it was impossible for the rank and file to resist the contagion of this miracle that was happening on the other side of the world—a vast empire where the workers ruled, and were making their own laws and their own culture."
+  },
+  {
+   "id": "x420d3cf22d",
+   "work_id": "w201",
+   "kind": "narration",
+   "text": "According to the newspapers, it was the patriotic indignation of sailors from the fleet. There had been an explosion on one of the battleships, and several men had been killed, and the newspapers had printed a story that one of the wobblies had been heard to laugh with satisfaction."
+  },
+  {
+   "id": "x514cb149a5",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "He finished his shaving in a growing testiness increased by his spinning headache and by the emptiness in his stomach. When he was done, his round face smooth and streamy and his eyes stinging from soapy water, he reached for a towel."
+  },
+  {
+   "id": "xf6f8214ee2",
+   "work_id": "w202",
+   "kind": "dialogue",
+   "text": "It was diligently imitative of the best literary models of the day; of heart-to-heart-talk advertisements, “sales-pulling” letters, discourses on the “development of Will-power,” and hand-shaking house-organs, as richly poured forth by the new school of Poets of Business."
+  },
+  {
+   "id": "xaebccb861f",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "He was a bold entrepreneur, and he desired nothing more than complete safety in his investments, freedom from attention to details, and the thirty or forty per cent. profit which, according to all authorities, a pioneer deserves for his risks and foresight."
+  },
+  {
+   "id": "x7de9ad951e",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "For either the fishermen or the golfers to have changed their habits would have been an infraction of their self-imposed discipline which would have shocked all right-thinking and regularized citizens."
+  },
+  {
+   "id": "x77ddb5205c",
+   "work_id": "w202",
+   "kind": "dialogue",
+   "text": "But there wouldn’t be any class to saying ‘I got the degree of Stamp-licker from the Bezuzus Mail-order University!’ You see-- My dad was a pretty good old coot, but he never had much style to him, and I had to work darn hard to earn my way through college."
+  },
+  {
+   "id": "x86e297bdae",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "He was lulled to dreaming by the caressing warmth. The light fell on the inner surface of the tub in a pattern of delicate wrinkled lines which slipped with a green sparkle over the curving porcelain as the clear water trembled."
+  },
+  {
+   "id": "xfd0021bb72",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "The men leaned back on their heels, put their hands in their trousers-pockets, and proclaimed their views with the booming profundity of a prosperous male repeating a thoroughly hackneyed statement about a matter of which he knows nothing whatever."
+  },
+  {
+   "id": "x4f5e5a1283",
+   "work_id": "w202",
+   "kind": "dialogue",
+   "text": "When she condescended to be good-humored she was nervously amusing. Her comments on people were saltily satiric and penetrative of accepted hypocrisies. “That’s so!” you said, and looked sheepish."
+  },
+  {
+   "id": "x77e7fc6363",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "He planned an expedition to climb Sachem Mountain, and wanted to camp overnight at Box Car Pond. He was curiously weak, yet cheerful, as though he had cleansed his veins of poisonous energy and was filling them with wholesome blood."
+  },
+  {
+   "id": "x52685b827f",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "On the walk, like shredded lovely flesh, were the petals of the last gallant rose. Cigarette stubs floated in the goldfish pool, trailing an evil stain as they swelled and disintegrated, and beneath the marble seat, the fragments carefully put together, was a smashed teacup."
+  },
+  {
+   "id": "x8fe8db24e0",
+   "work_id": "w202",
+   "kind": "dialogue",
+   "text": "They tried to be intimate and enthusiastic. They appeared to one another exactly as they had in college--as raw youngsters whose present mustaches, baldnesses, paunches, and wrinkles were but jovial disguises put on for the evening. “You haven’t changed a particle!” they marveled."
+  },
+  {
+   "id": "x1ac90a4a48",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "He presided at meetings for the denunciation of unions or the elevation of domestic service, and confided to the audiences that as a poor boy he had carried newspapers."
+  },
+  {
+   "id": "x9eb222ac24",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "He had it, upon urgent and secret inquiry, that no corsets were known to be parked upstairs; but certainly these eager bodies were not stiff with steel. Their stockings were of lustrous silk, their slippers costly and unnatural, their lips carmined and their eyebrows penciled."
+  },
+  {
+   "id": "x8e90ad6915",
+   "work_id": "w202",
+   "kind": "dialogue",
+   "text": "He had eaten a questionable clam. For two days he was languorous and petted and esteemed. He was allowed to snarl “Oh, let me alone!” without reprisals. He lay on the sleeping-porch and watched the winter sun slide along the taut curtains, turning their ruddy khaki to pale blood red."
+  },
+  {
+   "id": "x2145b41fc0",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "He sat agitated on the slippery leather seat, in that chill dimness which smelled of dust and perfume and Turkish cigarettes. He did not heed the snowy lake-front, the dark spaces and sudden bright corners in the unknown land south of the Loop."
+  },
+  {
+   "id": "x67e2a9726e",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "Service finds its finest opportunity and development only in its broadest and deepest application and the consideration of its perpetual action upon reaction."
+  },
+  {
+   "id": "xd7de2dffe5",
+   "work_id": "w202",
+   "kind": "dialogue",
+   "text": "Also, they “had their kidding clothes on.” Ordinarily he would have been delighted at the honor implied in being chaffed, but he was suddenly touchy. He grunted, “Yuh, sure; maybe I’ll take you guys on as office boys!” He was impatient as the jest elaborately rolled on to its dénouement."
+  },
+  {
+   "id": "xbca94d9316",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "He awoke to stretch cheerfully as he listened to the sparrows, then to remember that everything was wrong; that he was determined to go astray, and not in the least enjoying the process. Why, he wondered, should he be in rebellion? What was it all about?"
+  },
+  {
+   "id": "x14831fa523",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "Vast is the power of cities to reclaim the wanderer. More than mountains or the shore-devouring sea, a city retains its character, imperturbable, cynical, holding behind apparent changes its essential purpose."
+  },
+  {
+   "id": "xcd3b455500",
+   "work_id": "w202",
+   "kind": "dialogue",
+   "text": "Many of them bore posters with “They can’t stop our peacefully walking.” The militiamen tore away the posters, but the strikers fell in behind their leaders and straggled off, a thin unimpressive trickle between steel-glinting lines of soldiers."
+  },
+  {
+   "id": "x4cade966d0",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "He knew her financial affairs and advised her about them, while she lamented her feminine ignorance, and praised his masterfulness, and proved to know much more about bonds than he did. They had remembrances, and laughter over old times."
+  },
+  {
+   "id": "x22de1a9144",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "Incredulously he remembered that he had by his roaring familiarity with them laid himself open to the patronizing of youths whom he would have kicked out of his office; that by dancing too ardently he had exposed himself to rebukes from the rattiest of withering women."
+  },
+  {
+   "id": "xe0d8e63ce2",
+   "work_id": "w202",
+   "kind": "dialogue",
+   "text": "Her favorite word was “always,” which she pronounced olllllle-ways. Her principal gesture was a pontifical but thoroughly ladylike blessing with two stubby fingers."
+  },
+  {
+   "id": "x5b2f87a696",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "He believed that he was spied on; that when he left the table they whispered about him. Everywhere he heard the rustling whispers: in the offices of clients, in the bank when he made a deposit, in his own office, in his own home. Interminably he wondered what They were saying of him."
+  },
+  {
+   "id": "x53c54f1a9e",
+   "work_id": "w202",
+   "kind": "narration",
+   "text": "The ambulance whirled under the hooded carriage-entrance of the hospital, and instantly he was reduced to a zero in the nightmare succession of cork-floored halls, endless doors open on old women sitting up in bed, an elevator, the anesthetizing room, a young interne contemptuous of husbands."
+  },
+  {
+   "id": "xa9db3b387f",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "In his wandering and enfeebled thoughts, which were much more often imaginings than reasonings, the attempt of the night-light to resist the dawn reminded him of something unpleasant, though he could not discover just what the unpleasant thing was."
+  },
+  {
+   "id": "x68db302afd",
+   "work_id": "w203",
+   "kind": "dialogue",
+   "text": "This she thought of as “the only good thing in the room”; it possessed and bestowed distinction, she felt; and she did not regret having won her struggle to get it hung in its conspicuous place of honour over the mantelpiece."
+  },
+  {
+   "id": "x2cee35dc1e",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "The ironical impossibility of expressing indignation otherwise than by sounds of gentle harmony proved exasperating; the cook was apt to become surcharged, so that explosive resignations, never rare, were somewhat more frequent after the introduction of the gong."
+  },
+  {
+   "id": "xc293b64d0d",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "Her hair, exquisitely arranged, gave all she asked of it; what artificialities in colour she had used upon her face were only bits of emphasis that made her prettiness the more distinct; and the dress, not rumpled by her mother's careful hours of work, was a white cloud of loveliness."
+  },
+  {
+   "id": "xad7f92ceea",
+   "work_id": "w203",
+   "kind": "dialogue",
+   "text": "They were mothers of girls among the dancers, and they were there to fend and contrive for their offspring; to keep them in countenance through any trial; to lend them diplomacy in the carrying out of all enterprises; to be “background” for them; and in these essentially biological functionings to imitate their own matings and renew the excitement of their nuptial periods."
+  },
+  {
+   "id": "x115dce60d2",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "She entered the box-tree seclusion with the lower rotundities of her face hastily modelled into the resemblance of an over-benevolent smile a contortion which neglected to spread its intended geniality upward to the exasperated eyes and anxious forehead."
+  },
+  {
+   "id": "x42862ff11a",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "Something like this always happened, it seemed; she was continually making these illuminations, all gay with gildings and colourings; and then as soon as anybody else so much as glanced at them--even her father, who loved her--the pretty designs were stricken with a desolating pallor."
+  },
+  {
+   "id": "x4c8e288a9e",
+   "work_id": "w203",
+   "kind": "dialogue",
+   "text": "She was not delighted, but seemed so. “How charming!” she cried, giving him a little flourish of the shapely hands; and then, because she wondered if he had seen her coming out of the tobacco-shop, she laughed and added, “I've just been on the most ridiculous errand!”"
+  },
+  {
+   "id": "x4e35990978",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "She took a little pride in so much originality, believing herself probably the only person in the world to have such thoughts as had been hers since she entered the room, and the first to be disturbed by a strange presence in the mirror."
+  },
+  {
+   "id": "xf30a4f3d9c",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "She ran up the stairs ahead of him, and had time to snatch the crocheted wrap from her father's shoulders. Swathed as usual, he was sitting beside a table, reading the evening paper; but when his employer appeared in the doorway he half rose as if to come forward in greeting."
+  },
+  {
+   "id": "x21c2db41a2",
+   "work_id": "w203",
+   "kind": "dialogue",
+   "text": "“Oh, I don't know.” She was quiet a moment, for she was thinking that here she spoke the truth: his service put about him a little glamour that helped to please her with him. She had been pleased with him during their walk; pleased with him on his own account; and now that pleasure was growing keener."
+  },
+  {
+   "id": "x3c56f0a499",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "Upon his forehead the lines in that old pattern, the historical map of his troubles, had grown a little vaguer lately; relaxed by the complacency of a man who not only finds his health restored, but sees the days before him promising once more a familiar routine that he has always liked to follow."
+  },
+  {
+   "id": "x1330dcfed0",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "Happily, these obliging moments extended themselves to cover all the time he spent with her. However serious she might seem, whatever appeared to be her topic, all was thou-and-I."
+  },
+  {
+   "id": "xe5764769b3",
+   "work_id": "w203",
+   "kind": "dialogue",
+   "text": "“Rooms,” had the worried look of vacancy that houses have when they are too full of everybody without being anybody's home; and there was, too, a surreptitious air about them, as if, like the false little shops, they advertised something by concealing it."
+  },
+  {
+   "id": "x6f0e5c6e48",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "It seemed to him that, strive as he would, he could not reach her mind with even the plainest language; while everything that she said to him, with such vehemence, sounded like so much obstinate gibberish. Over and over he pressed her with the same illustration, on the point of ownership, though he thought he was varying it."
+  },
+  {
+   "id": "xe54ca3c23b",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "He directed the workmen in every detail, hurrying them by example and exhortations, and receiving, in consequence, several declarations of independence, as well as one resignation, which took effect immediately."
+  },
+  {
+   "id": "x1a90d2524c",
+   "work_id": "w203",
+   "kind": "dialogue",
+   "text": "That was a thought almost continuously in his mind, even when he was hardest at work; and, as the days went on and he could not free himself, he became querulous about it. “I guess I'm the biggest dang fool alive,” he told his wife as they sat together one evening."
+  },
+  {
+   "id": "x1163e9008e",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "He chuckled, and at this cheerful sound, of a kind his wife had almost forgotten he was capable of producing, she ventured to put her hand upon his arm."
+  },
+  {
+   "id": "xb195f6849f",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "Then, hoping to forestall whatever he might hear, she had been at too great pains to account for it, to discredit and mock it; and, though he laughed at her for this, telling her truthfully he did not even hear her mentioned, the everlasting irony that deals with all such human forefendings prevailed."
+  },
+  {
+   "id": "xafec470c0c",
+   "work_id": "w203",
+   "kind": "dialogue",
+   "text": "She noticed his colour, and attributed it to the embarrassment of a scrupulously gallant gentleman caught in a lapse of attention to a lady. “Don't be disturbed,” she said, benevolently."
+  },
+  {
+   "id": "xde3a916c36",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "Before she had finished, her father knocked at the door, and, when she responded, came in. He was dressed in the clothes his wife had pressed; but he had lost substantially in weight since they were made for him; no one would have thought that they had been pressed."
+  },
+  {
+   "id": "x0cba31854d",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "He continued, and was getting well into the eulogium customarily provoked by this theme, when there came an interruption: the door-bell rang, and he paused inquiringly, rather surprised."
+  },
+  {
+   "id": "x85a5a9b47c",
+   "work_id": "w203",
+   "kind": "dialogue",
+   "text": "When he had come into that fallen quarter his industry had partly revived and wholly made odorous, a negro woman, leaning upon her whitewashed gate, gazed after him and chuckled for the benefit of a gossiping friend in the next tiny yard. “Oh, good Satan! Wha'ssa matter that ole glue man?”"
+  },
+  {
+   "id": "xf1e2cf3bdd",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "With his hair disordered over his haggard forehead and bloodshot eyes; with his bruised hands pounding the table and flying in a hundred wild and absurd gestures, while his feet shuffled constantly to preserve his balance upon staggering legs, he was the picture of a man with a mind gone to rags."
+  },
+  {
+   "id": "xe011db0ce9",
+   "work_id": "w203",
+   "kind": "narration",
+   "text": "Her pity for herself vanished more reluctantly; but she shook it off and tried to smile at it, and at her romantic recollections--at all of them. She had something important to think of."
+  },
+  {
+   "id": "xaafb7186e5",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "Philosophy, they regarded with the distrust of a people whose notable achievements have not been in the direction of the contemplative virtues; and having lived comfortably and created a civilization without the aid of science, they could afford not unreasonably to despise it."
+  },
+  {
+   "id": "x620ae535f2",
+   "work_id": "w204",
+   "kind": "dialogue",
+   "text": "Everything was \"so sweet\" to her, the weather, her husband's sermons, the little trays that came continually from her neighbours, and she lived in a perpetual state of thankfulness for favours so insignificant that a less impressionable soul would have accepted them as undeserving of more than the barest acknowledgment."
+  },
+  {
+   "id": "x85cf3bfe31",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "To the girl, who saw in this universal acquiescence in littleness merely the pitiful surrender of feeble souls, there was a passionate triumph in the thought that her own dreams were larger than the actuality that surrounded her."
+  },
+  {
+   "id": "x153786d7a0",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "Marriage, indeed, had always appeared to her so desirable as an end in itself, entirely apart from the personal peculiarities or possibilities of a husband, that she had awakened almost with surprise one morning to the knowledge that she was miserable."
+  },
+  {
+   "id": "x6e57a93171",
+   "work_id": "w204",
+   "kind": "dialogue",
+   "text": "\"You will find the sun warm in the afternoon, I am afraid,\" she murmured, still with her manner of pleasantly humouring him which he found later to be an unconscious expression of her half maternal, wholly feminine attitude toward his sex."
+  },
+  {
+   "id": "x89b20e0f10",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "Trifle with that radiant vision of girlhood! All the chivalry of youth revolted from the suggestion, and he thought again of the wistful adoration in the eyes of a Perugino virgin. Was it possible that she could ever look at him with that angelic expression of weakness and surrender?"
+  },
+  {
+   "id": "xbdede19549",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "She had trained her lips to smile so persistently and so unreasonably, that when, as now, she would have preferred to present a serious countenance to an observer, she found it impossible to relax the muscles of her mouth from their expression of perpetual cheerfulness."
+  },
+  {
+   "id": "x18d21fa468",
+   "work_id": "w204",
+   "kind": "dialogue",
+   "text": "\"It's impossible,\" he said again, and turning from the window, made himself ready to go out. While he brushed his hair and pulled the end of his necktie through the loop, his gaze wandered back over the roofs to where a solitary mimosa tree drooped against the lemon-coloured afterglow."
+  },
+  {
+   "id": "x54d9d4deda",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "This assurance was the more solacing because it was the result, not of external evidence, but of that instinctive decision of temperament which breeds the deepest conviction of all."
+  },
+  {
+   "id": "xc8661d8e2c",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "All the porches have dreadful brown ornaments along the top of them, and they look exactly as if they were made out of gingerbread. There are very few gardens, and nobody takes any care of these. I suppose one reason is that it is almost impossible to get servants for love or money."
+  },
+  {
+   "id": "xccc7fdb557",
+   "work_id": "w204",
+   "kind": "dialogue",
+   "text": "\"You might as well, my dear,\" rejoined the rector mildly, as he stooped over to replace one of the baby's bottles in the basket from which it had slipped."
+  },
+  {
+   "id": "x4ed485068c",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "This endearing trait, which made him so successful as a husband, was probably the cause of his unmitigated failure as a reformer. In looking at a woman, it was impossible for him to see anything except perfection."
+  },
+  {
+   "id": "xb190f51167",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "From the first, love had meant to her the opportunity of giving rather than the privilege of receiving, and her failure to regard herself as of supreme consequence in any situation had protected her from the minor troubles and disillusionments of marriage."
+  },
+  {
+   "id": "x3a06ea0827",
+   "work_id": "w204",
+   "kind": "dialogue",
+   "text": "At the moment, intelligent appreciation of his work would have been bread and meat to him, but her pitiful attempts at flattery were like bungling touches on raw flesh. Had he written the veriest rags of sentimental rubbish, he knew she would as passionately have defended their \"beauty.\""
+  },
+  {
+   "id": "x7db35679ed",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "It was this intellectual energy, she sometimes thought, which purified his character of that vein of earthiness which she had looked upon as the natural, and therefore the pardonable, attribute of masculine human nature."
+  },
+  {
+   "id": "xe534718fdc",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "She knew that it was a rebel against the disciplined and moderate rule of her conscience, but this knowledge, which would have horrified her had she been in a normal mood, aroused in her now merely a breathless satisfaction at the spectacle of her own audacity."
+  },
+  {
+   "id": "xde202dafd8",
+   "work_id": "w204",
+   "kind": "dialogue",
+   "text": "\"He has been so nervous and unlike himself ever since the failure of his play, mother,\" she said. \"It's hard to understand, but it meant more to him than a woman can realize.\""
+  },
+  {
+   "id": "xf7317eb970",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "Marriage as an economic necessity was perfectly comprehensible to him, but it was difficult for him to conceive of anybody indulging in it simply as a matter of sentiment. That April afternoon was so far away now that it had ceased to exist even as an historical precedent."
+  },
+  {
+   "id": "x51a821349c",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "All the sweetness of the past had vanished so utterly that she remembered it only as one remembers a dream from which one has abruptly awakened. Nothing remained except this horrible sense of the pitiful insufficiency of life, of the inexorable finality of death."
+  },
+  {
+   "id": "x58d1e7a234",
+   "work_id": "w204",
+   "kind": "dialogue",
+   "text": "Or was there somewhere on the earth that stainless happiness which she had once believed her marriage would bring to her? \"I should be perfectly satisfied if only----\" she would sometimes say in the night, and then check herself before she had ended the sentence."
+  },
+  {
+   "id": "xae631db3fd",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "His flippancy not only hurt, it confused her. It was painful enough to have him speak so slightingly of his success, but worse than this was the feeling it aroused in her that he was defying authority."
+  },
+  {
+   "id": "xb1a99781bc",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "She had all her mother's touching appreciation of insignificant favours, and, perhaps because her pleasure was so excessive, people shrank a little from arousing it. Like most persons who thought perpetually of others, she was not accustomed to being thought of very often in return."
+  },
+  {
+   "id": "x24e4c6e0f0",
+   "work_id": "w204",
+   "kind": "dialogue",
+   "text": "He turned away, not impatiently, but as one who is seeking to hide an emotion which has become too strong. Then without replying to her question, he muttered something about \"a number of letters to write before dinner,\" and hurried out of the room and downstairs to his study."
+  },
+  {
+   "id": "x9033c06a40",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "This dignity, which was not that of triumph, but of a defeat which surrenders everything except the inviolable sanctities of the spirit, shielded her like an impenetrable armour against both resentment and pity. She stood there wrapped in a gentleness more unassailable than any passion."
+  },
+  {
+   "id": "xfa11cfc592",
+   "work_id": "w204",
+   "kind": "narration",
+   "text": "So powerful did it become that it triumphed over all the qualities which had once constituted her character--over the patience, the sweetness, the unselfish goodness--as easily as it obscured the rashness and folly of the step which she planned."
+  },
+  {
+   "id": "x9d8c016848",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "He could see again the livid look of terror on the victim's face, the gathering crowd, the resulting confusion. The murderer, he recalled, had been tried and sentenced to imprisonment for life, but was pardoned by a merciful governor after serving a year of his sentence."
+  },
+  {
+   "id": "x063649a318",
+   "work_id": "w205",
+   "kind": "dialogue",
+   "text": "On the wall, over the mantelpiece, hung a steel engraving of General Jackson at the battle of New Orleans, and, on the opposite wall, a framed fashion-plate from \"Godey's Lady's Book.\" In the middle of the room an octagonal centre-table with a single leg, terminating in three sprawling feet, held a collection of curiously shaped sea-shells."
+  },
+  {
+   "id": "xdb88689947",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "The tortured mother could endure no more. The one thing she desired above all others was her daughter's happiness. Her own life had not been governed by the highest standards, but about her love for her beautiful daughter there was no taint of selfishness."
+  },
+  {
+   "id": "x828f5832b3",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "His pamphlet on Flora Macdonald, printed for private circulation, was highly prized by those of his friends who were fortunate enough to obtain a copy. To the left of the window a placid mill-pond spread its wide expanse, and to the right the creek disappeared under a canopy of overhanging trees."
+  },
+  {
+   "id": "x9ae20f113f",
+   "work_id": "w205",
+   "kind": "dialogue",
+   "text": "The business portion of the town had \"an ancient and fishlike smell,\" and most of the trade seemed to be in cotton and naval stores and products of the sea. The wharves were piled high with cotton bales, and there were acres of barrels of resin and pitch and tar and spirits of turpentine."
+  },
+  {
+   "id": "x52b989506d",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "Building upon a foundation of innate taste and intelligence, she had acquired much of the self-possession which comes from a knowledge of correct standards of deportment. She had moreover learned without difficulty, for it suited her disposition, to keep silence when she could not speak to advantage."
+  },
+  {
+   "id": "x9ca56aa8c1",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "It was a fine old plantation house, built in colonial times, with a stately colonnade, wide verandas, and long windows with Venetian blinds. It was painted white, and stood back several rods from the street, in a charming setting of palmettoes, magnolias, and flowering shrubs."
+  },
+  {
+   "id": "x1d7ee9ab66",
+   "work_id": "w205",
+   "kind": "dialogue",
+   "text": "\"My dear sister,\" he replied, \"why should he know? We haven't asked him for his pedigree; we don't care to know it. If he cares for ours, he should ask for it, and it would then be time enough to raise the question. You love him, I imagine, and wish to make him happy?\""
+  },
+  {
+   "id": "x59ad5699eb",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "When the paroxysm had passed, there followed a dull pain, which gradually subsided into a resignation as profound, in its way, as had been her longing for home. She loved, she suffered, with a quiet intensity of which her outward demeanor gave no adequate expression."
+  },
+  {
+   "id": "x05bc9b5e51",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "They were walking in the moonlight, along the quiet road in front of her brother's house. The air was redolent with the perfume of flowers. His arm was around her waist. He had asked her if she loved him, and was awaiting her answer in tremulous but confident expectation."
+  },
+  {
+   "id": "xdeb3a085af",
+   "work_id": "w205",
+   "kind": "dialogue",
+   "text": "\"It is not likely,\" he answered himself. \"If he made the discovery here, the facts would probably leak out in the town. It is something that a man might do in secret, but only a hero or a fool would do openly.\""
+  },
+  {
+   "id": "xdbd4c18f59",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "There he was employed steadily until a certain holiday, upon which a grand tournament was advertised to take place in a neighboring town. Work was suspended, and foremen and laborers attended the festivities."
+  },
+  {
+   "id": "x4eb446c81c",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "The face of the clock was visible, but the hours could have been read only by eyes of phenomenal sharpness. Around them stretched ruined walls, dismantled towers, and crumbling earthworks--footprints of the god of war, one of whose temples had crowned this height."
+  },
+  {
+   "id": "x5aaf2e42d7",
+   "work_id": "w205",
+   "kind": "dialogue",
+   "text": "Though degraded from its high estate, and shorn of its choicest attributes, the word \"freedom\" had nevertheless a cheerful sound, and described a condition that left even to colored people who could claim it some liberty of movement and some control of their own persons."
+  },
+  {
+   "id": "xc66f882418",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "His was too just a mind not to perceive the arguments on both sides; but, on the whole, he had stood by the ancient landmarks, content to let events drift to a conclusion he did not expect to see; the institutions of his fathers would probably last his lifetime."
+  },
+  {
+   "id": "x98ebfdf418",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "Now and then in the kindlier phases of slavery these qualities were brightly conspicuous, and in them, if wisely appealed to, lies the strongest hope of amity between the two races whose destiny seems bound up together in the Western world. Even a dumb brute can be won by kindness."
+  },
+  {
+   "id": "x5a4be2ea2c",
+   "work_id": "w205",
+   "kind": "dialogue",
+   "text": "You folks is jes' tryin' ter fool me, an' make me take somethin' fer nuthin'. I lef' my ole mule an' kyart an' harness in de stable las' night, an' dis mawnin' dey 're gone, an' new ones in deir place."
+  },
+  {
+   "id": "x7613af9ab5",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "He had considered himself very magnanimous not to have exposed the fraud that was being perpetrated upon society: it was with a very comfortable feeling that he now realized that the matter was as profound a secret as before."
+  },
+  {
+   "id": "x9254374267",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "The fiddle was squeaking merrily so a tune that he remembered well,--it was associated with one of the most delightful evenings of his life, that of the tournament ball. A mellow negro voice was calling with a rhyming accompaniment the figures of a quadrille."
+  },
+  {
+   "id": "x38a143b1cf",
+   "work_id": "w205",
+   "kind": "dialogue",
+   "text": "\"You have the satisfaction,\" he said, \"of receiving the only first-grade certificate issued to-day. You might teach a higher grade of pupils than you will find at Sandy Run, but let us hope that you may in time raise them to your own level.\""
+  },
+  {
+   "id": "x6646dbd701",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "The good lady had talked for half an hour, and had brought a ray of sunshine into the teacher's monotonous life, heretofore lighted only by the uncertain lamp of high resolve. She had satisfied a pardonable curiosity, and had gone away without mentioning her name."
+  },
+  {
+   "id": "xf69a07a9e4",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "Though slightly embarrassing to the teacher, these public demonstrations were endurable so long as they could be regarded as mere official appreciation of her work. Sincerely in earnest about her undertaking, she had plunged into it with all the intensity of a serious nature which love had stirred to activity."
+  },
+  {
+   "id": "x64d41717d5",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "The things which in another sphere had constituted her strength and shield were now her undoing, and exposed her to dangers from which they lent her no protection. Not only was this her position in theory, but the pursuers were already at her heels."
+  },
+  {
+   "id": "x5e56b2a414",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "The distance between them depended very much upon their way of looking at things. He knew that her experience had dragged her through the valley of humiliation. His unselfish devotion had reacted to refine and elevate his own spirit."
+  },
+  {
+   "id": "x688f5169a4",
+   "work_id": "w205",
+   "kind": "narration",
+   "text": "Her gown was torn and dusty, and fringed with burs and briars. When she had wandered forth, half delirious, pursued by imaginary foes, she had not stopped to put on her shoes, and her little feet were blistered and swollen and bleeding."
+  },
+  {
+   "id": "x60bd218c7a",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "He appeared about five years of age. He might have been a handsome child, but hardship and poor feeding had taken away his infantile plumpness, and he looked old and haggard, even beneath the grime on his face. The kindly woman lifted him up and began to dress him."
+  },
+  {
+   "id": "x8f07320457",
+   "work_id": "w206",
+   "kind": "dialogue",
+   "text": "One or two women had already come in to \"sit,\" but by half-past one the general congregation began to arrive and to take their places. They were mostly women. The hour of the day was partially responsible for this; but then men do not go to funerals anyway, if they can help it."
+  },
+  {
+   "id": "x27e589c8d7",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "And, as is the manner of women in council, they all began talking at once, pouring into the new-comer's ears all the suggestions and objections, hopes and fears, that had been made or urged during their conference."
+  },
+  {
+   "id": "xf6a1dce399",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "She would descend upon her victims with unasked counsel and undesired tracts. Her voice was a trumpet of scathing invective against their shiftlessness, their untidiness, and their immorality, but her hand was as a horn of plenty in straitened times, and her presence in sickness was a comfort."
+  },
+  {
+   "id": "x565d30db2b",
+   "work_id": "w206",
+   "kind": "dialogue",
+   "text": "\"No, no,--none o' that,--I don't mean that at all; but then, you see, you 'ain't never had no--that is--you 'ain't had much experunce in the bringin' up o' childern, specially boys.\""
+  },
+  {
+   "id": "x2a2e80e211",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "She bustled about as if every minute were her last one. She brushed off tables, set chairs to rights, and tried the golden-brown cup-cake with a straw to see if it were done. Her visitor positively writhed with curiosity and discomfiture. Finally she began again."
+  },
+  {
+   "id": "xe93b8fe8aa",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "How the boy suffered as, with flaming face, he walked down the aisle to the door, the cynosure of all eyes! He saw in the faces about him the accusation of having done a terrible thing, something unheard of and more wicked than he could understand."
+  },
+  {
+   "id": "x350b91dd82",
+   "work_id": "w206",
+   "kind": "dialogue",
+   "text": "He blushes in her presence, brings her the best apples, out of which heretofore he has enjoined the boys not to \"take a hog-bite,\" and, even though the parental garden grow none, comes by flowers for her in some way, queer boyish bouquets where dandelions press shoulders with spring-beauties, daffodils, and roses,--strange democracy of flowerdom."
+  },
+  {
+   "id": "xd9a677b107",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "She had evidently stepped on the sloping bank and fallen in. Her young companions were running alongside the rivulet, stretching out their hands helplessly to her, but the current was too strong, and, try as she would, she could not keep her feet."
+  },
+  {
+   "id": "x01b1b21dce",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "It was a beautiful morning at the end of June. The sense of spring's reviving influence had not yet given way to the full languor and sensuousness of summer. The wind was soft and warm and fragrant. The air was full of the song of birds and the low droning of early bees."
+  },
+  {
+   "id": "x57746a9153",
+   "work_id": "w206",
+   "kind": "dialogue",
+   "text": "\"Oh, nothin' of any consequence at all. It ain't fur me to be a-judgin' my neighbours or a-talkin' about 'em. I jest thought I 'd have you over to tea, you 're sich good company.\""
+  },
+  {
+   "id": "x2cc82c6b13",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "Then he began to come to himself. He saw the people as they passed him. He had eyes again for the street, and he wondered where he was going. He felt an overwhelming desire to talk to some one and to get sympathy, consolation, and perhaps support."
+  },
+  {
+   "id": "x10f0b79858",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "He knew the species and detested it. It was mostly composed of ignorant and hypocritical young prigs, in whom their friends had seemed to see some especial merit and had forthwith hoisted them into a position that was as foolish as it was distasteful."
+  },
+  {
+   "id": "x10ae1fe19d",
+   "work_id": "w206",
+   "kind": "dialogue",
+   "text": "When we are buried deep, they keep us from toppling over. This may be a sort of weak philosophy I am trying to teach you, but it is the happiest. If I can save any man from self-delusion, I want to do it. I 'll tell you why."
+  },
+  {
+   "id": "xdff129d000",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "Friends, enemies, and the merely curious filled the seats and blocked the aisles. The chapel had been greatly enlarged to accommodate its growing congregation, but on this day it was totally inadequate to hold the people who flocked to its doors."
+  },
+  {
+   "id": "xc954931b1f",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "But of all the days of commotion and excitement, the climax is ordination day, when candidates for the ministry, college students, and local preachers are examined and either rejected or admitted to the company of the elect."
+  },
+  {
+   "id": "xa8fb220f42",
+   "work_id": "w206",
+   "kind": "dialogue",
+   "text": "She says that she can't do anything with her charges any more; but I notice that her class and the school are growing. I 've been at it for several weeks now, and, like a promising baby, I am beginning to take an interest in things."
+  },
+  {
+   "id": "x75d2517f00",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "It was the right of five members of the congregation to call a church-meeting, and when he returned for service in the evening he found upon the pulpit the written request for such an assembly to be held on Tuesday night."
+  },
+  {
+   "id": "xd3d9f68b35",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "It was as if a half-defined idea in his mind had been suddenly realised. For some time he had believed her unable either to understand him or to sympathise with his motives. He had begun to doubt the depth of his own feeling for her."
+  },
+  {
+   "id": "x7a73292408",
+   "work_id": "w206",
+   "kind": "dialogue",
+   "text": "A plump German girl opened it, and, to his question as to accommodation, replied that she would see her mistress. He was ushered into a little parlour that boasted some shabby attempts at finery, and was soon joined by a woman whom he took to be the \"lady of the house.\""
+  },
+  {
+   "id": "x13328c86b0",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "He could hear the sound of music within,--a miserable orchestra, and a woman singing in a high strident voice. People were passing in and out of the place. He hesitated, and then, shaking himself, as if to shake off his scruples, turned towards the entrance."
+  },
+  {
+   "id": "x9349c7b8c3",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "He very much distrusted the sincerity of motive that made a man hold himself up as an example of reformed depravity, when the hope of gain was behind it all. The very charity which he had preached so fiercely to his congregation he could not extend to his own father."
+  },
+  {
+   "id": "x1f1592c659",
+   "work_id": "w206",
+   "kind": "dialogue",
+   "text": "All of us pore mortals need a good deal o' furgivin', an' it does n't matter ef one of us needs a little more or a little less than another: it puts us all on the same level. Remember yore sermon about charity, an'--an' jedge not. You 'ain't seen all o' His plan."
+  },
+  {
+   "id": "x2af68b40ea",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "He had simply told them that he had got a place in the office of a packing establishment. Furthermore, he had begged that they let his former fellow-townsmen know nothing of his doings or of his whereabouts, and the two old people had religiously respected his wishes."
+  },
+  {
+   "id": "x41d8941876",
+   "work_id": "w206",
+   "kind": "narration",
+   "text": "I could not breathe in it. Now that I am away, I can look back and see it all--my mistakes and my shortcomings; for my horizon is broader and I can see clearer. I have learned to know what pleasure is, and it has been like a stimulant to me."
+  },
+  {
+   "id": "xf9d76b2922",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "I had imagined that the condition of the cars, whether or not things were obtainable, the smooth functioning of the business of removing wounded and sick from the dressing stations, hauling them back from the mountains to the clearing station and then distributing them to the hospitals named on their papers, depended to a considerable extent on myself."
+  },
+  {
+   "id": "x6d944fb668",
+   "work_id": "w207",
+   "kind": "dialogue",
+   "text": "“Please.” I leaned forward in the dark to kiss her and there was a sharp stinging flash. She had slapped my face hard. Her hand had hit my nose and eyes, and tears came in my eyes from the reflex."
+  },
+  {
+   "id": "x6a852ef374",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "I went back to the drivers. They were sitting in the dugout talking and when I came in they stopped. I gave them each a package of cigarettes, Macedonias, loosely packed cigarettes that spilled tobacco and needed to have the ends twisted before you smoked them."
+  },
+  {
+   "id": "x1c5fb4492d",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "I could see the light come out from the dressing station when the curtain opened and they brought some one in or out. The dead were off to one side. The doctors were working with their sleeves up to their shoulders and were red as butchers. There were not enough stretchers."
+  },
+  {
+   "id": "x4c8fa9290d",
+   "work_id": "w207",
+   "kind": "dialogue",
+   "text": "The orderly brought a chair and he sat down, “and good news. You will be decorated. They want to get you the medaglia d’argento but perhaps they can get only the bronze.”"
+  },
+  {
+   "id": "x44bc850112",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "Riding in the ambulance on a stretcher I could not tell what part of town we were passing through but when they unloaded the stretcher I saw a market-place and an open wine shop with a girl sweeping out. They were watering the street and it smelled of the early morning."
+  },
+  {
+   "id": "xc8ba7cf564",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "It was arranged by holding up the shoulders, that the patient should see personally some of the larger foreign bodies through the machine. The plates were to be sent over. The doctor requested me to write in his pocket notebook, my name, and regiment and some sentiment."
+  },
+  {
+   "id": "x23b2cf1d69",
+   "work_id": "w207",
+   "kind": "dialogue",
+   "text": "“He should with those mustaches. And, darling, when you’re going under the ether just think about something else—not us. Because people get very blabby under an anæsthetic.”"
+  },
+  {
+   "id": "xf713aeee90",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "I do not remember much about the days, except that they were hot and that there were many victories in the papers. I was very healthy and my legs healed quickly so that it was not very long after I was first on crutches before I was through with them and walking with a cane."
+  },
+  {
+   "id": "x580af72bd8",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "We could look across the plain and see farmhouses and the rich green farms with their irrigation ditches and the mountains to the north. There were many carriages going into the race track and the men at the gate let us in without cards because we were in uniform."
+  },
+  {
+   "id": "x813f3c8557",
+   "work_id": "w207",
+   "kind": "dialogue",
+   "text": "“I suppose you can’t be blamed for not wanting to go back to the front. But I should think you would try something more intelligent than producing jaundice with alcoholism.”"
+  },
+  {
+   "id": "xf003af3b8a",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "The manager had remembered me as a friend and refused payment in advance but when he retired he had remembered to have the waiter stationed at the door so that I should not get out without paying. I suppose that had happened; even with his friends."
+  },
+  {
+   "id": "x0a820ee6e5",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "We were finishing the spaghetti when the priest came in. He was the same as ever, small and brown and compact looking. I stood up and we shook hands. He put his hand on my shoulder."
+  },
+  {
+   "id": "x5aca4cadb1",
+   "work_id": "w207",
+   "kind": "dialogue",
+   "text": "I said I thought a ridge that flattened out on top and had a little depth would be easier and more practical to hold than a succession of small mountains. It was no harder to attack up a mountain than on the level, I argued. “That depends on the mountains,” he said."
+  },
+  {
+   "id": "xf1bfb0dd39",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "The rain was slacking and we were moving along. Before daylight we were stalled again and when it was light we were at a little rise in the ground and I saw the road of the retreat stretched out far ahead, everything stationary except for the infantry filtering through."
+  },
+  {
+   "id": "x7607c2b4b0",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "They were ruddy and healthy-looking. Their helmets came low down over their foreheads and the side of their faces. Their carbines were clipped to the frame of the bicycles."
+  },
+  {
+   "id": "xaff3ab7845",
+   "work_id": "w207",
+   "kind": "dialogue",
+   "text": "“Take him back with the others,” the first officer said. They took me down behind the line of officers below the road toward a group of people in a field by the river bank. As we walked toward them shots were fired. I saw flashes of the rifles and heard the reports."
+  },
+  {
+   "id": "x4704262a4a",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "I myself felt as sad as the wet Lombard country that was outside through the window. There were some aviators in the compartment who did not think much of me. They avoided looking at me and were very scornful of a civilian my age. I did not feel insulted."
+  },
+  {
+   "id": "xad4846f515",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "Once, before the war, going up to Cortina D’Ampezzo I had gone along it for several hours in the hills. Up there it looked like a trout stream, flowing swiftly with shallow stretches and pools under the shadow of the rocks. The road turned off from it at Cadore."
+  },
+  {
+   "id": "x676c149e9f",
+   "work_id": "w207",
+   "kind": "dialogue",
+   "text": "“We’ll be back,” I said. We walked down the path under the giant umbrella and out through the dark wet gardens to the road and across the road to the trellised pathway along the lake. The wind was blowing offshore now. It was a cold, wet November wind and I knew it was snowing in the mountains."
+  },
+  {
+   "id": "xcd8f8c89de",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "We went on up the lake. There was a break in the mountains on the right bank, a flattening-out with a low shore-line that I thought must be Cannobio. I stayed a long way out because it was from now on that we ran the most danger of meeting guardia."
+  },
+  {
+   "id": "xc7d02316da",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "I do not think they believed a word of the story and I thought it was silly but it was like a law-court. You did not want something reasonable, you wanted something technical and then stuck to it without explanations. But we had passports and we would spend the money."
+  },
+  {
+   "id": "x1e577ab4b1",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "We looked back at the inn with light coming from the windows and the woodcutters’ horses stamping and jerking their heads outside to keep warm. There was frost on the hairs of their muzzles and their breathing made plumes of frost in the air."
+  },
+  {
+   "id": "x15e4375fbf",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "But it was pleasant in the gym. There was good air and light and I worked quite hard, skipping rope, shadow-boxing, doing abdominal exercises lying on the floor in a patch of sunlight that came through the open window, and occasionally scaring the professor when we boxed."
+  },
+  {
+   "id": "x7f129a72ee",
+   "work_id": "w207",
+   "kind": "narration",
+   "text": "But why had they acted the way they did in the room with him? They supposed he would come around and start breathing probably. I had no religion but I knew he ought to have been baptized. But what if he never breathed at all."
+  },
+  {
+   "id": "x6ebc989db5",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "He afterward proposed (finding that I would not stir in the matter) that I should allow him to draw up, in his own words, a narrative of the earlier portion of my adventures, from facts afforded by myself, publishing it in the Southern Messenger under the garb of fiction."
+  },
+  {
+   "id": "x4047e9d8d2",
+   "work_id": "w208",
+   "kind": "dialogue",
+   "text": "I replied, assuming, as well as I could, in the exigency of the moment, an air of offended surprise, and talking in the gruffest of all imaginable tones--\"sir! you are a sum'mat mistaken--my name, in the first place, bee'nt nothing at all like Goddin, and I'd want you for to know better, you blackguard, than to call my new obercoat a darty one!\""
+  },
+  {
+   "id": "xe30bc9b426",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "Had a thousand lives hung upon the movement of a limb or the utterance of a syllable, I could have neither stirred nor spoken. The beast, whatever it was, retained his position without attempting any immediate violence, while I lay in an utterly helpless, and, I fancied, a dying condition beneath him."
+  },
+  {
+   "id": "x58245dca7a",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "He determined, therefore, upon reflection, to ascend, and await another opportunity of visiting me. He was the more easily induced to this resolve, as my slumber appeared to be of the most tranquil nature, and he could not suppose that I had undergone any inconvenience from my incarceration."
+  },
+  {
+   "id": "xdc4899f973",
+   "work_id": "w208",
+   "kind": "dialogue",
+   "text": "He was then taken into the steerage, and thrown into a lower berth next to the forecastle bulkheads, with the assurance that he should never put his foot on deck again \"until the brig was no longer a brig.\" This was the expression of the cook, who threw him into the berth--it is hardly possible to say what precise meaning was intended by the phrase."
+  },
+  {
+   "id": "xe2e0632520",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "His strange conduct had been brought on, no doubt, by the deleterious quality of the air of the hold, and had no connexion with canine madness. I could not sufficiently rejoice that I had persisted in bringing him with me from the box."
+  },
+  {
+   "id": "xe0504abd06",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "It was a blue stockinett, with large white stripes running across. Having put this on, I proceeded to equip myself with a false stomach, in imitation of the horrible deformity of the swollen corpse. This was soon effected by means of stuffing with some bedclothes."
+  },
+  {
+   "id": "xf6fd1ef3d2",
+   "work_id": "w208",
+   "kind": "dialogue",
+   "text": "In one of these we all distinctly heard the mate tell one of the men to \"go forward, and order the d----d lubbers to come into the cabin, where he could have an eye upon them, for he wanted no such secret doings on board the brig.\""
+  },
+  {
+   "id": "x8f189811ef",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "Thus, I never fancied any stationary object, such as a house, a mountain, or anything of that kind; but windmills, ships, large birds, balloons, people on horseback, carriages driving furiously, and similar moving objects, presented themselves in endless succession."
+  },
+  {
+   "id": "x2f6feb5423",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "How much our intellects had been weakened by this incident may be estimated by the fact, that, when the vessel had proceeded so far that we could perceive no more than the half of her hull, the proposition was seriously entertained of attempting to overtake her by swimming!"
+  },
+  {
+   "id": "x8abffc3ae4",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "Their condition affected me in the most lively degree, at the same time causing me to rejoice in the fortunate train of circumstances which had prevented me from indulging in the wine, and consequently from sharing their melancholy and most distressing sensations."
+  },
+  {
+   "id": "x45951498cb",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "I thought of falling on my knees to my companions, and entreating them to let me escape this necessity; of suddenly rushing upon them, and, by putting one of them to death, of rendering the decision by lot useless--in short, of everything but of going through with the matter I had in hand."
+  },
+  {
+   "id": "xc0c7c4fa97",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "The sea was still far too rough for the renewal of our efforts at getting up provision from the storeroom. Several articles, of no importance to us in our present situation, floated up through the opening during the day, and were immediately washed overboard."
+  },
+  {
+   "id": "x1f72e4c7a4",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "But here again I was deceived, not having taken into consideration the natural rebound of the hull to windward. The whirl of the water upward, which the vessel occasioned in rolling partially back, brought me to the surface still more violently than I had been plunged beneath."
+  },
+  {
+   "id": "x8943c98122",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "Everything had been made as snug as possible, but the schooner laboured excessively, and gave evidence of her bad qualities as a seaboat, pitching her forecastle under at every plunge, and with the greatest difficulty struggling up from one wave before she was buried in another."
+  },
+  {
+   "id": "xec99080d40",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "We then took diagonal courses throughout the entire extent of sea circumscribed, keeping a lookout constantly at the masthead, and repeating our examination with the greatest care for a period of three weeks, during which the weather was remarkably pleasant and fair, with no haze whatsoever."
+  },
+  {
+   "id": "xa1063e14dd",
+   "work_id": "w208",
+   "kind": "dialogue",
+   "text": "On the twenty-eighth of February, being in latitude 66° 30' S., longitude 47° 31' E., he descried land, and \"clearly discovered through the snow the black peaks of a range of mountains running E. S. E.\""
+  },
+  {
+   "id": "x2e498732a8",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "He was exceedingly sensitive to ridicule, however, and I finally succeeded in laughing him out of his apprehensions. The variation was now very trivial. In the course of the day we saw several large whales of the right species, and innumerable flights of the albatross passed over the vessel."
+  },
+  {
+   "id": "x09deb6456d",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "Upon getting alongside the chief evinced symptoms of extreme surprise and delight, clapping his hands, slapping his thighs and breast, and laughing obstreperously. His followers behind joined in his merriment, and for some minutes the din was so excessive as to be absolutely deafening."
+  },
+  {
+   "id": "x9fb5a24881",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "There were one or two stunted shrubs growing from the crevices, bearing a species of filbert, which I felt some curiosity to examine, and pushed in briskly for that purpose, gathering five or six of the nuts at a grasp, and then hastily retreating."
+  },
+  {
+   "id": "xf86975a089",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "Our situation, as it now appeared, was scarcely less dreadful than when we had conceived ourselves entombed for ever. We saw before us no prospect but that of being put to death by the savages, or of dragging out a miserable existence in captivity among them."
+  },
+  {
+   "id": "x3c59fb41cc",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "First of all there came a smart shock (which we felt distinctly where we were as if we had been slightly galvanized), but unattended with any visible signs of an explosion. The savages were evidently startled, and paused for an instant from their labours and yellings."
+  },
+  {
+   "id": "xb19c5e1efc",
+   "work_id": "w208",
+   "kind": "dialogue",
+   "text": "And now I found these fancies creating their own realities, and all imagined horrors crowding upon me in fact. I felt my knees strike violently together, while my fingers were gradually yet certainly relaxing their grasp. There was a ringing in my ears, and I said, \"This is my knell of death!\""
+  },
+  {
+   "id": "x3477438c9a",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "As soon as the savages perceived this they redoubled their yells, as well as their speed, and approached with inconceivable rapidity. We pulled, however, with all the energy of desperation, and arrived at the contested point before more than one of the natives had attained it."
+  },
+  {
+   "id": "x0e9fef347e",
+   "work_id": "w208",
+   "kind": "narration",
+   "text": "It is feared that the few remaining chapters which were to have completed his narrative, and which were retained by him, while the above were in type, for the purpose of revision, have been irrecoverably lost through the accident by which he perished himself."
+  },
+  {
+   "id": "x8e7fb45e4b",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "Between the sea and the foothills stretched the five miles breadth of alluvial coast. Here was the flora of the tropics in its rankest and most prodigal growth. Spaces here and there had been wrested from the jungle and planted with bananas and cane and orange groves."
+  },
+  {
+   "id": "x6ffaf942a9",
+   "work_id": "w209",
+   "kind": "dialogue",
+   "text": "A miniature breaker, spreading with a soft “swish” upon the sand brought with it something round and shiny that rolled back again as the wave receded."
+  },
+  {
+   "id": "xb011e448ca",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "Certain though he had been that she would not say him nay, he was thrilled with joy at the completeness and sweetness of her surrender. Here was surely a heart made for love and steadfastness. Here was no caprice or questionings or captious standards of convention."
+  },
+  {
+   "id": "x5b3b297aa8",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "No; she brought no passengers. I saw her boat come ashore, and there was no one. About the only exciting recreation we have here is watching steamers when they arrive; and a passenger on one of them generally causes the whole town to turn out."
+  },
+  {
+   "id": "xe324db5b43",
+   "work_id": "w209",
+   "kind": "dialogue",
+   "text": "“Now, madame, let us come to business at once. You will observe that I mention no names, but I know who is in the next room, and what he carries in that valise. That is the point which brings me here. I have come to dictate terms of surrender.”"
+  },
+  {
+   "id": "x72499b86e9",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "She had been ignorant, then, he inferred, that her companion had looted the government treasury. But why, he angrily asked himself, should he be so well pleased to think this wandering and unscrupulous singer not so black as report had painted her?"
+  },
+  {
+   "id": "x236303ec8c",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "It was a scene set for the land of the lotus. The authority of the sea and the tropics, the mystery that attends unknown sails, and the prestige of drifting music on moonlit waters gave it an anodynous charm."
+  },
+  {
+   "id": "x3bf7bc48cd",
+   "work_id": "w209",
+   "kind": "dialogue",
+   "text": "They may become inebriated with attention, like an Atlanta colonel listening to “Marching Through Georgia,” or they will get excited and transpose the key of the music with an axe and yourselves into a dungeon."
+  },
+  {
+   "id": "xa91df19c75",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "Here for a week he held informal sittings—much as if he were a kind of unified grand jury—and summoned before him all those whose testimony might illumine the financial tragedy that had accompanied the less momentous one of the late president’s death."
+  },
+  {
+   "id": "xd581c93b42",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "The president had requested a convention of his cabinet for the discussion of questions politic and for the transaction of certain routine matters of state. The session had been signally tedious; the business and the wine prodigiously dry."
+  },
+  {
+   "id": "x1a3b90e2d7",
+   "work_id": "w209",
+   "kind": "dialogue",
+   "text": "“I am the admiral,” he said to the collector’s lady. Being on land he could bring himself to no more exuberant expression of sentiment. At sea with the flag at the masthead of his navy, some more eloquent exposition of feelings might be forthcoming."
+  },
+  {
+   "id": "x69e148353a",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "The blade descended, and it was only by a display of surprising agility that the large man escaped, with only a bruised shoulder, the glancing weapon. He was drawing his pistol as he sprang, and the next instant he shot the admiral down."
+  },
+  {
+   "id": "x8f34e30d36",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "Yes, ’twas that country I sailed against, single-handed, and endeavoured to liberate it from a tyrannical government with a single-barreled pickaxe, unloaded at that. Ye don’t understand, of course. ’Tis a statement demandin’ elucidation and apologies."
+  },
+  {
+   "id": "xd2e2767df9",
+   "work_id": "w209",
+   "kind": "dialogue",
+   "text": "‘Not a word, or they’ll put us off and make us walk. “Veev la Liberty!”’ I adds, copperin’ the sentiment by shovin’ a banana into the source of it. I was certain the general wouldn’t recognize me. The nefarious work of the tropics had left me lookin’ different."
+  },
+  {
+   "id": "xe28bf57c38",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "This physical indignity caused a singular change in the man. As he picked himself up and walked away, an expression of absolute relief came upon his features. The specious and conciliatory smile that had been graven there was succeeded by a look of calm and sinister resolve."
+  },
+  {
+   "id": "x7a0261348f",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "They asked long lists of questions, numerically arranged, about the climate, products, possibilities, laws, business chances, and statistics of the country in which the consul had the honour of representing his own government."
+  },
+  {
+   "id": "x136974513a",
+   "work_id": "w209",
+   "kind": "dialogue",
+   "text": "In some houses the thrumming of lugubrious guitars added to the depression of the triste night. Giant tree-frogs rattled in the foliage as loudly as the end man’s “bones” in a minstrel troupe. By nine o’clock the streets were almost deserted."
+  },
+  {
+   "id": "x2060cb167e",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "Don Ildefonso fell like a crumpled cathedral, crying out that he had been fatally bitten by a deadly scorpion. Everywhere were the shoeless citizens hopping, stumbling, limping, and picking from their feet the venomous insects that had come in a single night to harass them."
+  },
+  {
+   "id": "xea350c24ba",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "The president with his official family sojourns there; and society follows him. The pleasure-loving people make the season one long holiday of amusement and rejoicing. Fiestas, balls, games, sea bathing, processions and small theatres contribute to their enjoyment."
+  },
+  {
+   "id": "x6edd8b4e15",
+   "work_id": "w209",
+   "kind": "dialogue",
+   "text": "They overthrew the great bronze statue of the president that stood in the centre of the plaza, and hacked it to shapeless pieces. They tore from public buildings the tablets set there proclaiming the glory of the “Illustrious Liberator.” His pictures in the government offices were demolished."
+  },
+  {
+   "id": "x9775f733a0",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "Their method (which is not proof against intelligent competition) consisted of expanding the chest, looking valorous, and consuming a gross or two of cigarettes. Even saints delicately oranged prefer to be wooed differently."
+  },
+  {
+   "id": "xb82abfbc4c",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "There stood his little saint, a black mantilla draped about her head and shoulders, her face like glorified melancholy, her clear eyes gazing longingly at him as if they might draw him between the bars to her. She brought a chicken, some oranges, dulces and a loaf of white bread."
+  },
+  {
+   "id": "x5f09703521",
+   "work_id": "w209",
+   "kind": "dialogue",
+   "text": "They crowded the streets to the very wheel ruts; they covered the red tile roofs to the eaves, but there was never a “viva” from them. No wreaths of palm and lemon branches or gorgeous strings of paper roses hung from the windows and balconies as was the custom."
+  },
+  {
+   "id": "x92405308b7",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "As far as rain and wind and sun could wreck the garments he wore, it had been done. In his person the ravages of drink were as plainly visible. And yet, upon his high-bridged, rubicund nose was jauntily perched a pair of shining and flawless gold-rimmed glasses."
+  },
+  {
+   "id": "x908f797f6c",
+   "work_id": "w209",
+   "kind": "narration",
+   "text": "The señor has generously consented to overlook this outrageous blunder, on condition that we undertake to secure him against the annoyance of public comment. It is a concession on his part to overlook an insult for which he might claim international redress."
+  },
+  {
+   "id": "x47375a8ee4",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "By conscience and courage, by deeds of devotion and daring, he soon commended himself to his fellows and his officers; and it was to these qualities and to some knowledge of the country that he owed his selection for his present perilous duty at the extreme outpost."
+  },
+  {
+   "id": "x48c864faf0",
+   "work_id": "w210",
+   "kind": "dialogue",
+   "text": "To him it was a merry spectacle. He had seen his father's negroes creep upon their hands and knees for his amusement--had ridden them so, \"making believe\" they were his horses. He now approached one of these crawling figures from behind and with an agile movement mounted it astride."
+  },
+  {
+   "id": "x5a7cf81ddb",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "Nothing had appeared quite familiar; the most commonplace objects--an old saddle, a splintered wheel, a forgotten canteen--everything had related something of the mysterious personality of those strange men who had been killing us."
+  },
+  {
+   "id": "x10b2cf6439",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "The general seemed to think that a position on his staff was a distinction that should be so judiciously conferred as not to beget any sectional jealousies and imperil the integrity of that part of the country which was still an integer."
+  },
+  {
+   "id": "x2aba994310",
+   "work_id": "w210",
+   "kind": "dialogue",
+   "text": "At its conclusion--a short remove backward from where it began--occurred the conversation already partly reported. \"It is the only place,\" the general repeated thoughtfully, \"to get at them.\""
+  },
+  {
+   "id": "xdf3bcbed9c",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "Naturally, the colonel established himself and his military family in the plantation house. It was somewhat shattered, but it was better than the open air. The furniture was greatly deranged and broken. Walls and ceilings were knocked away here and there, and a lingering odor of powder smoke was everywhere."
+  },
+  {
+   "id": "x182b0463d6",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "Consciously or unconsciously, this writhing fragment of humanity, this type and example of acute sensation, this handiwork of man and beast, this humble, unheroic Prometheus, was imploring everything, all, the whole non-ego, for the boon of oblivion."
+  },
+  {
+   "id": "xc589ef26a2",
+   "work_id": "w210",
+   "kind": "dialogue",
+   "text": "It was as if his eyes had mounted guard over the prisoner while his mind concerned itself with other matters. Presently he drew a long, deep breath, shuddered, as one awakened from a dreadful dream, and exclaimed almost inaudibly: \"Death is horrible!\"--this man of death."
+  },
+  {
+   "id": "x8210b16f8c",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "For manifest incompetence Grant, whose beaten army had been saved from destruction and capture by Buell's soldierly activity and skill, had been relieved of his command, which nevertheless had not been given to Buell, but to Halleck, a man of unproved powers, a theorist, sluggish, irresolute."
+  },
+  {
+   "id": "x8ffc5dbad8",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "Even in his distress and peril the helpless civilian could not forbear to contrast it with the gorgeous parades and reviews held in honor of himself--with the brilliant uniforms, the music, the banners, and the marching."
+  },
+  {
+   "id": "xe29214728a",
+   "work_id": "w210",
+   "kind": "dialogue",
+   "text": "\"I knew you,\" said the spy, with his customary tranquillity, \"the moment you faced me, demanding my surrender. In the circumstances it would have been hardly becoming in me to recall these matters. I am perhaps a traitor, certainly a spy; but I should not wish to seem a suppliant.\""
+  },
+  {
+   "id": "xe3e924ca16",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "The artillerist saluted slowly, gravely, and with extreme formality. One acquainted with the niceties of military etiquette would have said that by his manner he attested a sense of the rebuke that he had incurred. It is one of the important uses of civility to signify resentment."
+  },
+  {
+   "id": "x1769327d0c",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "The men smiled at their noisy work, performing it with a lessening alacrity. They cast curious regards upon their captain, who had now mounted the banquette of the fortification and was looking across the parapet as if observing the effect of his fire."
+  },
+  {
+   "id": "x8d9e9d8865",
+   "work_id": "w210",
+   "kind": "dialogue",
+   "text": "In some of the dark corners of England and Wales they have an immemorial custom of \"beating the bounds\" of the parish. On a certain day of the year the whole population turns out and travels in procession from one landmark to another on the boundary line."
+  },
+  {
+   "id": "xb7b1b44bb2",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "That is not just; I know myself courageous, but this praise is for specific acts which I did not perform, or performed--otherwise. It is believed that I remained at my post bravely, without firing, whereas it was I who began the fusillade, and I did not retreat in the general alarm because bewildered."
+  },
+  {
+   "id": "x1a39c66564",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "It was as if among the several phenomena, objective and subjective, that made the sum total of the incident there had been an uncertain element which had diffused its dubious character over all--had leavened the whole mass with unreality. I did not like it."
+  },
+  {
+   "id": "xe4f1427927",
+   "work_id": "w210",
+   "kind": "dialogue",
+   "text": "But at this critical juncture in his affairs he showed signs of an altered life if not a changed heart. Perhaps it was only that \"the bank\" being closed against him he had no further use for gold dust. Anyhow the sluice boxes were molested no more forever."
+  },
+  {
+   "id": "x47a7ce86c7",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "In this revised project of philanthropy the trustees, to whom he was indebted for his office and responsible for his conduct, had not the happiness to appear. As to them, it was held by the village humorist aforementioned that in their management of the great charity Providence had thoughtfully supplied an incentive to thrift."
+  },
+  {
+   "id": "x2285c000b3",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "And listening he grew giddy and grasped the arms of the chair for support. There was a strange ringing in his ears; his head seemed bursting; his chest was oppressed by the constriction of his clothing. He wondered why it was so, and whether these were symptoms of fear."
+  },
+  {
+   "id": "x90ca045e46",
+   "work_id": "w210",
+   "kind": "dialogue",
+   "text": "It plainly would not associate with the contiguous elements of its altered environment, and appeared to have developed some of the eccentricities which come of isolation. One of these was a \"wing,\" conspicuously irrelevant in point of architecture, and no less rebellious in matter of purpose; for it was a combination of laboratory, menagerie and museum."
+  },
+  {
+   "id": "x30bd6b51eb",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "He found a comforting reassurance in asserting his command over his own shadow. He was temporizing, making, with unconscious prudence, a dilatory opposition to an impending catastrophe. He felt that invisible forces of evil were closing in upon him, and he parleyed for time with the Inevitable."
+  },
+  {
+   "id": "x86284e79fe",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "His penitence was of course poignant in proportion to its tardiness and inefficacy. He half expected to be set upon by all the unworldly and bodiless malevolences whom he had outraged by assisting to break alike their windows and their peace."
+  },
+  {
+   "id": "xfe89f455d1",
+   "work_id": "w210",
+   "kind": "dialogue",
+   "text": "The little log house, with its chimney of sticks, its roof of warping clapboards weighted with traversing poles and its \"chinking\" of clay, had a single door and, directly opposite, a window. The latter, however, was boarded up--nobody could remember a time when it was not."
+  },
+  {
+   "id": "xe5f18d1a6b",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "The man started, then looked incredulous and was conscious that he ought to be amused. But, again, the sense of humor failed him in his need and despite his disbelief he was profoundly disturbed by that which he did not believe. Between our convictions and our feelings there is no good understanding."
+  },
+  {
+   "id": "x2ee1b04cd5",
+   "work_id": "w210",
+   "kind": "narration",
+   "text": "A recent addition to these popular apocrypha, originating, apparently, by spontaneous generation in several households, was of a panther which had frightened some of their members by looking in at windows by night."
+  },
+  {
+   "id": "x12c6cf1d4b",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "Esoteric forces and unusual powers figured largely in whatever conversation he or his aunt had a share in, and his own performances, past and potential, were the subject of mysterious hints and dark avowals."
+  },
+  {
+   "id": "x77f101249f",
+   "work_id": "w211",
+   "kind": "dialogue",
+   "text": "“Rather fun with half the neighbourhood looking on, and anyhow not worse than this Saturday-to-Tuesday business of dying by inches; and then I should go on into something else. If I had been a moderately good otter I suppose I should get back into human shape of some sort; probably something rather primitive—a little brown, unclothed Nubian boy, I should think.”"
+  },
+  {
+   "id": "x015c768354",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "It was charitably supposed by those who overheard her performance, that she was practising for farmyard imitations at the forth-coming village entertainment."
+  },
+  {
+   "id": "x9ebea144dd",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "Motors and cycles he treated with tolerant disregard, but pigs, wheelbarrows, piles of stones by the roadside, perambulators in a village street, gates painted too aggressively white, and sometimes, but not always, the newer kind of beehives, turned him aside from his tracks in vivid imitation of the zigzag course of forked lightning."
+  },
+  {
+   "id": "x5832317547",
+   "work_id": "w211",
+   "kind": "dialogue",
+   "text": "“On the contrary, the difficulty will be to get them to leave off. Their remarks on each other’s conduct and character have hitherto been governed by the fact that only four ounces of plain speaking can be sent through the post for a penny.”"
+  },
+  {
+   "id": "xadd37c4340",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "There again the learned were in disagreement. Some were as generous in their estimate as an income-tax assessor, others applied a species of higher criticism to the submerged treasure chests, and debased their contents to the currency of goblin gold."
+  },
+  {
+   "id": "x45a9527a7d",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "He had been at work for perhaps thirty-five minutes, and the house was seemingly consecrated to the healthy slumber of country life, when a stifled squealing and scuffling in the passage was followed by a loud tap at his door."
+  },
+  {
+   "id": "x7e2182e31c",
+   "work_id": "w211",
+   "kind": "dialogue",
+   "text": "“If he insists on feeding the infant jaguar himself, in defiance of its mother’s wishes, there may be another by-election in the north,” said one of his colleagues, with a hopeful inflection in his voice. “By-elections are not very desirable at present, but we must not be selfish.”"
+  },
+  {
+   "id": "x9ffbf90018",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "When the new governess failed to express wondering admiration of the large newly-purchased and expensive car, and lightly alluded to the superior advantages of one or two makes which had just been put on the market, the discomfiture of her patroness became almost abject."
+  },
+  {
+   "id": "x864fc607f1",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "All the same his mind dwelt wistfully on the story of the Seventh Pullet. He could picture himself telling it in the train amid the absorbed interest of his fellow-passengers. Unconsciously all sorts of little details and improvements began to suggest themselves."
+  },
+  {
+   "id": "x772e55f401",
+   "work_id": "w211",
+   "kind": "dialogue",
+   "text": "Something sensational and real had at last come into his life; no longer was it a grey, colourless record. The headlines which might appropriately describe his domestic tragedy kept shaping themselves in his brain. “Inherited presentiment comes true.”"
+  },
+  {
+   "id": "x89d91c487c",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "He had nearly given up the search when he caught sight of the object of his pursuit standing irresolutely on the border of the carriage drive, evidently uncertain whether to strike across the Park or make for the bustling pavements of Knightsbridge."
+  },
+  {
+   "id": "xa8f4c0500c",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "He had quieted a province, kept open a trade route, enforced the tradition of respect which is worth the ransom of many kings in out-of-the-way regions, and done the whole business on rather less expenditure than would be requisite for organising a charity in the home country."
+  },
+  {
+   "id": "xd62e9e5860",
+   "work_id": "w211",
+   "kind": "dialogue",
+   "text": "The migration was a brief one, but it heralded an era of restlessness in the Press world which lent quite a new meaning to the phrase ‘newspaper circulation.’ Other editorial staffs were not slow to imitate the example that had been set them."
+  },
+  {
+   "id": "x15ba79259b",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "He was quietly dressed—that sartorial quietude which frequently accompanies early adolescence, and is usually attributed by novel-writers to the influence of a widowed mother."
+  },
+  {
+   "id": "x11c53b7d64",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "His aunt was doubtfully appeased; some of the pleasure and excitement of a shopping expedition seemed to evaporate when one was deprived of immediate personal contact with one’s purchases."
+  },
+  {
+   "id": "x80ddb9f409",
+   "work_id": "w211",
+   "kind": "dialogue",
+   "text": "“For what he can get?” said the hostess with a touch of indignation in her voice; “what do you mean? He’s a very rich man. What should he want to get here?”"
+  },
+  {
+   "id": "x6e5205b221",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "The remainder of his explanation, of how he had assured the cooks that the temporary transfer had his mother’s sanction, and had smuggled the one out and the other in during the maternal absence, was drowned in the outcry of scandalised upbraiding."
+  },
+  {
+   "id": "x067d108d91",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "It is not to be supposed that he lived on a ranche or a dairy farm, in an atmosphere pervaded with horn and hoof, milking-stool, and branding-iron. His home was in a park-like, villa-dotted district that only just escaped the reproach of being suburban."
+  },
+  {
+   "id": "xeb7df8aed1",
+   "work_id": "w211",
+   "kind": "dialogue",
+   "text": "The smaller girl created a diversion by beginning to recite “On the Road to Mandalay.” She only knew the first line, but she put her limited knowledge to the fullest possible use."
+  },
+  {
+   "id": "x5b5202d0fe",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "It was the inheritance of her fortune and estate that was in question, and she was evidently disposed to exercise and enjoy her powers of selection and rejection to the utmost."
+  },
+  {
+   "id": "xb6798ce8e2",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "Answers to invitations, arrangements about trains, renewal of club subscriptions, and, of course, all the ordinary everyday affairs of business, sickness, engaging new cooks, and so forth, these will be dealt with in the usual manner as something inevitable, a legitimate part of our daily life."
+  },
+  {
+   "id": "x8325b55ae6",
+   "work_id": "w211",
+   "kind": "dialogue",
+   "text": "In the third-class compartment next to his own he remembered to have seen a peasant woman, who had entered the train at a small wayside station. “With the exception of that woman,” he exclaimed dramatically to himself, “the nearest living beings are probably a pack of wolves.”"
+  },
+  {
+   "id": "x0a659887f1",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "Some of the wealthiest people have curiously cramped views on that subject. When people grow gradually rich their requirements and standard of living expand in proportion, while their present-giving instincts often remain in the undeveloped condition of their earlier days."
+  },
+  {
+   "id": "x9c7274305f",
+   "work_id": "w211",
+   "kind": "narration",
+   "text": "She was very well pleased, for instance, with the snuggery, which contrived somehow to be cosy and dainty and expensive all at once. The porcelain was rare and beautiful, the Chinese enamels took on wonderful tints in the firelight, the rugs and hangings led the eye through sumptuous harmonies of colouring."
+  },
+  {
+   "id": "x64c99ca67e",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "Whenever a cart appeared in the distance she looked up and waited for his voice. He was an old friend; and she and her grandmother had often been to his place to buy grapes. The storeman lived alone in a cottage that had a glasshouse against one wall built by himself."
+  },
+  {
+   "id": "x6a4c58d8d0",
+   "work_id": "w212",
+   "kind": "dialogue",
+   "text": "“The very thought of it is enough.” She raised one eyebrow in the way she had. The grandmother brought the children bread and milk and they sat up to table, flushed and sleepy behind the wavy steam."
+  },
+  {
+   "id": "x5e6b61b12c",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "Not only large substantial things like furniture, but curtains and the patterns of stuffs and the fringes of quilts and cushions. How often she had seen the tassel fringe of her quilt change into a funny procession of dancers with priests attending. . . ."
+  },
+  {
+   "id": "x7bfbc3222c",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "Everything stood motionless bathed in bright, metallic light and from the paddocks on either side there streamed the milky scent of ripe grass. The iron gates were open. They dashed through and up the drive and round the island, stopping at the exact middle of the verandah."
+  },
+  {
+   "id": "xf6f50900fd",
+   "work_id": "w212",
+   "kind": "dialogue",
+   "text": "“Qua. Qua—qua—qua—qua——” answered the ducks, making for land, and flapping and scrambling up the bank they streamed after him in a long waddling line. He coaxed them, pretending to throw the grain, shaking it in his hands and calling to them until they swept round him in a white ring."
+  },
+  {
+   "id": "xd4b83106a9",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "He hated seeing a woman carve; they were always too slow and they never seemed to care what the meat looked like afterwards. Now he did; he took a real pride in cutting delicate shaves of cold beef, little wads of mutton, just the right thickness, and in dividing a chicken or a duck with nice precision. . . ."
+  },
+  {
+   "id": "xa4f86e7d16",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "And in all probability she exaggerated the spreadiness of it just because it was her nose, and she was so awfully critical of herself. She pinched it with a thumb and first finger and made a little face. . . ."
+  },
+  {
+   "id": "x0b5fbb9624",
+   "work_id": "w212",
+   "kind": "dialogue",
+   "text": "Besides, from that very first afternoon, my childhood was, to put it prettily, “kissed away.” I became very languid, very caressing, and greedy beyond measure. And so quickened, so sharpened, I seemed to understand everybody and be able to do what I liked with everybody."
+  },
+  {
+   "id": "xaa4f4d6334",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "Told him everything as sincerely and truthfully as I could. Taken immense pains to explain things about my submerged life that really were disgusting and never could possibly see the light of literary day. On the whole I had made myself out far worse than I was—more boastful, more cynical, more calculating."
+  },
+  {
+   "id": "x55c8378b54",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "They so obviously did not care why I chose them that I went no further. They accepted everything. They did not expect anything to be different. This was just part of what they were going through—that was how I analysed it."
+  },
+  {
+   "id": "x5291464f9d",
+   "work_id": "w212",
+   "kind": "dialogue",
+   "text": "“I knew all along, of course,” said the cold, salty little voice. “From the very moment that we started. I felt it all through me, but I still went on hoping—” and here she took the handkerchief down and gave me a final glimmer—“as one so stupidly does, you know.”"
+  },
+  {
+   "id": "xe76d80c0b7",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "Yes, I know. My question was the most clumsy, the most idiotic one I could have put. She had been so tame, so confiding, letting me, at any rate spiritually speaking, hold her tiny quivering body in one hand and stroke her furry head—and now, I’d thrown her away."
+  },
+  {
+   "id": "xddc214ebfe",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "And his passion for fighting—for seeking in everything that came up against him another test of his power and of his courage—that, too, she understood. Even when it made him just occasionally, to other people, who didn’t know him well, a little ridiculous perhaps. . . ."
+  },
+  {
+   "id": "x787bae11e1",
+   "work_id": "w212",
+   "kind": "dialogue",
+   "text": "“The trouble with our young writing men is that they are still too romantic. You can’t put out to sea without being seasick and wanting a basin. Well, why won’t they have the courage of those basins?”"
+  },
+  {
+   "id": "x82a5499a16",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "A big black steamer with a long loop of smoke streaming, with the portholes lighted, with lights everywhere, is putting out to sea. The wind does not stop her; she cuts through the waves, making for the open gate between the pointed rocks that leads to . . ."
+  },
+  {
+   "id": "xba07db499b",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "No, they were eager, serious travellers, absorbed in understanding what was to be seen and discovering what was hidden—making the most of this extraordinary absolute chance which made it possible for him to be utterly truthful to her and for her to be utterly sincere with him."
+  },
+  {
+   "id": "xbceabe036d",
+   "work_id": "w212",
+   "kind": "dialogue",
+   "text": "“Look here, ladies——” and then he paused, grinned his famous grin before he said—“and bhoys.” The waiting-room laughed so loudly at this that he had to hold both hands up. “It’s no good waiting this morning. Come back Monday; I’m expecting several calls on Monday.”"
+  },
+  {
+   "id": "x1f424fc340",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "She had thrown the carpets and the big white pillows over the balcony rails; the nets were looped up from the beds; on the writing table there stood a pan of fluff and match-ends. When she saw him her small impudent eyes snapped and her singing changed to humming."
+  },
+  {
+   "id": "x79fa86d41b",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "Stooping a little, staring straight ahead, walking swiftly, he passed through them and began climbing the hill that wound behind the town like a great rope looping the villas together. The dust lay thick. A carriage came bowling along driving towards the Excelsior."
+  },
+  {
+   "id": "xd9e32e3592",
+   "work_id": "w212",
+   "kind": "dialogue",
+   "text": "“Wedded,” he shouted again, seizing the towel with a magnificent operatic gesture, and went on singing while he rubbed as though he had been Lohengrin tipped out by an unwary Swan and drying himself in the greatest haste before that tiresome Elsa came along along. . . ."
+  },
+  {
+   "id": "xd6cb9b9ba3",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "In his emotion he pulled off his evening boot and simply hurled it in the corner. The noise woke his wife with a terrible start. She sat up, pushing back her hair. And he suddenly decided to have one more try to treat her as a friend, to tell her everything, to win her."
+  },
+  {
+   "id": "x9dcd1c0386",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "Whole fishes, with their heads and eyes and tails still on, he sprinkled with red and green and yellow bits; he made squiggles all over the jellies, he stuck a collar on a ham and put a very thin sort of a fork in it; he dotted almonds and tiny round biscuits on the creams."
+  },
+  {
+   "id": "xb2537ba3a2",
+   "work_id": "w212",
+   "kind": "dialogue",
+   "text": "You were so surprised because I did not know the names of any flowers. I am still just as ignorant for all your telling me. But whenever it is very fine and warm, and I see some bright colours—it’s awfully strange—I hear your voice saying: ‘Geranium, marigold and verbena.’"
+  },
+  {
+   "id": "x0edd44bbd3",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "But when they came out of the picture gallery it was raining. The grandfather unfurled his umbrella and held it over the little governess. They started to walk to the restaurant for lunch. She, very close beside him so that he should have some of the umbrella, too."
+  },
+  {
+   "id": "x3c4c108d19",
+   "work_id": "w212",
+   "kind": "narration",
+   "text": "She clutched the sides of the seat, she closed her eyes, and he knew she felt this was happening on purpose; this swinging and bumping, this was all done—and he was responsible for it, somehow—to spite her because she had asked if they couldn’t go a little faster."
+  },
+  {
+   "id": "x488dc95a04",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "Mamma thought of course that I would go with her, but I did not wish to do that, and it would only result in my keeping house for her visitors, whom I know very little; and she will be much more free and independent by herself. Beside, she can have my room if I am not there."
+  },
+  {
+   "id": "x9f1602922b",
+   "work_id": "w213",
+   "kind": "dialogue",
+   "text": "Of one of the front rooms, \"the best chamber,\" we stood rather in dread. It is very remarkable that there seem to be no ghost-stories connected with any part of the house, particularly this. We are neither of us nervous; but there is certainly something dismal about the room."
+  },
+  {
+   "id": "xead9b91c68",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "There were her compositions and exercise-books; some samplers and queer little keepsakes; withered flowers and some pebbles and other things of like value, with which there was probably some pleasant association."
+  },
+  {
+   "id": "xff16461e43",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "It is not that I am fond of her and endow her with imagined virtues and graces; no one can fail to see how unaffected she is, or not notice her thoughtfulness and generosity and her delightful fun, which never has a trace of coarseness or silliness."
+  },
+  {
+   "id": "xe338abcafc",
+   "work_id": "w213",
+   "kind": "dialogue",
+   "text": "I asked, with great interest. \"She has been up stairs with us, but I supposed she belonged to some neighbor, and had strayed in. She behaved as if she felt at home, poor old pussy!\""
+  },
+  {
+   "id": "x6fc2353572",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "There were still remaining a few representatives of the old families, who were treated with much reverence by the rest of the townspeople, although they were, like the conies of Scripture, a feeble folk."
+  },
+  {
+   "id": "x43371a68dc",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "They were sailors,--there is something unmistakable about a sailor,--and they had a curiously ancient, uncanny look, as if they might have belonged to the crew of the Mayflower, or even have cruised about with the Northmen in the times of Harold Harfager and his comrades."
+  },
+  {
+   "id": "xd84f1b23e5",
+   "work_id": "w213",
+   "kind": "dialogue",
+   "text": "We stopped, however, to see \"the women-folks,\" and afterward became so intimate with them that we were invited to spend the afternoon and take tea, which invitation we accepted with great pride."
+  },
+  {
+   "id": "x6b13490c48",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "None of our friends were more interesting than the fishermen. The fish-houses, which might be called the business centre of the town, were at a little distance from the old warehouses, farther down the harbor shore, and were ready to fall down in despair."
+  },
+  {
+   "id": "x3a4d3d8ce4",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "I thought she might as well die where it was warm. She eat a little mite of chowder before night, but she was very slim; but next morning, when I went to see if she was dead, she fell to licking my finger, and she did purr away like a dolphin."
+  },
+  {
+   "id": "x975d6dc1b7",
+   "work_id": "w213",
+   "kind": "dialogue",
+   "text": "And here the captain caught himself tripping, and looked uneasy for a minute. \"I suppose I might have let it for a fish-house, but it's most too far from the shore to be handy--and--well--there are some things here that I set a good deal by.\""
+  },
+  {
+   "id": "x9445fcb7bf",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "We saw them join the straggling train of carriages which had begun to go through the village from all along shore, soon after daylight, and they started on their journey shouting and carousing, with their pockets crammed with early apples and other provisions."
+  },
+  {
+   "id": "x5c11ce116b",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "It was not that she said much, but there was such an exquisite courtesy in her manner, and an apparent unconsciousness of there being anything in the least surprising or uncommon about the giantess."
+  },
+  {
+   "id": "xdbfad28a22",
+   "work_id": "w213",
+   "kind": "dialogue",
+   "text": "We went to another show that summer, the memory of which will never fade. It is somewhat impertinent to call it a show, and \"public entertainment\" is equally inappropriate, though we certainly were entertained."
+  },
+  {
+   "id": "x95237fb217",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "And she perched herself on the quarter, baited her hook carefully, and threw it over, with a clam-shell to call attention. I went to the rail at the side, and we were presently much encouraged by pulling up two small cunners, and felt that our prospects for dinner were excellent."
+  },
+  {
+   "id": "xc3ad030374",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "When we reached the moorings the clouds were black, and the thunder rattled and boomed over the sea, while heavy spatters of rain were already falling. We did not go to the wharves, but stopped down the shore at the fish-houses, the nearer place of shelter."
+  },
+  {
+   "id": "x87890d23df",
+   "work_id": "w213",
+   "kind": "dialogue",
+   "text": "\"I didn't want to rake it all over ag'in, I'm sure.\" And then he recollected himself, and was silent, which his audience must confess to have regretted for a moment."
+  },
+  {
+   "id": "x41e602f3e3",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "The latter was evidently undergoing a course of medical treatment behind the stove, and was allowed to stay with us, while the hens were remorselessly hustled out with a hemlock broom. They all congregated on the doorstep, apparently wishing to hear everything that was said."
+  },
+  {
+   "id": "x7d3a98de16",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "There were some bunches of dried herbs, a tin horn, a lump of tallow in a broken plate, a newspaper, and an old boot, with a number of turkey-wings tied together, several bottles, and a steel trap, and finally, such a tumbler! which she produced with triumph, before stepping down."
+  },
+  {
+   "id": "xc229618561",
+   "work_id": "w213",
+   "kind": "dialogue",
+   "text": "We used to carry her offerings of tobacco, for she was a great smoker, and advised us to try it, if ever we should be troubled with nerves, or \"narves,\" as she pronounced the name of that affliction."
+  },
+  {
+   "id": "x434ab61a65",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "There was not half the roughness and apparent carelessness of one another which one so often sees in the country. Theirs was such a little world; one can understand how, when the man's wife died, he was bewildered and discouraged, utterly at a loss."
+  },
+  {
+   "id": "x64b0c9bf76",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "We supposed that the funeral would be all over with, but found we had been mistaken when we reached the cove. We seated ourselves on a rock near the water; just beside us was the old boat, with its killick and painter stretched ashore, where its owner had left it."
+  },
+  {
+   "id": "x9e3c7aac3b",
+   "work_id": "w213",
+   "kind": "dialogue",
+   "text": "But when she turned and saw the bare wainscoting of the room, she looked puzzled, and the bright flash which had lighted up her face was gone in an instant, and she sat down again in the window-seat; but we were glad that she had forgotten. Presently she said, \"Pardon me, but I forget your question.\""
+  },
+  {
+   "id": "x94d43ad381",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "I have been some voyages at sea, but I never was so danced about in a little boat as I was that day. There was nothing to fear with so careful a crew, and we only enjoyed the roughness as we went out and in, though it took much manoeuvring to land us at the island."
+  },
+  {
+   "id": "x7e125cf5c1",
+   "work_id": "w213",
+   "kind": "narration",
+   "text": "We used to take great pleasure in arraying ourselves on high days and holidays, since when we went wandering on shore, or out sailing or rowing, we did not always dress as befitted our position in the town. Fish-scales and blackberry-briers so soon disfigure one's clothes."
+  },
+  {
+   "id": "x4fe852e5e5",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "Instead of which the older man had suddenly dropped beneath the burden he had carried with such visible happiness and pride, such unknown anxiety and straining effort; and the younger one had to step into the harness on the spot."
+  },
+  {
+   "id": "x590a8360e9",
+   "work_id": "w214",
+   "kind": "dialogue",
+   "text": "“You see, father had no time to settle anything; there were outstanding accounts, and the funeral expenses, and the mortgages. But the business is good; and I can carry it; I can build it up.” He shook his broad shoulders determinedly."
+  },
+  {
+   "id": "xbbbcfe1c38",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "She knew her mother's idea of duty, knew the clear head, the steady will, the active intelligence holding her relentlessly to the task; the chafe and fret of seeing her husband constantly attempting against her judgment, and failing for lack of the help he scorned."
+  },
+  {
+   "id": "x6ed99fefbc",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "That he did not value it more was because he expected such competence in women, all women; it was their natural field of ability, their duty as wives and mothers. Also as daughters. If they failed in it that was by illness or perversity. If they succeeded--that was a matter of course."
+  },
+  {
+   "id": "x824cef9ad3",
+   "work_id": "w214",
+   "kind": "dialogue",
+   "text": "“What's all this I hear about you, young lady?” he demanded, holding her hand and looking her straight in the eye. “Is this a new kind of Prodigal Daughter we're encountering?”"
+  },
+  {
+   "id": "xe44a0145d7",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "She was leaning toward him--her hand was seeking his, when she heard through the fragrant silence a sound from her mother's room--the faint creak of her light rocking chair. She could not sleep--she was sitting up with her trouble, bearing it quietly as she had so many others."
+  },
+  {
+   "id": "x9b1c732bd7",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "She was thinking, persistently, of dust. She loved a delicate cleanliness. Her art was a precise one, her studio a workshop of white paper and fine pointed hard pencils, her painting the mechanical perfection of an even wash of color."
+  },
+  {
+   "id": "x944235d1e7",
+   "work_id": "w214",
+   "kind": "dialogue",
+   "text": "She gaily recounted her climax of confusion and weariness, and the sudden appearance of this ministering angel. “She arrived at about quarter of ten. I engaged her inside of five minutes. She was into a gingham gown and at work by ten o'clock!”"
+  },
+  {
+   "id": "x1c04536d3a",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "Its performer is not only in a position of confidence, as necessarily entrusted with the care of the employer's goods and with knowledge of the most intimate family relations; but the work itself, in maintaining the life and health of the members of the household, is of most vital importance."
+  },
+  {
+   "id": "x0601d19734",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "She gave them short and interesting lessons in arithmetic, in simple dressmaking, in easy and thorough methods of housework. She gave them lists of books, referred them to articles in magazines, insidiously taught them to use the Public Library."
+  },
+  {
+   "id": "xce78ac2612",
+   "work_id": "w214",
+   "kind": "dialogue",
+   "text": "In the silence that followed she uttered the momentous announcements: “The meeting will please come to order,” “We will now hear the reading of the minutes of the last meeting,” and so on most conscientiously through officer's reports and committees reports to “new business.”"
+  },
+  {
+   "id": "x2a7cef0be9",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "What twenty families spend on individual patronage of small retailers, could be reduced by more than half if bought by competent persons in wholesale quantities. Moreover, our whole food supply would rise in quality as well as lower in price if it was bought by experts."
+  },
+  {
+   "id": "x304431d384",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "Therefore, though angry and astounded, she appeared promptly when the meal was announced; and when her daughter-in-law, serene and royally attired, took her place as usual, no emotion was allowed to appear before the purple footman who attended."
+  },
+  {
+   "id": "xbc979e9b0d",
+   "work_id": "w214",
+   "kind": "dialogue",
+   "text": "Her mother wrote the same patient loving letters, perfunctorily hopeful. Her father wrote none--“A woman's business--this letter-writin',” he always held; and George, after one scornful upbraiding, had “washed his hands of her” with some sense of relief."
+  },
+  {
+   "id": "x1b6fd45fd5",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "As she won and held the confidence of her subordinates, and the growing list of club members, she learned their personal stories; what had befallen them in other families, and what they liked and disliked in their present places."
+  },
+  {
+   "id": "x12c3024b74",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "Large affairs always appealed to her more than small ones, and she offered valuable suggestions as to the account keeping of the big house. They all assumed that she was permanently settled in this well paid position, and she made no confidences."
+  },
+  {
+   "id": "x89d8cb10af",
+   "work_id": "w214",
+   "kind": "dialogue",
+   "text": "“Picnicky makeshifts” he called them,--“railroad rations”--“bread and leavings,” and when he saw these piles on piles of sandwiches, listed only as “No. 1,” “No. 2” “No. 3,” and so on, his benevolent intention wavered. But he pulled himself together and took a plateful, assorted."
+  },
+  {
+   "id": "x091b6b182f",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "The speed, the accuracy, the economy; the pleasant, quiet, assured manner of these skilled employees was a very different thing from the old slipshod methods of the ordinary general servant."
+  },
+  {
+   "id": "xa087e82f5d",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "The lunch department kept on a pretty regular basis from the patronage of resident business men, and the young manager--in her ambitious moments--planned for enlarging it in the winter. But during the summer her whole energies went to perfecting the menus and the service of her food delivery."
+  },
+  {
+   "id": "x5b7a568473",
+   "work_id": "w214",
+   "kind": "dialogue",
+   "text": "“Why not?” she said. “You have followed this thing from the first. Sugar or lemon? You see I want to disentangle the undertakings, set them upon their own separate feet, and establish the practical working of each one.”"
+  },
+  {
+   "id": "x2bc912b2d6",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "If the winter's patronage held on to equal the summer's--and the many transient residents ought to increase it--they would have an average of twenty families a week to provide for--one hundred persons."
+  },
+  {
+   "id": "x9abe221518",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "The Social Leader she meant to be; and marshalled her forces to that end. She Patronized here, and Donated there; revised her visiting list with rigid exclusiveness; secured an Eminent Professor and a Noted Writer as visitors, and gave entertainments of almost Roman magnificence."
+  },
+  {
+   "id": "x1143052921",
+   "work_id": "w214",
+   "kind": "dialogue",
+   "text": "Those who went in reported many buildings, and much activity. But, when the wall was done, and each gate said “No admittance except on business,” then the work of genii was imagined, and there was none to contradict."
+  },
+  {
+   "id": "xaa4c562faa",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "They were married while the flowers were knee-deep over the sunny slopes and mesas, and the canyons gulfs of color and fragrance, and went for their first moon together to a far high mountain valley hidden among wooded peaks, with a clear lake for its central jewel."
+  },
+  {
+   "id": "x55ec64ea08",
+   "work_id": "w214",
+   "kind": "narration",
+   "text": "To leave him tugged at her heart-strings, as it did at his; and if he had to struggle with inherited feelings and acquired traditions, still more was she beset with an unexpected uprising of sentiments and desires she had never dreamed of feeling."
+  },
+  {
+   "id": "x7e4ca31488",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "The gradual awakening of his mind had given him courage, and he thought of himself as armed and ready for association with men. He wanted to become acquainted with and be the friend of people whose lives were beautifully lived and who were themselves beautiful and full of significance."
+  },
+  {
+   "id": "x5ba4fea4dd",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "He returned to the farmhouse late on Monday when he was sure the city man had gone away. In spite of the protest of the farmer he packed his clothes at once and declared his intention of leaving. He did not wait for the evening meal but hurried out of the house."
+  },
+  {
+   "id": "x1b3fe82faa",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "The ministers preached sermons on the subject and in the evening it was talked about in the stores. Every one had something to say. Even Charley Mook, who dug ditches, who stuttered so that not a half dozen people in town could understand him, expressed his opinion."
+  },
+  {
+   "id": "x79dfc3f492",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "Turning suddenly to his apprentice, who was puzzled by his long silence and who knew nothing of the incident that had disturbed his employer, he broke forth into words. He was defiant and expressed his defiance."
+  },
+  {
+   "id": "x0c0d6f5904",
+   "work_id": "w215",
+   "kind": "dialogue",
+   "text": "The three girls and their mother, who were attending to the plant dropping, came to the end of the row and turning, went away into the darkness. “I'm going to quit this slavery,” one of the younger boys said. “I'll get a job over in town. I hope it's true what they say, that factories are coming.”"
+  },
+  {
+   "id": "xe0e0123deb",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "He had felt that and had resented it. The knowledge had given him a certain kind of boldness; it had enabled his mind to make up the story of the inventor secretly employed at his own expense and the city bankers anxious to furnish him capital."
+  },
+  {
+   "id": "xa0c7b8b328",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "In the corners of the old building shadows lurked and distorted thoughts began to come into his head. He rolled and lighted a cigarette and then remembered that the flare of the match could probably be seen from the station. He cursed himself for his carelessness."
+  },
+  {
+   "id": "xe164943f69",
+   "work_id": "w215",
+   "kind": "dialogue",
+   "text": "Among the farmers who drove into town to see the new wonder were many who said the machine would not, could not, work. “It isn't practical,” they said. Going off by themselves and forming groups, they whispered warnings. A hundred objections sprang to their lips."
+  },
+  {
+   "id": "xeb494ca0ee",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "Throughout her childhood she was under the care of one of his five sisters, all of whom except the one who lived with him and managed his household being comfortably married. His own wife had been a somewhat frail woman, but his daughter had inherited his own physical strength."
+  },
+  {
+   "id": "x4a68b6dfae",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "He pretended to be busy and every day drove far and wide over the country. Sometimes he thought he had been brutal and crude in his treatment of his daughter, and decided he would speak to her regarding the matter and ask her to forgive him. Then his suspicion returned."
+  },
+  {
+   "id": "x90a050acd2",
+   "work_id": "w215",
+   "kind": "dialogue",
+   "text": "Babies cried and men came out of the doors and stood talking to one another on the sidewalks. She decided suddenly that she was taking the problem of her own life too seriously. “The thing to do is to get married and then work things out afterward,” she told herself."
+  },
+  {
+   "id": "x6a7ede5c4a",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "She stared at her father and an onlooker might have thought them two strangers, meeting for the purpose of discussing some business arrangement. A flavor of something like suspicion hung over them."
+  },
+  {
+   "id": "x9f7572a00f",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "He had a passion for gayly colored neckties and waistcoats and was forever trying unsuccessfully to attract the attention of the town girls. When he and his father met on the street, they did not speak to each other. Sometimes the father stopped and stared at his son."
+  },
+  {
+   "id": "x72bccc4b8f",
+   "work_id": "w215",
+   "kind": "dialogue",
+   "text": "“She's a nice woman,” he had said to himself over and over during the walk, and thought that in coming to that conclusion he had swept away all possibilities of anything else in her. He was tired when he got home and went at once to bed."
+  },
+  {
+   "id": "x9118c0f790",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "The awakening, assertive male thing in him whispered that the flush on her cheeks and the shining eyes were indicative of something. His mind had been taught that lesson by the slight and wholly unsatisfactory experience with the school teacher at his boarding-house."
+  },
+  {
+   "id": "xde3738528d",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "He had started out from his boarding-house sad and depressed. Then he had come by the factories and pride in what he thought he had accomplished swept in on him. Now it was apparent the workers in the factories were not happy, that there was something the matter."
+  },
+  {
+   "id": "x77062e7015",
+   "work_id": "w215",
+   "kind": "dialogue",
+   "text": "Now she became ashamed, and her tender mood took the hardness and shrewdness away. “This man and I have a thousand things we should say to each other before we rush into marriage,” she thought, and was half inclined to turn the horse and drive back."
+  },
+  {
+   "id": "xf9d29ee1a6",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "They cried out to her. She thought of them as brothers and sisters who were to come to live in the farmhouse and who were to make the old house ring with laughter. The children ran toward her with outstretched hands, but never arrived at the house. The bridge extended itself."
+  },
+  {
+   "id": "xe2667e88ed",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "Then suddenly the war was over and he became a farm hand. As he worked all week in the fields, and in the evening sometimes, as he lay in his bed and the moon came up, he thought of his mother and of the nobility and sacrifice of her life. He wished to be such another."
+  },
+  {
+   "id": "x77526959d1",
+   "work_id": "w215",
+   "kind": "dialogue",
+   "text": "He had married, but his marriage was not a marriage. He had got himself into a position from which there was no possibility of escaping. “I'm a coward,” he thought, looking at the other workmen in the shop."
+  },
+  {
+   "id": "xaae9eecf71",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "Again he had surrendered what he would no doubt have called the manhood in himself, and hoped only to be able to escape the presence he felt in the room, to creep off upstairs to his bed, to lie awake listening to noises, waiting miserably for another day to come."
+  },
+  {
+   "id": "xe258d7873c",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "Thinking of machinery and the making of machines had, she decided, been at the bottom of her husband's inability to talk with her. Revolt against the whole mechanical impulse of her generation began to take possession of her."
+  },
+  {
+   "id": "x678c004e2c",
+   "work_id": "w215",
+   "kind": "dialogue",
+   "text": "He had lost his revolver and did not know how he was to manage his own death. “I must do it some way,” he thought, when at last, after nearly three hours steady plodding and hiding in fields to avoid the teams going along the road he got to the beech forest."
+  },
+  {
+   "id": "x8d7bea95e4",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "The factory superintendent's voice went on explaining his part in the adventures of the evening. Ignoring the pale workman who sat lost in the shadows in a corner of the rear seat, he spoke as though he had undertaken and accomplished the capture of the murderer single-handed."
+  },
+  {
+   "id": "x2421433794",
+   "work_id": "w215",
+   "kind": "narration",
+   "text": "Unconsciously and quite without intent he had come into a new level of thought and action. He had been an unconscious worker, a doer and was now becoming something else. The time of the comparatively simple struggle with definite things, with iron and steel, had passed."
+  },
+  {
+   "id": "xcdeaa963c2",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "The unruly weather, which became more and more tempestuous, rendered The hospitable suggestion unanswerable. The only question was, whether such an unexpected accession of company, to an already crowded house, would not put the housekeeper to her trumps to accommodate them."
+  },
+  {
+   "id": "xa3e9d17388",
+   "work_id": "w216",
+   "kind": "dialogue",
+   "text": "“You shall hear,” replied the narrator:—My aunt took on mightily for the death of her poor dear husband! Perhaps she felt some compunction at having given him so much physic, and nursed him into his grave. At any rate, she did all that a widow could do to honor his memory."
+  },
+  {
+   "id": "x1f7bf5d0d2",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "It was agreed on all hands that the last narrator had brought his tale to the most satisfactory conclusion; though a country clergyman present regretted that the uncle and aunt, who figured in the different stories, had not been married together. They certainly would have been well matched."
+  },
+  {
+   "id": "xa2493af927",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "It looked like an infirmary for decayed and superannuated furniture; where everything diseased and disabled was sent to nurse, or to be forgotten. Or rather, it might have been taken for a general congress of old legitimate moveables, where every kind and country had a representative."
+  },
+  {
+   "id": "x3ee7491294",
+   "work_id": "w216",
+   "kind": "dialogue",
+   "text": "I could not avoid acknowledging the watch, and was rising in great confusion, when a boisterous old squire who sat beside me, exclaimed, slapping me on the shoulder, “’Sblood, lad! thou’rt the man as has seen the ghost!”"
+  },
+  {
+   "id": "x1404f6cfe1",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "Soothed by the tranquillity of this elegant retreat, the turbulence of my feelings gradually subsided, and, blending with the romantic spell that still reigned over my imagination, produced a soft voluptuous melancholy."
+  },
+  {
+   "id": "x75577b5a43",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "The servant was endeavoring to make him comprehend the visitor that was at hand. I tottered up to him and sunk at his feet. All his past coldness and neglect were forgotten in his present sufferings. I remembered only that he was my parent, and that I had deserted him."
+  },
+  {
+   "id": "x630bee13fd",
+   "work_id": "w216",
+   "kind": "dialogue",
+   "text": "“After all,” said I, “there are certain mysteries in our nature, certain inscrutable impulses and influences, that warrant one in being superstitious. Who can account for so many persons of different characters being thus strangely affected by a mere painting?”"
+  },
+  {
+   "id": "xfba80973be",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "I determined, therefore, to change my lodgings, drop my correspondence, and disappear altogether from the view of my village admirers. Besides, I was anxious to make one more poetic attempt. I was by no means disheartened by the failure of my first. My poem was evidently too didactic."
+  },
+  {
+   "id": "xc92fad9602",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "Not that he exerted any unusual severity towards me, but it was his way. I do not complain of him. In fact, I have never been of a complaining disposition. I seem born to be buffeted by friends and fortune, and nature has made me a careless endurer of buffetings."
+  },
+  {
+   "id": "x6aac09256d",
+   "work_id": "w216",
+   "kind": "dialogue",
+   "text": "And this same brother, (“a little more than kin, but less than kind,”) looked down upon him, and treated him with contumely, because forsooth he was but a strolling player. I tried to console him with the thoughts of the vast applause he daily received, but it was all in vain."
+  },
+  {
+   "id": "xb2a1b94651",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "I extricated myself from his clutches and endeavored to make my retreat; but I was confounded by his cries of thieves! and robbers! I was bothered, too, by his Sunday cane; which was amazingly busy about my head as I descended; and against which my hat was but a poor protection."
+  },
+  {
+   "id": "xe5d5bdbbb5",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "There was a singular mixture of foolishness, arrogance, and conceit in his countenance. He was dressed in a vulgarly fine style, with leather breeches, a red waistcoat, and green coat, and was evidently, like his guests, a little flushed with drinking."
+  },
+  {
+   "id": "x3d044daa01",
+   "work_id": "w216",
+   "kind": "dialogue",
+   "text": "“The funeral baked meats did coldly furnish forth the marriage table,” as Hamlet says. But the ghost of my predecessor never haunted me; and I inherited crowns, sceptres, bowls, daggers, and all the stage trappings and trumpery, not omitting the widow, without the least molestation."
+  },
+  {
+   "id": "x5e2369fc85",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "He was just proceeding to relate the misfortunes of a great English lord and his family, when the Englishman, tired of his volubility, testily interrupted him, and pronounced these accounts mere traveller’s tales, or the exaggerations of peasants and innkeepers."
+  },
+  {
+   "id": "xf79ae1f837",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "It is said that he had made a great many valuable notes and memorandums on the subject, which he always carried about with him, either for the purpose of frequent reference, or because he feared the precious documents might fall into the hands of brother antiquaries."
+  },
+  {
+   "id": "x20e6194f47",
+   "work_id": "w216",
+   "kind": "dialogue",
+   "text": "I had scarcely reached the last step, when I beheld before me a man dressed as a bandit; a carbine in his hand, and a stiletto and pistols in his belt. His countenance had a mingled expression of ferocity and trepidation. He sprang upon me, and exclaimed exultingly, “Ecco il principe!”"
+  },
+  {
+   "id": "xf995c04ba2",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "Had my situation been more critical I could not have resisted it. I reflected, however, for a moment. The attempt, if successful, would be followed by the sacrifice of my two fellow prisoners, who were sleeping profoundly, and could not be awakened in time to escape."
+  },
+  {
+   "id": "xb454d804f9",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "When her repose had continued for some time, I separated myself gently from her, that I might not disturb her sleep, and seizing suddenly my poniard, plunged it into her bosom. A painful and concentrated murmur, but without any convulsive movement, accompanied her last sigh."
+  },
+  {
+   "id": "xeae46fc3b5",
+   "work_id": "w216",
+   "kind": "dialogue",
+   "text": "This nondescript personage was pitched upon by government as the very man to command a vessel fitted out to cruise against the pirates, since he knew all their haunts and lurking-places: acting upon the shrewd old maxim of “setting a rogue to catch a rogue.”"
+  },
+  {
+   "id": "x98056a5302",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "We accordingly landed on a delectable part of the island of Mannahatta, in that shady and embowered tract formerly under dominion of the ancient family of the Hardenbrooks. It was a spot well known to me in the course of the aquatic expeditions of my boyhood."
+  },
+  {
+   "id": "x4415bad7db",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "He already considered himself one of the most unfortunate men in the province, having lost such an incalculable amount of undiscovered treasure, and now, when thousands of pounds had eluded his search, to be perplexed for shillings and pence was cruel in the extreme."
+  },
+  {
+   "id": "x278b7df49d",
+   "work_id": "w216",
+   "kind": "dialogue",
+   "text": "“They are digging the grave!” said he to himself; the cold sweat started upon his forehead. Every stroke of a spade, as it sounded through the silent groves, went to his heart; it was evident there was as little noise made as possible; every thing had an air of mystery and secrecy."
+  },
+  {
+   "id": "x75241f569d",
+   "work_id": "w216",
+   "kind": "narration",
+   "text": "As, however, the most of the company were possessed of that valuable philosophy which enables a man to bear up with fortitude against the misfortunes of his neighbors, they soon managed to console themselves for the tragic end of the veteran."
+  },
+  {
+   "id": "x14404a8d08",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "As a rule he lived in the world immediately about him, and let the things of the moment impinge on him, and fall off again as they would, without much reflection. But tonight on the kopje he fell to thinking, and his thoughts shaped themselves into connected chains."
+  },
+  {
+   "id": "xcbad589697",
+   "work_id": "w217",
+   "kind": "dialogue",
+   "text": "Everyone knew that you had to sell out at the right time. If they didn’t choose to sell out at the right time, well, they didn’t. “It’s the shares that you sell, not the shares you keep, that make the money.”"
+  },
+  {
+   "id": "xbf163e5a00",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "Then, the thought flashed on him; what, and if it were one of his own comrades come in search of him, and no bare-footed enemy! The anguish of suspense wrung his heart; for an instant he hesitated."
+  },
+  {
+   "id": "x5857e17853",
+   "work_id": "w217",
+   "kind": "dialogue",
+   "text": "“Well, I’m pretty sick of them. I had bother enough with mine,” he said genially, warming his hands by the fire, and then interlocking the fingers and turning the palms towards the blaze as one who prepares to enjoy a good talk."
+  },
+  {
+   "id": "x21ac3e8484",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "When this point was reached, a low murmur of applause and sympathy always ran round the group: tonight there was quiet; the stranger’s large dark eyes watched the fire almost as though he heard nothing."
+  },
+  {
+   "id": "x2dab3ede3c",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "They say he sat as still as if he was cut out of stone, with his arms round his legs; and some of the fellows gave him blows about the head and face before they took him off to shoot him. Now, that’s the sort of thing I can’t do."
+  },
+  {
+   "id": "xa0ef1f5972",
+   "work_id": "w217",
+   "kind": "dialogue",
+   "text": "“It must have been a long time ago; they don’t get born there now,” he said. “Why, if God Almighty came to this country, and hadn’t half-a-million in shares, they wouldn’t think much of Him.”"
+  },
+  {
+   "id": "x60da516958",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "In that land are men of two kinds who live side by side. Well nigh a thousand years ago one conquered the other; they have lived together since. Today the one people seeks to drive forth the other who conquered them."
+  },
+  {
+   "id": "x689a07a58e",
+   "work_id": "w217",
+   "kind": "dialogue",
+   "text": "It came to pass on a certain Sunday morning, when the men and women were gathered before him, that he mounted his pulpit: and he said when the time for the sermon came, ‘In place that I should speak to you, I will read you a history.’"
+  },
+  {
+   "id": "xe7402aa3ed",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "Better that ten thousand of us should lie dead and defeated on one battlefield, fighting for some great cause, and my own sons among them, than that those twelve poor boys should have fallen at Doornkop, fighting to fill up the pockets of those already oe’r-heavy with gold.’"
+  },
+  {
+   "id": "x9d38a73a52",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "He crushed it up in his hand, as a man crushes that which has run a poisonous sting into him; then he dropped it on the earth as a man drops that he would forget. A fine drizzly rain was falling, and he walked up the street with his arms folded behind him, and his head bent."
+  },
+  {
+   "id": "x1c670c6648",
+   "work_id": "w217",
+   "kind": "dialogue",
+   "text": "And, as they slept, at that hour when night is darkest, one stirred. Far off to the eastward, through his half-closed eyelids, he saw, as it were, one faint line, thin as a hair’s width, that edged the hill tops. And he whispered in the darkness to his fellows: ‘The dawn is coming.’"
+  },
+  {
+   "id": "xe465cd046c",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "Has he not been a year in the country and he has not a share in a single company? Can anything he says be worth hearing? If he were a man of any sense he would have made five thousand pounds at least.’ And they will not listen to me."
+  },
+  {
+   "id": "xda425d2221",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "The pool lay still and silent. Then, because it was alive and could not rest, it gathered its strength together, through fallen earth and broken debris it oozed its way silently on; and it crept out in a deep valley; the mountains closed it around."
+  },
+  {
+   "id": "xfaaaed0200",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "The third was smaller and more wiry and of an unusually nervous type, with aquiline nose, and sallow hatchet face, with a somewhat discontented expression. He was holding forth, while his companions smoked and listened."
+  },
+  {
+   "id": "xf28466f725",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "If we’d had a few men like the Curries and Bowkers of the old days up here from the first, all this would never have happened. And there’s no knowing when a reason won’t turn up for keeping the bloody thing on or stopping it off for a time, to break out just when one’s settled down to work."
+  },
+  {
+   "id": "x1599b4048c",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "He was evidently an Englishman, and not long from Europe, by the bloom of the skin, which was perceptible in spite of the superficial tan. His face was at the moment flushed with heat; but the clear blue eyes and delicate features lost none of their sensitive refinement."
+  },
+  {
+   "id": "x07ce082498",
+   "work_id": "w217",
+   "kind": "dialogue",
+   "text": "“He begins, ‘Sir, may I speak to you?’ in a formal kind of way, like a fellow introducing a deputation; and then all of a sudden he starts off--oh, my God, you never heard such a thing! It was like a boy in Sunday-school saying up a piece of Scripture he’s learnt off by heart, and got all ready beforehand, and he’s not going to be stopped till he gets to the end of it.”"
+  },
+  {
+   "id": "xf520f1a726",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "You remember all kinds of things you’ve never thought of for years and years. I used to talk to myself at last, and make believe it was another man. I was out seven days: and he was only out one night. But I think it’s the loneliness that got hold of him."
+  },
+  {
+   "id": "xd58b8c2929",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "On the side furthest from the camp he stood upright. On his arm was tied his red handkerchief with its contents. For a moment he glanced up at the galaxy of stars over him; then he stepped into the long grass, and made his way in a direction opposite to that in which the camp lay."
+  },
+  {
+   "id": "x6464063122",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "In an instant a gleam of intelligence shot across the face; then a wild transport. Without a word, without a sound, as the tiger leaps when the wild dogs are on it, with one long, smooth spring, as though unwounded and unhurt, he turned and disappeared into the grass."
+  },
+  {
+   "id": "x6d49a42679",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "They brought his great-coat, and they looked in the pockets to see if there was anything which might show where he had come from or who his friends were. But there was nothing in the pockets except an empty flask, and a leathern purse with two shillings in, and a little hand-made two-pointed cap."
+  },
+  {
+   "id": "x55bdd84d9e",
+   "work_id": "w217",
+   "kind": "narration",
+   "text": "The morning sun was lighting up the straggling branches of the tall trees that had overshadowed the camp; and fell on the little stunted tree, with its white stem and outstretched arms; and on the stones beneath it."
+  },
+  {
+   "id": "x96a14e0dce",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "There are, I admit, some invalids who find a certain amount of entertainment in inflicting a list of their aches upon people, blissfully unconscious of how wearisome they can be, but my temperament is of the sensitive order, knowing its length too well to similarly transgress."
+  },
+  {
+   "id": "x5bbe7b8308",
+   "work_id": "w218",
+   "kind": "dialogue",
+   "text": "\"Not much; boys ain't that way so much as the wimmin,\" he said, and the grin we exchanged was the germ of a friendship that ripened as our acquaintance progressed. I intended to settle down to the enjoyment afforded by my sense of humour. I had preserved it intact as a private personal accomplishment."
+  },
+  {
+   "id": "x45b70cd79f",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "To be a success the society girl must marry a man of sufficient means to keep her as an expensive toy, and this description of bachelor being scarce in any case, little wonder she has to hunt hard and tries to protect her preserves from poachers."
+  },
+  {
+   "id": "x1289d59be7",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "She had a comfortable home, a loving guardian, youth, health, good appearance, and, to a certain extent, fitted her surroundings. There was nothing of the ethereally aesthetic about her, and no stretch of sickly imagination could picture her as pining to be understood."
+  },
+  {
+   "id": "x09883837cf",
+   "work_id": "w218",
+   "kind": "dialogue",
+   "text": "At eleven I was interested by the doctor's entrance. He came on tiptoe, but like a great proportion of male tiptoeing it defeated its intention and made more noise than walking. Bearing down upon grandma, he inquired in a huge whisper, \"How is she?\""
+  },
+  {
+   "id": "xb780e9811d",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "This was not a propitious first impression, and as she was inclined to be censorious I considered it diplomatic to point out his detractions, knowing that the combative propensity of the young lady would then seek for recommendations."
+  },
+  {
+   "id": "x4bc4141389",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "As he proved such an amiable individual, though probably an exceedingly suburban dentist, I got rid of half an hour in desultory chat, as I could see from the window that the knight and the lady, if not progressing like a house on fire, were at least enjoying themselves in a casual way."
+  },
+  {
+   "id": "x274894f70e",
+   "work_id": "w218",
+   "kind": "dialogue",
+   "text": "Her life seemed to be in a terrible tangle--more than that, in a syrtis,--but I did not take a hand in further crushing her. She had been kind to me during my indisposition, and except in extreme cases, \"live and let live\" was an axiom I had learned to carefully regard."
+  },
+  {
+   "id": "xc2f890383a",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "He was so beautifully transparent too, but to do him justice did not seem to resent the scurvy trick I had played him, as soon his equanimity was restored, and we laboured cheerfully but unavailingly to promote a conversation."
+  },
+  {
+   "id": "x7fd6f21171",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "I listened with pleasure to the thoughtful and earnest ideals to be discerned underlying the girl's practically expressed ideas, and delighted in the humorous intelligence flashing from her clear eyes, and was altogether favourably impressed with her as a type of womanhood--one of the best extant."
+  },
+  {
+   "id": "x27b6205866",
+   "work_id": "w218",
+   "kind": "dialogue",
+   "text": "The heavy \"goods\" lumbered by unceasingly, the throbbing of their great engines, their signalling, shunting, and tooting proving a perennial delight to me, comforting me with the knowledge that I still could feel a pulsation from the great population centres where my fellows congregate."
+  },
+  {
+   "id": "x015405a5ee",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "Magistrate, and one or two others--surely an ordinarily harmless and averagely respectable section of the community, in aping whom one would be in little danger of being called upon to act up to an etiquette as intricate and tyrannous as that in use at court."
+  },
+  {
+   "id": "xa1a791cea7",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "I invested in a nice little piano, that was carried upstairs to our big room, and had undertaken to superintend her practising, but she was a more enthusiastic politician than a vocal student, as I pointed out to her grandmother's satisfaction."
+  },
+  {
+   "id": "x2f3a50357a",
+   "work_id": "w218",
+   "kind": "dialogue",
+   "text": "Once more \"Tomatoes\" belched forth the infamy of the government, and louder and louder he yelled, till one marvelled at his endurance. Rougher and hotter grew his repartee till, by sheer abuse, he gained the ascendancy; but there was no sane statement of what he would propose as a remedy."
+  },
+  {
+   "id": "xf9855a1212",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "I could earn my living the same way as you are doing to-morrow if I liked; but of the two, I think my present occupation is the decentest and less dependent. Apart from your bullying selfishness, a nice sensible way you have of talking!"
+  },
+  {
+   "id": "xf9e5837c93",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "Most of the people are too hard at work to forage information for themselves, or even to be thoroughly cognisant of that collected in the newspapers, and therefore parliamentary candidates, if not correct in their figures and statements, should be publicly arraigned for perjury."
+  },
+  {
+   "id": "x1c8834e72e",
+   "work_id": "w218",
+   "kind": "dialogue",
+   "text": "\"Oh yes, I'm well aware that any girl who says the straight truth about the things that concern them most in life, ought to be ashamed of herself. They should hold their tongues except to flatter the men who trample them in the dust,--that's the proper and womanly attitude for a girl, I know,\" she said desperately."
+  },
+  {
+   "id": "x5dc12ade56",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "I placed my hand on his arm, ostensibly for support, but in reality to be sure of his detention, and found that he was saturated. Not a pleasant experience on a frosty night, but there was no danger of it proving deleterious to one in his present state of excitement."
+  },
+  {
+   "id": "xd67aa90a02",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "Civilisation, stretching up to recognise that every child is a portion of State wealth, may presently make some movement to recognise maternity as a business or office needing time and strength, not as a mere passing detail thrown in among mountains of other slavery."
+  },
+  {
+   "id": "xd2bb7918ea",
+   "work_id": "w218",
+   "kind": "dialogue",
+   "text": "\"It ain't what things actually are, it's all they stand for,\" as the old dame had said; and her delight in being a freed citizen, no longer ranked with criminals and lunatics, had touched my higher self more profoundly than anything had had power to do for years."
+  },
+  {
+   "id": "x0aca375f4c",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "The committee appeared on the platform one by one, each received with noisy approval, and one facetiously wearing a rosette the size of a large cabbage was tendered a particularly deafening ovation."
+  },
+  {
+   "id": "xbbf453e550",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "Leaving grandma in charge of the vehicle I got out to reconnoitre, and slipped in among the crowd desiring to be unobserved, but that was impossible; a good-tempered man invariably discovered me behind him, and insisted upon putting me forward where there was a better view of the numbers and names."
+  },
+  {
+   "id": "x8dab602e62",
+   "work_id": "w218",
+   "kind": "dialogue",
+   "text": "\"You don't mind his hair being red now, do you?\" I maliciously inquired in the darkness, and though she feigned sleep I knew that owing to a delightful wakefulness another beside myself heard the splendid music of the trains that night."
+  },
+  {
+   "id": "xee82388df5",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "The picture painted by this lady was duplicated by sadder pictures of the small worn type, and some weeks of this brought us to advanced spring and a bride-to-be so worried and unhappy that she had lost her appetite and the roses from her cheeks, and grew visibly thinner."
+  },
+  {
+   "id": "x07ccaa8c7f",
+   "work_id": "w218",
+   "kind": "narration",
+   "text": "They were equally lenient in the matter of my feeble sketches, which never progressed beyond a certain stage, and which could have been equally well perpetrated at home from memory, for all the justice they did the exquisite little gems of the picturesque river scenery."
+  },
+  {
+   "id": "xf01255e424",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "Always, when she shut her eyes, she could see it plainly, with its turrets and banners on the pine-clad mountain height, wrapped in its faint, blue loveliness, against the sunset skies of a fair and unknown land. Everything wonderful and beautiful was in that castle."
+  },
+  {
+   "id": "x218d762013",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "An occasional saunter through them, keeping to the well-trodden paths, will never admit us to their intimacy. If we wish to be friends we must seek them out and win them by frequent, reverent visits at all hours; by morning, by noon, and by night; and at all seasons, in spring, in summer, in autumn, in winter."
+  },
+  {
+   "id": "x7bb03fc2d4",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "She heard him rushing madly about overhead, barking out a few remarks to somebody—presumably his housekeeper. Then he came tearing downstairs with a club bag in his hand, snatched his hat and coat from the rack, jerked open the street door and rushed down the street in the direction of the station."
+  },
+  {
+   "id": "x9bab8d9aed",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "It was a very drab existence, but here and there an incident loomed out with a significance out of all proportion to its real importance. These incidents were all unpleasant in one way or another."
+  },
+  {
+   "id": "xbb2ea2e8a0",
+   "work_id": "w219",
+   "kind": "dialogue",
+   "text": "So afraid of saying something indiscreet that she never said anything worth listening to. So proper that she blushed when she saw the advertisement picture of a corset and had put a dress on her Venus de Milo statuette which made it look “real tasty.”"
+  },
+  {
+   "id": "xfe207296ee",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "Whatever he was, he was an individual that could not be ignored. She resigned herself to listen. There was a subtle fascination in the subject for her, though she had not yet faced this fact. She could feel her pulses beating to her finger-tips."
+  },
+  {
+   "id": "x426e6f4039",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "She recalled his face on the two occasions of their chance meetings—his twisted, enigmatic, engaging smile, his twinkle, his thin, sensitive, almost ascetic lips, his general air of frank daredeviltry."
+  },
+  {
+   "id": "xf664c971f7",
+   "work_id": "w219",
+   "kind": "dialogue",
+   "text": "She jest took holt of the dawg and wrung the syrup off his paw back into the jar! Then screwed the top on and set it in the pantry. I sets open the door and says to her, ‘Go!’ The dame went, and I fired the jars of punkin after her, two at a time."
+  },
+  {
+   "id": "x3fa8b30254",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "Besides, this was the first compliment she had ever received in her life and she found herself liking it. She sometimes suspected she had nice ankles, but nobody had ever mentioned it before."
+  },
+  {
+   "id": "x6f0f6094a9",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "She liked his nice voice which sounded as if it might become caressing or wooing with very little provocation. She was at times almost afraid to let herself think these thoughts. They were so vivid that she felt as if the others must know what she was thinking."
+  },
+  {
+   "id": "xb4f0a92a4c",
+   "work_id": "w219",
+   "kind": "dialogue",
+   "text": "“She isn’t so ill as that, yet. What she wants is companionship—somebody she knows and likes just to live with her. You can understand that, I’m sure.”"
+  },
+  {
+   "id": "x61ffdc6ad8",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "She refused them all shortly, and some of her refusals were not well taken. There were muttered oaths and sullen looks. Across the room she saw a group of the strangers talking together and glancing meaningly at her. What were they plotting?"
+  },
+  {
+   "id": "x14906c26b8",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "He agreed that her mind was deranged and was exceedingly anxious to find out whence the derangement had been inherited. It was a serious thing to have in the family—a very serious thing. One had to think of one’s—descendants."
+  },
+  {
+   "id": "x537908722c",
+   "work_id": "w219",
+   "kind": "dialogue",
+   "text": "She was getting on an apron and calculating how much tea she must put to steep for supper. There would be several guests from “up back”—distant relatives of the Gays’ who had not remembered them for years. And she was so tired she wished she could borrow a pair of legs from the cat."
+  },
+  {
+   "id": "xd86dbaba7b",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "Really, he was an incredibly ignorant old man. Therefore he married them and gave them his blessing very gently and solemnly and prayed for them that night after they had gone away. His conscience did not trouble him at all."
+  },
+  {
+   "id": "xe19323188a",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "Over the rocky, daisied lane. The dark pine woods swallowed them up. Through the pine woods, where the air was sweet with the incense of the unseen, fragile bells of the linnæas that carpeted the banks of the trail."
+  },
+  {
+   "id": "x252ad0f9db",
+   "work_id": "w219",
+   "kind": "dialogue",
+   "text": "“How you would have enjoyed being Torquemada! Now, I must really be getting back. Mother, may I have those three woollen cushions I worked last winter?”"
+  },
+  {
+   "id": "x0fb8ed7587",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "The little waterfall that came down on the high bank not far away would, by some whim of the wildwood gods, begin to look like a wonderful white woman beckoning through the spicy, fragrant evergreens. And Leander would begin to chuckle diabolically on the mainland shore."
+  },
+  {
+   "id": "x8f628cbdfc",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "Seen from behind, it was a shapeless oddity. But at just the right distance and angle the outline was so perfect that when they came suddenly upon it, gleaming out against the dark background of spruce in the glow of that winter sunset they both exclaimed in amazement."
+  },
+  {
+   "id": "x9c8e5dc0f6",
+   "work_id": "w219",
+   "kind": "dialogue",
+   "text": "“But wait a bit. The woods will have their own way even with those obvious dandelions. In a little while all that obtrusive yellowness and complacency will be gone and we’ll find here misty, phantom-like globes hovering over those long grasses in full harmony with the traditions of the forest.”"
+  },
+  {
+   "id": "x5b0a036cbf",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "Had the same thought occurred to him? Did he suddenly find himself confronted by the appalling suspicion that he was married, not for a few months or a year, but for good and all to a woman he did not love and who had foisted herself upon him by some trick or lie?"
+  },
+  {
+   "id": "x3e3121661e",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "And all on account of a white bit of a girl. He must have got over that feeling, anyhow, since he’s married. You must persuade him to come back to civilisation. All nonsense wasting his life like this."
+  },
+  {
+   "id": "xeda7e670a7",
+   "work_id": "w219",
+   "kind": "dialogue",
+   "text": "There they all hung in the same places. The green cascade of “Wandering Jew” still tumbled out of the old granite saucepan on the window-stand. The same elaborate, never-used pitcher stood at the same angle on the sideboard shelf."
+  },
+  {
+   "id": "x1ae4b9be71",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "Here was the purple paper blind and the greenish mirror. Outside, the old carriage-shop with its blatant advertisements. Beyond it, the station with the same derelicts and flirtatious flappers."
+  },
+  {
+   "id": "xdfda8ec864",
+   "work_id": "w219",
+   "kind": "narration",
+   "text": "She knew him—kind, unselfish. Of course he would pretend he did not want his freedom—she might have known he would pretend that, once the first shock of realisation was over. He was so sorry for her—he understood her terrible position. When had he ever failed to understand?"
+  },
+  {
+   "id": "x82a81be006",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "Great motors move drowsily along it, with solitary chauffeurs returning at 10.30 after conveying the earlier of the millionaires to their downtown offices. The sunlight flickers through the elm trees, illuminating expensive nurse-maids wheeling valuable children in little perambulators."
+  },
+  {
+   "id": "x7cc55a41e7",
+   "work_id": "w220",
+   "kind": "dialogue",
+   "text": "\"Yes, logs,\" he would continue, still in deep sorrow; \"just the plain cedar, not squared, you know, the old original timber; I had them cut right out of the forest.\""
+  },
+  {
+   "id": "xbfe83a1f13",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "In the inner room he lay on a sofa, a great hulking boy of seventeen in a flowered dressing-gown, fancying himself ill. There was a packet of cigarettes and a box of chocolates on a chair beside him, and he had the blind drawn and his eyes half-closed to impress himself."
+  },
+  {
+   "id": "x2f54734c2a",
+   "work_id": "w220",
+   "kind": "dialogue",
+   "text": "\"Devilish smart idea!\" they said; and forthwith half the financial men of the city buried their fathers, or professed to have done so, in likely places--along the prospective right-of-way of a suburban railway, for example; in fact, in any place that marked them out for the joyous resurrection of an expropriation purchase."
+  },
+  {
+   "id": "x067e47c2c9",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "It offered such a vast variety of themes, topics and subjects to the students, that there was nothing that a student was compelled to learn, while from its own presses in its own press-building it sent out a shower of bulletins and monographs like driven snow from a rotary plough."
+  },
+  {
+   "id": "x963a2d3c73",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "These gentlemen concerned in the enterprise will, of course, lose their money, and I shall therefore decline to accept the very handsome fee which they had offered me for my services. But the main feature, the real point of interest in this matter remains."
+  },
+  {
+   "id": "x8ea99a3567",
+   "work_id": "w220",
+   "kind": "dialogue",
+   "text": "They must fight it back or die on the walls. To others it was one more step in the splendid progress of democratic education, comparable only to such epoch-making things as the abandonment of the cap and gown, and the omission of the word \"sir\" in speaking to a professor."
+  },
+  {
+   "id": "x6ffa5198b9",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "The hardest thing in the world is to be stifled: and there is nothing more stifling than a husband who doesn't know a Giotto from a Carlo Dolci, but who can distinguish nut coal from egg and is never asked to dinner without talking about the furnace."
+  },
+  {
+   "id": "x007e58ed8f",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "Most of all do these principles hold true in such manly out-of-door enterprises as the forest and timber business, where one deals constantly with chief rangers, and pathfinders, and wood-stalkers, whose very names seem to suggest a horn of whiskey under a hemlock tree."
+  },
+  {
+   "id": "x2360b0b2de",
+   "work_id": "w220",
+   "kind": "dialogue",
+   "text": "It began, \"O cow, standing beside the Ganges, and apparently without visible occupation,\" and it was voted exquisite by all who heard it. The absence of rhyme and the entire removal of ideas marked it as far beyond anything reached as yet by Occidental culture."
+  },
+  {
+   "id": "x923fc910c0",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "And in all the later confidential discussions of the episode only one point of mysticism remained. After they had time really to reflect on it, free from all danger of arrest, the members of the society realized that on one point the police were entirely off the truth of things."
+  },
+  {
+   "id": "x97f8fa192b",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "The doctor had examined him, questioned him searchingly as to what he drank, and ended by prescribing port wine to be taken firmly and unflinchingly during the evening, and for the daytime, at any moment of exhaustion, a light cordial such as rye whiskey, or rum and Vichy water."
+  },
+  {
+   "id": "x6dd466ff46",
+   "work_id": "w220",
+   "kind": "dialogue",
+   "text": "\"How delightful it is to have servants of that sort,\" the lady addressed would murmur; \"so devoted and so different from servants on this side of the water. Just imagine, my dear, my chauffeur, when I was in Colorado, actually threatened to leave me merely because I wanted to reduce his wages. I think it's these wretched labour unions.\""
+  },
+  {
+   "id": "x454fe70783",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "After that one had coffee and cigarettes in the shade of the piazza and waited for afternoon tea. This latter was served at a wicker table in any part of the grounds that the gardener was not at that moment clipping, trimming, or otherwise using."
+  },
+  {
+   "id": "x5d575b1d4b",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "He had viewed it so eagerly and so often from a distance that when it stood here modestly at his very elbow he did not recognize its presence. His mind had been fashioned, as it were, to connect love with something stunning and sensational, with Easter hats and harem skirts and the luxurious consciousness of the unattainable."
+  },
+  {
+   "id": "x805c0da9bc",
+   "work_id": "w220",
+   "kind": "dialogue",
+   "text": "\"He don't go forward any,\" said the business members of the congregation. \"That old man believes just exactly the same sort of stuff now that he did forty years ago. What's more, he preaches it. You can't run a church that way, can you?\""
+  },
+  {
+   "id": "x4cc8cfecbb",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "It is precisely on that point that I wished to speak to you this morning. You have at present a large annual surplus, and there is every prospect under Providence--in fact, I think in any case--of it continuing for years to come."
+  },
+  {
+   "id": "x8b72174fb7",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "The word had not been heard in any church in the better part of the City for a generation. The congregation was so swelled next Sunday that the minister raised the percentage to eighty-five, and everybody went away delighted."
+  },
+  {
+   "id": "xee1b109547",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "And the afternoon was so beautiful and so bright that as they went along there was no talk about religion at all! nor was there any mention of Mothers' Auxiliaries, or Girls' Friendly Societies, nor any discussion of the poor. It was too glorious a day."
+  },
+  {
+   "id": "xcfedd75041",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "All the present mortgagees will be converted into unified bondholders, the pew rents will be capitalized into preferred stock and the common stock, drawing its dividend from the offertory, will be distributed among all members in standing."
+  },
+  {
+   "id": "x735e0572ad",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "At this there was an outbreak of mingled approval and dissent, several persons speaking at once. In the opinion of some the stockholders of the company, especially the preferred stockholders, had as good a right to eternal punishment as the bondholders."
+  },
+  {
+   "id": "x5ace5eceb2",
+   "work_id": "w220",
+   "kind": "dialogue",
+   "text": "In the general gloomy outlook, however, one bright spot was observable. The \"wave\" had evidently come just at the opportune moment. For not only were civic elections pending but just at this juncture four or five questions of supreme importance would be settled by the incoming council."
+  },
+  {
+   "id": "x56de1fbb34",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "The newspapers contained editorials on the topic each day and it was understood that one of the first efforts of the league would be directed towards getting the necessary sanction of the legislature in this direction."
+  },
+  {
+   "id": "xa9067b28b1",
+   "work_id": "w220",
+   "kind": "narration",
+   "text": "In the spacious corridor of the club a Hungarian band wafted Viennese music from Tyrolese flutes through the rubber trees. There was champagne bubbling at a score of sideboards where noiseless waiters poured it into goblets as broad and flat as floating water-lily leaves."
+  },
+  {
+   "id": "xf708924819",
+   "work_id": "w221",
+   "kind": "speech",
+   "text": "Please to walk in, my Lord, we'll peruse the Writings of your Estate, and hear what Settlement you'll make her, and to-morrow the Priest shall join you, to alleviate her Griefs, and Mine."
+  },
+  {
+   "id": "xfb1171b46d",
+   "work_id": "w221",
+   "kind": "speech",
+   "text": "What can this mean; where e'er I come the News is current of my Death, yet not two Days since, I wrote and received Letters from my Father, and here the Rumour goes, I have been dead this fortnight! I am resolv'd to know the Grounds, if possible."
+  },
+  {
+   "id": "xabe3ec9b37",
+   "work_id": "w221",
+   "kind": "speech",
+   "text": "Does he not speak like an Oracle? 'egad I'll maintain't, he shall put down ten Universities and Inns of Court in twenty Syllables----Pray, Sir, speak learnedly to my Girl, for, tho' I say it, she has a good Capacity."
+  },
+  {
+   "id": "x03621e88fa",
+   "work_id": "w221",
+   "kind": "speech",
+   "text": "You terrify the Creature so, that we shall never learn the Truth, my Lord; don't tremble so, Sweetheart, but tell when went your Lady out, and whither?"
+  },
+  {
+   "id": "x505822371e",
+   "work_id": "w221",
+   "kind": "speech",
+   "text": "I can scarce forbear revealing myself, but I will reserve it for a fitter Hour; her Grief's so great, I fear it has deprived her of her Senses; look up, Madam."
+  },
+  {
+   "id": "x0fad711385",
+   "work_id": "w221",
+   "kind": "speech",
+   "text": "I seek no more than what the Law will give; I am abus'd, my Lord, my Daughter is stoll'n, the only Comfort of my Age: Justice, my Lord, 'tis Justice that I ask."
+  },
+  {
+   "id": "x4871bb8f7c",
+   "work_id": "w221",
+   "kind": "verse",
+   "text": "Why do I breathe my Woes, or beg for Mercy here;\nOr hope to find plain Honesty in Courts?\nNo, their Ears are always stopp'd against Justice,\nAvarice and Pride supplies the Place of Pity."
+  },
+  {
+   "id": "xd475f38e69",
+   "work_id": "w221",
+   "kind": "speech",
+   "text": "What care I whether you do or no, I say again the Child is mine, Madam, dry your Eyes, I like you ne'er the worse, and the World will like me the better for't, it will bring me into Reputation."
+  },
+  {
+   "id": "x171c89c589",
+   "work_id": "w221",
+   "kind": "speech",
+   "text": "Pardon me, Sirs, I have too much Tenderness upon my Soul already, too many Clogs that drag it downwards; oh! forgive me, if I beg ye wou'd not add more Weight to Death."
+  },
+  {
+   "id": "xffb865e7f5",
+   "work_id": "w221",
+   "kind": "speech",
+   "text": "Thou tremblest, Lord, hear; you that have condemn'd these noble Friends, and hunt their Lives for a mere Trifle; sentence to Death a Man for loving and being belov'd; hear, a black Deed will start your Soul with Horror, and make you own the Crime before ye nothing."
+  },
+  {
+   "id": "x463e473b92",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "We've got the lease of her present house, several agreements . . and here's her will. Here's also a sometime expired power of attorney over her securities and her property generally . . it was for six months."
+  },
+  {
+   "id": "x67959e053d",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "The property was eighteen thousand invested in Consols. Certain sums were to be allowed for his education; these have been and are still being paid. There is no record as to the rest of the capital."
+  },
+  {
+   "id": "x04a7feadb6",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "My practice is to reinvest my clients' money when it is entirely under my control. The difference between the income this money has to bring to them and the income it is actually bringing to me I utilise in my endeavour to fill up the deficit in the firm's accounts . . in fact to try and put things straight."
+  },
+  {
+   "id": "x69deca7044",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "I'm not a conceited man . . but I believe that if I speak out upon a subject I understand and only upon that subject the House will listen . . and if others followed my example we should be a far more business-like and go-ahead community."
+  },
+  {
+   "id": "xd22ff5e592",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "I look back over a fairly long life and . . perhaps I should say by Heaven's help . . I find nothing that I can honestly reproach myself with. And yet I don't think I ever took more than five minutes to come to a decision upon any important point."
+  },
+  {
+   "id": "x18a2bf9cd7",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "I call you a perfect little pocket-guide to life . . all questions and answers; what to eat, drink and avoid, what to believe and what to say . . all in the same type, the same importance attached to each."
+  },
+  {
+   "id": "xe085aeed3d",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "I've had to earn my own living, consequently there isn't one thing in my life that I have ever done quite genuinely for its own sake . . but always with an eye towards bread-and-butter, pandering to the people who were to give me that. Happiness has been my only independence."
+  },
+  {
+   "id": "xe76d5b706a",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "I have put accounts absolutely straight . . at the winding up of a trust for instance . . at great inconvenience too. And to all appearances they've been above suspicion."
+  },
+  {
+   "id": "x059a9a6b4e",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "Should I have had confidence in myself, if I'd remained a poor man? No, I should not. You must either be the master of money or its servant. And if one is not opulent in one's daily life one loses that wonderful . . financier's touch."
+  },
+  {
+   "id": "x1f4e4d2e13",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "You must read this letter signed C. W. A. . . it's quite interesting. There's a misprint in mine about the first umbrella maker . . now where was it . ."
+  },
+  {
+   "id": "xb2cbd50ef1",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "Because every penny by right belongs to those clients whom our father spent his life in defrauding. When I say defrauding, I mean it in its worst sense . . swindling . . thieving."
+  },
+  {
+   "id": "xd61d4d5345",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "I think one can trace the psychology of it deeper than that. It would add a fitness to the situation . . his handing on to you an inheritance he had received. You know every criminal has a touch of the artist in him."
+  },
+  {
+   "id": "x2e3ade7ed8",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "Did you ever know a more charitable man . . a larger-hearted? He was a faithful husband . . and what a father to all of us, putting us out into the world and fully intending to leave us comfortably settled there."
+  },
+  {
+   "id": "x2e1116e0ae",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "Therefore don't be surprised or annoyed if any enterprising person tries to get it from you. He has at least as much right to it as you have . . if he can use it better, he has more right. Shocking sentiments, aren't they? No respectable man of business could own to them."
+  },
+  {
+   "id": "x8ffeb37884",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "I'm a weak sort of creature, just a collection of principles as you say. Look, all I've been able to do in this business . . at the cost of my whole life perhaps . . has been to sit senselessly by my father's side and prevent things going from bad to worse."
+  },
+  {
+   "id": "x76cb4f391d",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "You're different from your father . . one must make up one's mind to that. And you may believe me or not but I should be very glad to know that the firm was solvent and going straight. There have been times when I have sincerely regretted my connection with it."
+  },
+  {
+   "id": "x81ea33b15b",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "Then my respectable training got me engaged and married. Marriage in a studio puzzled the governor, so he guessed it at two hundred and fifty a year . . and looked for lay figure-babies, I suppose. What had I to do with Art?"
+  },
+  {
+   "id": "xa32033e84f",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "The possession of money has always been a pleasure to me . . and for what are perhaps my last years I don't wish that to be otherwise. You must remember you have practically my entire property unreservedly in your control."
+  },
+  {
+   "id": "xf9260b8af1",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "What on earth did you want to withdraw your account for? You need never have known . . you could have died happy. Settling with all those charities in your will would certainly have smashed us up."
+  },
+  {
+   "id": "xf578a3a963",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "This is an unfortunate time for the storm to break on him. What with Christmas Day and Sunday following so close they're as busy as can be. He has resolved that during this season of peace and goodwill he must put the matter from him if he can."
+  },
+  {
+   "id": "xdd8201729c",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "This is a family matter, otherwise I should not feel it my duty to interfere . . as I do. Any member of the family has a right to express an opinion. I want Mother's."
+  },
+  {
+   "id": "xd48d7e54ab",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "And you won't even stick to one department of it. It's a profession that gets people into very bad habits, I consider. Couldn't you take up something else? You could still do those wood-cuts in your spare time to amuse yourself."
+  },
+  {
+   "id": "x3ca11f04a9",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "Keep your children ignorant of all that you don't know, penniless except for your good pleasure, dependent on you for permission to breathe freely . . and be sure that their gratitude will be most disinterested, and affection very natural."
+  },
+  {
+   "id": "xc5cb79de71",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "Of course not. He was a great financier . . a man of imagination. He had to find scope for his abilities or die. He despised these fat little clients living so snugly on their unearned incomes . . and put them and their money to the best use he could."
+  },
+  {
+   "id": "xc8283afbf1",
+   "work_id": "w222",
+   "kind": "speech",
+   "text": "We shall be married. And nothing's broken . . except our pride and righteousness . . and several other things we're better without. And now we must break our dignity in to bargaining."
+  },
+  {
+   "id": "x332ae7ed0f",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "Till I can straighten my affairs out. I can't explain it all to you; there are terrible debts,--one more than all the others,--a debt I made when I was in college."
+  },
+  {
+   "id": "xece92f5f45",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "When I came here to your house and got a position, it was because I loved you, if you had treated me bad, and I hoped by seeing you again, and being near you, you might come back to me and everything be made straight!"
+  },
+  {
+   "id": "x539bb3155f",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "You're too cold! Thaw, dear,--not to everybody,--that would be like slushy weather, but don't keep yourself so continually so far below zero that you won't have time to strike--well--say eighty-five in the shade, when the right bit of masculine sunshine does come along!"
+  },
+  {
+   "id": "xf845e379dc",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "Of course, I've sat next to them all before in restaurants and at concerts, but this time I felt like the real thing myself, and I shall never forget it! If you or your husband ever want any mining tips, come to me; what my husband don't know about mines isn't worth knowing!"
+  },
+  {
+   "id": "x917a533610",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "He's been bad, bad as he could, and somebody's got to talk to him, and I don't see who's a-goin' to do it but you. If he don't change, I'll not hold my tongue any longer. It's all I can do for their sakes to hold it now!"
+  },
+  {
+   "id": "x7af784830f",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "For two years at college I went all to pieces and led a rotten life,--and one night, drunk, I married her, and it isn't so much her fault. I suppose she thought I loved her,--but this would break up the old lady and gentleman so, if they knew, I couldn't stand it!"
+  },
+  {
+   "id": "x9432f4aad9",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "A man who smokes has always that outlet. If things go wrong--go out and smoke a cigar, and when the cigar's finished, ten to one everything's got right, somehow! If you lose your temper, don't speak!--a cigar, and when it's finished, then speak!"
+  },
+  {
+   "id": "x25aaec41aa",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "Oh, he had some business, I believe; I remember thinking it was a good idea when he told me. It was the day we were married--I was waiting for you to come downstairs."
+  },
+  {
+   "id": "x95e3e2a047",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "Thirty-four people with a gassy guide? We got so tired hearing him talk that we jes' sneaked off by ourselves, and now we're a little scared about getting home; we belong to the Cook's Gentlemen and Ladies."
+  },
+  {
+   "id": "xb20e6f0906",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "Oh, my dear, worse than that! It reminds me of a man at home who kept an underclothing store in our principal street and had a plaster cast of this gent's brother, I should think, in his window to show a suit of Jaegers on,--you know, a \"combination\"!"
+  },
+  {
+   "id": "x438e87322b",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "A laurel wreath. You want to take a good look at this, as it is a very fine piece. Now come along, please--make haste; we must finish up this place before feeding!"
+  },
+  {
+   "id": "x7f9ec3acc2",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "A half-blind person would have known there was something between you two. When I came into this room just now, it was in the air--it was in both your faces!"
+  },
+  {
+   "id": "x7f98a310ab",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "Only I give you my word of honor, it has nothing to do with you and me--does not touch our life! And I want you to tell me you believe me, and trust me, and won't let yourself be jealous again!"
+  },
+  {
+   "id": "xa635f953ab",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "Come, dear! Now you're getting yourself all unstrung, and that won't do you any good; you've got to fight this battle out, I'm afraid, by yourself, trusting in the deep love of your husband to teach him forbearance."
+  },
+  {
+   "id": "x97cfb83cb8",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "Oh, it seems she has troubles, too! All single young women with troubles, of no matter what class, seem to make a bee line for my husband, even if they have to cross the ocean!"
+  },
+  {
+   "id": "x988c3ce72c",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "Of course it's from her, saying that she's arrived. That's the trouble with telegrams; the address doesn't give the handwriting away. She must have sent it from the dock! Couldn't even wait till she was home!"
+  },
+  {
+   "id": "x7206bcfcc4",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "You can't go out west and institute proceedings for divorce without her knowing the whole truth from you first! You don't want her to find it out from the newspapers, do you?"
+  },
+  {
+   "id": "x8c81b65b48",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "I know how much she loves you; I wouldn't have her know anything. It's made us some ugly scenes, but they soon pass, and when you are once out of your trouble for good, we'll have no excuse, I'm sure, for any more!"
+  },
+  {
+   "id": "x11dae9eff8",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "It's all very well for you to spare her by not telling me what this mysterious trouble is about which you've been hoodwinking me ever since we were married, but now you've got to choose between sparing her and sparing me!"
+  },
+  {
+   "id": "xb5acd94701",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "My heart aches for the blow you must have this evening, but please God you will bear it bravely. The man who loves you is not bad, but he has been weak. However, I feel once he can shake off the burden of his present marriage, you will never have cause to complain of him again."
+  },
+  {
+   "id": "x65e6dc0db3",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "Now begin to show that you really are going to turn over a new leaf, and that your love is going to have perfect confidence, and don't ask to see this letter."
+  },
+  {
+   "id": "xd71d95c9df",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "I did not learn till to-day that I was not honestly your brother's wife. I had to be told, because divorce proceedings are to be started at once to break--the other--marriage."
+  },
+  {
+   "id": "x1bd8531a04",
+   "work_id": "w223",
+   "kind": "speech",
+   "text": "But twice in the night, sir, I came to the door and spoke to her and she wouldn't answer me--but I could hear her walking up and down and sometimes talking to herself."
+  },
+  {
+   "id": "x7f66a2aa57",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "I went to church with her. I stood up first and answered all his questions, and then I stood aside, and it was her turn. I saw her step forward, and I noticed a little twitch of her lip like her mother used to have, and then--I couldn't bear it any longer--I came away."
+  },
+  {
+   "id": "xec57ef7280",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "The whole village was talking of it. I believed in her innocence and defended her to the last. So when the truth came out I daren't hush it up. I should have been accused of hiding sin in my own household."
+  },
+  {
+   "id": "x098766fc4c",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "I accept all his new doctrines, I'm prepared to go all lengths with him, on condition that I indulge the latent old Adam in me with an occasional mild joke at his expense."
+  },
+  {
+   "id": "xb91edaf2dd",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "Still, after all, it's the man who is to be hanged who is the central figure in the proceedings. And the poor little creature looked exquisitely pathetic and graceful, and so sweetly innocent--quite good enough to go to heaven right away, I thought."
+  },
+  {
+   "id": "xb58d77361d",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "I was only a child when it came. I fell into the habit of saying my prayers before it. So when I first left home my father gave it to me; it has been with me ever since, at Eton, and Oxford, and in my different curacies."
+  },
+  {
+   "id": "x1e499b6839",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "The shrine was neglected and decayed. I restored it and built myself a couple of rooms round it. I've a few books, and just food and drink. I go over there sometimes for work and meditation."
+  },
+  {
+   "id": "x8d646133eb",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "Can't you see what an awful effect it would have on me if you thought me worthy to be in the company of your good angel? It would be almost a sacrament!"
+  },
+  {
+   "id": "xfe2e9bb2f3",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "I'm inclined to think that I have a soul after all, but it is a most uncomfortable possession. I believe if someone gave me an enormous impulse I might make a saint or a martyr, or anything that's divine."
+  },
+  {
+   "id": "x870a552423",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "By the simplest and most prosaic means in the world. This morning I took the train to Lowburnham to do some shopping. As I was coming back to the station, a boy put this little handbill into my hand."
+  },
+  {
+   "id": "x4928fc09b8",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "Because that gave me dozens of pleasures instead of one, in sending it. And I thought it would give you dozens of pleasures instead of one, in receiving it."
+  },
+  {
+   "id": "x50e89e8baa",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "He spent all his pocket-money in buying sugar-plums for me, and gave them to her to give to me. She ate them herself, and slandered me to him, for she said I was false. He kicked her on the nose, and was sent far--far away to school. This was the first tragedy of my life."
+  },
+  {
+   "id": "xc177b92651",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "You annoyed me, you were so cold and priestlike. Each time I saw you, you piqued and angered me more and more. I longed to get some power over you. At last one day after you had been so frozen and distant a little black imp jumped into my brain and whispered to me."
+  },
+  {
+   "id": "x313add3fcf",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "Retirement from all who know us, and lifelong consecration of ourselves to poverty and good works, so that at the last we may perhaps win forgiveness for what we have done."
+  },
+  {
+   "id": "x28c7c9b5ed",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "Do make excuses for me. We lived unhappily together. When I came into all my money I bargained with him that we would never see each other again. It was a fair bargain--a contract."
+  },
+  {
+   "id": "x2a896b10ed",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "You are all cowards. There's not one of you that doesn't think first of his comfort, or his pocket, or his honour, or his skin, or his soul, and second of the woman he thinks he loves."
+  },
+  {
+   "id": "x003fa69b22",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "You've never allowed me to forget it for a single moment. Every time you've spoken to me, or looked at me, or crossed the room, or passed the window, every time I've heard your step on the stairs, or your voice speaking to the servants, you've accused me."
+  },
+  {
+   "id": "x710eb942ff",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "And now the priest tells me, that in order to save one very dear to him, he himself has lately been practising exactly the same course of lying and deception. He came to me for advice. I said, \"You must pay exactly the same penalty that you demanded from your parishioner.\""
+  },
+  {
+   "id": "x4aff7a542e",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "I believe that every sin has its exact physical image. That just as man is the expression of the thought of God, so our own thoughts and desires and aims, both good and bad, have somewhere or the other their exact material counterpart, their embodiment."
+  },
+  {
+   "id": "x5e1b338296",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "When my head is tightly bandaged in a white cloth, I can't talk any more nonsense, can I? And when my feet are comfortably tucked up in my final night-gown I can't run after stone saints in the dark, can I?"
+  },
+  {
+   "id": "x19dbafc38b",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "I've never lived but those few months when we were learning to love each other! I want to feel that fierce breeze on my cheek that blew us together! Do you remember when we stood on the cliff hand in hand? And we shrieked and laughed down the wind like mad children?"
+  },
+  {
+   "id": "x1c7e737be7",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "I have enforced that with others, because I believe with my heart and soul that it is the foundation of all wholesome and happy human life. I stand here to affirm it to-day in the presence of God and you all."
+  },
+  {
+   "id": "x7958317268",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "And to what end? Who had higher aims and resolves than I? They were as high as heaven, and they've tumbled all round me! Look at my life, the inconsequence, the inconsistency, the futility, the foolishness of it all."
+  },
+  {
+   "id": "xaeedc0b1b9",
+   "work_id": "w224",
+   "kind": "speech",
+   "text": "Take me! I give my life, my will, my soul, to you! Do what you please with me! I'll believe all, do all, suffer all--only--only persuade me that I shall meet her again!"
+  },
+  {
+   "id": "xcc089b750e",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "I am, in point of fact, a particularly haughty and exclusive person, of pre-Adamite ancestral descent. You will understand this when I tell you that I can trace my ancestry back to a protoplasmal primordial atomic globule. Consequently, my family pride is something inconceivable."
+  },
+  {
+   "id": "xa96871be9b",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "Gentlemen, I'm much touched by this reception. I can only trust that by strict attention to duty I shall ensure a continuance of those favours which it will ever be my study to deserve."
+  },
+  {
+   "id": "x9fb65b5827",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "I don't say that all these distinguished people couldn't be squared; but it is right to tell you that they wouldn't be sufficiently degraded in their own estimation unless they were insulted with a very considerable bribe."
+  },
+  {
+   "id": "xb33eb0915d",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "Oh, I'm so glad! I haven't seen you for ever so long, and I'm right at the top of the school, and I've got three prizes, and I've come home for good, and I'm not going back any more!"
+  },
+  {
+   "id": "x6966c52e19",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "I see nothing to laugh at. It is very painful to me to have to say \"How de do, little girls, how de do?\" to young persons. I'm not in the habit of saying \"How de do, little girls, how de do?\" to anybody under the rank of a Stockbroker."
+  },
+  {
+   "id": "x9a0027319a",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "She misconstrued my customary affability into expressions of affection, and claimed me in marriage, under my father's law. My father, the Lucius Junius Brutus of his race, ordered me to marry her within a week, or perish ignominiously on the scaffold."
+  },
+  {
+   "id": "xf6212a53ad",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "No. Pardon me, but there I am adamant. As official Headsman, my reputation is at stake, and I can't consent to embark on a professional operation unless I see my way to a successful result."
+  },
+  {
+   "id": "x5e3bca4d9e",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "I won't permit it. I am a humane man, and if you attempt anything of the kind I shall order your instant arrest. Come, sir, desist at once or I summon my guard."
+  },
+  {
+   "id": "xdb8f69767c",
+   "work_id": "w225",
+   "kind": "verse",
+   "text": "Away, nor prosecute your quest—\nFrom our intention, well expressed,\nYou cannot turn us!\nThe state of your connubial views\nTowards the person you accuse\nDoes not concern us!"
+  },
+  {
+   "id": "xca7093c3ea",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "Well, dear, it can't be denied that the fact that your husband is to be beheaded in a month is, in its way, a drawback. It does seem to take the top off it, you know."
+  },
+  {
+   "id": "x98bef8beaf",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "Then we'll efface it. We'll call each second a minute—each minute an hour—each hour a day—and each day a year. At that rate we've about thirty years of married happiness before us!"
+  },
+  {
+   "id": "xb4e5e62dbf",
+   "work_id": "w225",
+   "kind": "verse",
+   "text": "The criminal cried, as he dropped him down,\nIn a state of wild alarm—\nWith a frightful, frantic, fearful frown,\nI bared my big right arm.\nI seized him by his little pig-tail,\nAnd on his knees fell he,\nAs he squirmed and struggled,\nAnd gurgled and guggled,\nI drew my snickersnee!"
+  },
+  {
+   "id": "xe5276ec8f2",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "Something of that sort. I think boiling oil occurs in it, but I'm not sure. I know it's something humorous, but lingering, with either boiling oil or melted lead."
+  },
+  {
+   "id": "x98e9c140f8",
+   "work_id": "w225",
+   "kind": "speech",
+   "text": "Well, he is dead, and where shall I find another? It takes years to train a man to love me. Am I to go through the weary round again, and, at the same time, implore mercy for you who robbed me of my prey—I mean my pupil—just as his education was on the point of completion?"
+  },
+  {
+   "id": "xb39110fca6",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "In few words, my old man has already married me; for he has agreed with another old man, as rich and as covetous as himself; the articles are drawn, and I have given my consent, for fear of being disinherited; and yet know not what kind of woman I am to marry."
+  },
+  {
+   "id": "xaec9ddc5ff",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "Truth is, I have been thinking on't, and have just resolved to take your counsel; and, faith, considering the damned disadvantages of a married man, I have provided well enough, for a poor humble sinner, that is not ambitious of great matters."
+  },
+  {
+   "id": "xfe851fe475",
+   "work_id": "w226",
+   "kind": "verse",
+   "text": "Those, I employed, have in the neighbouring hamlet,\nAmongst the fishers' cabins, made discovery\nOf some young persons, whose uncommon beauty,\nAnd graceful carriage, make it seem suspicious\nThey are not what they seem: I therefore sent\nThe captain of my guards, this morning early,\nWith orders to secure and bring them to me."
+  },
+  {
+   "id": "x8f54d22b1f",
+   "work_id": "w226",
+   "kind": "verse",
+   "text": "I need not this encouragement;\nI can fear nothing but the gods.\nAnd, for this glory, after I have seen\nThe canopy of state spread wide above\nIn the abyss of heaven, the court of stars,\nThe blushing morning, and the rising sun,\nWhat greater can I see?"
+  },
+  {
+   "id": "x8424de77a5",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "His father is the rich lord Cleodemus, our neighbour: I suppose you'll find nothing disagreeable in his person or his converse; both which he has improved by travel."
+  },
+  {
+   "id": "xaf0943207b",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "This were a blessed doctrine, indeed, if our wives would hear it; but they are their own enemies: If they would suffer us but now and then to make excursions, the benefit of our variety would be theirs; instead of one continued, lazy, tired love, they would, in their turns, have twenty vigorous, fresh, and active lovers."
+  },
+  {
+   "id": "x43a548de4d",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "But can you, in charity, suffer me to be so mortified, without affording me some relief? If it be but to punish that sign of a husband there, that lazy matrimony, that dull insipid taste, who leaves such delicious fare at home, to dine abroad on worse meat, and pay dear for it into the bargain."
+  },
+  {
+   "id": "xf20fc7706e",
+   "work_id": "w226",
+   "kind": "verse",
+   "text": "The cause of your displeasure. I absolve\nYour vow; far from me be such designs;\nSo wretched a desire of being great,\nBy making him unhappy. You may see\nSomething so noble in the prince's nature,\nAs grieves him more, not to obey, than you,\nThat you are not obeyed."
+  },
+  {
+   "id": "xbacd0e93d0",
+   "work_id": "w226",
+   "kind": "verse",
+   "text": "Do you remember, when their tasks were done,\nHow all the youth did to our cottage run?\nWhile winter-winds were whistling loud without,\nOur cheerful hearth was circled round about:\nWith strokes in ashes, maids their lovers drew;\nAnd still you fell to me, and I to you."
+  },
+  {
+   "id": "xe23585df3e",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "And, as for my finical cit, she removes but to her country house, and there insults over the country gentlewoman that never comes up, who treats her with furmity and custard, and opens her dear bottle of mirabilis beside, for a gill-glass of it at parting."
+  },
+  {
+   "id": "x7663941a7b",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "Do not omit it, I beseech you; for I have such a tendre for the court, that I love it even from the drawing-room to the lobby, and can never be rebutee by any usage. But hark you, my dears; one thing I had forgot, of great concernment."
+  },
+  {
+   "id": "x1cf511eb1a",
+   "work_id": "w226",
+   "kind": "verse",
+   "text": "He picked the earliest strawberries in woods,\nThe clustered filberds, and the purple grapes;\nHe taught a prating stare to speak my name;\nAnd, when he found a nest of nightingales,\nOr callow linnets, he would show them me,\nAnd let me take them out."
+  },
+  {
+   "id": "x0a075835a1",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "And then you wickedly inferred, that there was some justice in the revenge of it; or, at least, but little injury for a man to endeavour to enjoy that, which he accounts a blessing, and which is not valued as it ought by the dull possessor."
+  },
+  {
+   "id": "x088fbfc668",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "I'll be hanged then, if the same party, who gave you intelligence I was here, did not tell your wife you would come hither. Now I smell the malice on't on both sides."
+  },
+  {
+   "id": "x7f3bc7dde3",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "But I am vilely suspicious, that, while I conquer in the right wing, I shall be routed in the left; for both our women will certainly betray their party, because they are each of them for gaining of two, as well as we; and I much fear."
+  },
+  {
+   "id": "x7c016d821e",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "I believe it was invented first by some jealous lover, to discover the haunts of his jilting mistress; or, perhaps, by some distressed servant, to gain an opportunity with a jealous man's wife."
+  },
+  {
+   "id": "x6478aaa174",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "A very forward and understanding boy! thou art in great danger of a page's wit, to be brisk at fourteen, and dull at twenty. But I'll give thee no further account; I must, and will go."
+  },
+  {
+   "id": "xa60a944762",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "I could know her in any shape: My good genius would prompt me to find out a handsome woman: There's something that would attract me to her without my knowledge."
+  },
+  {
+   "id": "xde7c18d2b8",
+   "work_id": "w226",
+   "kind": "verse",
+   "text": "It seems as strange to him, as now to you,\nBefore I had convinced him; but, besides\nHis great resemblance to the king his father,\nThe queen his mother lives, secured by me\nIn a religious house, to whom, each year,\nI brought the news of his increasing virtues."
+  },
+  {
+   "id": "x511a258234",
+   "work_id": "w226",
+   "kind": "verse",
+   "text": "You give, and then restrain the grace you shew;\nAs ostentatious priests, when souls they woo,\nPromise their heaven to all, but grant to few.\nBut do for me, what I have dared for you:\nI did no argument from duty bring;\nDuty's a name, and love's a real thing."
+  },
+  {
+   "id": "x66f9a49f2a",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "Madam, the princess! let me die, but this is a most horrid spectacle, to see a person, who makes so grand a figure in the court, without the suite of a princess, and entertaining your chagrin all alone:--Naivete should have been there, but the disobedient word would not come in."
+  },
+  {
+   "id": "xa9f39bf029",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "Impertinent! Oh I am the most unfortunate person this day breathing: That the princess should thus rompre en visiere, without occasion. Let me die, but I'll follow her to death, till I make my peace."
+  },
+  {
+   "id": "xe0d36f6fc9",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "For aught I know, 'tis better that we have not; we might upon trial have liked each other less, as many a man and woman, that have loved as desperately as we, and yet, when they came to possession, have sighed and cried to themselves, Is this all?"
+  },
+  {
+   "id": "x49b4d311de",
+   "work_id": "w226",
+   "kind": "speech",
+   "text": "What dost think of a blessed community betwixt us four, for the solace of the women, and relief of the men? Methinks it would be a pleasant kind of life: Wife and husband for the standing dish, and mistress and gallant for the desert."
+  },
+  {
+   "id": "xbdb92fe0c7",
+   "work_id": "w226",
+   "kind": "verse",
+   "text": "Duty and love, by turns, possess my soul\nAnd struggle for a fatal victory.\nI will discover he's the king:--Ah, no!\nThat will perhaps save him;\nBut then I'm guilty of a father's ruin.\nWhat shall I do, or not do? Either way\nI must destroy a parent, or a lover."
   }
  ]
 };

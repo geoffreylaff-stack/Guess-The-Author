@@ -303,8 +303,9 @@ def speaker_labels(lines):
 
 
 def strip_editorial(text):
-    """Remove footnote references ("[16]"), page numbers ("{203}") and Gutenberg italics markers."""
-    text = re.sub(r"\[\d+\]|\{\d+\}", "", text)
+    """Remove footnote references ("[16]"), page numbers ("{203}"), lettered note
+    references ("{51a}") and Gutenberg italics markers."""
+    text = re.sub(r"\[\d+\]|\{\d+[a-z]?\}", "", text)
     return re.sub(r"\[(Illustration|Footnote|Sidenote)[^\]]*\]", " ", text, flags=re.S)
 
 
