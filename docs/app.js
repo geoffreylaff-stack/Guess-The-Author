@@ -10,7 +10,8 @@
   const SEEN_KEY = "gta-seen-excerpts";
 
   // Verdicts are picked at random, never the same one twice in a row. Each
-  // "wrong" verdict ends by introducing the answer, which is shown beneath it.
+  // "wrong" verdict ends by introducing the answer, which is shown beneath it,
+  // in the present tense ("is", not "was").
   const VERDICTS = {
     right: [
       "Correct!",
@@ -27,14 +28,13 @@
     wrong: [
       "Not quite. The answer is:",
       "Not this time. The author is:",
-      "Close, but no. It was:",
+      "Close, but no. The author is:",
       "Alas, no. The answer is:",
-      "A fair guess, but it was:",
+      "A fair guess, but this is by:",
       "Not quite right. This one belongs to:",
-      "So near. The author is:",
-      "Not this one. It was written by:",
+      "Not this one. The writer is:",
       "Good try, but the answer is:",
-      "Not so. The pen behind it:",
+      "Not so. The pen behind it is:",
     ],
   };
   const lastVerdict = { right: -1, wrong: -1 };
