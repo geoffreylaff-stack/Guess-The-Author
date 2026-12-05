@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guess the Author</title>
+  <meta name="description" content="A literature quiz: read a short passage from a classic of English-language fiction and pick its author.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <header class="masthead">
+      <h1>Guess the Author</h1>
+      <p class="tagline">Read a short passage from a classic novel. Who wrote it?</p>
+    </header>
+
+    <section id="start" class="panel">
+      <p>Each round has <strong>10 passages</strong>, quoted word for word from classic novels and stories in English.
+         Choose the author from five options. After each answer you'll see who wrote the passage, their dates,
+         and the book it comes from.</p>
+      <button id="start-btn" class="primary">Start a round</button>
+      <p class="hint">Tip: press keys <kbd>1</kbd>–<kbd>5</kbd> to answer and <kbd>Enter</kbd> to continue.</p>
+    </section>
+
+    <section id="question" class="panel" hidden>
+      <div class="progress" aria-live="polite">
+        <span id="q-count"></span>
+        <span id="q-score"></span>
+      </div>
+      <blockquote id="excerpt" class="excerpt"></blockquote>
+      <p class="prompt">Who wrote this?</p>
+      <ol id="choices" class="choices"></ol>
+
+      <div id="reveal" class="reveal" hidden aria-live="polite">
+        <p id="verdict" class="verdict"></p>
+        <p class="answer-author"><span id="ans-author"></span> <span id="ans-dates" class="dates"></span></p>
+        <p class="answer-work"><cite id="ans-title"></cite>, <span id="ans-year"></span><span id="ans-note" class="note"></span></p>
+        <p class="source"><a id="ans-link" target="_blank" rel="noopener">Read the full text on Project Gutenberg</a></p>
+        <button id="next-btn" class="primary">Next passage</button>
+      </div>
+    </section>
+
+    <section id="summary" class="panel" hidden>
+      <h2>Round complete</h2>
+      <p id="final-score" class="final-score"></p>
+      <ol id="review" class="review"></ol>
+      <button id="again-btn" class="primary">Play another round</button>
+    </section>
+
+    <footer class="colophon">
+      <p>Passages come from Project Gutenberg editions of works in the public domain in the United States.
+         Some Gutenberg editions reproduce an author's later revised text. The date shown is the work's first
+         publication as a book, with earlier serial publication noted where it applies.</p>
+    </footer>
+  </main>
+
+  <script src="data/quiz.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

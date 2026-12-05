@@ -1,0 +1,77 @@
+author_key,title,claimed_year,pg_ids,wd_item,wd_title,wd_year,wd_author,wd_birth,wd_death
+Defoe,Robinson Crusoe,1719,521,,,,,,
+Defoe,Moll Flanders,1722,370,Q612523,Moll Flanders,1722,Daniel Defoe,1660,1731
+Swift,Gulliver's Travels,1726,829,,,,,,
+Fielding,The History of Tom Jones,1749,6593,,,,,,
+Fielding,Joseph Andrews,1742,9611 9609,,,,,,
+Sterne,Tristram Shandy,1759,1079,Q1164083,"The Life and Opinions of Tristram Shandy, Gentleman",1759,Laurence Sterne,1713,1768
+Goldsmith,The Vicar of Wakefield,1766,2667,Q1196205,The Vicar of Wakefield,1766,Oliver Goldsmith,1728,1774
+Austen,Pride and Prejudice,1813,1342,Q170583,Pride and Prejudice,1813,Jane Austen,1775,1817
+Austen,Emma,1815,158,Q223880,Emma,1815,Jane Austen,1775,1817
+Austen,Persuasion,1817,105,Q333179,Persuasion,1817,Jane Austen,1775,1817
+Shelley,Frankenstein,1818,84,Q150827,"Frankenstein; or, The Modern Prometheus",1818,Mary Shelley,1797,1851
+Scott,Ivanhoe,1819,82,Q840974,Ivanhoe,1819,Walter Scott,1771,1832
+Dickens,Great Expectations,1861,1400,Q219552,Great Expectations,1861,Charles Dickens,1812,1870
+Dickens,Bleak House,1853,1023,Q883305,Bleak House,1853,Charles Dickens,1812,1870
+Dickens,David Copperfield,1850,766,Q189811,David Copperfield,1850,Charles Dickens,1812,1870
+"Brontë, Charlotte",Jane Eyre,1847,1260,Q182961,Jane Eyre,1847,Charlotte Brontë,1816,1855
+"Brontë, Charlotte",Villette,1853,9182,Q2449570,Villette,1853,Charlotte Brontë,1816,1855
+"Brontë, Emily",Wuthering Heights,1847,768,,,,,,
+"Brontë, Anne",The Tenant of Wildfell Hall,1848,969,Q44701,The Tenant of Wildfell Hall,1848,Q44520,1820,1849
+"Brontë, Anne",Agnes Grey,1847,767,Q517172,Agnes Grey,1847,Q44520,1820,1849
+Eliot,Middlemarch,1871,145,Q313129,Middlemarch,1871,George Eliot,1819,1880
+Eliot,The Mill on the Floss,1860,6688,,,,,,
+Eliot,Silas Marner,1861,550,Q638327,Silas Marner,1861,George Eliot,1819,1880
+Hardy,Tess of the d'Urbervilles,1891,110,,,,,,
+Hardy,Far from the Madding Crowd,1874,27,,,,,,
+Hardy,Jude the Obscure,1895,153,Q1248773,Jude the Obscure,1895,Thomas Hardy,1840,1928
+Gaskell,North and South,1854,4276,Q1853142,North and South,1855,Elizabeth Gaskell,1810,1865
+Gaskell,Cranford,1851,394,Q265100,Cranford,1851,Elizabeth Gaskell,1810,1865
+Trollope,The Warden,1855,619,,,,,,
+Trollope,Barchester Towers,1857,2432,,,,,,
+Thackeray,Vanity Fair,1847,599,Q612836,Vanity Fair,1848,William Makepeace Thackeray,1811,1863
+Collins,The Woman in White,1859,583,,,,,,
+Collins,The Moonstone,1868,155,Q2362563,The Moonstone,1868,Wilkie Collins,1824,1889
+Carroll,Alice's Adventures in Wonderland,1865,11,Q92640,Alice's Adventures in Wonderland,1865,Lewis Carroll,1832,1898
+Carroll,Through the Looking-Glass,1871,12,Q220331,Through the Looking-Glass,1871,Lewis Carroll,1832,1898
+Stevenson,Treasure Island,1883,120,Q185118,Treasure Island,1883,Robert Louis Stevenson,1850,1894
+Stevenson,Strange Case of Dr Jekyll and Mr Hyde,1886,43,Q217352,Strange Case of Dr Jekyll and Mr Hyde,1886,Robert Louis Stevenson,1850,1894
+Stevenson,Kidnapped,1886,421,Q2349094,Kidnapped,1886,Robert Louis Stevenson,1850,1894
+Wilde,The Picture of Dorian Gray,1890,174,,,,,,
+Doyle,The Hound of the Baskervilles,1902,2852,,,,,,
+Doyle,A Study in Scarlet,1887,244,Q223131,A Study in Scarlet,1887,Arthur Conan Doyle,1859,1930
+Stoker,Dracula,1897,345,Q41542,Dracula,1897,Bram Stoker,1847,1912
+Wells,The Time Machine,1895,35,Q627333,The Time Machine,1895,H. G. Wells,1866,1946
+Wells,The War of the Worlds,1898,36,Q213019,The War of the Worlds,1897,H. G. Wells,1866,1946
+Kipling,Kim,1901,2226,Q589868,Kim,1901,Q34743,1865,1936
+Kipling,The Jungle Book,1894,236,Q189509,The Jungle Book,1894,Q34743,1865,1936
+Conrad,Heart of Darkness,1899,219,Q129778,Heart of Darkness,1899,Joseph Conrad,1857,1924
+Conrad,Lord Jim,1900,5658,Q727408,Lord Jim,1900,Joseph Conrad,1857,1924
+Forster,A Room with a View,1908,2641,Q120288,A Room with a View,1908,E. M. Forster,1879,1970
+Forster,Howards End,1910,2891,Q1146642,Howards End,1910,E. M. Forster,1879,1970
+Woolf,Mrs. Dalloway,1925,71865,,,,,,
+Woolf,The Voyage Out,1915,144,Q599198,The Voyage Out,1915,Virginia Woolf,1882,1941
+Joyce,Dubliners,1914,2814,Q459592,Dubliners,1914,James Joyce,1882,1941
+Joyce,A Portrait of the Artist as a Young Man,1916,4217,Q465360,A Portrait of the Artist as a Young Man,1918,James Joyce,1882,1941
+Lawrence,Sons and Lovers,1913,217,Q80771,Sons and Lovers,1913,D. H. Lawrence,1885,1930
+Lawrence,The Rainbow,1915,28948,Q3288936,The Rainbow,1915,D. H. Lawrence,1885,1930
+Hawthorne,The Scarlet Letter,1850,33,Q907568,The Scarlet Letter,1850,Nathaniel Hawthorne,1804,1864
+Hawthorne,The House of the Seven Gables,1851,77,Q1141732,The House of the Seven Gables,1851,Nathaniel Hawthorne,1804,1864
+Melville,Moby-Dick,1851,15,,,,,,
+Melville,Typee,1846,28656,,,,,,
+Twain,Adventures of Huckleberry Finn,1884,76,Q215410,Adventures of Huckleberry Finn,1884,Mark Twain,1835,1910
+Twain,The Adventures of Tom Sawyer,1876,74,Q326914,The Adventures of Tom Sawyer,1876,Mark Twain,1835,1910
+James,The Portrait of a Lady,1881,2833 2834,Q861017,The Portrait of a Lady,1881,Henry James,1843,1916
+James,The Turn of the Screw,1898,209,Q625923,The Turn of the Screw,1898,Henry James,1843,1916
+Wharton,The Age of Innocence,1920,541,Q1045464,The Age of Innocence,1920,Edith Wharton,1862,1937
+Wharton,The House of Mirth,1905,284,Q6474536,The House of Mirth,1905,Edith Wharton,1862,1937
+Wharton,Ethan Frome,1911,4517,Q5402934,Ethan Frome,1911,Edith Wharton,1862,1937
+Alcott,Little Women,1868,514,Q523076,Little Women,1868,Louisa May Alcott,1832,1888
+Crane,The Red Badge of Courage,1895,73,Q1219239,The Red Badge of Courage,1894,Stephen Crane,1871,1900
+London,The Call of the Wild,1903,215,Q476871,The Call of the Wild,1903,Jack London,1876,1916
+London,White Fang,1906,910,Q152267,White Fang,1906,Jack London,1876,1916
+Chopin,The Awakening,1899,160,Q1567505,The Awakening,1899,Kate Chopin,1850,1904
+Cather,My Ántonia,1918,242,Q2776448,My Ántonia,1918,Willa Cather,1873,1947
+Cather,O Pioneers!,1913,24,Q2008343,O Pioneers!,1913,Willa Cather,1873,1947
+Fitzgerald,The Great Gatsby,1925,64317,Q214371,The Great Gatsby,1925,F. Scott Fitzgerald,1896,1940
+Fitzgerald,This Side of Paradise,1920,805,Q2581681,This Side of Paradise,1920,F. Scott Fitzgerald,1896,1940

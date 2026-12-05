@@ -1,0 +1,188 @@
+// Guess the Author: quiz logic. Data comes from data/quiz.js (window.QUIZ_DATA),
+// which build/build_excerpts.py generates from Project Gutenberg texts.
+(function () {
+  "use strict";
+
+  const ROUND_LENGTH = 10;
+  const CHOICES = 5;
+  // Distractors are drawn at random from the authors born nearest the correct one.
+  const NEAREST_POOL = 10;
+  const SEEN_KEY = "gta-seen-excerpts";
+
+  const data = window.QUIZ_DATA;
+  const authors = new Map(data.authors.map((a) => [a.id, a]));
+  const works = new Map(data.works.map((w) => [w.id, w]));
+
+  const $ = (id) => document.getElementById(id);
+  const els = {
+    start: $("start"), question: $("question"), summary: $("summary"),
+    count: $("q-count"), score: $("q-score"), excerpt: $("excerpt"), choices: $("choices"),
+    reveal: $("reveal"), verdict: $("verdict"), ansAuthor: $("ans-author"), ansDates: $("ans-dates"),
+    ansTitle: $("ans-title"), ansYear: $("ans-year"), ansNote: $("ans-note"), ansLink: $("ans-link"),
+    next: $("next-btn"), finalScore: $("final-score"), review: $("review"),
+  };
+
+  let round = [];
+  let index = 0;
+  let score = 0;
+  let answered = false;
+  let results = [];
+
+  function shuffle(list) {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function loadSeen() {
+    try { return new Set(JSON.parse(localStorage.getItem(SEEN_KEY) || "[]")); }
+    catch { return new Set(); }
+  }
+  function saveSeen(seen) {
+    try { localStorage.setItem(SEEN_KEY, JSON.stringify([...seen])); } catch { /* storage unavailable */ }
+  }
+
+  // Pick ROUND_LENGTH excerpts, each from a different author, preferring ones not shown before.
+  function buildRound() {
+    let seen = loadSeen();
+    let pool = data.excerpts.filter((e) => !seen.has(e.id));
+    if (pool.length < ROUND_LENGTH * 3) { seen = new Set(); pool = data.excerpts; }
+    const usedAuthors = new Set();
+    const picked = [];
+    for (const e of shuffle(pool)) {
+      const authorId = works.get(e.work_id).author_id;
+      if (usedAuthors.has(authorId)) continue;
+      usedAuthors.add(authorId);
+      picked.push(e);
+      if (picked.length === ROUND_LENGTH) break;
+    }
+    picked.forEach((e) => seen.add(e.id));
+    saveSeen(seen);
+    return picked;
+  }
+
+  function distractorsFor(author) {
+    const others = data.authors
+      .filter((a) => a.id !== author.id)
+      .sort((a, b) => Math.abs(a.birth_year - author.birth_year) - Math.abs(b.birth_year - author.birth_year))
+      .slice(0, NEAREST_POOL);
+    return shuffle(others).slice(0, CHOICES - 1);
+  }
+
+  function lifeDates(a) {
+    return `(${a.born}–${a.died})`;
+  }
+
+  function show(section) {
+    for (const s of [els.start, els.question, els.summary]) s.hidden = s !== section;
+  }
+
+  function startRound() {
+    round = buildRound();
+    index = 0;
+    score = 0;
+    results = [];
+    show(els.question);
+    renderQuestion();
+  }
+
+  function renderQuestion() {
+    answered = false;
+    const excerpt = round[index];
+    const work = works.get(excerpt.work_id);
+    const author = authors.get(work.author_id);
+    const options = shuffle([author, ...distractorsFor(author)]);
+
+    els.count.textContent = `Passage ${index + 1} of ${round.length}`;
+    els.score.textContent = `Score: ${score}`;
+    els.excerpt.textContent = excerpt.text;
+    els.choices.replaceChildren(...options.map((a, i) => {
+      const li = document.createElement("li");
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.dataset.authorId = a.id;
+      const key = document.createElement("span");
+      key.className = "key";
+      key.textContent = String(i + 1);
+      const name = document.createElement("span");
+      name.textContent = a.name;
+      btn.append(key, name);
+      btn.addEventListener("click", () => answer(a.id));
+      li.append(btn);
+      return li;
+    }));
+    els.reveal.hidden = true;
+    els.choices.querySelector("button").focus();
+  }
+
+  function answer(authorId) {
+    if (answered) return;
+    answered = true;
+    const excerpt = round[index];
+    const work = works.get(excerpt.work_id);
+    const author = authors.get(work.author_id);
+    const right = authorId === author.id;
+    if (right) score++;
+    results.push({ right, author, work, chosen: authors.get(authorId) });
+
+    for (const btn of els.choices.querySelectorAll("button")) {
+      btn.disabled = true;
+      if (btn.dataset.authorId === author.id) btn.classList.add("correct");
+      else if (btn.dataset.authorId === authorId) btn.classList.add("incorrect");
+    }
+
+    els.verdict.textContent = right ? "Correct!" : "Not quite. The answer is:";
+    els.verdict.className = "verdict " + (right ? "right" : "wrong");
+    els.ansAuthor.textContent = author.name;
+    els.ansDates.textContent = lifeDates(author);
+    els.ansTitle.textContent = work.title;
+    els.ansYear.textContent = work.published;
+    els.ansNote.textContent = work.note ? ` (${work.note})` : "";
+    els.ansLink.href = `https://www.gutenberg.org/ebooks/${work.gutenberg_ids[0]}`;
+    els.score.textContent = `Score: ${score}`;
+    els.next.textContent = index + 1 < round.length ? "Next passage" : "See results";
+    els.reveal.hidden = false;
+    els.next.focus();
+  }
+
+  function next() {
+    index++;
+    if (index < round.length) renderQuestion();
+    else renderSummary();
+  }
+
+  function renderSummary() {
+    show(els.summary);
+    els.finalScore.textContent = `You scored ${score} out of ${round.length}.`;
+    els.review.replaceChildren(...results.map((r) => {
+      const li = document.createElement("li");
+      const mark = document.createElement("span");
+      mark.className = r.right ? "mark-right" : "mark-wrong";
+      mark.textContent = r.right ? "✓ " : "✗ ";
+      const cite = document.createElement("cite");
+      cite.textContent = r.work.title;
+      li.append(mark, `${r.author.name}, `, cite, ` (${r.work.published})`);
+      if (!r.right) li.append(` — you chose ${r.chosen.name}`);
+      return li;
+    }));
+    $("again-btn").focus();
+  }
+
+  document.addEventListener("keydown", (ev) => {
+    if (els.question.hidden || ev.altKey || ev.ctrlKey || ev.metaKey) return;
+    const n = Number(ev.key);
+    if (!answered && n >= 1 && n <= CHOICES) {
+      const btn = els.choices.querySelectorAll("button")[n - 1];
+      if (btn) btn.click();
+    } else if (answered && ev.key === "Enter" && document.activeElement !== els.next) {
+      next();
+    }
+  });
+
+  $("start-btn").addEventListener("click", startRound);
+  els.next.addEventListener("click", next);
+  $("again-btn").addEventListener("click", startRound);
+})();
