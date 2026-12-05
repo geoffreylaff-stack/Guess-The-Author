@@ -344,8 +344,8 @@ window.QUIZ_DATA = {
    "id": "w6",
    "author_id": "asterne",
    "title": "Tristram Shandy",
-   "published": "1759",
-   "note": "",
+   "published": "1759–67",
+   "note": "published in nine volumes",
    "gutenberg_ids": [
     "1079"
    ]
@@ -405,7 +405,7 @@ window.QUIZ_DATA = {
    "author_id": "ascott",
    "title": "Ivanhoe",
    "published": "1819",
-   "note": "",
+   "note": "title page dated 1820",
    "gutenberg_ids": [
     "82"
    ]
@@ -494,8 +494,8 @@ window.QUIZ_DATA = {
    "id": "w21",
    "author_id": "aeliot",
    "title": "Middlemarch",
-   "published": "1871",
-   "note": "",
+   "published": "1872",
+   "note": "issued in eight parts, 1871–72",
    "gutenberg_ids": [
     "145"
    ]
@@ -545,7 +545,7 @@ window.QUIZ_DATA = {
    "author_id": "ahardy",
    "title": "Jude the Obscure",
    "published": "1895",
-   "note": "",
+   "note": "title page dated 1896; serialized 1894–95",
    "gutenberg_ids": [
     "153"
    ]
@@ -564,8 +564,8 @@ window.QUIZ_DATA = {
    "id": "w28",
    "author_id": "agaskell",
    "title": "Cranford",
-   "published": "1851",
-   "note": "",
+   "published": "1853",
+   "note": "serialized 1851–53",
    "gutenberg_ids": [
     "394"
    ]
@@ -694,8 +694,8 @@ window.QUIZ_DATA = {
    "id": "w41",
    "author_id": "adoyle",
    "title": "A Study in Scarlet",
-   "published": "1887",
-   "note": "",
+   "published": "1888",
+   "note": "first published in Beeton’s Christmas Annual, 1887",
    "gutenberg_ids": [
     "244"
    ]
@@ -754,8 +754,8 @@ window.QUIZ_DATA = {
    "id": "w47",
    "author_id": "aconrad",
    "title": "Heart of Darkness",
-   "published": "1899",
-   "note": "",
+   "published": "1902",
+   "note": "serialized in Blackwood’s Magazine, 1899",
    "gutenberg_ids": [
     "219"
    ]
@@ -965,8 +965,8 @@ window.QUIZ_DATA = {
    "id": "w68",
    "author_id": "aalcott",
    "title": "Little Women",
-   "published": "1868",
-   "note": "",
+   "published": "1868–69",
+   "note": "Part 1, 1868; Part 2, 1869",
    "gutenberg_ids": [
     "514"
    ]
