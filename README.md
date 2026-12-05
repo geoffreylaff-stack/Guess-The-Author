@@ -1,7 +1,7 @@
 # Guess the Author
 
 A static quiz website. Each question shows a short passage quoted word for word from a classic
-English-language novel, story or play. The player picks the author from five options. After each
+English-language novel, story, play or essay. The player picks the author from five options. After each
 answer the site shows the author's name and dates, plus the title and date of the work.
 
 Every work was written and first published in English. Translations are excluded.
@@ -108,6 +108,20 @@ follow. Some Gutenberg editions were rejected as non-standard: *The School for S
 follows Sheridan's manuscripts, and *Pygmalion* (#3825) adds apostrophes that Shaw's printed text
 leaves out.
 
+### Essay rules
+
+Essays (`form` = `essay` in `works.csv`) follow the novel rules, with these differences:
+
+- Only collections of essays are included: no sketches, treatises, biographies, letters or
+  journals. Where a collection mixes in something else, that part is left out with `exclude`
+  (for example the one story in *The Souls of Black Folk*, and the two dialogues in Wilde's
+  *Intentions*, whose speaker names would appear in the excerpts).
+- A passage that contains any quotation marks is never used, because essays quote other writers.
+- Papers by other writers in periodical series (*The Rambler*, *The Idler*) are excluded, as are
+  essays first published later than the dated collection (Hume's "Of the Origin of Government",
+  1777; Macaulay's second Chatham essay, 1844; Pater's essay on Feuillet, added in 1890).
+- Collections are dated by first publication as a book; posthumous collections say so in the note.
+
 ## Reviewing excerpts
 
 Excerpts are chosen automatically, so a person should read them before they go live.
@@ -130,13 +144,20 @@ passage across rebuilds.
 1. Find the work's ebook number in the Gutenberg catalog (`build/pg_catalog.csv`, created by
    `fetch_texts.py`).
 2. Add a row to `build/works.csv`. If the author is new, add a row to `build/authors.csv` too.
-   - `form` is `novel` for prose fiction (novels, novellas and story collections) or `play`.
+   - `form` is `novel` for prose fiction (novels, novellas and story collections), `play` or
+     `essay`.
    - `pub_display` is the year of first publication as a complete book. `pub_note` records earlier
      serial publication, for example `serialized 1854–55`. For plays, see "Play rules" above.
    - `start_marker`: the work's opening words, used to skip front matter. Leave it empty to start
      at the first "Chapter I" heading. For multi-file works, give one marker per file, separated by
      ` || `.
+     A marker that starts with `^` is a regular expression: the last match in the first quarter of
+     the file. One that starts with `^^` is the last match anywhere (for a work deep inside a
+     collected-works volume).
    - `end_marker`: optional; a regular expression marking where the author's text ends.
+   - `exclude`: optional; sections to leave out, as `START >> END` regular expressions (several
+     joined by ` ;; `). Each section runs from a line matching START up to the next line matching
+     END, or to the end of the text if END never matches.
 3. Check that the work was written and first published in English, and that the Gutenberg file
    follows a standard edition (its front matter usually names the source).
 4. Run the three scripts, then read the new excerpts in `docs/data/quiz.js` before publishing.
