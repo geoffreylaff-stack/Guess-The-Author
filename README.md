@@ -1,8 +1,9 @@
 # Guess the Author
 
 A static quiz website. Each question shows a short passage quoted word for word from a classic
-English-language novel, story, play or essay. The player picks the author from five options. After each
-answer the site shows the author's name and dates, plus the title and date of the work.
+English-language novel, story, play, poem or essay. The player picks the author from five options. After each
+answer the site shows the author's name and dates, plus the title and date of the work (and, for poetry,
+the title of the poem).
 
 Every work was written and first published in English. Translations are excluded.
 
@@ -122,6 +123,75 @@ Essays (`form` = `essay` in `works.csv`) follow the novel rules, with these diff
   1777; Macaulay's second Chatham essay, 1844; Pater's essay on Feuillet, added in 1890).
 - Collections are dated by first publication as a book; posthumous collections say so in the note.
 
+### Poetry rules
+
+Poetry (`form` = `poetry` in `works.csv`) is quoted as verse, with its line breaks:
+
+- A work is one long poem (*Paradise Lost*, *Evangeline*) or one collection as first published,
+  not a later regrouping or a collected edition. It is dated by its first publication as a book.
+- The text is split into poems by their headings, and each poem into stanzas or verse paragraphs
+  by blank lines. An excerpt is one whole stanza of 4–12 lines, or two short stanzas together when
+  one of them is under 4 lines. A longer stanza or verse paragraph gives runs of 4–12 whole lines
+  that start just after a sentence ends and end with a sentence. Excerpts are at most 500
+  characters.
+- Line breaks are kept; indentation is dropped. Prose (prefaces, arguments, notes, prose poems) is
+  never quoted.
+- Famous lines are allowed.
+- Names follow the novel rule. Because verse capitalises every line, only capitals in mid-line
+  count, as in plays. Words of the work's title are banned too, except generic ones such as
+  "Poems" or "Songs".
+- Each excerpt records the title of its poem, and the answer screen shows it:
+  "Ode to a Nightingale," in *Lamia, Isabella, The Eve of St. Agnes, and Other Poems*, 1820.
+  A poem known only by its first line (Dickinson, Shakespeare's sonnets) is shown by that line or
+  number.
+- Excerpts are spread through the work by line count, up to 25 per work.
+
+The `poems` column of `works.csv` tells the build how the edition sets out its poems:
+
+| Value | Meaning |
+|---|---|
+| (empty) | capitalised headings are poem titles |
+| `single` | the work is one poem; book and canto headings are dropped |
+| `firstline` | every poem is known by its first line |
+| `sonnet` | numbered headings are sonnets ("Sonnet 18") |
+| `sub` | as empty, but a heading straight after a title is its subtitle |
+| `re:REGEX` | blocks matching REGEX are titles (group 1 if any); other headings are only breaks |
+
+Flags can follow, each starting with `+`, for example `+col0+wrap`. They cover lines set flush left
+as titles (`col0`), long lines wrapped by the edition (`wrap`, `wraplc`, `joinlong`), editors'
+textual notes (`apparatus`), rows of asterisks between poems (`stars`), subtitles and dedications
+(`capsub`, `lead`), numbered parts (`numparts`), speaker headings in dialogue poems (`speakers`),
+centred titles (`center`), sentences that run on across stanza breaks (`runon`) and long-line
+couplets (`longverse`). The docstring of `split_poems` in `build/build_excerpts.py` defines each
+one.
+
+Some editions are later than the first printing. Where the text differs from the dated first
+edition, the note says so, for example:
+
+- Dickinson is quoted from the 1890s text edited by Mabel Loomis Todd and T. W. Higginson, who
+  regularised some of her wording and punctuation.
+- Whitman is dated 1855, the first edition of *Leaves of Grass*, but quoted from the final edition
+  (1891–92), which he had revised and greatly enlarged.
+- *The Wild Swans at Coole* is dated 1917 (Cuala Press) and quoted from the enlarged 1919 edition.
+
+Some poems are left out of a work with `exclude`:
+
+- translations (for example J. W. Johnson's from Spanish and German);
+- Amy Lowell's "polyphonic prose" pieces;
+- epigraphs in other languages.
+
+Some poets and works are not included:
+
+- Chaucer (Middle English) and Burns (much of it in Scots);
+- *Lyrical Ballads* (written jointly);
+- Sandburg (*Chicago Poems* is not on Gutenberg), George Herbert (*The Temple* is not on Gutenberg),
+  Marvell (nothing on Gutenberg) and Paul Laurence Dunbar (only the posthumous *Complete Poems*, not
+  the original collections);
+- Pound and D. G. Rossetti, not yet considered in detail: Gutenberg has *Personae*, *Lustra* and
+  *Hugh Selwyn Mauberley*, and *The House of Life*, so they could be added later;
+- *The Waste Land*, because of its heavy quotation in other languages and Eliot's notes;
+- Teasdale's *Love Songs*, which reprints many poems from *Rivers to the Sea*.
+
 ## Reviewing excerpts
 
 Excerpts are chosen automatically, so a person should read them before they go live.
@@ -144,8 +214,8 @@ passage across rebuilds.
 1. Find the work's ebook number in the Gutenberg catalog (`build/pg_catalog.csv`, created by
    `fetch_texts.py`).
 2. Add a row to `build/works.csv`. If the author is new, add a row to `build/authors.csv` too.
-   - `form` is `novel` for prose fiction (novels, novellas and story collections), `play` or
-     `essay`.
+   - `form` is `novel` for prose fiction (novels, novellas and story collections), `play`,
+     `essay` or `poetry`. Poetry also needs the `poems` column (see "Poetry rules" above).
    - `pub_display` is the year of first publication as a complete book. `pub_note` records earlier
      serial publication, for example `serialized 1854–55`. For plays, see "Play rules" above.
    - `start_marker`: the work's opening words, used to skip front matter. Leave it empty to start
