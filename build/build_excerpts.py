@@ -191,7 +191,13 @@ def banned_words(paras, title, author_name):
 SLURS = re.compile(r"\b(nigger|niggers|nigga|darkey|darkeys|darky|darkies|coon|coons|chink|chinks|"
                    r"jap|japs|kike|kikes|wop|wops|dago|dagoes|squaw|squaws|redskin|redskins|half-breed|"
                    r"sambo|pickaninny|pickaninnies|gook)\b", re.I)
-QUOTE_MARKS = re.compile(r"[\"“”]|(^|\s)[‘']")
+# Any quotation mark: double quotes, a single quote opening a quotation, or one closing it
+# after punctuation ("spell.’"). An apostrophe inside or after a word does not count.
+QUOTE_MARKS = re.compile(r"[\"“”]|(^|[\s(\[—-])[‘']|[.,!?;:—-][’'](?=\s|$|[—\-”\"])")
+# Words that a straight ' starts as an elision, not as a quotation: 'tis, 'em, 'Sdeath...
+ELISIONS = set("""tis twas twere twill twould twon twixt tween em gan mongst mong cause bout fore neath gainst
+til till twasn tisn twouldn t s d ll e im er ere ave ad ow ome ouse alf opes sdeath slife slight sblood sfoot swounds
+zounds las pon od odso st n un cepting cept egad gad strewth shun nuff cos coz scuse kerchief prentice possum""".split())
 # "Mr. Darcy", "Miss Bates": a courtesy title followed by any capitalised word.
 TITLED_NAME = re.compile(r"\b(Mr|Mrs|Miss|Dr|Sir|Lady|Lord|Captain|Capt|Colonel|Col|Mme|Madame|Mlle|Monsieur)\.?\s+[A-Z]")
 
@@ -220,27 +226,91 @@ def straight_quotes_ok(text):
     return not open_
 
 
+def straight_singles_ok(text):
+    """True if straight single quotes used as quotation marks open and close in turn.
+    A straight ' is also an elision ('tis, goin') or a plural possessive (boys'), so:
+    - it opens a quotation at the start of the text or a line, after a dash, bracket or
+      double quote, or after punctuation or a closing bracket and a space, unless the
+      word is an elision;
+    - after a word and a space ("her 'blarney,' as") it opens only if a closing mark
+      after punctuation follows later (otherwise it is an elision such as "keep 'em");
+    - after punctuation (",' " ".' " "!'") it closes a quotation, and the text fails
+      if none is open (the passage starts partway through a speech);
+    - after a letter ("mine'--", "hurt';", "farther' was") it closes an open quotation;
+      if a closing mark after punctuation still follows, that ' was an elision (goin').
+    A text that ends with a quotation open fails. In verse, a ' at the start of a line
+    while a quotation is open continues it."""
+    open_ = weak_closed = False
+    for i, ch in enumerate(text):
+        if ch != "'":
+            continue
+        prev = text[i - 1] if i else "\n"
+        nxt = text[i + 1] if i + 1 < len(text) else " "
+        word = re.match(r"[A-Za-z]*", text[i + 1:]).group(0).lower()
+        before = text[:i].rstrip(" ")
+        if nxt.isalpha() and word not in ELISIONS and (
+                prev == "\n" or prev in '—-"“([' or (prev == " " and before[-1:] in ",.;:!?—-)]")):
+            if open_ and prev != "\n":
+                return False
+            open_, weak_closed = True, False
+        elif nxt.isalpha() and word not in ELISIONS and prev == " " and before[-1:].isalpha():
+            if not open_ and re.search(r"[.,!?;:—-]'(?=\s|$|[\"”—)-])", text[i + 1:]):
+                open_, weak_closed = True, False
+        elif prev in ".,!?;:—-" and (i + 1 == len(text) or nxt.isspace() or nxt in '"”—-)'):
+            if open_:
+                open_ = False
+            elif weak_closed:
+                weak_closed = False  # the earlier ' after a letter was an elision
+            else:
+                return False
+            weak_closed = False
+        elif prev.isalpha() and (i + 1 == len(text) or nxt.isspace() or nxt in ".,!?;:—-\"”)"):
+            if open_:
+                open_, weak_closed = False, True
+    return not open_
+
+
 def quotes_balanced(text):
     """True if every quotation in text opens and closes inside it, in order.
     Curly double quotes must nest properly; straight double quotes must pair up
-    and open and close in turn (straight_quotes_ok). A curly single quote opens
-    after whitespace or a dash, and a ’ closes only while a single quotation is
-    open; otherwise ’ is an apostrophe. Verse is passed with its line breaks."""
-    if text.count('"') % 2 or not straight_quotes_ok(text):
+    and open and close in turn (straight_quotes_ok), and so must straight single
+    quotes used as quotation marks (straight_singles_ok). A curly single quote opens
+    after whitespace, a dash or a bracket. A ’ after punctuation ("lover!’") closes a
+    quotation, and the text fails if none is open: the passage started partway
+    through a speech. A ’ after a letter closes an open quotation provisionally: if a
+    ’ after punctuation still follows, the first was an elision ("Ware o’ the pommy,
+    ma’am: ’twill spoil yer gown.’"). Any other ’ is an apostrophe. Verse is passed
+    with its line breaks."""
+    if text.count('"') % 2 or not straight_quotes_ok(text) or not straight_singles_ok(text):
         return False
     depth_double = depth_single = 0
+    weak_closed = False
     for i, ch in enumerate(text):
+        prev = text[i - 1] if i else "\n"
+        ends = i + 1 == len(text) or text[i + 1] in " \n—-”" or not text[i + 1].isalpha()
         if ch == "“":
             depth_double += 1
         elif ch == "”":
             depth_double -= 1
             if depth_double < 0:
                 return False
-        elif ch == "‘" and (i == 0 or text[i - 1] in " \n—(“"):
+        elif ch == "‘" and prev in " \n—-([“":
             depth_single += 1
-        elif ch == "’" and depth_single and (i + 1 == len(text) or not text[i + 1].isalpha()):
+            weak_closed = False
+        elif ch == "’" and prev in ".,!?;:—-" and ends:
+            if depth_single:
+                depth_single -= 1
+            elif weak_closed:
+                weak_closed = False  # the earlier ’ after a letter was an elision
+            else:
+                return False  # closes a quotation that opened before the passage ("lover!’—If you")
+            weak_closed = False
+        elif ch == "’" and depth_single and ends:
             depth_single -= 1
+            weak_closed = True
     return depth_double == 0 and depth_single == 0
+
+
 DEBRIS = re.compile(r"\b(CHAPTER|Chapter|VOLUME|Transcriber|Gutenberg|Footnote|Illustration)\b|\[|\]|[{}]|\*|\d{3,}|[A-Z]{4,}")
 
 
