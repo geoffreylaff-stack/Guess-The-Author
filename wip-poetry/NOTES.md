@@ -25,4 +25,5 @@ reveal shows the poem title: "Ode to a Nightingale," in Lamia, Isabella… (1820
 - Thin works: The Pied Piper 11 excerpts, The Scholar-Gypsy 11, Marianne Moore's Poems 14,
   Alastor 15.
 - Hopkins #22403 has some transcription typos.
-- One-off place names (e.g. "Park Avenue") can pass the automatic name filter: review sheet.
+- One-off place names (e.g. "Park Avenue") and names at the start of a verse line can pass the
+  automatic name filter: add them to build/banned_names.csv (no manual review sheet).

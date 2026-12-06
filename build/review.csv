@@ -1,0 +1,25 @@
+excerpt_id,decision,reason
+xe0180d4d42,drop,names a character (Billy)
+x15cd14c584,drop,names a character (Hook Nose)
+xa532f87d43,drop,names a character (Rose)
+x14eae904ca,drop,names a pet (Amigo)
+x56e8c75bec,drop,names people and a place (Hauptzehn; Dresden; Lully)
+xf2fca6629e,drop,names a place (Trinity Church)
+x068fd3b20c,drop,names a place (the Forum)
+x9c953ec88c,drop,names a place (Amisus)
+x9555f9e921,drop,"names places (Falernian, Tarentine, Thrace)"
+x298dc4ae16,drop,names a character (Crassus)
+x420538f433,drop,names a character (Publius)
+xa2a25c58a7,drop,"names a character and a place (Tiro, Patras)"
+x9cea0f36d9,drop,"names a character and a place (Calinus, Rhodes)"
+xe05c4ef72b,drop,"names characters and places (Calinus, Curio, Antony, Ariminum)"
+xc7c1ed3c6e,drop,"names characters (Palomides, Tristram)"
+x9752b14bab,drop,names a place (the Spanish Main)
+x04b780572f,drop,names a character (Rose)
+xcda6847553,drop,names a place (Airlie)
+xc0f55d9741,drop,names a character (Crassus)
+x1c654e7f70,drop,names a place (Carrhæ)
+x40faf96afa,drop,names a place (Rhodes)
+x9be4eaa0ac,drop,names a character (the Red Swan)
+x21567a9d28,drop,names a character (Arthur)
+xae2a7181b3,drop,ends inside a quotation that is never closed ('All is well.)

@@ -196,12 +196,37 @@ QUOTE_MARKS = re.compile(r"[\"“”]|(^|\s)[‘']")
 TITLED_NAME = re.compile(r"\b(Mr|Mrs|Miss|Dr|Sir|Lady|Lord|Captain|Capt|Colonel|Col|Mme|Madame|Mlle|Monsieur)\.?\s+[A-Z]")
 
 
+def straight_quotes_ok(text):
+    """True if the straight double quotes in text open and close in turn.
+    A " opens a quotation when it follows the start, a space, a dash or a bracket
+    and comes before a word; otherwise it closes one. So a passage that starts
+    partway through a speech ('...at Poona," he continued, "I managed...') fails
+    even though its quotes pair up. In verse, a " at the start of a line while a
+    quotation is open continues it (an old convention for speeches over several lines)."""
+    open_ = False
+    for i, ch in enumerate(text):
+        if ch != '"':
+            continue
+        prev = text[i - 1] if i else "\n"
+        nxt = text[i + 1] if i + 1 < len(text) else " "
+        if (prev.isspace() or prev in "-—([“‘") and not nxt.isspace():
+            if open_ and prev != "\n":
+                return False
+            open_ = True
+        elif open_:
+            open_ = False
+        else:
+            return False
+    return not open_
+
+
 def quotes_balanced(text):
     """True if every quotation in text opens and closes inside it, in order.
-    Curly double quotes must nest properly; straight double quotes must pair up.
-    A curly single quote opens after whitespace or a dash, and a ’ closes only
-    while a single quotation is open; otherwise ’ is an apostrophe."""
-    if text.count('"') % 2:
+    Curly double quotes must nest properly; straight double quotes must pair up
+    and open and close in turn (straight_quotes_ok). A curly single quote opens
+    after whitespace or a dash, and a ’ closes only while a single quotation is
+    open; otherwise ’ is an apostrophe. Verse is passed with its line breaks."""
+    if text.count('"') % 2 or not straight_quotes_ok(text):
         return False
     depth_double = depth_single = 0
     for i, ch in enumerate(text):
@@ -211,7 +236,7 @@ def quotes_balanced(text):
             depth_double -= 1
             if depth_double < 0:
                 return False
-        elif ch == "‘" and (i == 0 or text[i - 1] in " —(“"):
+        elif ch == "‘" and (i == 0 or text[i - 1] in " \n—(“"):
             depth_single += 1
         elif ch == "’" and depth_single and (i + 1 == len(text) or not text[i + 1].isalpha()):
             depth_single -= 1
@@ -658,7 +683,8 @@ def split_poems(body, mode):
           titles; "wrap" - lines indented deeper than a stanza's first line
           continue the line above (long lines wrapped by the edition); "wraplc" - the same,
           only for deeper lines that start in lower case or are a word or two after a full
-          line (where verse itself indents some lines); "apparatus" - a
+          line (where verse itself indents some lines); "wrap2" - as "wraplc", for
+          editions that indent the continuation only two spaces; "apparatus" - a
           block opening with "[" starts an editor's textual notes, which run to the
           next title set flush left (needs a "re:" mode); "stars" - a row of asterisks
           between poems starts a new poem, known by its first line (straight after a
@@ -680,7 +706,7 @@ def split_poems(body, mode):
           parts of the current poem if it starts with part 1; otherwise each
           is a separate untitled poem, known by its first line."""
     # Only known flags at the very end count: a "re:" pattern may itself contain "+".
-    m = re.match(r"^(.*?)((?:\+(?:col0|wraplc|wrap|apparatus|stars|capsub|numparts|speakers|lead|joinlong|center|runon|longverse))*)$", mode, re.S)
+    m = re.match(r"^(.*?)((?:\+(?:col0|wraplc|wrap2|wrap|apparatus|stars|capsub|numparts|speakers|lead|joinlong|center|runon|longverse))*)$", mode, re.S)
     mode, flags = m.group(1), set(filter(None, m.group(2).split("+")))
     blocks, col0, raws, lowcaps = [], set(), {}, set()
     title_re = re.compile(mode[3:]) if mode.startswith("re:") else None
@@ -710,11 +736,12 @@ def split_poems(body, mode):
             if len(joined) < len(raw):
                 rejoined.add(len(blocks))
             raw = joined
-        if "wrap" in flags or "wraplc" in flags:
+        if "wrap" in flags or "wraplc" in flags or "wrap2" in flags:
             # Long lines wrapped onto a deeper indent continue the line above.
             joined = [raw[0]]
+            deeper = 2 if "wrap2" in flags else 3
             for r in raw[1:]:
-                if indent(r) >= indent(raw[0]) + 3 and ("wrap" in flags or r.strip()[:1].islower()
+                if indent(r) >= indent(raw[0]) + deeper and ("wrap" in flags or r.strip()[:1].islower()
                                                          or (len(r.strip()) <= 12 and len(joined[-1].rstrip()) >= 66)):
                     joined[-1] = joined[-1].rstrip() + " " + r.strip()
                 else:
@@ -947,7 +974,7 @@ def verse_ok(lines, names):
     words = re.findall(r"[A-Za-zÀ-ɏ]+", flat)
     if sum(w.lower() in STOPWORDS for w in words) / max(1, len(words)) < 0.2:
         return False
-    return not QUOTE_MARKS.search(flat) or quotes_balanced(flat)
+    return not QUOTE_MARKS.search(flat) or quotes_balanced("\n".join(lines))
 
 
 def poem_candidates(poems, names):
@@ -1038,6 +1065,20 @@ def choose(paras, cands):
     return chosen[:EXCERPTS_PER_WORK]
 
 
+def load_banned_names():
+    """Extra banned names per work (build/banned_names.csv, if present): names the
+    automatic filter misses, such as names used only once or set at the start of a
+    verse line. Keyed by (author_key, title); names are separated by semicolons."""
+    path = here / "banned_names.csv"
+    if not path.exists():
+        return {}
+    extra = {}
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        extra.setdefault((r["author_key"], r["title"]), set()).update(
+            n.strip() for n in r["names"].split(";") if n.strip())
+    return extra
+
+
 class Names(set):
     """The banned names for one work, plus a compiled pattern to find them."""
     def __init__(self, names):
@@ -1063,8 +1104,13 @@ def main():
 
     errors = []
     dropped = load_dropped()
+    banned = load_banned_names()
+    unknown = set(banned) - {(w["author_key"], w["title"]) for w in works}
+    if unknown:
+        raise SystemExit(f"banned_names.csv names works not in works.csv: {sorted(unknown)}")
     for n, w in enumerate(works):
         a = authors[w["author_key"]]
+        extra = banned.get((w["author_key"], w["title"]), set())
         poem_of = {}
         text = ""
         try:
@@ -1083,20 +1129,20 @@ def main():
             paras, labels = speech_pieces(text)
             full = strip_gutenberg((here / "cache" / f"pg{w['pg_ids'].split()[0]}.txt").read_text(encoding="utf-8-sig"))
             front = full[:full.find(w["start_marker"])] if w.get("start_marker") else ""
-            names = Names(play_names(text, labels, w["title"], a["display_name"], front))
+            names = Names(play_names(text, labels, w["title"], a["display_name"], front) | extra)
             found = play_candidates(paras, names)
         elif w.get("form") == "poetry":
             poems = split_poems(text, w.get("poems") or "")
             paras = [st for _, sts in poems for st in sts]
             positions = sum(len(st) if st else 1 for st in paras)  # poem_candidates counts lines
-            names = Names(poetry_names(text, w["title"], a["display_name"]))
+            names = Names(poetry_names(text, w["title"], a["display_name"]) | extra)
             found = []
             for idx, kind, t, poem in poem_candidates(poems, names):
                 poem_of[t] = poem
                 found.append((idx, kind, t))
         else:
             paras = list(paragraphs(text))
-            names = Names(banned_words(paras, w["title"], a["display_name"]))
+            names = Names(banned_words(paras, w["title"], a["display_name"]) | extra)
             found = candidates(paras, names)
             if w.get("form") == "essay":
                 # Essays quote other writers; a passage with any quotation marks is never used.

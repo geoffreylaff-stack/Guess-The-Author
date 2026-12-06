@@ -75,6 +75,8 @@ Cather,My Ántonia,242,1918,,agree: wikidata + my list; no serialization known (
 Cather,O Pioneers!,24,1913,,agree: wikidata + my list; no serialization known (not individually web-checked),"One January day, thirty years ago",,novel,,,Q2008343,O Pioneers!,1913,Willa Cather,1873,1947
 Fitzgerald,The Great Gatsby,64317,1925,,agree: wikidata + my list; no serialization known (not individually web-checked),In my younger and more vulnerable years,,novel,,,Q214371,The Great Gatsby,1925,F. Scott Fitzgerald,1896,1940
 Fitzgerald,This Side of Paradise,805,1920,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q2581681,This Side of Paradise,1920,F. Scott Fitzgerald,1896,1940
+Benet,Young People's Pride,8403,1922,,,It is one of Johnny Chipman's parties at the Harlequin Club,^THE END\s*$,novel,,,,,,,,
+Benet,Spanish Bayonet,78890,1926,,,They were dancing in the streets of Port Mahon.,^THE END\s*$,novel,,,,,,,,
 Shakespeare,Hamlet,1524,1603,First Quarto; written c. 1599–1601,verified: Wikipedia,"Enter Francisco and Barnardo, two sentinels.",,play,,,,,,,,
 Shakespeare,Macbeth,1533,1623,First Folio; first performed c. 1606,verified: Wikipedia (article also mentions 1607; shown as c. 1606),Thunder and Lightning. Enter three Witches.,,play,,,,,,,,
 Shakespeare,The Tempest,1540,1623,First Folio; written c. 1610–11,verified: Wikipedia,Enter a Shipmaster and a Boatswain severally.,,play,,,,,,,,
@@ -257,87 +259,90 @@ Jerome,The Idle Thoughts of an Idle Fellow,849,1886,,verified: Wikipedia (1886),
 Jerome,The Second Thoughts of an Idle Fellow,1915,1898,,verified: web (first printed Aug 1898 per Gutenberg; Hurst and Blackett London ed. 1899),^ON THE ART OF MAKING UP ONE’S MIND,,essay,,,,,,,,
 Chesterton,All Things Considered,11505,1908,,verified: web (Methuen 1908; Spectator review Nov 1908); text: 9th edition 1915,^THE CASE FOR THE EPHEMERAL\s*$,,essay,,,,,,,,
 Woolf,Mr. Bennett and Mrs. Brown,63022,1924,,verified: title page in text (Hogarth Press 1924),MRS. BROWN[1],^\[Footnote 1:,essay,,,,,,,,
-Spenser,The Shepheardes Calender,42607,1579,,,^\s*JANUARIE\. ÆGLOGA PRIMA,^\s*EPILOGUE\.,poetry,,re:([A-Z]+)\. ÆGLOGA [A-Z]+\. ARGUMENT\.,,,,,,
-Spenser,The Faerie Queene,15272,1590,Books I–III 1590; Books IV–VI 1596. Quoted from Book I.,,^\s*CANTO I\s*$,^NOTES\s*$,poetry,,single,,,,,,
-Sidney,Astrophel and Stella,56375,1591,Published after Sidney's death; written in the early 1580s.,,^SIR P\. S\. HIS ASTROPHEL AND _STELLA_\.\s*$,^Finis Syr P\. S\.,poetry,,single,,,,,,
-Shakespeare,Sonnets,1041,1609,,,^ *I\s*$,,poetry,,sonnet,,,,,,
-Marlowe,Hero and Leander,18781,1598,Published after Marlowe's death.,,^\s*FIRST SESTIAD,,poetry,,single,,,,,,
-Donne,Songs and Sonnets,48688,1633,"First printed in Poems (1633), after Donne's death; quoted from Grierson's 1912 edition.",,^SONGS _AND_ SONETS\.\s*$,^EPIGRAMS\.,poetry,,re:_([^_]+?)\.?_\.?+apparatus,,,,,,
-Herrick,Hesperides,22421,1648,,,^HESPERIDES\.\s*$,^NOTES\.\s*$,poetry,,,,,,,,
-Milton,Paradise Lost,20,1667,"Quoted from the first edition, in ten books; the second edition (1674) has twelve.",,^\s*BOOK I\.\s*$,,poetry,,single,,,,,,
-Milton,Paradise Regained,58,1671,,,^THE FIRST BOOK\s*$,,poetry,,single,Q2307419,Paradise Regained,1671,John Milton,1608,1674
-Pope,The Rape of the Lock,9800,1714,A two-canto version appeared in 1712; the five-canto version of 1714 is quoted.,,^CANTO I\s*$,^CONTENTS OF THE ESSAY ON CRITICISM,poetry,,single,,,,,,
-Pope,An Essay on Criticism,7409,1711,,,^PART I\.\s*$,^LINE NOTES,poetry,,single,,,,,,
-Pope,An Essay on Man,2428,1733–34,,,^EPISTLE I\.\s*$,^THE UNIVERSAL PRAYER,poetry,,single,Q3121862,An Essay on Man,1733,Alexander Pope,1688,1744
-Wheatley,"Poems on Various Subjects, Religious and Moral",409,1773,,,^\s*O N  V I R T U E\.,"^\s*A REBUS, by I\. B\.",poetry,,,,,,,,
-Cowper,The Task,3698,1785,,,^BOOK I\.\s*$,^THE DIVERTING HISTORY OF JOHN GILPIN,poetry,,single,,,,,,
-Blake,Songs of Innocence and of Experience,1934,1794,Songs of Innocence appeared alone in 1789.,,^SONGS OF INNOCENCE\s*$,,poetry,,,Q7718702,The Blossom,,William Blake,1757,1827
-Wordsworth,"Poems, in Two Volumes",8774 8824,1807,,,^TO THE DAISY\.\s*$ || ^POEMS _WRITTEN DURING A TOUR_ IN SCOTLAND\.,^NOTE I\.\s*$|^END OF THE FIRST VOLUME,poetry,^10\. FROM THE ITALIAN OF MICHAEL ANGELO\. >> ^13\.\s*$,+stars+capsub,,,,,,
-Coleridge,The Rime of the Ancient Mariner,151,1798,First published in Lyrical Ballads (1798); quoted from Coleridge's later revised text.,,^PART THE FIRST\.\s*$,,poetry,,single,Q708177,The Rime of the Ancient Mariner,1798,Samuel Taylor Coleridge,1772,1834
-Coleridge,Christabel,8208,1816,,,^CHRISTABEL\s*$,^KUBLA KHAN,poetry,,single,,,,,,
-Byron,Childe Harold's Pilgrimage,5131,1812–18,"Published in four cantos, 1812–18.",,^CANTO THE FIRST\.\s*$,^Footnotes:,poetry,,single,Q1072741,Childe Harold's Pilgrimage,1812,Lord Byron,1788,1824
-Byron,Don Juan,21700,1819–24,"Published in parts, 1819–24.",,^CANTO THE FIRST\s*$,,poetry,,single,,,,,,
-Shelley (Percy),Alastor,4797,1816,,,"^ALASTOR: OR, THE SPIRIT OF SOLITUDE\.\s*$",^NOTE ON ALASTOR,poetry,,single,,,,,,
-Shelley (Percy),Adonais,10119,1821,,,I weep for Adonais--he is dead!,^CANCELLED PASSAGES OF ADONAIS,poetry,,single,,,,,,
-Keats,Poems,8209,1817,,,^DEDICATION\.\s*$,^_Finis_\.,poetry,,,,,,,,
-Keats,Endymion,24280,1818,,,^BOOK I\.\s*$,^\s*THE END\.,poetry,,single,,,,,,
-Keats,"Lamia, Isabella, The Eve of St. Agnes, and Other Poems",23684,1820,,,^LAMIA\.\s*$,^THE END\.\s*$,poetry,,sub,,,,,,
-Browning (Elizabeth),Sonnets from the Portuguese,2002,1850,First published in Poems (1850).,,^ *I\s*$,,poetry,,sonnet,Q945069,Sonnets from the Portuguese,1850,Elizabeth Barrett Browning,1806,1861
-Browning (Elizabeth),Aurora Leigh,56621,1856,,,^\s*FIRST BOOK\.\s*$,^\s*THE END\.\s*$,poetry,,single,Q3629872,Aurora Leigh,1856,Elizabeth Barrett Browning,1806,1861
-Tennyson,In Memoriam A. H. H.,70950,1850,,,^\s*IN MEMORIAM\.\s*$,^\s*THE END\.\s*$,poetry,,single,,,,,,
-Tennyson,"Maud, and Other Poems",56913,1855,"Quoted from a later printing (""A New Edition"").",,^MAUD\.?\s*$,"^BRADBURY AND EVANS, PRINTERS",poetry,,,,,,,,
-Tennyson,Idylls of the King,610,1859–85,"The first four idylls appeared in 1859; the full sequence of twelve, quoted here, was completed in 1885.",,^\s+Dedication\s*$,,poetry,,re:(Dedication|The Coming of Arthur|Gareth and Lynette|The Marriage of Geraint|Geraint and Enid|Balin and Balan|Merlin and Vivien|Lancelot and Elaine|The Holy Grail|Pelleas and Ettarre|The Last Tournament|Guinevere|The Passing of Arthur|To the Queen),,,,,,
-Browning (Robert),The Pied Piper of Hamelin,18343,1842,First published in Dramatic Lyrics (1842).,,^THE PIED PIPER OF HAMELIN\s*$,^\s*First published 1888,poetry,,single,,,,,,
-Browning (Robert),Christmas-Eve,6670,1850,First published in Christmas-Eve and Easter-Day (1850).,,^\s*I\s*$,,poetry,,single,,,,,,
-Longfellow,Evangeline,2039,1847,,,THIS is the forest primeval,,poetry,,single,,,,,,
-Longfellow,The Song of Hiawatha,30795,1855,,,^INTRODUCTION\.\s*$,^THE SKELETON IN ARMOR\.,poetry,,,,,,,,
-Whittier,Snow-Bound,20226,1866,,,^SNOW BOUND\.\s*$,,poetry,,single,,,,,,
-Whitman,Leaves of Grass,1322,1855,"First edition 1855; quoted from the text of the final edition (1891–92), which Whitman had revised and greatly enlarged.",,^BOOK I\.  INSCRIPTIONS,,poetry,,+col0+wrap,Q132042,Leaves of Grass,1855,Walt Whitman,1819,1892
-Arnold,The Scholar-Gypsy,54985,1853,First published in Poems (1853); quoted from a later collected edition.,,^^_THE SCHOLAR-GYPSY\._,^_THYRSIS\._,poetry,,single,,,,,,
-Rossetti,Goblin Market and Other Poems,16950,1862,"Quoted from the collected Poems (1904), edited by W. M. Rossetti.",,"^GOBLIN MARKET, AND OTHER POEMS, 1862\s*$","^THE PRINCE'S PROGRESS, AND OTHER POEMS, 1866",poetry,,+speakers,,,,,,
-Rossetti,The Prince's Progress and Other Poems,16950,1866,"Quoted from the collected Poems (1904), edited by W. M. Rossetti.",,"^^THE PRINCE'S PROGRESS, AND OTHER POEMS, 1866","^MISCELLANEOUS POEMS, 1848-69",poetry,,,,,,,,
-Swinburne,Poems and Ballads,35402,1866,,,^A BALLAD OF LIFE\s*$,,poetry,^SONG BEFORE DEATH\s*$ >> ^ROCOCO\s*$ ;; ^MAY JANET\s*$ >> ^THE SEA-SWALLOWS\s*$ ;; ^ +EXPLICIT LAUS VENERIS\. >> ^THE TRIUMPH OF TIME\s*$ ;; ^THE MASQUE OF QUEEN BERSABE\s*$ >> ^ST\. DOROTHY\s*$,sub+wraplc,,,,,,
-Swinburne,Songs before Sunrise,4072,1871,,,^PRELUDE\s*$,^NOTES\s*$,poetry,^THE LITANY OF NATIONS\s*$ >> ^HERTHA\s*$,sub+numparts,,,,,,
-Dickinson,Poems,2678,1890,"Published after Dickinson's death; quoted from the 1890 text edited by Mabel Loomis Todd and T. W. Higginson, who regularised some of her wording and punctuation.",,^\s+LIFE\.\s*$,,poetry,,firstline,,,,,,
-Dickinson,"Poems, Second Series",2679,1891,"Published after Dickinson's death; quoted from the 1891 text edited by T. W. Higginson and Mabel Loomis Todd, who regularised some of her wording and punctuation.",,^\s+LIFE\.\s*$,,poetry,,firstline,,,,,,
-Hopkins,Poems,22403,1918,"Published after Hopkins's death, edited by Robert Bridges.",,^_EARLY POEMS_,^UNFINISHED POEMS,poetry,^To Christ our Lord_ >> ^I CAUGHT,re:_\d+\n([^\n]+?(?:(?<= of)\n[^\n]+?|(?<= we)\n[^\n]+?|(?<=Beautiful)\n[^\n]+?|\n(?=OF )[^\n]+?)?)[_:]?(?:\n[^\n]+)*+lead,,,,,,
-Hardy,Wessex Poems and Other Verses,3167,1898,Quoted from a 1919 Macmillan printing.,,^THE TEMPORARY THE ALL\s*$,,poetry,,,,,,,,
-Hardy,Poems of the Past and the Present,3168,1901,Quoted from a 1919 Macmillan printing.,,^WAR POEMS\s*$,^FOOTNOTES\s*$,poetry,"^IMITATIONS, ETC\.\s*$ >> ^RETROSPECT\s*$",,,,,,,
-Poe,The Raven and Other Poems,10031,1845,Quoted from John H. Ingram's later edition of Poe's poems.,,^THE RAVEN\.\s*$,^\s*DOUBTFUL POEMS,poetry,"^THE BELLS,\s*$ >> ^TO F--\s*$ ;; ^ELDORADO\.\s*$ >> ^EULALIE\. ;; ^A DREAM WITHIN A DREAM\. >> ^THE CITY IN THE SEA\. ;; ^TO----\n(?=\s*I heed not) >> ^TO----\s*$ ;; ^SPIRITS OF THE DEAD\. >> ^A DREAM\.\s*$ ;; ^EVENING STAR\. >> ^NOTES\.\s*$ ;; ^NOTES\.\s*$ >> ^\s*POEMS OF MANHOOD|^SONNET--TO SCIENCE|^\s*DOUBTFUL POEMS",,,,,,,
-Kipling,Barrack-Room Ballads,2819,1892,The first series only; quoted from Project Gutenberg's text.,,^Danny Deever\s*$,^Second Series \(1896\),poetry,,+col0,,,,,,
-Housman,A Shropshire Lad,5720,1896,,,^\s+I\s*$,,poetry,,,Q4659502,A Shropshire Lad,1896,Alfred Edward Housman,1859,1936
-Housman,Last Poems,7848,1922,,,"^\s+We'll to the woods no more,\s*$",,poetry,,,Q6494580,Last Poems,1922,Alfred Edward Housman,1859,1936
-Wilde,The Ballad of Reading Gaol,301,1898,Published under the name C.3.3.,,^Version One\s*$,^Version Two\s*$,poetry,,single,Q2119279,The Ballad of Reading Gaol,1898,Oscar Wilde,1854,1900
-Crane,The Black Riders and Other Lines,40786,1895,Quoted from a 1905 reprint.,,^\s+I\s*$,,poetry,,firstline,,,,,,
-Yeats,The Wind Among the Reeds,32233,1899,Quoted from the fourth edition (1903).,,^THE HOSTING OF THE SIDHE\s*$,^NOTES\s*$,poetry,,,,,,,,
-Yeats,Responsibilities,36865,1914,"Quoted from the 1916 Macmillan edition, Responsibilities and Other Poems.",,"^  _Pardon, old fathers",^FROM THE GREEN HELMET AND OTHER POEMS\s*$,poetry,,+speakers,,,,,,
-Yeats,The Wild Swans at Coole,32491,1919,This enlarged edition followed a shorter one of 1917.,,^THE WILD SWANS AT COOLE\s*$,^NOTE\s*$,poetry,^THE SAINT AND THE HUNCHBACK\s*$ >> ^TWO SONGS OF A FOOL\s*$,+speakers,,,,,,
-Robinson,The Children of the Night,313,1897,Quoted from a 1905 printing.,,^The Children of the Night\s*$,,poetry,,+col0,Q17113422,The Children of The Night,,Edwin Arlington Robinson,1869,1935
-Robinson,The Man Against the Sky,1035,1916,,,^Flammonde\s*$,,poetry,,+col0,Q30918305,The Man Against the Sky,,Edwin Arlington Robinson,1869,1935
-Masters,Spoon River Anthology,1280,1915,"Quoted from the enlarged edition of 1916, which added further epitaphs.",,^The Hill\s*$,^The Spooniad\s*$,poetry,,"re:([A-Z][A-Za-z’'. ,-]{0,44}[A-Za-z])+joinlong",Q461760,Spoon River Anthology,1915,Edgar Lee Masters,1868,1950
-Frost,A Boy's Will,3021,1913,,,^Into My Own\s*$,,poetry,,+col0,,,,,,
-Frost,North of Boston,3026,1914,,,^THE PASTURE\s*$,,poetry,^CONTENTS\s*$ >> ^Mending Wall\s*$,+col0,,,,,,
-Frost,Mountain Interval,29345,1916,Quoted from a 1931 printing.,,^_THE ROAD NOT TAKEN_\s*$,^SOME RECENT POETRY\s*$,poetry,,sub,,,,,,
-Brooke,1914 and Other Poems,33902,1915,Published after Brooke's death.,,^I\. PEACE\s*$,^\s*PRINTED AT THE COMPLETE PRESS,poetry,,,,,,,,
-Owen,Poems,1034,1920,"Published after Owen's death, with an introduction by Siegfried Sassoon.",,^Strange Meeting\s*$,^Appendix\s*$,poetry,,+col0,,,,,,
-Sassoon,Counter-Attack and Other Poems,8930,1918,,,^^PRELUDE: THE TROOPS\s*$,,poetry,,,,,,,,
-Thomas,Poems,22423,1917,Published after Thomas's death.,,^THE TRUMPET\s*$,^THE END\s*$,poetry,,,,,,,,
-Eliot (T. S.),Prufrock and Other Observations,1459,1917,,,^The Love Song of J. Alfred Prufrock\s*$,,poetry,^  _S’io credesse >> ^ Let us go then,+col0,Q3924786,Prufrock and Other Observations,1917,T. S. Eliot,1888,1965
-H. D.,Sea Garden,28665,1916,,,^SEA ROSE\s*$,^CHISWICK PRESS,poetry,,,,,,,,
-H. D.,Hymen,28666,1921,,,^^HYMEN\s*$,^_Printed in England,poetry,,,,,,,,
-Lowell,Sword Blades and Poppy Seed,1020,1914,,,^Sword Blades And Poppy Seed\s*$,^\[End of original text\.\],poetry,^The Basket\s*$ >> ^The Book of Hours of Sister Clotilde\s*$,+col0,,,,,,
-Lowell,"Men, Women and Ghosts",841,1916,,,^^FIGURINES IN OLD SAXE\s*$,^Some Books by Amy Lowell,poetry,^The Cross-Roads\s*$ >> ^A Roxbury Garden\s*$ ;; ^Malmaison\s*$ >> ^The Hammers\s*$ ;; ^The Allies\s*$ >> ^The Painter on Silk\s*$ ;; ^The Paper Windmill\s*$ >> ^The Red Lacquer Music-Stand\s*$ ;; ^Spring Day\s*$ >> ^The Dinner-Party\s*$ ;; ^ +I\s*\n\s*\n Red Slippers\s*$ >> ^ +II\s*$,+col0,,,,,,
-Teasdale,Rivers to the Sea,596,1915,,,^  I\s*$,,poetry,^  \.\s*$ >> ^  [A-Z],,Q19099163,Rivers to the Sea,,Sara Teasdale,1884,1933
-Teasdale,Flame and Shadow,591,1920,,,^^      I\s*$,^  \[End of original text,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])",Q19109694,Flame and Shadow,1920,Sara Teasdale,1884,1933
-Millay,Renascence and Other Poems,109,1917,,,^^  Renascence\s*$,,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])",,,,,,
-Millay,A Few Figs from Thistles,4399,1920,"Quoted from the enlarged edition of 1922, which added several poems.",,^  First Fig\s*$,,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])",,,,,,
-Millay,Second April,1247,1921,,,^SPRING\s*$,,poetry,,,,,,,,
-Stevens,Harmonium,78743,1923,,,^Earthy Anecdote\s*$,^THE END\s*$,poetry,,+col0,,,,,,
-Williams,Al Que Quiere!,51997,1917,,,^ +SUB TERRA\s*$,,poetry,^        (?:_A Rococo Study_|ADVENT|CLARITY|BROADWAY|PATERSON--THE STRIKE|ABROAD|SOOTHSAY|ST\. JAMES’ GROVE)\s*$ >> ^    \S,,,,,,,
-Williams,Sour Grapes,35667,1921,,,^THE LATE SINGER\s*$,,poetry,,,,,,,,
-Moore,Poems,62833,1921,Published in London by the Egoist Press.,,^PEDANTIC LITERALIST\s*$,^ +Printed at the Pelican Press,poetry,,+runon,,,,,,
-McKay,Harlem Shadows,64989,1922,,,^ +THE EASTER FLOWER\s*$,,poetry,,,,,,,,
-Johnson (James Weldon),Fifty Years and Other Poems,17884,1917,,,^FIFTY YEARS\s*$,,poetry,^SONNET\s+\(_From the Spanish >> ^BEFORE A PAINTING\s*$,+longverse,,,,,,
-Hughes,The Weary Blues,74745,1926,,,^^ +PROEM\s*$,^ +Transcriber’s Notes,poetry,^ +♦ “[^\n]*” replaced with “[^\n]*$ >> ^\s*$,+center,,,,,,
-Cullen,Color,70543,1925,,,^^_To You Who Read My Book_\s*$,^TRANSCRIBER’S NOTES,poetry,,+col0,,,,,,
-Cullen,The Black Christ and Other Poems,77442,1929,,,^^_Varia_\s*$,^Transcriber's Notes,poetry,,+col0,,,,,,
+Spenser,The Shepheardes Calender,42607,1579,,verified: Wikipedia summary (1579),^\s*JANUARIE\. ÆGLOGA PRIMA,^\s*EPILOGUE\.,poetry,,re:([A-Z]+)\. ÆGLOGA [A-Z]+\. ARGUMENT\.,,,,,,
+Spenser,The Faerie Queene,15272,1590,Books I–III 1590; Books IV–VI 1596. Quoted from Book I.,"verified: Wikipedia summary (Books I–III 1590, IV–VI 1596)",^\s*CANTO I\s*$,^NOTES\s*$,poetry,,single,,,,,,
+Sidney,Astrophel and Stella,56375,1591,Published after Sidney's death; written in the early 1580s.,verified: Wikidata Q3627657 (1591); Wikipedia: composed 1580s,^SIR P\. S\. HIS ASTROPHEL AND _STELLA_\.\s*$,^Finis Syr P\. S\.,poetry,,single,,,,,,
+Shakespeare,Sonnets,1041,1609,,verified: Wikipedia summary (1609),^ *I\s*$,,poetry,,sonnet,,,,,,
+Marlowe,Hero and Leander,18781,1598,Published after Marlowe's death.,verified: Wikipedia summary (published five years after Marlowe's death in 1593),^\s*FIRST SESTIAD,,poetry,,single,,,,,,
+Donne,Songs and Sonnets,48688,1633,"First printed in Poems (1633), after Donne's death; the heading Songs and Sonets dates from the 1635 edition. Quoted from Grierson's 1912 edition.","verified: web (Glasgow Univ. Library: Poems 1633, two years after Donne's death; the 'Songs and Sonets' heading first appears in the 1635 edition)",^SONGS _AND_ SONETS\.\s*$,^EPIGRAMS\.,poetry,,re:_([^_]+?)\.?_\.?+apparatus,,,,,,
+Herrick,Hesperides,22421,1648,,verified: Wikipedia summary (1648),^HESPERIDES\.\s*$,^NOTES\.\s*$,poetry,,,,,,,,
+Milton,Paradise Lost,20,1667,"Quoted from the first edition, in ten books; the second edition (1674) has twelve.",verified: Wikipedia summary (1667; revised 1674),^\s*BOOK I\.\s*$,,poetry,,single,,,,,,
+Milton,Paradise Regained,58,1671,,agree: wikidata + my list,^THE FIRST BOOK\s*$,,poetry,,single,Q2307419,Paradise Regained,1671,John Milton,1608,1674
+Pope,The Rape of the Lock,9800,1714,A two-canto version appeared in 1712; the five-canto version of 1714 is quoted.,verified: Wikipedia summary (two cantos 1712; five-canto version March 1714),^CANTO I\s*$,^CONTENTS OF THE ESSAY ON CRITICISM,poetry,,single,,,,,,
+Pope,An Essay on Criticism,7409,1711,,verified: Wikipedia summary (1711),^PART I\.\s*$,^LINE NOTES,poetry,,single,,,,,,
+Pope,An Essay on Man,2428,1733–34,,agree: wikidata + my list (1733),^EPISTLE I\.\s*$,^THE UNIVERSAL PRAYER,poetry,,single,Q3121862,An Essay on Man,1733,Alexander Pope,1688,1744
+Wheatley,"Poems on Various Subjects, Religious and Moral",409,1773,,verified: Wikidata Q7207384 (1773),^\s*O N  V I R T U E\.,"^\s*A REBUS, by I\. B\.",poetry,,,,,,,,
+Cowper,The Task,3698,1785,,verified: Wikipedia summary (1785),^BOOK I\.\s*$,^THE DIVERTING HISTORY OF JOHN GILPIN,poetry,,single,,,,,,
+Blake,Songs of Innocence and of Experience,1934,1794,Songs of Innocence appeared alone in 1789.,verified: Wikipedia summary (combined volume 1794),^SONGS OF INNOCENCE\s*$,,poetry,,,Q7718702,The Blossom,,William Blake,1757,1827
+Wordsworth,"Poems, in Two Volumes",8774 8824,1807,,verified: Wikipedia summary (1807),^TO THE DAISY\.\s*$ || ^POEMS _WRITTEN DURING A TOUR_ IN SCOTLAND\.,^NOTE I\.\s*$|^END OF THE FIRST VOLUME,poetry,^10\. FROM THE ITALIAN OF MICHAEL ANGELO\. >> ^13\.\s*$,+stars+capsub,,,,,,
+Coleridge,The Rime of the Ancient Mariner,151,1798,First published in Lyrical Ballads (1798); quoted from Coleridge's later revised text.,"agree: wikidata + my list (in Lyrical Ballads, 1798)",^PART THE FIRST\.\s*$,,poetry,,single,Q708177,The Rime of the Ancient Mariner,1798,Samuel Taylor Coleridge,1772,1834
+Coleridge,Christabel,8208,1816,,verified: Wikipedia summary (1816),^^CHRISTABEL\s*$,^KUBLA KHAN,poetry,,single,,,,,,
+Byron,Childe Harold's Pilgrimage,5131,1812–18,"Published in four cantos, 1812–18.",agree: wikidata + my list (cantos I–II 1812),^CANTO THE FIRST\.\s*$,^Footnotes:,poetry,,single,Q1072741,Childe Harold's Pilgrimage,1812,Lord Byron,1788,1824
+Byron,Don Juan,21700,1819–24,"Published in parts, 1819–24.",verified: Wikipedia summary (1819–24),^CANTO THE FIRST\s*$,,poetry,,single,,,,,,
+Shelley (Percy),Alastor,4797,1816,,"verified: web (Wikipedia/Jackson bibliography: Alastor ... and Other Poems, Baldwin, Cradock and Joy, 1816)","^ALASTOR: OR, THE SPIRIT OF SOLITUDE\.\s*$",^NOTE ON ALASTOR,poetry,,single,,,,,,
+Shelley (Percy),Adonais,10119,1821,,verified: Wikipedia summary (1821),I weep for Adonais--he is dead!,^CANCELLED PASSAGES OF ADONAIS,poetry,,single,,,,,,
+Keats,Poems,8209,1817,,"verified: web (UVic Keats chronology: C. & J. Ollier, March 1817)",^DEDICATION\.\s*$,^_Finis_\.,poetry,,,,,,,,
+Keats,Endymion,24280,1818,,verified: Wikipedia summary (1818),^BOOK I\.\s*$,^\s*THE END\.,poetry,,single,,,,,,
+Keats,"Lamia, Isabella, The Eve of St. Agnes, and Other Poems",23684,1820,,"verified: web (UVic Keats chronology: Taylor & Hessey, June/July 1820)",^LAMIA\.\s*$,^THE END\.\s*$,poetry,,sub,,,,,,
+Browning (Elizabeth),Sonnets from the Portuguese,2002,1850,First published in Poems (1850).,agree: wikidata + my list,^ *I\s*$,,poetry,,sonnet,Q945069,Sonnets from the Portuguese,1850,Elizabeth Barrett Browning,1806,1861
+Browning (Elizabeth),Aurora Leigh,56621,1856,,agree: wikidata + my list,^\s*FIRST BOOK\.\s*$,^\s*THE END\.\s*$,poetry,,single,Q3629872,Aurora Leigh,1856,Elizabeth Barrett Browning,1806,1861
+Tennyson,In Memoriam A. H. H.,70950,1850,,verified: Wikipedia summary (1850),^\s*IN MEMORIAM\.\s*$,^\s*THE END\.\s*$,poetry,,single,,,,,,
+Tennyson,"Maud, and Other Poems",56913,1855,"Quoted from a later printing (""A New Edition"").",verified: Wikipedia summary (1855),^MAUD\.?\s*$,"^BRADBURY AND EVANS, PRINTERS",poetry,,,,,,,,
+Tennyson,Idylls of the King,610,1859–85,"The first four idylls appeared in 1859; the full sequence of twelve, quoted here, was completed in 1885.",verified: Wikipedia summary (1859–85),^\s+Dedication\s*$,,poetry,,re:(Dedication|The Coming of Arthur|Gareth and Lynette|The Marriage of Geraint|Geraint and Enid|Balin and Balan|Merlin and Vivien|Lancelot and Elaine|The Holy Grail|Pelleas and Ettarre|The Last Tournament|Guinevere|The Passing of Arthur|To the Queen),,,,,,
+Browning (Robert),The Pied Piper of Hamelin,18343,1842,First published in Dramatic Lyrics (1842).,"verified: web (Britannica: Dramatic Lyrics, Bells and Pomegranates, 1842); Wikidata has edition items dated 1841 and 1888",^THE PIED PIPER OF HAMELIN\s*$,^\s*First published 1888,poetry,,single,,,,,,
+Browning (Robert),Christmas-Eve,6670,1850,First published in Christmas-Eve and Easter-Day (1850).,"verified: Wikipedia summary (Christmas-Eve and Easter-Day, 1850)",^\s*I\s*$,,poetry,,single,,,,,,
+Longfellow,Evangeline,2039,1847,,verified: Wikipedia summary (1847),THIS is the forest primeval,,poetry,,single,,,,,,
+Longfellow,The Song of Hiawatha,30795,1855,,verified: Wikipedia summary (1855),^INTRODUCTION\.\s*$,^THE SKELETON IN ARMOR\.,poetry,,,,,,,,
+Whittier,Snow-Bound,20226,1866,,verified: Wikipedia summary (1866),^SNOW BOUND\.\s*$,,poetry,,single,,,,,,
+Whitman,Leaves of Grass,1322,1855,"First edition 1855; quoted from the text of the final edition (1891–92), which Whitman had revised and greatly enlarged.",agree: wikidata + my list (first edition 1855),^BOOK I\.  INSCRIPTIONS,,poetry,,+col0+wrap,Q132042,Leaves of Grass,1855,Walt Whitman,1819,1892
+Arnold,The Scholar-Gypsy,54985,1853,First published in Poems (1853); quoted from a later collected edition.,verified: Wikipedia summary (1853),^^_THE SCHOLAR-GYPSY\._,^_THYRSIS\._,poetry,,single,,,,,,
+Rossetti,Goblin Market and Other Poems,16950,1862,"Quoted from the collected Poems (1904), edited by W. M. Rossetti.",verified: Wikipedia summary (1862),"^GOBLIN MARKET, AND OTHER POEMS, 1862\s*$","^THE PRINCE'S PROGRESS, AND OTHER POEMS, 1866",poetry,,+speakers,,,,,,
+Rossetti,The Prince's Progress and Other Poems,16950,1866,"Quoted from the collected Poems (1904), edited by W. M. Rossetti.",verified: Wikipedia summary (1866),"^^THE PRINCE'S PROGRESS, AND OTHER POEMS, 1866","^MISCELLANEOUS POEMS, 1848-69",poetry,,,,,,,,
+Swinburne,Poems and Ballads,35402,1866,,verified: Wikipedia summary (1866),^A BALLAD OF LIFE\s*$,,poetry,^SONG BEFORE DEATH\s*$ >> ^ROCOCO\s*$ ;; ^MAY JANET\s*$ >> ^THE SEA-SWALLOWS\s*$ ;; ^ +EXPLICIT LAUS VENERIS\. >> ^THE TRIUMPH OF TIME\s*$ ;; ^THE MASQUE OF QUEEN BERSABE\s*$ >> ^ST\. DOROTHY\s*$,sub+wraplc,,,,,,
+Swinburne,Songs before Sunrise,4072,1871,,verified: Wikipedia summary (1871),^PRELUDE\s*$,^NOTES\s*$,poetry,^THE LITANY OF NATIONS\s*$ >> ^HERTHA\s*$,sub+numparts,,,,,,
+Dickinson,Poems,2678,1890,"Published after Dickinson's death; quoted from the 1890 text edited by Mabel Loomis Todd and T. W. Higginson, who regularised some of her wording and punctuation.","verified: web (catalogues: Roberts Brothers, Boston, 1890; eds. Todd and Higginson)",^\s+LIFE\.\s*$,,poetry,,firstline,,,,,,
+Dickinson,"Poems, Second Series",2679,1891,"Published after Dickinson's death; quoted from the 1891 text edited by T. W. Higginson and Mabel Loomis Todd, who regularised some of her wording and punctuation.","verified: web (HathiTrust/WorldCat: Roberts Brothers, 1891)",^\s+LIFE\.\s*$,,poetry,,firstline,,,,,,
+Hopkins,Poems,22403,1918,"Published after Hopkins's death, edited by Robert Bridges.","verified: web (WorldCat: Humphrey Milford, 1918, ed. Bridges)",^_EARLY POEMS_,^UNFINISHED POEMS,poetry,^To Christ our Lord_ >> ^I CAUGHT,re:_\d+\n([^\n]+?(?:(?<= of)\n[^\n]+?|(?<= we)\n[^\n]+?|(?<=Beautiful)\n[^\n]+?|\n(?=OF )[^\n]+?)?)[_:]?(?:\n[^\n]+)*+lead,,,,,,
+Hardy,Wessex Poems and Other Verses,3167,1898,Quoted from a 1919 Macmillan printing.,"verified: Wikipedia summary (Harper & Brothers, 1898)",^THE TEMPORARY THE ALL\s*$,,poetry,,,,,,,,
+Hardy,Poems of the Past and the Present,3168,1901,The first edition is dated 1902 on its title page. Quoted from a 1919 Macmillan printing.,verified: Wikidata Q30672652 (1901) + Wikipedia; first edition dated 1902 on its title page,^WAR POEMS\s*$,^FOOTNOTES\s*$,poetry,"^IMITATIONS, ETC\.\s*$ >> ^RETROSPECT\s*$",,,,,,,
+Poe,The Raven and Other Poems,10031,1845,Quoted from John H. Ingram's later edition of Poe's poems.,"verified: web (Poe Society transcription of the title page: Wiley and Putnam, 1845)",^THE RAVEN\.\s*$,^\s*DOUBTFUL POEMS,poetry,"^THE BELLS,\s*$ >> ^TO F--\s*$ ;; ^ELDORADO\.\s*$ >> ^EULALIE\. ;; ^A DREAM WITHIN A DREAM\. >> ^THE CITY IN THE SEA\. ;; ^TO----\n(?=\s*I heed not) >> ^TO----\s*$ ;; ^SPIRITS OF THE DEAD\. >> ^A DREAM\.\s*$ ;; ^EVENING STAR\. >> ^NOTES\.\s*$ ;; ^NOTES\.\s*$ >> ^\s*POEMS OF MANHOOD|^SONNET--TO SCIENCE|^\s*DOUBTFUL POEMS",,,,,,,
+Kipling,Barrack-Room Ballads,2819,1892,The first series only; quoted from Project Gutenberg's text.,"verified: web (Kipling Society/Britannica: Methuen, 1892)",^Danny Deever\s*$,^Second Series \(1896\),poetry,,+col0,,,,,,
+Housman,A Shropshire Lad,5720,1896,,agree: wikidata + my list,^\s+I\s*$,,poetry,,,Q4659502,A Shropshire Lad,1896,Alfred Edward Housman,1859,1936
+Housman,Last Poems,7848,1922,,agree: wikidata + my list,"^\s+We'll to the woods no more,\s*$",,poetry,,,Q6494580,Last Poems,1922,Alfred Edward Housman,1859,1936
+Wilde,The Ballad of Reading Gaol,301,1898,Published under the name C.3.3.,agree: wikidata + my list,^Version One\s*$,^Version Two\s*$,poetry,,single,Q2119279,The Ballad of Reading Gaol,1898,Oscar Wilde,1854,1900
+Crane,The Black Riders and Other Lines,40786,1895,Quoted from a 1905 reprint.,"verified: web (Wikipedia: Copeland & Day, May 1895)",^\s+I\s*$,,poetry,,firstline,,,,,,
+Yeats,The Wind Among the Reeds,32233,1899,Quoted from the fourth edition (1903).,"verified: web (Nobel Prize bibliography: Elkin Mathews, 1899)",^THE HOSTING OF THE SIDHE\s*$,^NOTES\s*$,poetry,,,,,,,,
+Yeats,Responsibilities,36865,1914,"Quoted from the 1916 Macmillan edition, Responsibilities and Other Poems.","verified: web (Cuala Press, 1914; Macmillan's Responsibilities and Other Poems, 1916); Wikidata's 1916 item is the Macmillan edition","^  _Pardon, old fathers",^FROM THE GREEN HELMET AND OTHER POEMS\s*$,poetry,,+speakers,,,,,,
+Yeats,The Wild Swans at Coole,32491,1917,"First printed by the Cuala Press in 1917; quoted from the enlarged Macmillan edition of 1919, which added poems.",verified: Wikidata Q7774902 (1917) + web (Encyclopedia.com: Cuala 1917; enlarged Macmillan edition March 1919),^THE WILD SWANS AT COOLE\s*$,^NOTE\s*$,poetry,^THE SAINT AND THE HUNCHBACK\s*$ >> ^TWO SONGS OF A FOOL\s*$,+speakers,,,,,,
+Robinson,The Children of the Night,313,1897,Quoted from a 1905 printing.,"verified: web (Poetry Foundation/EBSCO: 1897, revising the 1896 Torrent and the Night Before)",^The Children of the Night\s*$,,poetry,,+col0,Q17113422,The Children of The Night,,Edwin Arlington Robinson,1869,1935
+Robinson,The Man Against the Sky,1035,1916,,"verified: web (Britannica/Poets.org: Macmillan, 1916)",^Flammonde\s*$,,poetry,,+col0,Q30918305,The Man Against the Sky,,Edwin Arlington Robinson,1869,1935
+Masters,Spoon River Anthology,1280,1915,"Quoted from the enlarged edition of 1916, which added further epitaphs.",agree: wikidata + my list (enlarged edition 1916),^The Hill\s*$,^The Spooniad\s*$,poetry,,"re:([A-Z][A-Za-z’'. ,-]{0,44}[A-Za-z])+joinlong",Q461760,Spoon River Anthology,1915,Edgar Lee Masters,1868,1950
+Frost,A Boy's Will,3021,1913,,verified: Wikipedia summary (1913),^Into My Own\s*$,,poetry,,+col0,,,,,,
+Frost,North of Boston,3026,1914,,verified: Wikipedia summary (1914),^THE PASTURE\s*$,,poetry,^CONTENTS\s*$ >> ^Mending Wall\s*$,+col0,,,,,,
+Frost,Mountain Interval,29345,1916,Quoted from a 1931 printing.,verified: Wikipedia summary (1916),^_THE ROAD NOT TAKEN_\s*$,^SOME RECENT POETRY\s*$,poetry,,sub,,,,,,
+Brooke,1914 and Other Poems,33902,1915,Published after Brooke's death.,"verified: web (title page: Sidgwick & Jackson, 1915; first published May 1915)",^I\. PEACE\s*$,^\s*PRINTED AT THE COMPLETE PRESS,poetry,,,,,,,,
+Owen,Poems,1034,1920,"Published after Owen's death, with an introduction by Siegfried Sassoon.","verified: web (front matter: first published 2 December 1920, Chatto & Windus)",^Strange Meeting\s*$,^Appendix\s*$,poetry,,+col0,,,,,,
+Sassoon,Counter-Attack and Other Poems,8930,1918,,"verified: Wikidata Q19065275 (1918) + Yale catalogue (Heinemann, 1918)",^^PRELUDE: THE TROOPS\s*$,,poetry,,,,,,,,
+Thomas,Poems,22423,1917,Published after Thomas's death.,"verified: web (Selwyn & Blount, first printed October 1917)",^THE TRUMPET\s*$,^THE END\s*$,poetry,,,,,,,,
+Eliot (T. S.),Prufrock and Other Observations,1459,1917,,agree: wikidata + my list,^The Love Song of J. Alfred Prufrock\s*$,,poetry,^  _S’io credesse >> ^ Let us go then,+col0,Q3924786,Prufrock and Other Observations,1917,T. S. Eliot,1888,1965
+H. D.,Sea Garden,28665,1916,,"verified: verified: the edition's own title page/copyright (Gutenberg #28665) + Univ. of Michigan record (Constable, 1916)",^SEA ROSE\s*$,^CHISWICK PRESS,poetry,,,,,,,,
+H. D.,Hymen,28666,1921,,"verified: verified: the edition's own title page/copyright (Gutenberg #28666) (Henry Holt, 1921); Egoist Press London edition also 1921",^^HYMEN\s*$,^_Printed in England,poetry,,,,,,,,
+Lowell,Sword Blades and Poppy Seed,1020,1914,,"verified: web (Wikipedia bibliography/TAMU catalogue: Macmillan, 1914)",^Sword Blades And Poppy Seed\s*$,^\[End of original text\.\],poetry,^The Basket\s*$ >> ^The Book of Hours of Sister Clotilde\s*$,+col0,,,,,,
+Lowell,"Men, Women and Ghosts",841,1916,,"verified: web (Online Books Page: Macmillan, 1916; copyright 1916); preface dated July 1916",^^FIGURINES IN OLD SAXE\s*$,^Some Books by Amy Lowell,poetry,^The Cross-Roads\s*$ >> ^A Roxbury Garden\s*$ ;; ^Malmaison\s*$ >> ^The Hammers\s*$ ;; ^The Allies\s*$ >> ^The Painter on Silk\s*$ ;; ^The Paper Windmill\s*$ >> ^The Red Lacquer Music-Stand\s*$ ;; ^Spring Day\s*$ >> ^The Dinner-Party\s*$ ;; ^ +I\s*\n\s*\n Red Slippers\s*$ >> ^ +II\s*$,+col0,,,,,,
+Teasdale,Rivers to the Sea,596,1915,,"verified: web (HathiTrust: Macmillan, 1915)",^  I\s*$,,poetry,^  \.\s*$ >> ^  [A-Z],,Q19099163,Rivers to the Sea,,Sara Teasdale,1884,1933
+Teasdale,Flame and Shadow,591,1920,,agree: wikidata + my list,^^      I\s*$,^  \[End of original text,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])",Q19109694,Flame and Shadow,1920,Sara Teasdale,1884,1933
+Millay,Renascence and Other Poems,109,1917,,"verified: web (Mitchell Kennerley, 1917; Internet Archive first edition)",^^  Renascence\s*$,,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])",,,,,,
+Millay,A Few Figs from Thistles,4399,1920,"Quoted from the enlarged edition of 1922, which added several poems.","verified: web (Frank Shay, 1920; enlarged edition usually dated 1922, some catalogues 1921); Wikidata's 1922 item is the enlarged edition",^  First Fig\s*$,,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])",,,,,,
+Millay,Second April,1247,1921,,"verified: web (Library of Congress/Morgan: Mitchell Kennerley, 1921)",^SPRING\s*$,,poetry,,,,,,,,
+Stevens,Harmonium,78743,1923,,"verified: Wikipedia summary (1923) + verified: the edition's own title page/copyright (Gutenberg #78743) (Knopf, September 1923)",^Earthy Anecdote\s*$,^THE END\s*$,poetry,,+col0,,,,,,
+Williams,Al Que Quiere!,51997,1917,,"verified: Wikipedia summary (1917) + verified: the edition's own title page/copyright (Gutenberg #51997) (Four Seas, 1917)",^ +SUB TERRA\s*$,,poetry,^        (?:_A Rococo Study_|ADVENT|CLARITY|BROADWAY|PATERSON--THE STRIKE|ABROAD|SOOTHSAY|ST\. JAMES’ GROVE)\s*$ >> ^    \S,,,,,,,
+Williams,Sour Grapes,35667,1921,,"verified: Wikipedia summary (1921) + verified: the edition's own title page/copyright (Gutenberg #35667) (Four Seas, 1921)",^THE LATE SINGER\s*$,,poetry,,,,,,,,
+Moore,Poems,62833,1921,Published in London by the Egoist Press.,"verified: web (Poets.org: Egoist Press, 1921, published by H.D. without Moore's knowledge) + verified: the edition's own title page/copyright (Gutenberg #62833)",^PEDANTIC LITERALIST\s*$,^ +Printed at the Pelican Press,poetry,,+runon,,,,,,
+McKay,Harlem Shadows,64989,1922,,"verified: Wikidata Q42190744 (1922) + verified: the edition's own title page/copyright (Gutenberg #64989) (Harcourt, Brace, 1922)",^ +THE EASTER FLOWER\s*$,,poetry,,,,,,,,
+Johnson (James Weldon),Fifty Years and Other Poems,17884,1917,,"verified: verified: the edition's own title page/copyright (Gutenberg #17884) (Cornhill Company, Boston, 1917)",^FIFTY YEARS\s*$,,poetry,^SONNET\s+\(_From the Spanish >> ^BEFORE A PAINTING\s*$,+longverse,,,,,,
+Hughes,The Weary Blues,74745,1926,,"verified: Wikidata Q7774000 (1926) + verified: the edition's own title page/copyright (Gutenberg #74745) (Knopf, 1926)",^^ +PROEM\s*$,^ +Transcriber’s Notes,poetry,^ +♦ “[^\n]*” replaced with “[^\n]*$ >> ^\s*$,+center,,,,,,
+Cullen,Color,70543,1925,,"verified: verified: the edition's own title page/copyright (Gutenberg #70543) (Harper & Brothers, 1925) + Lehigh anthology",^^_To You Who Read My Book_\s*$,^TRANSCRIBER’S NOTES,poetry,,+col0,,,,,,
+Cullen,The Black Christ and Other Poems,77442,1929,,"verified: verified: the edition's own title page/copyright (Gutenberg #77442) (Harper & Brothers, 1929, 'First edition')",^^_Varia_\s*$,^Transcriber's Notes,poetry,,+col0,,,,,,
+Benet,Five Men and Pompey,62494,1915,,,^^THE LAST BANQUET\s*$,^TRANSCRIBER’S NOTES,poetry,,,,,,,,
+Benet,Young Adventure,312,1918,,,^^I\. The Drug-Shop,^Biographical Note:,poetry,^Prefatory Note\.\s*$ >> ^\s*Night falls;,+col0+wrap2,,,,,,
+Benet,Heavens and Earth,74579,1920,,,^^\s*CHARIOTS AND HORSEMEN\s*$,^\s*TRANSCRIBER’S NOTES,poetry,,,,,,,,
