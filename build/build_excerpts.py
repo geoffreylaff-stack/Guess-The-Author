@@ -408,9 +408,12 @@ VERSE_MIN_LINES, VERSE_MAX_LINES = 3, 10
 NOT_SPEAKERS = set("""ACT ACTUS ACTVS SCENE SCENA SCENES ENTER ENTERS EXIT EXEUNT EXEVNT EXEUNT. RE-ENTER MANET MANENT
 FINIS END CURTAIN PROLOGUE EPILOGUE PERSONS CHARACTERS DRAMATIS PERSONAE THE AND OF A AN TO IN ALL BOTH OMNES
 CONTENTS INTRODUCTION PREFACE NOTE NOTES FOOTNOTES TIME PLACE SONG""".split())
+SHORT_WORD_LABELS = {"IN"}
 COURTESY = r"(?:Mrs|Mr|Sir|Lady|Lord|Dr|St|Don|Dona|Doña|Monsieur|Madame)\.?\s+"
 # "HAMLET." / "FIRST MURDERER." / "MRS. MAR." / "1 AVOC:" / "Mrs. MALAPROP" / "ANNA--" / "VIVIE [decisively]"
-CAPS_LABEL = re.compile(rf"^_?((?:{COURTESY})?(?:\d\s+)?[A-Z][A-Z’'\-]+\.?(?:\s+(?:[A-Z][A-Z’'\-]+\.?|of|de|the|la|le)){{0,3}})_?"
+# Also labels with an initial, as in Dyce's Middleton: "SIR B.", "FIRST C.", "C. GIRL.".
+CAPS_LABEL = re.compile(rf"^_?((?:{COURTESY})?(?:\d\s+)?(?:[A-Z]\.\s(?=[A-Z]{{2}}))?[A-Z][A-Z’'\-]+\.?"
+                        rf"(?:\s+(?:[A-Z][A-Z’'\-]+\.?|[A-Z](?=\.)|of|de|the|la|le)){{0,3}})_?"
                         r"(?=\s*$|\s*[.:]|\s*--|\s*—|\s+[\[(]|\s{2,})")
 # "Lodo.   Your sister…" / "_Arch_. Why…"
 # Also "_Cha._ Ha!" (full stop inside the italics) and "Sir _Geo._ There…" (title before the label).
@@ -435,7 +438,12 @@ def label_of(line, style):
     if not m:
         return None, line
     label = m.group(1).strip().rstrip(".")
-    if style == "caps" and (label.split()[0].rstrip(".") in NOT_SPEAKERS or label.rstrip(".") in NOT_SPEAKERS):
+    # "IN." alone is a speaker (Inesse in A Mad World, My Masters); "IN THE…" is not.
+    lone_short = label in SHORT_WORD_LABELS and (m.group(1).endswith(".") or s[m.end(1):m.end(1) + 1] == ".")
+    words = label.split()
+    first = words[1] if len(words) > 1 and re.fullmatch(r"[A-Z]\.", words[0]) else words[0]  # "C. GIRL"
+    if style == "caps" and not lone_short and (first.rstrip(".") in NOT_SPEAKERS
+                                               or label.rstrip(".") in NOT_SPEAKERS):
         return None, line
     if style == "colon" and label.upper() in NOT_SPEAKERS:
         return None, line  # "_Scene: A Shed near where a coach stops…_"

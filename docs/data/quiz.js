@@ -1546,6 +1546,27 @@ window.QUIZ_DATA = {
    "born": "1828",
    "died": "1882",
    "birth_year": 1828
+  },
+  {
+   "id": "asteele",
+   "name": "Richard Steele",
+   "born": "1672",
+   "died": "1729",
+   "birth_year": 1672
+  },
+  {
+   "id": "awycherley",
+   "name": "William Wycherley",
+   "born": "1640 or 1641",
+   "died": "1716",
+   "birth_year": 1641
+  },
+  {
+   "id": "amiddleton",
+   "name": "Thomas Middleton",
+   "born": "1580",
+   "died": "1627",
+   "birth_year": 1580
   }
  ],
  "works": [
@@ -6689,7 +6710,7 @@ window.QUIZ_DATA = {
    "author_id": "arossettidantegabriel",
    "title": "The House of Life",
    "published": "1881",
-   "note": "a sonnet sequence; sixteen of the sonnets first appeared in 1869, the complete sequence in Ballads and Sonnets, 1881",
+   "note": "a sonnet sequence: sixteen sonnets in The Fortnightly Review, 1869, and fifty in Poems, 1870; the complete sequence in Ballads and Sonnets, 1881",
    "form": "poetry",
    "gutenberg_ids": [
     "3692"
@@ -6715,6 +6736,127 @@ window.QUIZ_DATA = {
    "form": "poetry",
    "gutenberg_ids": [
     "66213"
+   ]
+  },
+  {
+   "id": "w470",
+   "author_id": "aaddison",
+   "title": "Cato",
+   "published": "1713",
+   "note": "first performed 1713; quoted from Mrs. Inchbald's acting text, taken from the Covent Garden prompt book",
+   "form": "play",
+   "gutenberg_ids": [
+    "31592"
+   ]
+  },
+  {
+   "id": "w471",
+   "author_id": "asteele",
+   "title": "The Funeral",
+   "published": "1701",
+   "note": "title page dated 1702; first performed 1701",
+   "form": "play",
+   "gutenberg_ids": [
+    "55922"
+   ]
+  },
+  {
+   "id": "w472",
+   "author_id": "asteele",
+   "title": "The Lying Lover",
+   "published": "1704",
+   "note": "first performed 1703",
+   "form": "play",
+   "gutenberg_ids": [
+    "55922"
+   ]
+  },
+  {
+   "id": "w473",
+   "author_id": "asteele",
+   "title": "The Tender Husband",
+   "published": "1705",
+   "note": "first performed 1705",
+   "form": "play",
+   "gutenberg_ids": [
+    "55922"
+   ]
+  },
+  {
+   "id": "w474",
+   "author_id": "asteele",
+   "title": "The Conscious Lovers",
+   "published": "1723",
+   "note": "first performed 1722",
+   "form": "play",
+   "gutenberg_ids": [
+    "55922"
+   ]
+  },
+  {
+   "id": "w475",
+   "author_id": "awycherley",
+   "title": "The Country Wife",
+   "published": "1675",
+   "note": "first performed 1675 (some scholars date it 1672–74)",
+   "form": "play",
+   "gutenberg_ids": [
+    "55426"
+   ]
+  },
+  {
+   "id": "w476",
+   "author_id": "awycherley",
+   "title": "The Plain Dealer",
+   "published": "1677",
+   "note": "first performed 1676 (some scholars date it earlier)",
+   "form": "play",
+   "gutenberg_ids": [
+    "55426"
+   ]
+  },
+  {
+   "id": "w477",
+   "author_id": "amiddleton",
+   "title": "A Trick to Catch the Old One",
+   "published": "1608",
+   "note": "first performed c. 1605–06",
+   "form": "play",
+   "gutenberg_ids": [
+    "75604"
+   ]
+  },
+  {
+   "id": "w478",
+   "author_id": "amiddleton",
+   "title": "A Mad World, My Masters",
+   "published": "1608",
+   "note": "first performed c. 1605",
+   "form": "play",
+   "gutenberg_ids": [
+    "75604"
+   ]
+  },
+  {
+   "id": "w479",
+   "author_id": "amiddleton",
+   "title": "A Chaste Maid in Cheapside",
+   "published": "1630",
+   "note": "first performed c. 1611–13",
+   "form": "play",
+   "gutenberg_ids": [
+    "75606"
+   ]
+  },
+  {
+   "id": "w480",
+   "author_id": "amiddleton",
+   "title": "Women Beware Women",
+   "published": "1657",
+   "note": "written c. 1621; first printed in Two New Plays, 1657",
+   "form": "play",
+   "gutenberg_ids": [
+    "75606"
    ]
   }
  ],
@@ -19620,10 +19762,10 @@ window.QUIZ_DATA = {
    "text": "Or, he is the Faustus,\nThat casteth figures and can conjure, cures\nPlagues, piles, and pox, by the ephemerides,\nAnd holds intelligence with all the bawds\nAnd midwives of three shires: while you send in--\nCaptain!--what! is he gone?--damsels with child,\nWives that are barren, or the waiting-maid\nWith the green sickness."
   },
   {
-   "id": "xab762a9efe",
+   "id": "xa942ca7b1f",
    "work_id": "w86",
    "kind": "verse",
-   "text": "True.\nBut here I cannot do it: if the house\nShou'd chance to be suspected, all would out,\nAnd we be locked up in the Tower for ever,\nTo make gold there for the state, never come out;\nAnd then are you defeated."
+   "text": "Avoid, Sathan!\nThou art not of the light: That ruff of pride\nAbout thy neck, betrays thee; and is the same\nWith that which the unclean birds, in seventy-seven,\nWere seen to prank it with on divers coasts:\nThou look'st like antichrist, in that lewd hat."
   },
   {
    "id": "x3c3db36c12",
@@ -19638,16 +19780,16 @@ window.QUIZ_DATA = {
    "text": "Give me but leave to make the best of my fortune,\nAnd only pardon me the abuse of your house:\nIt's all I beg. I'll help you to a widow,\nIn recompence, that you shall give me thanks for,\nWill make you seven years younger, and a rich one."
   },
   {
+   "id": "xf03ced2664",
+   "work_id": "w86",
+   "kind": "verse",
+   "text": "No:\nBut come, and see me often. I may chance\nTo leave him three or four hundred chests of treasure,\nAnd some twelve thousand acres of fairy land,\nIf he game well and comely with good gamesters."
+  },
+  {
    "id": "xffff99bf39",
    "work_id": "w86",
    "kind": "verse",
    "text": "Yes, tell her,\nShe must by any means address some present\nTo the cunning man, make him amends for wronging\nHis art with her suspicion; send a ring,\nOr chain of pearl; she will be tortured else\nExtremely in her sleep, say, and have strange things\nCome to her. Wilt thou?"
-  },
-  {
-   "id": "x4da3ef6605",
-   "work_id": "w86",
-   "kind": "verse",
-   "text": "My fine flitter-mouse,\nMy bird o' the night! we'll tickle it at the Pigeons,\nWhen we have all, and may unlock the trunks,\nAnd say, this's mine, and thine; and thine, and mine."
   },
   {
    "id": "xdfc4b0d453",
@@ -21918,28 +22060,22 @@ window.QUIZ_DATA = {
    "text": "The other was always held up to us as a model because she married a Government laborer in the Deptford victualling yard, and kept his room and the three children neat and tidy on eighteen shillings a week--until he took to drink. That was worth being respectable for, wasn’t it?"
   },
   {
-   "id": "x571fd199c7",
-   "work_id": "w101",
-   "kind": "speech",
-   "text": "The same reason. Where would we be now if we’d minded the clergyman’s foolishness? Scrubbing floors for one and sixpence a day and nothing to look forward to but the workhouse infirmary."
-  },
-  {
-   "id": "xc0a45e0622",
-   "work_id": "w101",
-   "kind": "speech",
-   "text": "When two people live together--it don’t matter whether theyre father and son or husband and wife or brother and sister--they can’t keep up the polite humbug thats so easy for ten minutes on an afternoon call."
-  },
-  {
    "id": "x7a9ab89a06",
    "work_id": "w101",
    "kind": "speech",
    "text": "Now look here: lets have a treat before lunch. First lets see the church. Everyone has to do that. It’s a regular old thirteenth century church, you know: the gov’nor’s ever so fond of it, because he got up a restoration fund and had it completely rebuilt six years ago."
   },
   {
-   "id": "xd00d1b10ba",
+   "id": "x84cc85e793",
    "work_id": "w101",
    "kind": "speech",
-   "text": "You may have an idea that I’ve flung my money about; but I havn’t: I’m richer today than when I first came into the property. I’ve used my knowledge of the world to invest my money in ways that other men have overlooked; and whatever else I may be, I’m a safe man from the money point of view."
+   "text": "Last night we were perfectly agreed as to your mother and her set. This morning I find you attitudinizing sentimentally with your arm around your parent’s waist."
+  },
+  {
+   "id": "x85e827dc07",
+   "work_id": "w101",
+   "kind": "speech",
+   "text": "Now just think of all the trouble and the explanations it would save if we were to keep the whole thing in the family, so to speak. Ask your mother whether she’d like to have to explain all her affairs to a perfect stranger."
   },
   {
    "id": "x0f6c7a1577",
@@ -41046,16 +41182,16 @@ window.QUIZ_DATA = {
    "text": "You've never allowed me to forget it for a single moment. Every time you've spoken to me, or looked at me, or crossed the room, or passed the window, every time I've heard your step on the stairs, or your voice speaking to the servants, you've accused me."
   },
   {
-   "id": "x710eb942ff",
-   "work_id": "w227",
-   "kind": "speech",
-   "text": "And now the priest tells me, that in order to save one very dear to him, he himself has lately been practising exactly the same course of lying and deception. He came to me for advice. I said, \"You must pay exactly the same penalty that you demanded from your parishioner.\""
-  },
-  {
    "id": "x4aff7a542e",
    "work_id": "w227",
    "kind": "speech",
    "text": "I believe that every sin has its exact physical image. That just as man is the expression of the thought of God, so our own thoughts and desires and aims, both good and bad, have somewhere or the other their exact material counterpart, their embodiment."
+  },
+  {
+   "id": "x36ad4eb9fc",
+   "work_id": "w227",
+   "kind": "speech",
+   "text": "You'll break my heart with your kindness! I don't deserve it! I was a half-bred, starving dog. You took me in, and, like the hound I am, I turned and bit the hand that fed me."
   },
   {
    "id": "x5e1b338296",
@@ -41094,10 +41230,10 @@ window.QUIZ_DATA = {
    "text": "So I did. Do you know when I saw that girl standing there and looking so interesting, I felt I wouldn't mind making a public confession myself--if you thought it would benefit the parish--and if you would allow me to wear a special dress for the occasion?"
   },
   {
-   "id": "x706323de34",
+   "id": "x710eb942ff",
    "work_id": "w227",
    "kind": "speech",
-   "text": "I get up every morning without hope, I drag through the day without hope, I go to this thing and that, to this party, to that reception, to the theatre, to church, to a pigeon-shooting match, to the park, to Ascot, to Henley--here, there, everywhere, all without hope."
+   "text": "And now the priest tells me, that in order to save one very dear to him, he himself has lately been practising exactly the same course of lying and deception. He came to me for advice. I said, \"You must pay exactly the same penalty that you demanded from your parishioner.\""
   },
   {
    "id": "xcc089b750e",
@@ -53015,11 +53151,11 @@ window.QUIZ_DATA = {
    "poem": "Goliath of Gath"
   },
   {
-   "id": "x85ab0a1810",
+   "id": "x2d1c1b2414",
    "work_id": "w300",
    "kind": "verse",
-   "text": "A R I S E, my soul, on wings enraptur'd, rise\nTo praise the monarch of the earth and skies,\nWhose goodness and benificence appear\nAs round its centre moves the rolling year,\nOr when the morning glows with rosy charms,\nOr the sun slumbers in the ocean's arms:\nOf light divine be a rich portion lent\nTo guide my soul, and favour my intend.",
-   "poem": "Thoughts on the Works of Providence"
+   "text": "\"Small is my tribe, but valiant in the fight;\n\"Small is my city, but thy royal right.\"\n\"Then take the promis'd gifts,\" the monarch cry'd,\nConferring riches and the royal bride:\n\"Knit to my soul for ever thou remain\n\"With me, nor quit my regal roof again.\"",
+   "poem": "Goliath of Gath"
   },
   {
    "id": "xb262acbe4a",
@@ -77461,156 +77597,6 @@ window.QUIZ_DATA = {
    "text": "She appeared, indeed, infinitely timorous in all her behaviour: and whether it was from the delicacy of her constitution, or that she was troubled with vapours, as I was afterwards told by one who I found was none of her well-wishers, she changed colour and startled at everything she heard."
   },
   {
-   "id": "x03edc62f65",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "But before I communicate my discoveries, I must acquaint the reader that upon my walking behind the scenes last winter, as I was thinking on something else, I accidentally jostled against a monstrous animal that extremely startled me, and, upon my nearer survey of it, appeared to be a lion rampant."
-  },
-  {
-   "id": "x85e1dd80d0",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "She considers her husband as her steward, and looks upon discretion and good housewifery as little domestic virtues unbecoming a woman of quality. She thinks life lost in her own family, and fancies herself out of the world when she is not in the ring, the playhouse, or the drawing-room."
-  },
-  {
-   "id": "xb603c84bc9",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "It does not want any great measure of sense to see the ridicule of this monstrous practice; but what makes it the more astonishing, it is not the taste of the rabble, but of persons of the greatest politeness, which has established it."
-  },
-  {
-   "id": "xb9f11b0a7f",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "If, besides the accomplishments of being witty and ill- natured, a man is vicious into the bargain, he is one of the most mischievous creatures that can enter into a civil society. His satire will then chiefly fall upon those who ought to be the most exempt from it."
-  },
-  {
-   "id": "xbcf5516189",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "This is the only exception which I shall make to the general rule I have prescribed myself, of attacking multitudes; since every honest man ought to look upon himself as in a natural state of war with the libeller and lampooner, and to annoy them wherever they fall in his way."
-  },
-  {
-   "id": "x4500c409a3",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "With this thought he resolved to travel through this intricate wood, when by degrees he felt a gale of perfumes breathing upon him, that grew stronger and sweeter in proportion as he advanced."
-  },
-  {
-   "id": "x2bd6ea4183",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "When I was last at Oxford I perused one of the whiskers, and was reading the other, but could not go so far in it as I would have done, by reason of the impatience of my friends and fellow-travellers, who all of them pressed to see such a piece of curiosity."
-  },
-  {
-   "id": "x72604ff541",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "The acrostic was probably invented about the same time with the anagram, though it is impossible to decide whether the inventor of the one or the other were the greater blockhead."
-  },
-  {
-   "id": "x3d159cbb23",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "The moderns cannot reach their beauties, but can avoid their imperfections. When the world was furnished with these authors of the first eminence, there grew up another set of writers, who gained themselves a reputation by the remarks which they made on the works of those who preceded them."
-  },
-  {
-   "id": "xd859ff6183",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "This is that natural way of writing, that beautiful simplicity which we so much admire in the compositions of the ancients, and which nobody deviates from but those who want strength of genius to make a thought shine in its own natural beauties."
-  },
-  {
-   "id": "x7336a0daa5",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "Rhetoric was known by her thunderbolt, and Comedy by her mask. After several other figures, Epigram marched up in the rear, who had been posted there at the beginning of the expedition, that he might not revolt to the enemy, whom he was suspected to favour in his heart."
-  },
-  {
-   "id": "x615c305b5b",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "At the time the poem we are now treating of was written, the dissensions of the barons, who were then so many petty princes, ran very high, whether they quarrelled among themselves or with their neighbours, and produced unspeakable calamities to the country."
-  },
-  {
-   "id": "x9bfe5d30f0",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "But of all the descriptive parts of this song, there are none more beautiful than the four following stanzas, which have a great force and spirit in them, and are filled with very natural circumstances."
-  },
-  {
-   "id": "xeda6b1cd78",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "On the side of the living, I saw several persons busy in drawing, colouring, and designing. On the side of the dead painters, I could not discover more than one person at work, who was exceeding slow in his motions, and wonderfully nice in his touches."
-  },
-  {
-   "id": "x6a061d5c19",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "The third artist that I looked over was Fantasque, dressed like a Venetian scaramouch. He had an excellent hand at chimera, and dealt very much in distortions and grimaces. He would sometimes affright himself with the phantoms that flowed from his pencil."
-  },
-  {
-   "id": "xac0e165773",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "We might carry this thought further, and consider a man as on one side, shortening his time by thinking on nothing, or but a few things; so, on the other, as lengthening it, by employing his thoughts on many subjects, or by entertaining a quick and constant succession of ideas."
-  },
-  {
-   "id": "x93813f42c3",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "Their personal friendships and enmities must cease, and the parties they were engaged in be at an end, before their faults or their virtues can have justice done them. When writers have the least opportunity of knowing the truth, they are in the best disposition to tell it."
-  },
-  {
-   "id": "xbec8c2f7d0",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "This is the more remarkable because the want of vowels in our language has been the general complaint of our politest authors, who nevertheless are the men that have made these retrenchments, and consequently very much increased our former scarcity."
-  },
-  {
-   "id": "x06c66bf655",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "Among great geniuses those few draw the admiration of all the world upon them, and stand up as the prodigies of mankind, who, by the mere strength of natural parts, and without any assistance of art or learning, have produced works that were the delight of their own times and the wonder of posterity."
-  },
-  {
-   "id": "x1b6ff4a7db",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "The father, who by this time had pretty well composed himself, burst out again in tears upon hearing that name to which he had been so long disused, and upon receiving this instance of an unparalleled fidelity from one who he thought had several years since given herself up to the possession of another."
-  },
-  {
-   "id": "xe20747068d",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "His manner of life was this: to bear with everybody's humours; to comply with the inclinations and pursuits of those he conversed with; to contradict nobody; never to assume a superiority over others. This is the ready way to gain applause without exciting envy."
-  },
-  {
-   "id": "xd5e063e1b4",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "There is more rhetoric in that one sentence, says he, than in a library of sermons; and indeed, if those sentences were understood by the reader with the same emphasis as they are delivered by the author, we needed not those volumes of instructions, but might be honest by an epitome."
-  },
-  {
-   "id": "x912a959019",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "I must not, however, omit a ploughman, who lived in the further part of the county, and being very lucky in a pair of long lantern jaws, wrung his face into such a hideous grimace that every feature of it appeared under a different distortion."
-  },
-  {
-   "id": "x542878e769",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "Man, considered in himself, is a very helpless and a very wretched being. He is subject every moment to the greatest calamities and misfortunes. He is beset with dangers on all sides, and may become unhappy by numberless casualties which he could not foresee, nor have prevented had he foreseen them."
-  },
-  {
-   "id": "xcaa2a88ad7",
-   "work_id": "w434",
-   "kind": "narration",
-   "text": "There is no doubt but the ear of a foreigner, which is the best judge in this case, would very much disapprove of such innovations, which indeed we do ourselves in some measure, by retaining the old termination in writing, and in all the solemn offices of our religion."
-  },
-  {
    "id": "xf955ee7766",
    "work_id": "w435",
    "kind": "narration",
@@ -83223,6 +83209,1608 @@ window.QUIZ_DATA = {
    "work_id": "w469",
    "kind": "verse",
    "text": "But, to quit badinage, which there isn’t much wit in,\nHalleck’s better, I doubt not, than all he has written;\nIn his verse a clear glimpse you will frequently find,\nIf not of a great, of a fortunate mind,\nWhich contrives to be true to its natural loves\nIn a world of back-offices, ledgers, and stoves."
+  },
+  {
+   "id": "x2c6a193d33",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Remember what our father oft has told us:\nThe ways of Heav'n are dark and intricate,\nPuzzled in mazes, and perplex'd with errors;\nOur understanding traces them in vain,\nLost and bewilder'd in the fruitless search;\nNor sees with how much art the windings run,\nNor where the regular confusion ends."
+  },
+  {
+   "id": "x0161271176",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "While good, and just, and anxious for his friends,\nHe's still severely bent against himself;\nAnd when his fortune sets before him all\nThe pomps and pleasures that his soul can wish,\nHis rigid virtue will accept of none."
+  },
+  {
+   "id": "xc5592e6147",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Believe me, prince, though hard to conquer love,\n'Tis easy to divert and break its force.\nAbsence might cure it, or a second mistress\nLight up another flame, and put out this."
+  },
+  {
+   "id": "x5f0bfb656d",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "I should be grieved, young prince, to think my presence\nUnbent your thoughts, and slacken'd them to arms,\nWhile, warm with slaughter, our victorious foe\nThreatens aloud, and calls you to the field."
+  },
+  {
+   "id": "x0112e62277",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Let not a torrent of impetuous zeal\nTransport thee thus beyond the bounds of reason;\nTrue fortitude is seen in great exploits,\nThat justice warrants, and that wisdom guides;\nAll else is tow'ring phrensy and distraction."
+  },
+  {
+   "id": "x2094391dc5",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "The gods, in bounty, work up storms about us,\nThat give mankind occasion to exert\nTheir hidden strength, and throw out into practice\nVirtues, which shun the day, and lie conceal'd\nIn the smooth seasons and the calms of life."
+  },
+  {
+   "id": "x9a23ec9df1",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Adieu, young prince; I would not hear a word\nShould lessen thee in my esteem. Remember,\nThe hand of fate is over us, and Heav'n\nExacts severity from all our thoughts."
+  },
+  {
+   "id": "x3eee513cb1",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Gods, I could tear my hair to hear you talk!\nHonour's a fine imaginary notion,\nThat draws in raw and inexperienced men\nTo real mischiefs, while they hunt a shadow."
+  },
+  {
+   "id": "xc1a5c6246c",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Honour's a sacred tie, the law of kings,\nThe noble mind's distinguishing perfection,\nThat aids and strengthens Virtue where it meets her,\nAnd imitates her actions where she is not;\nIt ought not to be sported with."
+  },
+  {
+   "id": "x12c8a701de",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "All, all is ready;\nThe factious leaders are our friends, that spread\nMurmurs and discontents among the soldiers;\nThey count their toilsome marches, long fatigues,\nUnusual fastings, and will hear no more\nThis medley of philosophy and war."
+  },
+  {
+   "id": "x2d177a7b72",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Tell her thy brother languishes to death,\nAnd fades away, and withers in his bloom;\nThat he forgets his sleep, and loathes his food;\nThat youth, and health, and war, are joyless to him;\nDescribe his anxious days, and restless nights,\nAnd all the torments that thou see'st me suffer."
+  },
+  {
+   "id": "x64c6110a07",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Fix'd in astonishment, I gaze upon thee,\nLike one just blasted by a stroke from heav'n,\nWho pants for breath and stiffens, yet alive,\nIn dreadful looks, a monument of wrath!"
+  },
+  {
+   "id": "xfb847d4b04",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "What is compassion, when 'tis void of love?\nFool that I was, to choose so cold a friend\nTo urge my cause!--Compassionates my pains!\nPr'ythee what art, what rhet'ric didst thou use\nTo gain this mighty boon?--She pities me!"
+  },
+  {
+   "id": "xfe7c409809",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Who was the first to explore th' untrodden path,\nWhen life was hazarded in ev'ry step?\nOr, fainting in the long laborious march,\nWhen, on the banks of an unlook'd-for stream,\nYou sunk the river with repeated draughts,\nWho was the last of all your host who thirsted?"
+  },
+  {
+   "id": "xd7a5ac610f",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "I hear the sound of feet! They march this way.\nLet us retire, and try if we can drown\nEach softer thought in sense of present danger:\nWhen love once pleads admission to our hearts,\nIn spite of all the virtues we can boast,\nThe woman that deliberates is lost."
+  },
+  {
+   "id": "x600eeff7f0",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Scarce had I left my father, but I met him\nBorne on the shields of his surviving soldiers,\nBreathless and pale, and cover'd o'er with wounds.\nLong, at the head of his few faithful friends,\nHe stood the shock of a whole host of foes,\nTill, obstinately brave, and bent on death,\nOppress'd with multitudes, he greatly fell."
+  },
+  {
+   "id": "xbaa493eff0",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "There, the brave youth, with love of virtue fired,\nWho greatly in his country's cause expired,\nShall know he conquer'd. The firm patriot there,\nWho made the welfare of mankind his care,\nThough still by faction, vice, and fortune crost,\nShall find the gen'rous labour was not lost."
+  },
+  {
+   "id": "x79b1d79a18",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "The good old king, at parting, wrung my hand,\n(His eyes brimful of tears) then sighing cried,\nPr'ythee be careful of my son!----His grief\nSwell'd up so high, he could not utter more."
+  },
+  {
+   "id": "x85f05eda94",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "No; let us rise at once, gird on our swords,\nAnd, at the head of our remaining troops,\nAttack the foe, break through the thick array\nOf his throng'd legions, and charge home upon him.\nPerhaps some arm, more lucky than the rest,\nMay reach his heart, and free the world from bondage."
+  },
+  {
+   "id": "x4219afacf6",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Must one rash word, the infirmity of age,\nThrow down the merit of my better years?\nThis the reward of a whole life of service!--\nCurse on the boy! how steadily he hears me!"
+  },
+  {
+   "id": "x64cc262873",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Has not the vow already pass'd my lips?\nThe gods have heard it, and 'tis seal'd in heav'n.\nMay all the vengeance that was ever pour'd\nOn perjured heads, o'erwhelm me if I break it!"
+  },
+  {
+   "id": "x6d42910710",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Know, villains, when such paltry slaves presume\nTo mix in treason, if the plot succeeds,\nThey're thrown neglected by; but if it fails,\nThey're sure to die like dogs, as you shall do.\nHere, take these factious monsters, drag them forth\nTo sudden death."
+  },
+  {
+   "id": "x2098ff94cd",
+   "work_id": "w470",
+   "kind": "speech",
+   "text": "Welcome, my son! Here lay him down, my friends, Full in my sight, that I may view at leisure The bloody corse, and count those glorious wounds. --How beautiful is death, when earn'd by virtue! Who would not be that youth?"
+  },
+  {
+   "id": "x2f397faf18",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "Farewell, my friends! If there be any of you\nWho dare not trust the victor's clemency,\nKnow there are ships prepared, by my command,\nThat shall convey you to the wish'd-for port.\nIs there aught else, my friends, I can do for you?\nThe conqueror draws near. Once more, farewell!"
+  },
+  {
+   "id": "x7322f33810",
+   "work_id": "w470",
+   "kind": "verse",
+   "text": "How will my bosom swell with anxious joy,\nWhen I behold her struggling in my arms,\nWith glowing beauty, and disorder'd charms,\nWhile fear and anger, with alternate grace,\nPant in her breast, and vary in her face!"
+  },
+  {
+   "id": "x8fb1df6df4",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "That's reasonably enough said, but they regard themselves only in all they act for the deceased, and the poor dead are delivered to my custody, to be embalmed, slashed, cut, and dragged about, not to do them honour, but to satisfy the vanity or interest of their survivors."
+  },
+  {
+   "id": "xbc28764b6a",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "Her chaste reluctant love, her easy observance of all my wayward humours, to which she would accommodate herself with so much ease, I could scarce observe it was a virtue in her; she hid her very patience."
+  },
+  {
+   "id": "xc4906223ba",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "They watch when our minds boil over with joy or grief, to come in upon us. How miserable it is to have one one hates always about one, and when one can't endure one's own reflection upon some actions, who can bear the thoughts of another upon 'em?"
+  },
+  {
+   "id": "x348157c8ec",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "Shall I live at home a stiff, melancholy, poor man of quality, grow uneasy to my acquaintance as well as myself, by fancying I'm slighted where I am not; with all the thousand particularities which attend those whom low fortune and high spirit make malcontents? No!"
+  },
+  {
+   "id": "x322696e392",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "No; you are, my lord, the extraordinary man, who, on the loss of an almost princely fortune, can be master of a temper that makes you the envy, rather than pity, of your more fortunate, not more happy friends."
+  },
+  {
+   "id": "xa465a3c6ef",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "I took care in all my actions, before I discovered the lover, that she should in general have a good opinion of me; and have ever since behaved myself with all the good humour and ease I was able; so that she is now extremely at a loss how to throw me from the familiarity of an acquaintance into the distance of a lover; but I laugh her out of it."
+  },
+  {
+   "id": "xc85770c899",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "No, my lord, only to stare him full in the face after I have received this money, not say a word, but keep my hat on, and walk out. Or perhaps not hear, if any I meet with speak to me, but grow stiff, deaf, and shortsighted to all my old acquaintance, like a sudden rich man as I am."
+  },
+  {
+   "id": "x30ec7738df",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "I mean attending to give notice of your death. I had all your long fit of sickness last winter, at half-a-crown a day, a fellow waiting at your gate to bring me intelligence, but you unfortunately recovered, and I lost my obliging pains for your service."
+  },
+  {
+   "id": "xe95de4cf57",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "That's putting me in my way, fighting's my trade; but you've used all mankind too ill to expect so much service. In short, madam, were you a fool I should not desire to expostulate with you."
+  },
+  {
+   "id": "xf112a125a0",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "But here with us, where you have everywhere pretenders or masters in everything, you can't fall into company wherein you shall not be instructed or diverted."
+  },
+  {
+   "id": "xf30411c55a",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "You see she is not surprised at it, but thinks me gallant in desiring it. Oh, madam! your air! the negligence, the disengagement of your manner! Oh how delicate is your noble nation! I swear there's none but the clumsy Dutch and English would oppose such polite conquerors."
+  },
+  {
+   "id": "xbd291df334",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "The rest are a catalogue of mere names or titles they were born to, an insipid crowd of neither good nor bad; but you are sure these other ladies suspect not in the least that I know of their coming?"
+  },
+  {
+   "id": "x64547dc46e",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "Sure all the world's hypocrisy. Well, I thank my stars, whatsoever sufferings I have, I've none in reputation. I wonder at the men; I could never think her handsome. She has really a good shape and complexion, but no mien; and no woman has the use of her beauty without mien!"
+  },
+  {
+   "id": "xe4e6d1868a",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "If things are acted privately, I know she'll throw us all; there's no middle-way, I must expose her to make a reunion impracticable. Alas, how is honest truth banished the world; when we must watch the seasons and soft avenues to men's hearts, to gain it entrance even for their own good and interest!"
+  },
+  {
+   "id": "xe0d1f524c6",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "No, sir, alas, I can know no satisfaction while she is in jeopardy. Therefore would rather be put in a way to recover her by storming the castle, or other feat of arms, like a true enamoured swain as I am."
+  },
+  {
+   "id": "x8b4d7aa97c",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "You shall, with a detachment of your Company, seize the corpse as it goes out of the house this evening to be interred in the country; 'twill only look like taking the administration upon yourself, and commencing a suit for the estate."
+  },
+  {
+   "id": "xc5e4513084",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "Anything to turn the penny, but I got more by crying pamphlets this year, than by anything I have done a great while. Now I am married into the Company again, I design to cross the seas next year."
+  },
+  {
+   "id": "x25c81dec40",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "Here the woman stands that says it. I never stripped a man 'till I first tried if he could stand on his legs, and, if not, I think 'twas fair plunder, except our adjutant, and he was a puppy, that made my eighth husband run the gauntlet for not turning his toes out."
+  },
+  {
+   "id": "x7a455dd0f3",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "I will not rack myself with the thought, that one I have injured can be so very good--keep me in countenance--tell me he hates my very name, would not assume my title because it descends from me. What's his company?"
+  },
+  {
+   "id": "x9d31fffe02",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "But I swear I wonder how it came up to dress us thus. I protest, when all my equipage is ready, and I move in full pageantry, I shall fancy myself an embassadress from the Commonwealth of Women, the distressed State of Amazonia--to treat for men."
+  },
+  {
+   "id": "x39e563e6d4",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "The insensible is useful upon any occasion where we seemingly neglect and secretly approve, which is our ordinary common case. Now, suppose a coxcomb, dancing, prating, and playing his tricks before me to move me, without pleasure or distaste in my countenance, I look at him, just thus; but----Ha! ha! ha!"
+  },
+  {
+   "id": "xe876d8773c",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "No, really, madam, I have seen such strange fears come into the men's heads, and such strange resolutions into the women's upon the occasion of ladies following a camp, that I thought it more discreet to leave her behind me. My success will naturally touch her as much as if she were here."
+  },
+  {
+   "id": "xcc5b0b43bf",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "I'll know the meaning instantly of these intricacies. 'Tis not your seeming honesty and gravity shall save you from your deserts. My husband's death was sudden. You and the burial fellow were observed very familiar."
+  },
+  {
+   "id": "xebca19f124",
+   "work_id": "w471",
+   "kind": "speech",
+   "text": "No, in your country's cause you shall meet death, While feeble we with minds resigned do wait it. Not but I intend your nuptials as soon as possible, to draw entails and settlements. How necessary such things are, I had like to have been a fatal instance."
+  },
+  {
+   "id": "x4f6c67aa9d",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "He is, indeed, a man of an honest character. He has my good opinion, but love does not always follow that. He is so wise a fellow, always so precisely in the right, so observing and so jealous; he's blameless indeed, but not to be commended."
+  },
+  {
+   "id": "x749369f3ce",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "It has very soon, you see, lost what you valued in it; but I find you and I, sir, have a different sense; for, in my opinion, we enjoy with most pleasure what we attain with least merit. Merit is a claim, and may pretend justly to favour; when without it what's conferred is more unexpected, and therefore more pleasing."
+  },
+  {
+   "id": "x6411d9b8b1",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "As you say, a jealous fellow love! 'tis all mistake--'tis only for himself he has desires; nor cares what the object of his wishes suffers so he himself has satisfaction.--No, he has a gluttony, an hunger for me."
+  },
+  {
+   "id": "x0d1ed3267a",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "He told me he should be very proud of my acquaintance. Indeed, madam, the man was very well spoken, and showed a great deal of respect for me, on your ladyship's account."
+  },
+  {
+   "id": "xc8b04a39ea",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "Have not I, madam, two long years, two ages, with humblest resignation, depended on your smile? and shall I suffer one of yesterday's to treat you, to dance all night with you?"
+  },
+  {
+   "id": "xc435aa825e",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "Of you I am not jealous: 'Tis my own indesert that gives me fears, And tenderness forms dangers where they're not; I doubt and envy all things that approach thee: Not a fond mother of a long-wished-for only child beholds with such kind terrors her infant offspring, as I do her I love."
+  },
+  {
+   "id": "xd16fb0db7e",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "These are the creatures that are born to rule us; who creep, who flatter, and servilely beseech our favour; which obtained, they grow sullen, proud, and insolent; pry into the gift, the manner of bestowing, with all the little arts the ungrateful use to hide, or kill their sense and conscience of a benefit."
+  },
+  {
+   "id": "x9f9987e990",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "But, my dear, I have a request to make to you, and that is that you would write him an assignation this evening in the Park. I'll obey the appointment, and converse with him under that disguise; for the old people will clap up a match before I know anything of the real man."
+  },
+  {
+   "id": "xde06df2dee",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "This she designs for vivacity, and gapes about like a wandering country lady. She pretends to be a remarker, and looks at everybody; but, alas, she wants it here, and knows not that to see, is no more to look, than to go is to walk."
+  },
+  {
+   "id": "xfc64098aa1",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "Yet I am resolved to go to your assignation, if it be but to confront the coxcomb, and laugh at his lie. Such fellows should be made to know themselves, and that they're understood."
+  },
+  {
+   "id": "xcade9c8c36",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "I cannot bear this of my friend; if you go on, sir, at this rate, Tunis or Aleppo are the properest places for you to show your gallantry in; 'twill never be received by any here--I hope she believes me."
+  },
+  {
+   "id": "xbebdf5d143",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "I was ordered to have a strict eye to the door, and let nobody in whatever. I don't care for going up, because she'll see I have made a cap of one of the finest napkins, for which she'll make a plaguy noise."
+  },
+  {
+   "id": "xbb075410e2",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "I am, methinks, however, loth to discover you, because servants must do as they're bid; for I know it was not to see me, but some message from your master you came about."
+  },
+  {
+   "id": "x98e23a3a59",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "\"These accidents in which I have been involved, I should not dare to tell you how alternately joys, raptures, ecstasies, miseries, doubts, and anxieties do attack a breast devoted to you.\""
+  },
+  {
+   "id": "xd64effe456",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "Then strive not to be rationally mad, which you attempt if you think you can at once be at your own command and at another's. Would you be master of yourself and have a mistress?"
+  },
+  {
+   "id": "xf6121bca59",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "I come, I fear, sir, to your acquaintance with some prejudice, because you see me thus in irons. But affliction is the portion of the virtuous and the gallant."
+  },
+  {
+   "id": "x1e2766ac3d",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "He is a follower of the great Raimundus Lullius; the public think to frighten him into their own purposes. But he'll leave the ungrateful world without the secret."
+  },
+  {
+   "id": "xa6d1dd48b9",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "Mankind is infinitely beholden to this noble styptic, that could produce such wonderful effects so suddenly. But though my wound was very slight, I'm weak by the effusion of so much blood."
+  },
+  {
+   "id": "x267e846c57",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "But however I envied that sprightly, ingenuous, native beauty of yours, I see it now so much the figure of your mind that I can conquer, I think I can, any inclination in myself that opposes the happiness of so sincere a friend."
+  },
+  {
+   "id": "x20d50becd3",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "Let her contemplate on the mischief of her vanity. She shall lament till her glass is of our side--till its pretty eyes be all blubbered; its heart must heave and pant with perfect anguish before 'twill feel the sorrow of another's."
+  },
+  {
+   "id": "x817083759c",
+   "work_id": "w472",
+   "kind": "speech",
+   "text": "He stopped me, and, after some questions concerning my message to this house, to which he did not like my answers, he struck me. We fought--I left him dead upon the spot; of which this gentleman is guiltless."
+  },
+  {
+   "id": "x21916d531f",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "I apprehend you; such as stand in assemblies, with an indolent softness and contempt of all around them; who make a figure in public and are scorned in private; I have seen such a one with a pocket glass to see his own face, and an effective perspective to know others."
+  },
+  {
+   "id": "x4b13d24165",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "You know, sir, my character is helping the distressed, which I do freely and without reserve; while others are for distinguishing rigidly on the justice of the occasion, and so lose the grace of the benefit."
+  },
+  {
+   "id": "x48abe9a442",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "How can it, so insensibly to itself, lead us through cares it knows not, through such a wilderness of hopes, fears, joys, sorrows, desires, despairs, ecstasies and torments, with so sweet, yet so anxious vicissitude!"
+  },
+  {
+   "id": "x056217794c",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "He that gave me his character called him a docile dunce, a fellow rather absurd, than a direct fool. When his father's absent, he'll pursue anything he's put upon. But we must not lose time."
+  },
+  {
+   "id": "xe54ee31777",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "He lays me on now and then as if I were one of his hounds. You can't think what a rage he was in this morning because I boggled a little at marrying my own cousin."
+  },
+  {
+   "id": "xfa23c91b2f",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "For, to tell you truly, I took an antipathy to my cousin ever since my father proposed her to me; and since everybody knows I came up to be married, I don't care to go down and look balked."
+  },
+  {
+   "id": "xaaaf35d9bc",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "Since you will run on, then I must needs tell you I am not satisfied in the point of my nativity. Many an infant has been placed in a cottage with obscure parents, till by chance some ancient servant of the family has known it by its marks."
+  },
+  {
+   "id": "xd4a95efe1c",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "For my part I look upon it to be a prodigy, and expect something extraordinary will happen to me before night.--But you have a gross relish of things. What noble descriptions in romances had been lost, if the writers had been persons of your goût?"
+  },
+  {
+   "id": "x1c79af156e",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "I should be loth to be esteemed one of those who think they have a privilege of mixing in all companies, without any business but to bring forth a loud laugh or vain jest."
+  },
+  {
+   "id": "xaa3639b206",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "Art and nature are in a rivalry, or rather a confederacy, to adorn this beauteous park with all the agreeable variety of water, shade, walks, and air. What can be more charming than these flowery lawns?"
+  },
+  {
+   "id": "xcf568cd907",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "You know a lover should sigh in private, and languish whole years before he reveals his passion; he should retire into some solitary grove, and make the woods and wild beasts his confidants. You should have told it to the echo half-a-year before you had discovered it, even to my handmaid."
+  },
+  {
+   "id": "x92658b5035",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "What should next be done in ordinary method of things? You have seen her; the next regular approach is that you cannot subsist a moment without sending forth musical complaints of your misfortune by way of serenade."
+  },
+  {
+   "id": "xdfec76bfbb",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "Gallant enough--no, hang it, I'll wear these I have on; this mode of visage takes mightily. I had three ladies last week came over to my complexion. I think to be a fair woman this fortnight, till I find I'm aped too much--I believe there are an hundred copies of me already."
+  },
+  {
+   "id": "x1c7a7b5c94",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "Give me your hand. Haw! haw! So, so; a little quicker. That's right, haw!--Captain, your brother delivered this spark to me, to be diverted here till he calls for him."
+  },
+  {
+   "id": "xf88aff37e6",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "Look ye, cousin, the old folks resolving to marry us, I thought it would be proper to see how I liked you, as not caring to buy a pig in a poke, for I love to look before I leap."
+  },
+  {
+   "id": "x0dca1885d2",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "Look ye, d'ye see--as I said, since I don't care for you, I would not have you set your heart on me; but if you like anybody else let me know it, and I'll find out a way for us to get rid of one another, and deceive the old folks that would couple us."
+  },
+  {
+   "id": "xef854bb3d6",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "I tell you, she ordered me to bring the painter at this very hour, precisely, to draw her niece; for, to make her picture peculiarly charming, she has now that downcast pretty shame, that warm cheek, glowing with the fear and hope of to-day's fate, with the inviting, coy affection of a bride, all in her face at once."
+  },
+  {
+   "id": "x22bab4dfee",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "I protest to you, madam, my fancy is utterly exhausted with inventing faces for those that sit to me. The first entertainment I generally meet with, are complaints for want of sleep; they never looked so pale in their lives, as when they sit for their pictures."
+  },
+  {
+   "id": "x8473783f04",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "You seem indeed, madam, most inclined to the pensive. The pensive delights also in the fall of waters, pastoral figures, or any rural view suitable to a fair lady who, with a delicate spleen, has retired from the world, as sick of its flattery and admiration."
+  },
+  {
+   "id": "xd5d67e5aa5",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "I think a painter should never be without a good singer, it brightens the features strangely--I profess I'm mightily pleased. I'll but just step in, and give some orders, and be with you presently."
+  },
+  {
+   "id": "x177c21afc9",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "Fortune points out to us this only occasion of our happiness: Love's of celestial origin, and needs no long acquaintance to be manifest. Lovers, like angels, speak by intuition; their souls are in their eyes."
+  },
+  {
+   "id": "xdfc70e4ac5",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "No, they are all softness; their delicious sweetness is inexpressible. Here language fails; let me applaud thy lips, not by the utterance, but by the touch of mine."
+  },
+  {
+   "id": "xe6a5a5f21b",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "You know I have only erred in my intention, nor saw my danger, till, by this honest art, you had shown me what 'tis to venture to the utmost limit of what is lawful. You laid that train, I'm sure, to alarm, not to betray, my innocence."
+  },
+  {
+   "id": "x3403c4209c",
+   "work_id": "w473",
+   "kind": "speech",
+   "text": "Look ye, don't expose yourself, and play some mad country prank to disgrace me before her; I shall be laughed at, because she knows I understand better."
+  },
+  {
+   "id": "x50234d65c3",
+   "work_id": "w473",
+   "kind": "verse",
+   "text": "You've seen th' extremes of the domestic life,\nA son too much confined--too free a wife;\nBy generous bonds you either should restrain,\nAnd only on their inclinations gain;\nWives to obey must love, children revere,\nWhile only slaves are governed by their fear."
+  },
+  {
+   "id": "xd43c9d802e",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "Sir, we servants of single gentlemen are another kind of people than you domestic ordinary drudges that do business; we are raised above you. The pleasures of board-wages, tavern dinners, and many a clear gain; vails, alas! you never heard or dreamt of."
+  },
+  {
+   "id": "x77ed55e27d",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "Lard, one is almost ashamed to pass along the streets! The town is quite empty, and nobody of fashion left in it; and the ordinary people do so stare to see anything, dressed like a woman of condition, as it were on the same floor with them, pass by."
+  },
+  {
+   "id": "xd6d7aa479d",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "As thus: there are hours, you know, when a lady is neither pleased or displeased; neither sick or well; when she lolls or loiters; when she's without desires--from having more of everything than she knows what to do with."
+  },
+  {
+   "id": "x3494e6c4ee",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "If this lady my father urges me to marry should not refuse me, my dilemma is insupportable. But why should I fear it? Is not she in equal distress with me? Has not the letter I have sent her this morning confessed my inclination to another?"
+  },
+  {
+   "id": "xf01d367538",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "The disappointed advocate, finding she had so unexpected a support, on cooler thoughts, descended to a composition, which I, without her knowledge, secretly discharged."
+  },
+  {
+   "id": "xf071f1b57a",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "My tender obligations to my father have laid so inviolable a restraint upon my conduct that, till I have his consent to speak, I am determined, on that subject, to be dumb for ever."
+  },
+  {
+   "id": "x65f7a374a3",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "I'll take this opportunity to visit her; for though the religious vow I have made to my father restrains me from ever marrying without his approbation, yet that confines me not from seeing a virtuous woman that is the pure delight of my eyes and the guiltless joy of my heart."
+  },
+  {
+   "id": "x58895f600e",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "They have usurped an exemption from shame for any baseness, any cruelty towards us. They embrace without love; they make vows without conscience of obligation; they are partners, nay, seducers to the crime, wherein they pretend to be less guilty."
+  },
+  {
+   "id": "x678c979c91",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "I do not know; there's something in that rural cottage of Griselda, her forlorn condition, her poverty, her solitude, her resignation, her innocent slumbers, and that lulling dolce sogno that's sung over her; it had an effect upon me that--in short I never was so well deceived, at any of them."
+  },
+  {
+   "id": "x92afbf277b",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "Dear madam, why so? 'tis but, at best, a better taste in expense. To bestow upon one, whom he may think one of the ornaments of the whole creation, to be conscious, that from his superfluity, an innocent, a virtuous spirit is supported above the temptations and sorrows of life!"
+  },
+  {
+   "id": "x181141dbe8",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "But did you observe any such thing, really? I thought he looked most charmingly graceful! How engaging is modesty in a man, when one knows there is a great mind within. So tender a confusion! and yet, in other respects, so much himself, so collected, so dauntless, so determined!"
+  },
+  {
+   "id": "xbed1e0c8f1",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "This was well done, my dearest; consider, we must strike out some pretty livelihood for ourselves by closing their affairs. It will be nothing for them to give us a little being of our own, some small tenement, out of their large possessions."
+  },
+  {
+   "id": "x6a786661dd",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "No one looks at us with indifference, or acts towards us on the foot of plain dealing; yet, by all I have been heretofore offered to or treated for I have been used with the most agreeable of all abuses--flattery."
+  },
+  {
+   "id": "xfd85d4a441",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "The speaking invitation of her shape, the gathering of herself up, and the indignation you see in the pretty little thing--Now, I am considering her, on this occasion, but as one that is to be pregnant."
+  },
+  {
+   "id": "x6d528ae6ee",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "These lawyers, I am told, are of a different kind; one is what they call a chamber counsel, the other a pleader. The conveyancer is slow, from an imperfection in his speech, and therefore shunned the bar, but extremely passionate and impatient of contradiction."
+  },
+  {
+   "id": "xe120d998b2",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "I put on a serenity while my fellow was present; but I have never been more thoroughly disturbed. This hot man! to write me a challenge, on supposed artificial dealing, when I professed myself his friend! I can live contented without glory; but I cannot suffer shame."
+  },
+  {
+   "id": "xaa26a6adff",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "The time, the place, our long acquaintance, and many other circumstances which affect me on this occasion, oblige me, without farther ceremony or conference, to desire you would not only, as you already have, acknowledge the receipt of my letter, but also comply with the request in it."
+  },
+  {
+   "id": "x125bbe2f51",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "This unknown lady, as I told you, is all the objection I have to him; but, one way or other, he is, or has been, certainly engaged to her. I am therefore resolved, this very afternoon, to visit her. Now from her behaviour, or appearance, I shall soon be let into what I may fear or hope for."
+  },
+  {
+   "id": "x73b423e113",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "I could, any hour of the day, get her to her lover, and would do it--but she, forsooth, will allow no plot to get him; but, if he can come to her, I know she would be glad of it. I must, therefore, do her an acceptable violence, and surprise her into his arms."
+  },
+  {
+   "id": "xefef562e6c",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "What a very odd situation am I in! though I cannot but be diverted at the extravagance of their humours, equally unsuitable to their age--Chin, quotha--I don't believe my passionate lover there knows whether I have one or not."
+  },
+  {
+   "id": "xa2baa5e18b",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "The disputed power of disposing of my own daughter shall be at an end this very night. I'll live no longer in anxiety for a little hussy that hurts my appearance wherever I carry her: and for whose sake I seem to be at all regarded, and that in the best of my days."
+  },
+  {
+   "id": "xe287a078b3",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "What anxiety do I feel for this poor creature! What will be the end of her? Such a languishing unreserved passion for a man that at last must certainly leave or ruin her! and perhaps both!"
+  },
+  {
+   "id": "xe94fd971ef",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "You are the gentleman, I suppose, for whose happy daughter he is designed a husband by his good father, and he has, perhaps, consented to the overture. He was here this morning, dressed beyond his usual plainness--nay, most sumptuously--and he is to be, perhaps, this night a bridegroom."
+  },
+  {
+   "id": "x8abc2771d6",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "Yet then, to find the most charming of mankind, once more to set me free from what I thought the last distress, to load me with his services, his bounties, and his favours; to support my very life in a way that stole, at the same time, my very soul itself from me."
+  },
+  {
+   "id": "x1a23fed289",
+   "work_id": "w474",
+   "kind": "speech",
+   "text": "I hear your mention, sir, of fortune, with pleasure only as it may prove the means to reconcile the best of fathers to my love. Let him be provident, but let me be happy.--My ever-destined, my acknowledged wife!"
+  },
+  {
+   "id": "x6c7ee4836b",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Now may I have, by the reputation of an eunuch, the privileges of one, and be seen in a lady's chamber in a morning as early as her husband; kiss virgins before their parents or lovers; and may be, in short, the passe-partout of the town."
+  },
+  {
+   "id": "x326f49bbcc",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "The usurer, a poor rogue, possessed of mouldy bonds and mortgages; and we they call spendthrifts, are only wealthy, who lay out his money upon daily new purchases of pleasure."
+  },
+  {
+   "id": "xd6d92f3c9c",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "That grave circumspection in marrying a country wife, is like refusing a deceitful pampered Smithfield jade, to go and be cheated by a friend in the country."
+  },
+  {
+   "id": "xe9c055ed3e",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Why, pray, who boasts of any intrigue with me? what lampoon has made my name notorious? what ill women frequent my lodgings? I keep no company with any women of scandalous reputations."
+  },
+  {
+   "id": "xb215ad92e0",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "No, by the universe, madam, he does not rally now; you may believe him. I do assure you, he is the honestest, worthiest, true-hearted gentlemen--a man of such perfect honour, he would say nothing to a lady he does not mean."
+  },
+  {
+   "id": "x90cea5ba3d",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "I must not let 'em kill the gentleman neither, for his kindness to me: I am so far from hating him, that I wish my gallant had his person and understanding."
+  },
+  {
+   "id": "xc2120e285a",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Why, 'tis the men of quality's fault; they never visit women of honour and reputation as they used to do; and have not so much as common civility for ladies of our rank, but use us with the same indifferency and ill-breeding as if we were all married to 'em."
+  },
+  {
+   "id": "x286bc32de0",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "I always thought the contrary, that the winning gamester had most privilege with women; for when you have lost your money to a man, you'll lose anything you have, all you have, they say, and he may use you as he pleases."
+  },
+  {
+   "id": "x3d9febe732",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Still the better for you; for fools are most easily cheated when they themselves are accessories: and he is to be bubbled of his mistress as of his money, the common mistress, by keeping him company."
+  },
+  {
+   "id": "xeb0795e9c2",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Not with the worse stomach for thy absence. Thou art one of those fools that think their attendance at the king's meals as necessary as his physicians, when you are more troublesome to him than his doctors or his dogs."
+  },
+  {
+   "id": "xdeae160923",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Besides, he's thrown away upon her. She'll make no use of her fortune, her blessing, none to a gentleman, for a pure cuckold; for it requires good breeding to be a cuckold."
+  },
+  {
+   "id": "xba51969a63",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "He is an humble, menial friend, such as reconciles the differences of the marriage bed; you know man and wife do not always agree; I design him for that use, therefore would have him well with my wife."
+  },
+  {
+   "id": "x4788d703d8",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Let me then, madam, have my privilege of a banished lover, complaining or railing, and giving you but a farewell reason why, if you cannot condescend to marry me, you should not take that wretch, my rival."
+  },
+  {
+   "id": "xec0c166ac9",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "But what a devil is this honour! 'tis sure a disease in the head, like the megrim or falling-sickness, that always hurries people away to do themselves mischief. Men lose their lives by it; women, what's dearer to 'em, their love, the life of life."
+  },
+  {
+   "id": "x5d783e5563",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Far be it from me, munificent patroness, to delay your marriage; I desire nothing more than to marry you presently, which I might do, if you yourself would; for my noble, good-natured, and thrice generous patron here would not hinder it."
+  },
+  {
+   "id": "x45724b5065",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Why should women have more invention in love than men? It can only be, because they have more desires, more soliciting passions, more lust, and more of the devil."
+  },
+  {
+   "id": "x9db95ef870",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "If we do not cheat women, they'll cheat us, and fraud may be justly used with secret enemies, of which a wife is the most dangerous; and he that has a handsome one to keep, and a frontier town, must provide against treachery, rather than open force."
+  },
+  {
+   "id": "xa000e62154",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Oh women, more impertinent, more cunning, and more mischievous than their monkeys, and to me almost as ugly!--Now is she throwing my things about and rifling all I have; but I'll get into her the back way, and so rifle her for it."
+  },
+  {
+   "id": "xdc98481434",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Pray, however, present my humble service to her, and tell her, I will obey her letter to a tittle, and fulfil her desires, be what they will, or with what difficulty soever I do't; and you shall be no more jealous of me, I warrant her, and you."
+  },
+  {
+   "id": "x9341ae8770",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "But with all my heart, for he may be of use to me hereafter; for though my hunger is now my sauce, and I can fall on heartily without, the time will come, when a rival will be as good sauce for a married man to a wife, as an orange to veal."
+  },
+  {
+   "id": "x320f74ff61",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Did he so?--promise her marriage!--then she shall have no other. Go tell her so; and if she will come and discourse with me a little concerning the means, I will about it immediately."
+  },
+  {
+   "id": "xe68679d9ad",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "You'll believe then a fool may be made jealous now? for that easiness in him that suffers him to be led by a wife, will likewise permit him to be persuaded against her by others."
+  },
+  {
+   "id": "x6ecb3b4604",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "When they are sure of their welcome and freedom; for ceremony in love and eating is as ridiculous as in fighting: falling on briskly is all should be done on those occasions."
+  },
+  {
+   "id": "xe9394f227c",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "O unfortunate woman! A combination against my honour! which most concerns me now, because you share in my disgrace, sir, and it is your censure, which I must now suffer, that troubles me, not theirs."
+  },
+  {
+   "id": "xa937b03e09",
+   "work_id": "w475",
+   "kind": "speech",
+   "text": "Come, brother, your wife is yet innocent, you see; but have a care of too strong an imagination, lest, like an over-concerned timorous gamester, by fancying an unlucky cast, it should come. Women and fortune are truest still to those that trust 'em."
+  },
+  {
+   "id": "xda81a907e2",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "But in having that friend, I have a thousand; for he has the courage of men in despair, yet the diffidency and caution of cowards; the secrecy of the revengeful, and the constancy of martyrs; one fit to advise, to keep a secret, to fight and die for his friend."
+  },
+  {
+   "id": "xb540d0364e",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "And a pox of all vexatious, impertinent lovers! they are still perplexing the world with the tedious narrations of their love-suits, and discourses of their mistresses! You are as troublesome to a poor widow of business, as a young coxcombly rhyming lover."
+  },
+  {
+   "id": "x78b39ef62d",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "I must confess, I think we women as often discover where we love by railing, as men when they lie by their swearing; and the world is but a constant keeping gallant, whom we fail not to quarrel with when anything crosses us, yet cannot part with't for our hearts."
+  },
+  {
+   "id": "xdf40d90d6b",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "For notwithstanding I detest the sight of him, you may like his conversation; and though I would use him scurvily, I will not be rude to you in my own lodging: since he has followed you hither, let him come up, I say."
+  },
+  {
+   "id": "x0f710389bb",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "But as the fool is never more provoking than when he aims at wit, the ill-favoured of our sex are never more nauseous than when they would be beauties, adding to their natural deformity the artificial ugliness of affectation."
+  },
+  {
+   "id": "x779cf6cb5c",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "I say, the lewdest, filthiest thing is his china; nay, I will never forgive the beastly author his china. He has quite taken away the reputation of poor china itself, and sullied the most innocent and pretty furniture of a lady's chamber; insomuch that I was fain to break all my defiled vessels."
+  },
+  {
+   "id": "xc5f559e25e",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "Was it the merit of his fashionable impudence; the briskness of his noise, the wit of his laugh, his judgment, or fancy in his garniture? or was it a well-trimmed glove, or the scent of it, that charmed you?"
+  },
+  {
+   "id": "x4bfaf7ea6e",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "And I'll stay, to revenge on her your quarrel to the sex: for out of love to her jointure, and hatred to business, I would marry her, to make an end of her thousand suits, and my thousand engagements, to the comfort of two unfortunate sort of people, my plaintiffs and her defendants, my creditors and her adversaries."
+  },
+  {
+   "id": "x8a7adc4983",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "Then, sir, because I have nothing to keep me after her death, I am the likelier to take care of her life. And for my being twenty years younger than her, and having a sufficient stock of impudence, I leave it to her whether they will be valid exceptions to me in her widow's law or equity."
+  },
+  {
+   "id": "x0af99cd8c3",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "This, the reverend of the law would have thought the palace or residence of Justice; but, if it be, she lives here with the state of a Turkish emperor, rarely seen; and besieged rather than defended by her numerous black-guard here."
+  },
+  {
+   "id": "xd1876b3e7d",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "Ay, mother; they put me in mind of the unconscionable wooers of widows, who undertake briskly their matrimonial business for their money; but when they have got it once, let who will drudge for them. Therefore have a care of 'em, forsooth."
+  },
+  {
+   "id": "x199942e2e7",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "Where were you, I say, you son of a--an unfortunate woman?--O, major, I'm undone! They are all that concern my estate, my jointure, my husband's deed of gift, my evidences for all my suits now depending! What will become of them?"
+  },
+  {
+   "id": "x8f03126764",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "Therefore, go look out the fellow I saw just now here, that walks with his sword and stockings out at heels, and let him tell you the history of that scar on his cheek, to give you occasion to show yours got in the field at Bloomsbury, not that of Edgehill."
+  },
+  {
+   "id": "x37f8ab2812",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "Gads-precious, you hectoring person you, are you wild? I meant you no hurt, sir: I begin to think, as things go, land-security best, and have for a convenient mortgage, some ten, fifteen or twenty thousand pound by me."
+  },
+  {
+   "id": "xb8bdd3d552",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "That she would rather trust her honour with a dissolute debauched hector, nay worse, with a finical baffled coward, all over loathsome with affectation of the fine gentleman."
+  },
+  {
+   "id": "x09ac58d30b",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "Their love deserves neither thanks, nor blame, for they cannot help it: 'tis all sympathy; therefore, the noisy, the finical, the talkative, the cowardly, and effeminate, have the better of the brave, the reasonable, and man of honour; for they have no more reason in their love, or kindness, than Fortune herself."
+  },
+  {
+   "id": "x5d90d7a9c1",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "Wonder not at it, major. 'Tis often the poor pressed widow's case, to give up her honour to save her jointure; and seem to be a light woman, rather than marry: as some young men, they say, pretend to have the filthy disease, and lose their credit with most women, to avoid the importunities of some."
+  },
+  {
+   "id": "xd7e1beb76f",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "So, I have at once now brought about those two grateful businesses, which all prudent women do together, secured money and pleasure; and now all interruptions of the last are removed. Go, husband, and come up, friend; just the buckets in the well; the absence of one brings the other."
+  },
+  {
+   "id": "xc564266adc",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "Prithee, no more of him: I thought I had satisfied you enough before, that he could never be a rival for you to apprehend. And you need not be more assured of my aversion to him, than by the last testimony of my love to you; which I am ready to give you."
+  },
+  {
+   "id": "xefc9d1d054",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "That you pretend an aversion to all mankind in public, only that their wives and mistresses may not be jealous, and hinder you of their conversation in private."
+  },
+  {
+   "id": "xd1e7eba1dc",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "No disputing, or advice, sir, you have reason to know I am unalterable. Go therefore presently, and write her a note, to inquire if her assignation with you holds; and if not to be at her own house, where else; and be importunate to gain admittance to her to-night."
+  },
+  {
+   "id": "x2d7b6ac48c",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "I would as soon rob my footman of his wages. Besides, 'twere in vain too: for a wench is like a box in an ordinary, receives all people's money easily, but there is no getting, nay, shaking any out again; and he that fills it is sure never to keep the key."
+  },
+  {
+   "id": "x666a9c6b6a",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "I ever thought the man of most wit had been like him of most money, who has no vanity in showing it everywhere, whilst the beggarly pusher of his fortune has all he has about him still only to show."
+  },
+  {
+   "id": "xfe5d745d9b",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "But hark you, sir, I am contented you should hold and enjoy my person by lease or patent, but not by the spiritual patent called a licence; that is, to have the privileges of a husband, without the dominion; that is, Durante beneplacito."
+  },
+  {
+   "id": "x469131fa5b",
+   "work_id": "w476",
+   "kind": "speech",
+   "text": "Prithee, then let the settlement on me be called alimony; and the consideration, our separation. Come; my lawyer, with writings ready drawn, is within, and in haste."
+  },
+  {
+   "id": "x60f001dfb0",
+   "work_id": "w477",
+   "kind": "verse",
+   "text": "Arm your wits then\nSpeedily; there shall want nothing in me,\nEither in behaviour, discourse, or fashion,\nThat shall discredit your intended purpose.\nI will so artfully disguise my wants,\nAnd set so good a courage on my state,\nThat I will be believ’d."
+  },
+  {
+   "id": "x246d9e1ad1",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "I ha’ brought her from her friends, turned back the horses by a slight; not so much as one among her six men, goodly large yeomanly fellows, will she trust with this her purpose: by this light, all unmanned, regardless of her state, neglectful of vain-glorious ceremony, all for my love."
+  },
+  {
+   "id": "x43f1bf7cee",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "My adversary evermore twits me with my nephew, forsooth, my nephew: why may not a virtuous uncle have a dissolute nephew? What though he be a brotheller, a wastethrift, a common surfeiter, and, to conclude, a beggar, must sin in him call up shame in me?"
+  },
+  {
+   "id": "xc9d25e2bb3",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "If I might counsel thee, thou shouldst ne’er trouble thyself further; inquire of him of no more but of me; I’ll fit thee. I grant he has been youthful; but is he not now reclaimed? mark you that, sir: has not your mistress, think you, been wanton in her youth? if men be wags, are there not women wagtails?"
+  },
+  {
+   "id": "xf5b879fedb",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "This falls unhappily that he should bear a grudge to me now, being likely to prove so rich: what is’t, trow, that he makes me a stranger for? Hum,—I hope he has not so much wit to apprehend that I cozened him: he deceives me then."
+  },
+  {
+   "id": "x7e362d7dd4",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "Troth, I confess it, uncle; I was to blame there; but, indeed, my intent was to have clapped it up suddenly, and so have broke forth like a joy to my friends, and a wonder to the world: beside, there’s a trifle of a forty pound matter toward the setting of me forth; my friends should ne’er have known on’t; I meant to make shift for that myself."
+  },
+  {
+   "id": "x96d7db47c2",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "Here, take this chain of gold, and this fair diamond: dog me the widow home to her lodging, and at thy best opportunity fasten ’em both upon her. Nay, I have a reach: I can tell you thou art known what thou art, son, among the right worshipful, all the twelve companies."
+  },
+  {
+   "id": "x05ba576cb3",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "Happy revenge, I hug thee! I have not only the means laid before me, extremely to cross my adversary, and confound the last hopes of his nephew, but thereby to enrich my state, augment my revenues, and build mine own fortunes greater: ha, ha!"
+  },
+  {
+   "id": "x22267d27e8",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "I perceive there’s nothing conjures up wit sooner than poverty, and nothing lays it down sooner than wealth and lechery: this has some savour yet. O that I had the mortgage from mine uncle as sure in possession as these trifles! I would forswear brothel at noonday, and muscadine and eggs at midnight."
+  },
+  {
+   "id": "x8a4846dd7e",
+   "work_id": "w477",
+   "kind": "verse",
+   "text": "Despatch, sweet gentlemen, despatch.—\nI am come, widow, to prove those my words\nNeither of envy sprung nor of false tongues,\nBut such as their deserts and actions\nDo merit and bring forth; all which these gentlemen,\nWell known, and better reputed, will confess."
+  },
+  {
+   "id": "x0c273a4225",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "Niece, sweet niece, prithee, have a care to my house; I leave all to thy discretion. Be content to dream awhile; I’ll have a husband for thee shortly: put that care upon me, wench, for in choosing wives and husbands I am only fortunate; I have that gift given me."
+  },
+  {
+   "id": "x1d2bba21e6",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "I cannot readily tell you, sir: if you please you may go into the kitchen and see yourself, sir; many gentlemen of worship do use to do it, I assure you, sir."
+  },
+  {
+   "id": "xb28820df7f",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "When did I say my prayers? In anno 88, when the great armada was coming; and in anno 89, when the great thundering and lightning was, I prayed heartily then, i’faith, to overthrow Poovies’ new buildings; I kneeled by my great iron chest, I remember."
+  },
+  {
+   "id": "xb1d6a8293d",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "Why, thou base drudge of infortunity, thou kitchen-stuff-drab of beggary, roguery, and cockscombry, thou cavernesed quean of foolery, knavery, and bawdreaminy, I’ll tell thee what, I will not give a louse for thy fortunes."
+  },
+  {
+   "id": "x57bdc0ee41",
+   "work_id": "w477",
+   "kind": "verse",
+   "text": "Ay, had I but seen any such thing perform’d,\nWhy, ’twould have tied my affection, and contain’d\nMe in my first desires: do you think, i’faith,\nThat I could twine such a dry oak as this,\nHad promise in your nephew took effect?"
+  },
+  {
+   "id": "x859f1bdfe2",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "The widow shall perceive now you are not altogether such a beggar as the world reputes you; you can make shift to bring her to three hundred a-year, sir."
+  },
+  {
+   "id": "xf3b0c0ff2f",
+   "work_id": "w477",
+   "kind": "verse",
+   "text": "He has no conscience, faith, would laugh at them;\nThey laugh at one another;\nWho then can be so cruel? troth, not I;\nI rather pity now, than ought envy:\nI do conceive such joy in mine own happiness,\nI have no leisure yet to laugh at their follies.\nThou soul of my estate, I kiss thee!"
+  },
+  {
+   "id": "xa12ff4c7ee",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "I smelt you before: perfumers, of all men, had need carry themselves uprightly; for if they were once knaves, they would be smelt out quickly.—To you, sir? FAL."
+  },
+  {
+   "id": "xd66be7b1f0",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "Happy occasion! pray heaven he be in the right vein now to set his hand to’t, that nothing alter him; grant that all his follies may meet in him at once, to besot him enough! I pray for him, i’faith, and here he comes."
+  },
+  {
+   "id": "xf476e88ee5",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "Hark, I’ll tell thee a trick for that: I have spent five hundred pound in suits in my time, I should be wise; thou’rt now a prisoner; make a release; take’t of my word, whatsoever a man makes as long as he is in durance, ’tis nothing in law, not thus much."
+  },
+  {
+   "id": "xadff5577f1",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "Note but the misery of this usuring slave: here he lies, like a noisome dunghill, full of the poison of his drunken blasphemies; and they to whom he bequeaths all, grudge him the very meat that feeds him, the very pillow that eases him."
+  },
+  {
+   "id": "x18be6b5557",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "I thank your worship for your hot counsel, sir.—Altering but my voice a little, you see he knew me not: you may observe by this, that a drunkard’s memory holds longer in the voice than in the person. But, gentlemen, shall I shew you a sight?"
+  },
+  {
+   "id": "x87291bfa72",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "I am not so weak but I know a knave at first sight: thou inconscionable rascal! thou that goest upon Middlesex juries, and wilt make haste to give up thy verdict because thou wilt not lose thy dinner! Are you answered?"
+  },
+  {
+   "id": "xefb60b3c8f",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "Prithee, shew a little diligence, and overlook the knaves a little; they’ll filch and steal today, and send whole pasties home to their wives: and thou be’st a good niece, do not see me purloined."
+  },
+  {
+   "id": "x98aa520908",
+   "work_id": "w477",
+   "kind": "speech",
+   "text": "Curs’d be all malice! black are the fruits of spite, And poison first their owners. O, my friends, I must embrace shame, to be rid of shame! Conceal’d disgrace prevents a public name."
+  },
+  {
+   "id": "xe02a0771f9",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "Every part of the world shoots up daily into more subtlety; the very spider weaves her cauls with more art and cunning to entrap the fly. The shallow ploughman can distinguish now ’Twixt simple truth and a dissembling brow; Your base mechanic fellow can spy out A weakness in a lord, and learns to flout."
+  },
+  {
+   "id": "x9d8a850773",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "Go, read to her the horrible punishments for itching wantonness, the pains allotted for adultery; tell her her thoughts, her very dreams are answerable, say so; rip up the life of a courtesan, and shew how loathsome ’tis."
+  },
+  {
+   "id": "x2079629cc3",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "And they did, he’d turn over a new leaf with ’em; he would make ’em all weary on’t i’ th’ end. Much fine rumour have I heard of that lord, yet had I never the fortune to set eye upon him: art sure he will alight here, footman? I am afraid thou’rt mistook."
+  },
+  {
+   "id": "xd1b80cfcc7",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "I knew I should have him i’ th’ end: there’s not a lord will miss me, I thank their good honours; ’tis a fortune laid upon me; they can scent out their best entertainment. I have a kind of complimental gift given me above ordinary country knights; and how soon ’tis smelt out!"
+  },
+  {
+   "id": "x681590ddc1",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "Are you advised of that, my lord? has carried many things cleanly. I’ll shew your lordship my will; I keep it above in an outlandish box; the whoreson boy must have all: I love him, yet he shall ne’er find it as long as I live."
+  },
+  {
+   "id": "xf27a5b1429",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "O, the honestest thieves of all come out of Lincolnshire, the kindest-natured gentlemen; they’ll rob a man with conscience; they have a feeling of what they go about, and will steal with tears in their eyes: ah, pitiful gentlemen!"
+  },
+  {
+   "id": "xd0e3e258cb",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "I think so; I would I had lain in my clothes too, footman, so I had ’scaped ’em: I could have but risse like a beggar then, and so I do now, till more money come in; but nothing afflicts me so much, my poor geometrical footman, as that the barbarous villains should lay violence upon my lord."
+  },
+  {
+   "id": "xfd992e125c",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "Forsooth, no; I must pardon ’em: they told me lords’ promises were mortal, and commonly die within half an hour after they are spoken; they were but gristles, and not one amongst a hundred come to any full growth or perfection; and therefore, though I were a lord, I must enter into bond."
+  },
+  {
+   "id": "xe4cec8d309",
+   "work_id": "w478",
+   "kind": "verse",
+   "text": "I will observe her carriage, and watch\nThe slippery revolutions of her eye;\nI’ll lie in wait for every glance she gives,\nAnd poise her words i’ th’ balance of suspect:\nIf she but swag, she’s gone; either on this hand\nOver familiar, or this too neglectful:\nIt does behove her carry herself even."
+  },
+  {
+   "id": "x8cb7a22809",
+   "work_id": "w478",
+   "kind": "verse",
+   "text": "Thrice I’ve had proof of her most constant temper:\nCome I at unawares by stealth upon her,\nI find her circled in with divine writs\nOf heavenly meditations; here and there\nChapters with leaves tuck’d up, which when I see,\nThey either tax pride or adultery."
+  },
+  {
+   "id": "xa58ad9afc7",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "Well, be of good cheer, wench; there’s gold for thee, huh.—Let her want for nothing, master doctor; a poor kinswoman of mine, nature binds me to have a care of her.—There I gulled you, master doctor."
+  },
+  {
+   "id": "xbb967faf76",
+   "work_id": "w478",
+   "kind": "verse",
+   "text": "What do you mean, gentlemen? put up, put up;\nYou see I’m down, and cannot strive with you,\nI’d rule you else; you have me at advantage;\nBut if e’er I live, I will requite it deeply."
+  },
+  {
+   "id": "x78cbf6d780",
+   "work_id": "w478",
+   "kind": "verse",
+   "text": "I’ll listen: now the flesh draws nigh her end,\nAt such a time women exchange their secrets,\nAnd ransack the close corners of their hearts:\nWhat many years have whelm’d, this hour imparts."
+  },
+  {
+   "id": "xfcfadad962",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "And thou shalt see’t quickly, i’faith: nay, ’tis in grain; I warrant it hold colour. Lieutenant, step behind yon hanging: if I mistook not at my entrance, there hangs the lower part of a gentlewoman’s gown, with a mask and a chinclout: bring all this way."
+  },
+  {
+   "id": "xb0f1f2d7b1",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "I should have a couple of locks behind; prithee, lieutenant, find ’em out for me, and wind ’em about my hatband: nay, you shall see, we’ll be in fashion to a hair, and become all with probability: the most musty-visage critic shall not except against me."
+  },
+  {
+   "id": "x0b81d127fd",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "I will be satisfied, although to hazard. What though her husband meet me? I am honest: When men’s intents are wicked, their guilt haunts ’em; But when they’re just, they’re arm’d, and nothing daunts ’em."
+  },
+  {
+   "id": "x0859d0b3a2",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "I perceive by his overworn phrase, and his action toward the middle region still, there has been some saucy nibbling motion; and no doubt the cunning quean waited but for her prey: and I think ’tis better bestowed upon me, for his soul’s health, and his body’s too."
+  },
+  {
+   "id": "x4f2f42a2d5",
+   "work_id": "w478",
+   "kind": "verse",
+   "text": "What knows the lecher, when he clips his whore,\nWhether it be the devil his parts adore?\nThey’re both so like, that, in our natural sense,\nI could discern no change nor difference.\nNo marvel, then, times should so stretch and turn;\nNone for religion, all for pleasure burn."
+  },
+  {
+   "id": "x53af839562",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "Ah, that same peevish honour of hers has undone her and me both, good gentleman! the suitors, the jewels, the jointures, that have been offered her! we had been made women for ever: but what was her fashion? she could not endure the sight of a man, forsooth, but run and hole herself presently."
+  },
+  {
+   "id": "xd328ad58a3",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "The jest will be here; that feast which he makes will, unknown to him, serve fitly for our wedding-dinner: we shall be royally furnished, and get some charges by’t."
+  },
+  {
+   "id": "x90813594e5",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "Here comes thy nephew now upon suspicion, Brought by a constable before thee; his vild Associates with him; But so disguis’d, none knows him but myself. Twice have I set him free from officers’ fangs, And for his sake his fellows: let him look to’t; My conscience will permit but one wink more."
+  },
+  {
+   "id": "x2fda3c0e91",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "Faith, he speaks now e’en as many as he has done; he seems wisest when he gapes and says nothing. Ha, ha! he turns and tells his tale to me like an ass. What have I to do with their riding away? They may ride for me, thou whoreson coxcomb, thou! nay, thou art well enough served, i’faith."
+  },
+  {
+   "id": "x529c441951",
+   "work_id": "w478",
+   "kind": "speech",
+   "text": "Faith, that’s some comfort yet; ha, ha! it was featly carried; troth, I commend their wits; before our faces make us asses, while we sit still and only laugh at ourselves!"
+  },
+  {
+   "id": "x52f7e7f0e6",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "Yes? you are a dull maid a' late; methinks you had need have somewhat to quicken your green sickness—do you weep?—a husband: had not such a piece of flesh been ordained, what had us wives been good for? to make salads, or else cried up and down for samphire."
+  },
+  {
+   "id": "x5c61023be8",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "Pish, stop your words, good knight,—'twill make her blush else,— Which wound too high for the daughters of the freedom. Honour and faithful servant! they are compliments For the worthies of Whitehall or Greenwich; E'en plain, sufficient subsidy-words serve us, sir."
+  },
+  {
+   "id": "x49c4f13699",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "You’ll steal away some man’s daughter: am I near you? Do you turn aside? you gentlemen are mad wags! I wonder things can be so warily carried, And parents blinded so: but they’re serv’d right, That have two eyes and were so dull a' sight."
+  },
+  {
+   "id": "x7181cba20c",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "I would it might not, wife! the\ntediousness\nWill be the most part mine, that understand\nThe blessings I have in thee; so to part,\nThat drives the torment to a knowing heart.\nBut, as thou sayst, we must give way to need,\nAnd live awhile asunder; our desires\nAre both too fruitful for our barren fortunes."
+  },
+  {
+   "id": "xa08bb84383",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "True, lawyers use\nSuch bouts as other men do; and if that\nBe all thy grief, I'll tender her a husband;\nI keep of purpose two or three gulls in pickle\nTo eat such mutton with, and she shall choose one.\nDo but in courtesy, faith, wench, excuse me\nOf this half yard of flesh, in which, I think,\nIt wants a nail or two."
+  },
+  {
+   "id": "xd2f1fe4931",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "I'll go bid gossips presently myself,\nThat’s all the work I'll do; nor need I stir,\nBut that it is my pleasure to walk forth,\nAnd air myself a little: I am tied\nTo nothing in this business; what I do\nIs merely recreation, not constraint."
+  },
+  {
+   "id": "x2312090ab6",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "All veal?\nPox, the worse luck! I promis’d faithfully\nTo send this morning a fat quarter of lamb\nTo a kind gentlewoman in Turnbull Street\nThat longs, and how I'm crost!"
+  },
+  {
+   "id": "xaf4aed09ff",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "Half our gettings\nMust run in sugar-sops and nurses' wages now,\nBesides many a pound of soap and tallow;\nWe’ve need to get loins of mutton still, to save\nSuet to change for candles."
+  },
+  {
+   "id": "xecf40a8766",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "I thank your wisdom, sir, for blinding of us; We’ve good hope to recover our sight shortly: In the meantime I will lock up this baggage As carefully as my gold; she shall see As little sun, if a close room or so Can keep her from the light on’t."
+  },
+  {
+   "id": "x63e82ae741",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "I would not feed My daughter with that spoon for all the world, For fear of colouring her hair; red hair The brethren like not, it consumes them much; ’Tis not the sisters' colour."
+  },
+  {
+   "id": "xe7d21cbb12",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "Now out come all the tassell’d handkerchers,\nThey’re spread abroad between their knees already;\nNow in go the long fingers that are wash’d\nSome thrice a-day in urine; my wife uses it.\nNow we shall have such pocketing: see how\nThey lurch at the lower end!"
+  },
+  {
+   "id": "x1ac808b6d7",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "Mother, you do intreat like a fresh-woman; ’Tis against the laws of the university For any that has answer’d under bachelor To thrust ’mongst married wives."
+  },
+  {
+   "id": "x560f7c1ae9",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "I will deliver you of the wonder straight, brother: By the firm secrecy and kind assistance Of a good wench i' the house, who, made of pity, Weighing the case her own, she’s led through gutters, Strange hidden ways, which none but love could find, Or ha' the heart to venture: I expect her Where you would little think."
+  },
+  {
+   "id": "x32bd668097",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "I hope to see thee, wench, within these few years, Circled with children, pranking up a girl, And putting jewels in her little ears; Fine sport, i’faith!"
+  },
+  {
+   "id": "xd2f7043821",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "Another hundred when my wife is quick;\nThe third when she’s brought a-bed; and the last hundred\nWhen the child cries, for if’t should be still-born,\nIt doth no good, sir."
+  },
+  {
+   "id": "xe415a7f44d",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "By my faith, she’s a good scholar, I see that already; She has the tongues plain; I hold my life sh’as travell’d: What will folks say? there goes the learned couple! Faith, if the truth were known, she hath proceeded."
+  },
+  {
+   "id": "x1e800c6a2b",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "By no means, coz; She’s quite undone then, and you’ll curse the time That e’er you made the match; he’s an arrant whoremaster, Consumes his time and state—— Whom in my knowledge he hath kept this seven years; Nay, coz, another man’s wife too."
+  },
+  {
+   "id": "x55861f607b",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "Besides three chains of pearl and a box of coral.\nMy sister’s gone; let’s look at Trig-stairs for her;\nMy mother’s gone to lay the common stairs\nAt Puddle-wharf; and at the dock below\nStands my poor silly father; run, sweet tutor, run!"
+  },
+  {
+   "id": "x928b448dd6",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "Take you No care for that; if need be, I can send For conquering metal, tutor, ne’er lost day yet, ’Tis but at Westminster; I am acquainted With him that keeps the monuments; I can borrow Harry the Fifth’s sword; it will serve us both To watch with."
+  },
+  {
+   "id": "xf02dfeb2be",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "Not as with you,\nThou loathsome strumpet! Some good, pitying man,\nRemove my sins out of my sight a little;\nI tremble to behold her, she keeps back\nAll comfort while she stays. Is this a time,\nUnconscionable woman, to see thee?"
+  },
+  {
+   "id": "x3a923c079b",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "I wonder what he makes here with his consorts?\nCannot our house be private to ourselves,\nBut we must have such guests? I pray, depart, sirs,\nAnd take your murderer along with you;\nGood he were apprehended ere he go,\nHas kill’d some honest gentleman; send for officers."
+  },
+  {
+   "id": "x18b838a149",
+   "work_id": "w479",
+   "kind": "verse",
+   "text": "Your love comes too late,\nYet timely thanks reward it. What is comfort,\nWhen the poor patient’s heart is past relief?\nIt is no doctor’s art can cure my grief."
+  },
+  {
+   "id": "x0a4bf88782",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "Ay, sir, the gentleman’s brother will have it so; 'Twill be the pitifull’st sight! there is such running, Such rumours, and such throngs, a pair of lovers Had never more spectators, more men’s pities, Or women’s wet eyes."
+  },
+  {
+   "id": "x254d5f2a11",
+   "work_id": "w479",
+   "kind": "speech",
+   "text": "To tell you the full story of this chambermaid, And of her kindness in this business to us, 'Twould ask an hour’s discourse; in brief, ’twas she That wrought it to this purpose cunningly."
+  },
+  {
+   "id": "x7963dad7ed",
+   "work_id": "w480",
+   "kind": "speech",
+   "text": "Gentlewoman, thus much is a debt of courtesy, Which fashionable strangers pay each other At a kind meeting: then there’s more than one Due to the knowledge I have of your nearness; I'm bold to come again, and now salute you By the name of daughter, which may challenge more Than ordinary respect."
+  },
+  {
+   "id": "xdc7e279975",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "Look out her uncle, and you’re sure of her,\nThose two are ne’er asunder; they’ve been heard\nIn argument at midnight; moonshine nights\nAre noondays with them; they walk out their sleeps,\nOr rather at those hours appear like those\nThat walk in ’em, for so they did to me."
+  },
+  {
+   "id": "xef6f02c8ec",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "I've no power to go now, and I should be hang’d;\nFarewell all business; I desire no more\nThan I see yonder: let the goods at key\nLook to themselves; why should I toil my youth out?\nIt is but begging two or three year sooner,\nAnd stay with her continually: is’t a match?"
+  },
+  {
+   "id": "x119f9ff571",
+   "work_id": "w480",
+   "kind": "speech",
+   "text": "I'll go to bed, and leave this deed undone: I am the fondest where I once affect; The carefull’st of their healths and of their ease, forsooth, That I look still but slenderly to mine own: I take a course to pity him so much now, That I've none left for modesty and myself."
+  },
+  {
+   "id": "x1b9734fc7c",
+   "work_id": "w480",
+   "kind": "speech",
+   "text": "What has she done to her, can any tell? ’Tis beyond sorcery this, drugs, or love-powders; Some art that has no name, sure; strange to me Of all the wonders I e’er met withal Throughout my ten years' travels; but I'm thankful for’t."
+  },
+  {
+   "id": "x8ffa70b740",
+   "work_id": "w480",
+   "kind": "speech",
+   "text": "And here comes his sweet son-in-law that shall be; They’re both allied in wit before the marriage; What will they be hereafter, when they’re nearer! Yet they can go no further than the fool; There’s the world’s end in both of ’em."
+  },
+  {
+   "id": "xb29126acd3",
+   "work_id": "w480",
+   "kind": "speech",
+   "text": "Faith, choosing of a wench in a huge farthingale Is like the buying of ware under a great penthouse; What with the deceit of one, And the false light of th' other, mark my speeches, He may have a diseas’d wench in’s bed, And rotten stuff in’s breeches."
+  },
+  {
+   "id": "x76e540511e",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "The more should be her welcome: when is courtesy\nIn better practice than when ’tis employ’d\nIn entertaining strangers? I could chide, i’faith:\nLeave her behind, poor gentlewoman! alone too!\nMake some amends, and send for her betimes, go."
+  },
+  {
+   "id": "x2e297c344e",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "Take warning, I beseech thee; thou seem’st to me\nA creature so compos’d of gentleness,\nAnd delicate meekness—such as bless the faces\nOf figures that are drawn for goddesses,\nAnd make art proud to look upon her work—\nI should be sorry the least force should lay\nAn unkind touch upon thee."
+  },
+  {
+   "id": "x2c72751d1e",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "Come, play the wise wench, and provide for ever;\nLet storms come when they list, they find thee\nshelter’d.\nShould any doubt arise, let nothing trouble thee;\nPut trust in our love for the managing\nOf all to thy heart’s peace: we’ll walk together,\nAnd shew a thankful joy for both our fortunes."
+  },
+  {
+   "id": "x85adbe7974",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "I'll ne’er keep daughter-in-law i' th' house with me\nAgain,if I had an hundred: when read I of any\nThat agreed long together, but she and her mother\nFell out in the first quarter? nay, sometime\nA grudging of a scolding the first week,\nbyrlady!"
+  },
+  {
+   "id": "xc7fb6464d1",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "No more, then; I believe all virtuous in thee,\nWithout an argument; ’twas but thy hard chance\nTo be seen somewhere, there lies all the mischief:\nBut I've devis’d a riddance."
+  },
+  {
+   "id": "x6ea76581ff",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "Take you especial note of such a gentlewoman,\nShe’s here on purpose; I've invited her,\nHer father, and her uncle, to this banquet;\nMark her behaviour well, it does concern you;\nAnd what her good parts are, as far as time\nAnd place can modestly require a knowledge of,\nShall be laid open to your understanding."
+  },
+  {
+   "id": "x354a92e372",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "This is some good yet,\nAnd more than e’er I look’d for; a fine bit\nTo stay a cuckold’s stomach: all preferment\nThat springs from sin and lust it shoots up quickly,\nAs gardeners' crops do in the rotten’st grounds;\nSo is all means rais’d from base prostitution\nEven like a salad growing upon a dunghill."
+  },
+  {
+   "id": "x7b18430773",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "But the less\nThe better practis’d: that soul’s black indeed\nThat cannot commend virtue; but who keeps it?\nTh' extortioner will say to a sick beggar,\nHeaven comfort thee! though he give none himself;\nThis good is common."
+  },
+  {
+   "id": "x6692c2bad9",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "Faith, an ill-favour’d shift, my lord, methinks;\nIf he would take some voyage when he’s married,\nDangerous, or long enough, and scarce be seen\nOnce in nine year together, a wife then\nMight make indifferent shift to be content with him."
+  },
+  {
+   "id": "xe38563b15a",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "Thanks to blessedness!\nYou will do well, I warrant you, fear’t not, sir,\nJoin but your own good will to’t: he’s not wise\nThat loves his pain or sickness, or grows fond\nOf a disease whose property is to vex him,\nAnd spitefully drink his blood up: out upon’t, sir!"
+  },
+  {
+   "id": "x2959ca4105",
+   "work_id": "w480",
+   "kind": "speech",
+   "text": "That’s in the using of a thing; will not any strong bridge fall down in time, if we do nothing but beat at the bottom? a nose of buff would not last always, sir, especially if it came into the camp once."
+  },
+  {
+   "id": "x35fd8e6dda",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "The world was never yet so cold or pitiless,\nBut there was ever still more charity found out\nThan at one proud fool’s door; and ’twere hard, faith,\nIf I could not pass that. Read to thy shame there;\nA cheerful and a beauteous benefactor too,\nAs e’er erected the good works of love."
+  },
+  {
+   "id": "x951b12e8f9",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "He shew’d me her name, sir,\nIn perfum’d paper, her vows, her letter,\nWith an intent to spite me; so his heart said,\nAnd his threats made it good; they were as spiteful\nAs ever malice utter’d, and as dangerous,\nShould his hand follow the copy."
+  },
+  {
+   "id": "xd9c668f9b9",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "Brother of spotless honour, let me weep\nThe first of my repentance in thy bosom,\nAnd shew the blest fruits of a thankful spirit:\nAnd if I e’er keep woman more, unlawfully,\nMay I want penitence at my greatest need!\nAnd wise men know there is no barren place\nThreatens more famine than a dearth in grace."
+  },
+  {
+   "id": "x6455032cc5",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "Here’s a care\nOf reputation and a sister’s fortune\nSweetly rewarded by her! would a silence,\nAs great as that which keeps among the graves,\nHad everlastingly chain’d up her tongue!\nMy love to her has made mine miserable."
+  },
+  {
+   "id": "x38302be8f3",
+   "work_id": "w480",
+   "kind": "speech",
+   "text": "If I miss you, hang me: I love to catch a villain, and your stamp shall go current, I warrant you. But how shall I rise up and let him down too all at one hole? that will be a horrible puzzle. You know I have a part in’t, I play Slander."
+  },
+  {
+   "id": "x128b572db0",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "In troth, my lord, a pretty, pleasing argument,\nAnd fits th' occasion well: envy and slander\nAre things soon rais’d against two faithful lovers;\nBut comfort is, they’re not long unrewarded."
+  },
+  {
+   "id": "x11862bda28",
+   "work_id": "w480",
+   "kind": "verse",
+   "text": "Upon the first night of our nuptial honours\nDestruction play her triumph, and great mischiefs\nMask in expected pleasures! ’tis prodigious!\nThey’re things most fearfully ominous; I like ’em not.—\nRemove these ruin’d bodies from our eyes."
   }
  ]
 };
