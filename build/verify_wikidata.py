@@ -17,7 +17,8 @@ here = pathlib.Path(__file__).parent
 
 works = list(csv.DictReader(open(here / "works.csv", encoding="utf-8")))
 first_id = {w["title"]: w["pg_ids"].split()[0] for w in works}
-all_ids = sorted({i for w in works for i in w["pg_ids"].split()}, key=int)
+# Texts kept in build/sources/ ("file:" IDs) have no Gutenberg ID to look up: no match.
+all_ids = sorted({i for w in works for i in w["pg_ids"].split() if i.isdigit()}, key=int)
 
 query = """
 SELECT ?pg ?work ?workLabel (MIN(YEAR(?pub)) AS ?year) ?authorLabel

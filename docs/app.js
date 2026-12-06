@@ -212,7 +212,11 @@
     els.ansTitle.textContent = work.title;
     els.ansYear.textContent = work.published;
     els.ansNote.textContent = work.note ? ` (${work.note})` : "";
-    els.ansLink.href = `https://www.gutenberg.org/ebooks/${work.gutenberg_ids[0]}`;
+    // Works not on Project Gutenberg have no link: the answer card just leaves it out.
+    const pgId = work.gutenberg_ids[0];
+    els.ansLink.parentElement.hidden = !pgId;
+    if (pgId) els.ansLink.href = `https://www.gutenberg.org/ebooks/${pgId}`;
+    else els.ansLink.removeAttribute("href");
     els.score.textContent = `Score: ${score}`;
     els.next.textContent = index + 1 < round.length ? "Next question" : "See results";
     els.reveal.hidden = false;

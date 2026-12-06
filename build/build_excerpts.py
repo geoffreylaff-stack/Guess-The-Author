@@ -62,6 +62,14 @@ def strip_gutenberg(raw):
     return raw[start.end():end.start()]
 
 
+def source_body(src):
+    """A work's text without Gutenberg's header and licence. src is a Gutenberg ebook ID, or
+    file:NAME for a public-domain text not on Gutenberg, kept in build/sources/NAME."""
+    if src.startswith("file:"):
+        return (here / "sources" / src[5:]).read_text(encoding="utf-8-sig")
+    return strip_gutenberg((here / "cache" / f"pg{src}.txt").read_text(encoding="utf-8-sig"))
+
+
 def cut_body(text, start_marker, end_marker):
     """Find where the author's text begins and ends.
 
@@ -1287,9 +1295,8 @@ def main():
             # Multi-file works give one start marker per file, separated by " || ".
             starts = (w.get("start_marker") or "").split(" || ")
             for k, pg_id in enumerate(w["pg_ids"].split()):
-                raw = (here / "cache" / f"pg{pg_id}.txt").read_text(encoding="utf-8-sig")
                 marker = starts[k] if k < len(starts) else ""
-                text += cut_body(strip_gutenberg(raw), marker, w.get("end_marker")) + "\n\n"
+                text += cut_body(source_body(pg_id), marker, w.get("end_marker")) + "\n\n"
             text = exclude_sections(text, w.get("exclude") or "")
         except ValueError as err:
             errors.append(f"{w['title']}: {err}")
@@ -1297,7 +1304,7 @@ def main():
         if w.get("form") == "play":
             text = cut_play_end(text)
             paras, labels = speech_pieces(text)
-            full = strip_gutenberg((here / "cache" / f"pg{w['pg_ids'].split()[0]}.txt").read_text(encoding="utf-8-sig"))
+            full = source_body(w["pg_ids"].split()[0])
             front = full[:full.find(w["start_marker"])] if w.get("start_marker") else ""
             names = Names(play_names(text, labels, w["title"], a["display_name"], front) | extra)
             found = play_candidates(paras, names)
@@ -1330,7 +1337,8 @@ def main():
         work_id = f"w{n + 1}"
         out_works.append({"id": work_id, "author_id": a["author_id"], "title": w["title"],
                           "published": w["pub_display"], "note": w["pub_note"], "form": w.get("form") or "novel",
-                          "gutenberg_ids": w["pg_ids"].split()})
+                          # Empty for a text not on Gutenberg: the answer card then has no link.
+                          "gutenberg_ids": [i for i in w["pg_ids"].split() if i.isdigit()]})
         records.append({"work": w, "work_id": work_id, "npos": npos, "cands": cands,
                         "chosen": chosen, "poem_of": poem_of, "extra": []})
 
