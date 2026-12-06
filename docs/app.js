@@ -266,10 +266,70 @@
     }
   });
 
+  // --- Updates ----------------------------------------------------------------
+  // A tab left open keeps running the version it loaded. Before each new round, compare
+  // this page's version (stamped into index.html by build/stamp_version.py) with the live
+  // version.json. If the site has changed, load the new page and start the round there.
+  const versionMeta = document.querySelector('meta[name="site-version"]');
+  const PAGE_VERSION = versionMeta ? versionMeta.content : "";
+  const RELOADED_FOR_KEY = "gta-reloaded-for";  // the version last reloaded for (stops loops)
+  const AUTOSTART_KEY = "gta-autostart";
+  const VERSION_TIMEOUT_MS = 3000;
+
+  function sessionGet(key) {
+    try { return sessionStorage.getItem(key); } catch { return null; }
+  }
+  function sessionSet(key, value) {
+    try { sessionStorage.setItem(key, value); return true; } catch { return false; }
+  }
+  function sessionRemove(key) {
+    try { sessionStorage.removeItem(key); } catch { /* storage unavailable */ }
+  }
+
+  // The live version, or null if it cannot be had quickly (offline, opened from disk, slow).
+  function liveVersion() {
+    if (!PAGE_VERSION || location.protocol === "file:" || !window.fetch) return Promise.resolve(null);
+    const ctrl = window.AbortController ? new AbortController() : null;
+    const timer = setTimeout(() => { if (ctrl) ctrl.abort(); }, VERSION_TIMEOUT_MS);
+    const check = fetch(`version.json?t=${Date.now()}`, { cache: "no-store", signal: ctrl ? ctrl.signal : undefined })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => (j && typeof j.version === "string" ? j.version : null))
+      .catch(() => null);
+    // Without AbortController, stop waiting after the timeout all the same.
+    const giveUp = new Promise((resolve) => setTimeout(() => resolve(null), VERSION_TIMEOUT_MS + 100));
+    return Promise.race([check, giveUp]).then((v) => { clearTimeout(timer); return v; });
+  }
+
+  let checking = false;
+  function requestRound() {
+    if (checking) return;
+    checking = true;
+    liveVersion().then((live) => {
+      checking = false;
+      // Reload at most once for a given version, and only if that can be recorded: if the
+      // new page has not reached the server's cache yet, play on rather than reload again.
+      if (live && live !== PAGE_VERSION && sessionGet(RELOADED_FOR_KEY) !== live
+          && sessionSet(RELOADED_FOR_KEY, live) && sessionSet(AUTOSTART_KEY, "1")) {
+        // A new address makes the browser fetch the page afresh rather than reuse a saved copy.
+        location.replace(`${location.pathname}?v=${encodeURIComponent(live)}`);
+        return;
+      }
+      startRound();
+    });
+  }
+
+  // After an update reload: tidy the address and start the round the player asked for.
+  if (/[?&]v=/.test(location.search) && window.history && history.replaceState) {
+    history.replaceState(null, "", location.pathname + location.hash);
+  }
+  const autostart = sessionGet(AUTOSTART_KEY) === "1";
+  sessionRemove(AUTOSTART_KEY);
+
   setRoundSize(roundLength);
-  $("start-btn").addEventListener("click", startRound);
+  $("start-btn").addEventListener("click", requestRound);
   els.next.addEventListener("click", next);
   $("start-over-btn").addEventListener("click", startOver);
   $("summary-start-over-btn").addEventListener("click", startOver);
-  $("again-btn").addEventListener("click", startRound);
+  $("again-btn").addEventListener("click", requestRound);
+  if (autostart) startRound();
 })();

@@ -16,6 +16,27 @@ GitHub Pages serves the site from the `docs/` folder on `main`. In the repositor
 **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/docs`.
 `docs/.nojekyll` tells Pages to serve the files exactly as they are, without running Jekyll.
 
+### Updates and browser caching
+
+GitHub Pages lets browsers reuse a saved copy of each file for 10 minutes
+(`Cache-Control: max-age=600`), and site owners cannot change this. After that, the browser asks
+whether the file has changed, so a visitor who comes back later gets the new version. Two things
+make updates reliable:
+
+- **Fingerprinted links.** `build/stamp_version.py` adds a fingerprint of each file's contents to
+  its link in `index.html` (`app.js?v=fff978444f`). A page therefore always loads the files that
+  were published with it, never a mix of old and new.
+- **An update check for open tabs.** A tab left open keeps running the version it loaded. The
+  script also writes the site version into `index.html` and `docs/version.json`. When a round
+  starts, `app.js` fetches `version.json`, bypassing the cache. If the live version differs, it
+  loads the new page and starts the round there. It reloads at most once per version, and it
+  carries on without reloading if the check fails, takes over 3 seconds, or the site was opened
+  from disk.
+
+`build_excerpts.py` runs the stamp automatically. **After editing any other file in `docs/`, run
+`python3 build/stamp_version.py`** before committing. `python3 build/stamp_version.py --check`
+reports whether `docs/` is stamped up to date.
+
 ## How the quiz data is made
 
 The quiz data (`docs/data/quiz.js`) is generated once, offline, by the scripts in `build/`:
@@ -36,7 +57,8 @@ The quiz data (`docs/data/quiz.js`) is generated once, offline, by the scripts i
 3. **`build_excerpts.py`** strips the Gutenberg header and footer and cuts each text to the
    author's own words, starting at its opening words and skipping introductions by other people,
    contents pages and bundled extra material. It then picks up to 25 excerpts per work, spread
-   evenly through the book or play, and writes `docs/data/quiz.js`.
+   evenly through the book or play, and writes `docs/data/quiz.js`. It then runs
+   `stamp_version.py` (see "Updates and browser caching" above).
 
 ```bash
 cd build
