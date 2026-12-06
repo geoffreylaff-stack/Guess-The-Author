@@ -60,7 +60,7 @@
     start: $("start"), question: $("question"), summary: $("summary"),
     count: $("q-count"), score: $("q-score"), excerpt: $("excerpt"), choices: $("choices"),
     reveal: $("reveal"), verdict: $("verdict"), ansAuthor: $("ans-author"), ansDates: $("ans-dates"),
-    ansTitle: $("ans-title"), ansYear: $("ans-year"), ansNote: $("ans-note"), ansLink: $("ans-link"),
+    ansPoem: $("ans-poem"), ansTitle: $("ans-title"), ansYear: $("ans-year"), ansNote: $("ans-note"), ansLink: $("ans-link"),
     next: $("next-btn"), finalScore: $("final-score"), review: $("review"),
   };
 
@@ -181,6 +181,13 @@
     els.choices.querySelector("button").focus();
   }
 
+  // A poem's own title before the book it comes from: "“Ode to a Nightingale,” in ".
+  function poemPrefix(excerpt) {
+    if (!excerpt.poem) return "";
+    const poem = excerpt.poem.replace(/^["“]|["”]$/g, "");
+    return `“${poem}${/[?!]$/.test(poem) ? "" : ","}” in `;
+  }
+
   function answer(authorId) {
     if (answered) return;
     answered = true;
@@ -189,7 +196,7 @@
     const author = authors.get(work.author_id);
     const right = authorId === author.id;
     if (right) score++;
-    results.push({ right, author, work, chosen: authors.get(authorId) });
+    results.push({ right, author, work, excerpt, chosen: authors.get(authorId) });
 
     for (const btn of els.choices.querySelectorAll("button")) {
       btn.disabled = true;
@@ -201,6 +208,7 @@
     els.verdict.className = "verdict " + (right ? "right" : "wrong");
     els.ansAuthor.textContent = author.name;
     els.ansDates.textContent = lifeDates(author);
+    els.ansPoem.textContent = poemPrefix(excerpt);
     els.ansTitle.textContent = work.title;
     els.ansYear.textContent = work.published;
     els.ansNote.textContent = work.note ? ` (${work.note})` : "";
@@ -227,7 +235,7 @@
       mark.textContent = r.right ? "✓ " : "✗ ";
       const cite = document.createElement("cite");
       cite.textContent = r.work.title;
-      li.append(mark, `${r.author.name}, `, cite, ` (${r.work.published})`);
+      li.append(mark, `${r.author.name}, ${poemPrefix(r.excerpt)}`, cite, ` (${r.work.published})`);
       if (!r.right) li.append(` — you chose ${r.chosen.name}`);
       return li;
     }));

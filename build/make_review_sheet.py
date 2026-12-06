@@ -69,7 +69,7 @@ def main():
         position[e["work_id"]] = position.get(e["work_id"], 0) + 1
         d = decisions.get(e["id"], {})
         rows.append([e["id"], authors[w["author_id"]]["name"], w["title"], position[e["work_id"]],
-                     e["kind"], e["text"], possible_names(e["text"]),
+                     e["kind"] + (f": {e['poem']}" if e.get("poem") else ""), e["text"], possible_names(e["text"]),
                      d.get("decision", ""), d.get("reason", ""), d.get("notes", "")])
     rows.sort(key=lambda r: (r[1], r[2], r[3]))
 
@@ -86,7 +86,8 @@ def main():
         ("Reason (I): when you choose drop, say why. Pick from the list.", False),
         ("Notes (J): optional free text.", False),
         ("Do not edit columns A–G. Column A (ID) links your decision to the excerpt.", False),
-        ("Kind (E): narration or dialogue (novels and stories); verse or speech (plays).", False),
+        ("Kind (E): narration or dialogue (novels, stories, essays); verse or speech (plays); for poetry,", False),
+        ("verse and the title of the poem.", False),
         ("", False),
         ("Possible names (G) lists capitalised words in the middle of a sentence. Most are harmless (places,", False),
         ("titles, exclamations), but check them: a character's name here gives the book away.", False),
@@ -120,7 +121,7 @@ def main():
     ws.append(HEADERS)
     for r in rows:
         ws.append(r)
-    widths = {"A": 13, "B": 20, "C": 24, "D": 4, "E": 10, "F": 90, "G": 18, "H": 10, "I": 20, "J": 28}
+    widths = {"A": 13, "B": 20, "C": 24, "D": 4, "E": 18, "F": 90, "G": 18, "H": 10, "I": 20, "J": 28}
     for col, wdt in widths.items():
         ws.column_dimensions[col].width = wdt
     for c in ws[1]:
@@ -131,7 +132,7 @@ def main():
     for row in ws.iter_rows(min_row=2, max_row=n):
         for c in row:
             c.font = Font(name=FONT, size=10)
-            c.alignment = Alignment(vertical="top", wrap_text=c.column_letter in "FGIJ")
+            c.alignment = Alignment(vertical="top", wrap_text=c.column_letter in "EFGIJ")
             c.border = Border(bottom=THIN)
             if c.column_letter in "HIJ":
                 c.fill = EDIT_FILL
@@ -184,9 +185,9 @@ def main():
     for i, (title, author) in enumerate(seen, start=top + 1):
         pr.cell(row=i, column=1, value=title)
         pr.cell(row=i, column=2, value=author)
-        pr.cell(row=i, column=3, value=f"=COUNTIF(Excerpts!$C$2:$C${n},A{i})")
-        pr.cell(row=i, column=4, value=f'=COUNTIFS(Excerpts!$C$2:$C${n},A{i},Excerpts!$H$2:$H${n},"<>")')
-        pr.cell(row=i, column=5, value=f'=COUNTIFS(Excerpts!$C$2:$C${n},A{i},Excerpts!$H$2:$H${n},"drop")')
+        pr.cell(row=i, column=3, value=f"=COUNTIFS(Excerpts!$C$2:$C${n},A{i},Excerpts!$B$2:$B${n},B{i})")
+        pr.cell(row=i, column=4, value=f'=COUNTIFS(Excerpts!$C$2:$C${n},A{i},Excerpts!$B$2:$B${n},B{i},Excerpts!$H$2:$H${n},"<>")')
+        pr.cell(row=i, column=5, value=f'=COUNTIFS(Excerpts!$C$2:$C${n},A{i},Excerpts!$B$2:$B${n},B{i},Excerpts!$H$2:$H${n},"drop")')
         for j in range(1, 6):
             pr.cell(row=i, column=j).font = Font(name=FONT, size=10)
     for col, wdt in {"A": 38, "B": 26, "C": 10, "D": 10, "E": 10}.items():

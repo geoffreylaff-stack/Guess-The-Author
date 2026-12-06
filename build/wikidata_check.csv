@@ -1,259 +1,343 @@
-author_key,title,pg_ids,pub_display,pub_note,date_status,start_marker,end_marker,form,exclude,wd_item,wd_title,wd_year,wd_author,wd_birth,wd_death
-Defoe,Robinson Crusoe,521,1719,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,
-Defoe,Moll Flanders,370,1722,,agree: wikidata + my list; no serialization known (not individually web-checked),My true name is so well known in the records,,novel,,Q612523,Moll Flanders,1722,Daniel Defoe,1660,1731
-Swift,Gulliver's Travels,829,1726,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,
-Fielding,The History of Tom Jones,6593,1749,,agree: wikidata + my list; no serialization known (not individually web-checked),An author ought to consider himself,,novel,,,,,,,
-Fielding,Joseph Andrews,9611 9609,1742,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,
-Sterne,Tristram Shandy,1079,1759–67,published in nine volumes,verified: web (vols 1–2 1759 [one source Jan 1760] … vol 9 1767),I WISH either my father or my mother,,novel,,Q1164083,"The Life and Opinions of Tristram Shandy, Gentleman",1759,Laurence Sterne,1713,1768
-Goldsmith,The Vicar of Wakefield,2667,1766,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q1196205,The Vicar of Wakefield,1766,Oliver Goldsmith,1728,1774
-Austen,Pride and Prejudice,1342,1813,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q170583,Pride and Prejudice,1813,Jane Austen,1775,1817
-Austen,Emma,158,1815,title page dated 1816,"verified: wikidata + web (published 23 Dec 1815 (one source: 29 Dec), title page 1816)",,,novel,,Q223880,Emma,1815,Jane Austen,1775,1817
-Austen,Persuasion,105,1817,title page dated 1818,"verified: wikidata + web (published 20 Dec 1817 with Northanger Abbey, title page 1818)",,,novel,,Q333179,Persuasion,1817,Jane Austen,1775,1817
-Shelley,Frankenstein,84,1818,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q150827,"Frankenstein; or, The Modern Prometheus",1818,Mary Shelley,1797,1851
-Scott,Ivanhoe,82,1819,title page dated 1820,"verified: web (released Dec 1819, title page 1820)",,,novel,,Q840974,Ivanhoe,1819,Walter Scott,1771,1832
-Dickens,Great Expectations,1400,1861,serialized 1860–61,"verified: wikidata + web (weekly in All the Year Round, Dec 1860–Aug 1861)",,,novel,,Q219552,Great Expectations,1861,Charles Dickens,1812,1870
-Dickens,Bleak House,1023,1853,monthly parts 1852–53,verified: wikidata + web (monthly numbers Mar 1852–Sep 1853),,,novel,,Q883305,Bleak House,1853,Charles Dickens,1812,1870
-Dickens,David Copperfield,766,1850,monthly parts 1849–50,verified: wikidata + web (monthly parts May 1849–Nov 1850),,,novel,,Q189811,David Copperfield,1850,Charles Dickens,1812,1870
-"Brontë, Charlotte",Jane Eyre,1260,1847,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q182961,Jane Eyre,1847,Charlotte Brontë,1816,1855
-"Brontë, Charlotte",Villette,9182,1853,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q2449570,Villette,1853,Charlotte Brontë,1816,1855
-"Brontë, Emily",Wuthering Heights,768,1847,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,
-"Brontë, Anne",The Tenant of Wildfell Hall,969,1848,,agree: wikidata + my list; no serialization known (not individually web-checked),^\s*CHAPTER I\s*$,,novel,,Q44701,The Tenant of Wildfell Hall,1848,Q44520,1820,1849
-"Brontë, Anne",Agnes Grey,767,1847,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q517172,Agnes Grey,1847,Q44520,1820,1849
-Eliot,Middlemarch,145,1872,"issued in eight parts, 1871–72",verified: web (parts Dec 1871–Dec 1872; 4-vol edition late 1872),,,novel,,Q313129,Middlemarch,1871,George Eliot,1819,1880
-Eliot,The Mill on the Floss,6688,1860,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,
-Eliot,Silas Marner,550,1861,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q638327,Silas Marner,1861,George Eliot,1819,1880
-Hardy,Tess of the d'Urbervilles,110,1891,serialized 1891,"verified: wikidata + web (The Graphic, Jul–Dec 1891 (censored version))",On an evening in the latter part of May,,novel,,,,,,,
-Hardy,Far from the Madding Crowd,27,1874,serialized 1874,"verified: wikidata + web (Cornhill, Jan–Dec 1874)",,,novel,,,,,,,
-Hardy,Jude the Obscure,153,1895,title page dated 1896; serialized 1894–95,"verified: web (Osgood McIlvaine 1 Nov 1895, postdated 1896)",The schoolmaster was leaving the village,,novel,,Q1248773,Jude the Obscure,1895,Thomas Hardy,1840,1928
-Gaskell,North and South,4276,1855,serialized 1854–55,verified: web (Chapman & Hall 1855),,,novel,,Q1853142,North and South,1855,Elizabeth Gaskell,1810,1865
-Gaskell,Cranford,394,1853,serialized 1851–53,verified: web (Household Words Dec 1851–May 1853; Chapman & Hall June 1853),,,novel,,Q265100,Cranford,1851,Elizabeth Gaskell,1810,1865
-Trollope,The Warden,619,1855,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,
-Trollope,Barchester Towers,2432,1857,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,
-Thackeray,Vanity Fair,599,1848,monthly parts 1847–48,verified: web (Bradbury & Evans 1848),,,novel,,Q612836,Vanity Fair,1848,William Makepeace Thackeray,1811,1863
-Collins,The Woman in White,583,1860,serialized 1859–60,verified: web + wikidata,This is the story of what a Woman’s patience can endure,,novel,,,,,,,
-Collins,The Moonstone,155,1868,serialized 1868,"verified: wikidata + web (All the Year Round, Jan–Aug 1868; book July 1868)",,,novel,,Q2362563,The Moonstone,1868,Wilkie Collins,1824,1889
-Carroll,Alice's Adventures in Wonderland,11,1865,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q92640,Alice's Adventures in Wonderland,1865,Lewis Carroll,1832,1898
-Carroll,Through the Looking-Glass,12,1871,title page dated 1872,"verified: wikidata + web (published Dec 1871, title page 1872)",,,novel,,Q220331,Through the Looking-Glass,1871,Lewis Carroll,1832,1898
-Stevenson,Treasure Island,120,1883,serialized 1881–82,"verified: wikidata + web (Young Folks, Oct 1881–Jan 1882)","Squire Trelawney, Dr. Livesey, and the rest",,novel,,Q185118,Treasure Island,1883,Robert Louis Stevenson,1850,1894
-Stevenson,Strange Case of Dr Jekyll and Mr Hyde,43,1886,,agree: wikidata + my list; no serialization known (not individually web-checked),Mr. Utterson the lawyer was a man,,novel,,Q217352,Strange Case of Dr Jekyll and Mr Hyde,1886,Robert Louis Stevenson,1850,1894
-Stevenson,Kidnapped,421,1886,serialized 1886,"verified: wikidata + web (Young Folks, May–Jul 1886)",,,novel,,Q2349094,Kidnapped,1886,Robert Louis Stevenson,1850,1894
-Wilde,The Picture of Dorian Gray,174,1891,"first version in a magazine, 1890; this text is the revised 1891 book",verified: text has 1891 Preface + 20 chapters,,,novel,,,,,,,
-Doyle,The Hound of the Baskervilles,2852,1902,serialized 1901–02,"verified: wikidata + web (Strand, Aug 1901–Apr 1902; book 25 Mar 1902)",,,novel,,,,,,,
-Doyle,A Study in Scarlet,244,1888,"first published in Beeton’s Christmas Annual, 1887",verified: web (Beeton's Nov 1887; Ward Lock book 1888),,,novel,,Q223131,A Study in Scarlet,1887,Arthur Conan Doyle,1859,1930
-Stoker,Dracula,345,1897,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q41542,Dracula,1897,Bram Stoker,1847,1912
-Wells,The Time Machine,35,1895,serialized 1895; an earlier version appeared in 1894,verified: wikidata + web (New Review Jan–May 1895; National Observer 1894),The Time Traveller (for so it will be convenient,,novel,,Q627333,The Time Machine,1895,H. G. Wells,1866,1946
-Wells,The War of the Worlds,36,1898,serialized 1897,verified: web (Heinemann 1898),No one would have believed in the last years,,novel,,Q213019,The War of the Worlds,1897,H. G. Wells,1866,1946
-Kipling,Kim,2226,1901,serialized 1900–01,"verified: wikidata + web (McClure's Dec 1900–Oct 1901, Cassell's Jan–Nov 1901)",,,novel,,Q589868,Kim,1901,Q34743,1865,1936
-Kipling,The Jungle Book,236,1894,"stories first published in magazines, 1893–94",verified: wikidata + web (stories in periodicals 1893–94 (incl. St. Nicholas)),Now Rann the Kite brings home the night,,novel,,Q189509,The Jungle Book,1894,Q34743,1865,1936
-Conrad,Heart of Darkness,219,1902,"serialized in Blackwood’s Magazine, 1899",verified: web (Blackwood's Feb–Apr 1899; Youth volume 1902),"The Nellie, a cruising yawl",,novel,,Q129778,Heart of Darkness,1899,Joseph Conrad,1857,1924
-Conrad,Lord Jim,5658,1900,serialized 1899–1900,"verified: wikidata + web (Blackwood's, Oct 1899–Nov 1900)",,,novel,,Q727408,Lord Jim,1900,Joseph Conrad,1857,1924
-Forster,A Room with a View,2641,1908,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q120288,A Room with a View,1908,E. M. Forster,1879,1970
-Forster,Howards End,2891,1910,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q1146642,Howards End,1910,E. M. Forster,1879,1970
-Woolf,Mrs. Dalloway,71865,1925,,agree: wikidata + my list; no serialization known (not individually web-checked),Mrs. Dalloway said she would buy the flowers herself.,,novel,,,,,,,
-Woolf,The Voyage Out,144,1915,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q599198,The Voyage Out,1915,Virginia Woolf,1882,1941
-Joyce,Dubliners,2814,1914,,agree: wikidata + my list; no serialization known (not individually web-checked),There was no hope for him this time,,novel,,Q459592,Dubliners,1914,James Joyce,1882,1941
-Joyce,A Portrait of the Artist as a Young Man,4217,1916,serialized 1914–15,verified: web (Huebsch 29 Dec 1916),,,novel,,Q465360,A Portrait of the Artist as a Young Man,1918,James Joyce,1882,1941
-Lawrence,Sons and Lovers,217,1913,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q80771,Sons and Lovers,1913,D. H. Lawrence,1885,1930
-Lawrence,The Rainbow,28948,1915,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q3288936,The Rainbow,1915,D. H. Lawrence,1885,1930
-Hawthorne,The Scarlet Letter,33,1850,,agree: wikidata + my list; no serialization known (not individually web-checked),A throng of bearded men,,novel,,Q907568,The Scarlet Letter,1850,Nathaniel Hawthorne,1804,1864
-Hawthorne,The House of the Seven Gables,77,1851,,agree: wikidata + my list; no serialization known (not individually web-checked),Halfway down a by-street of one of our New England towns,,novel,,Q1141732,The House of the Seven Gables,1851,Nathaniel Hawthorne,1804,1864
-Melville,Moby-Dick,15,1851,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,
-Melville,Typee,28656,1846,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,
-Twain,Adventures of Huckleberry Finn,76,1884,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q215410,Adventures of Huckleberry Finn,1884,Mark Twain,1835,1910
-Twain,The Adventures of Tom Sawyer,74,1876,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q326914,The Adventures of Tom Sawyer,1876,Mark Twain,1835,1910
-James,The Portrait of a Lady,2833 2834,1881,serialized 1880–81; quoted from James's revised text of 1908,verified: wikidata + web (Macmillan's Oct 1880–Nov 1881; Atlantic Nov 1880–Dec 1881); text checked: Gutenberg #2833/#2834 is the 1908 New York Edition revision (preface present; wording differs from 1881 Boston and London first editions),"Under certain circumstances there are few hours || On the morrow, in the evening, Lord Warburton",,novel,,Q861017,The Portrait of a Lady,1881,Henry James,1843,1916
-James,The Turn of the Screw,42486,1898,serialized 1898,"verified: wikidata + web (Collier's Weekly, Jan–Apr 1898; book Oct 1898)",The story had held us,^\s*COVERING END\s*$,novel,,,,,,,
-Wharton,The Age of Innocence,541,1920,serialized 1920,"verified: wikidata + web (Pictorial Review, Jul–Oct 1920)",On a January evening of the early seventies,,novel,,Q1045464,The Age of Innocence,1920,Edith Wharton,1862,1937
-Wharton,The House of Mirth,284,1905,serialized 1905,"verified: wikidata + web (Scribner's, Jan–Nov 1905; book 14 Oct 1905)",,,novel,,Q6474536,The House of Mirth,1905,Edith Wharton,1862,1937
-Wharton,Ethan Frome,4517,1911,serialized 1911,"verified: wikidata + web (Scribner's, Aug–Oct 1911; book Sep 1911)","I had the story, bit by bit",,novel,,Q5402934,Ethan Frome,1911,Edith Wharton,1862,1937
-Alcott,Little Women,514,1868–69,"Part 1, 1868; Part 2, 1869",verified: web (Roberts Bros Sept 1868 / Apr 1869); Gutenberg text has both parts,,,novel,,Q523076,Little Women,1868,Louisa May Alcott,1832,1888
-Crane,The Red Badge of Courage,73,1895,abridged newspaper serial 1894,verified: web (Appleton Oct 1895),,,novel,,Q1219239,The Red Badge of Courage,1894,Stephen Crane,1871,1900
-London,The Call of the Wild,215,1903,serialized 1903,"verified: wikidata + web (Saturday Evening Post, Jun–Jul 1903)",,,novel,,Q476871,The Call of the Wild,1903,Jack London,1876,1916
-London,White Fang,910,1906,serialized 1906,"verified: wikidata + web (Outing, May–Oct 1906; book Oct 1906)",,,novel,,Q152267,White Fang,1906,Jack London,1876,1916
-Chopin,The Awakening,160,1899,,agree: wikidata + my list; no serialization known (not individually web-checked),^THE AWAKENING\s*$,^BEYOND THE BAYOU\s*$,novel,,Q1567505,The Awakening,1899,Kate Chopin,1850,1904
-Cather,My Ántonia,242,1918,,agree: wikidata + my list; no serialization known (not individually web-checked),Last summer I happened to be crossing the plains,,novel,,Q2776448,My Ántonia,1918,Willa Cather,1873,1947
-Cather,O Pioneers!,24,1913,,agree: wikidata + my list; no serialization known (not individually web-checked),"One January day, thirty years ago",,novel,,Q2008343,O Pioneers!,1913,Willa Cather,1873,1947
-Fitzgerald,The Great Gatsby,64317,1925,,agree: wikidata + my list; no serialization known (not individually web-checked),In my younger and more vulnerable years,,novel,,Q214371,The Great Gatsby,1925,F. Scott Fitzgerald,1896,1940
-Fitzgerald,This Side of Paradise,805,1920,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,Q2581681,This Side of Paradise,1920,F. Scott Fitzgerald,1896,1940
-Shakespeare,Hamlet,1524,1603,First Quarto; written c. 1599–1601,verified: Wikipedia,"Enter Francisco and Barnardo, two sentinels.",,play,,,,,,,
-Shakespeare,Macbeth,1533,1623,First Folio; first performed c. 1606,verified: Wikipedia (article also mentions 1607; shown as c. 1606),Thunder and Lightning. Enter three Witches.,,play,,,,,,,
-Shakespeare,The Tempest,1540,1623,First Folio; written c. 1610–11,verified: Wikipedia,Enter a Shipmaster and a Boatswain severally.,,play,,,,,,,
-Shakespeare,Twelfth Night,1526,1623,"First Folio; written c. 1601–02, first recorded performance 1602",verified: Wikipedia,"Enter Orsino, Duke of Illyria, Curio",,play,,,,,,,
-Marlowe,Doctor Faustus,779,1604,written c. 1592–93,"verified: Wikipedia (performance dates vary: c. 1592 infobox, c. 1594 lead)",CHORUS. Not marching now in fields of Thrasymene,,play,,,,,,,
-Marlowe,The Jew of Malta,901,1633,earliest surviving edition; written c. 1589–90,verified: Wikipedia,BARABAS discovered in his counting-house,,play,,,,,,,
-Jonson,Volpone,4039,1607,first performed 1606,verified: Wikipedia,ENTER VOLPONE AND MOSCA.,,play,,,,,,,
-Jonson,The Alchemist,4081,1612,first performed 1610,verified: Wikipedia,"ENTER FACE, IN A CAPTAIN'S UNIFORM",,play,,,,,,,
-Webster,The Duchess of Malfi,2232,1623,first performed 1613–14,verified: Wikipedia + wikidata,"DELIO.  You are welcome to your country, dear Antonio;",,play,,Q3408612,The Duchess of Malfi,1623,John Webster,1578,1634
-Webster,The White Devil,12915,1612,first performed 1612,verified: Wikipedia,"Enter Count Lodovico, Antonelli, and Gasparo",,play,,,,,,,
-Kyd,The Spanish Tragedy,35330,c. 1592,undated first quarto; written c. 1582–92,verified: Wikipedia (date of writing uncertain),"Enter the GHOST OF ANDREA, and with him REVENGE.",,play,,,,,,,
-Dryden,All for Love,2062,1678,first performed 1677,verified: Wikipedia,"Enter SERAPION, MYRIS, Priests of Isis",,play,,,,,,,
-Congreve,The Way of the World,1292,1700,first performed 1700,verified: Wikipedia (publication year from the article's reference to the 1700 edition); publication confirmed by library catalogues and Christie's (Tonson 1700),MIRABELL _and_ FAINALL _rising from cards_.,,play,,,,,,,
-Congreve,Love for Love,1244,1695,first performed 1695,verified: web (Britannica; library catalogues: Tonson 1695),VALENTINE _in his chamber reading_.,,play,,,,,,,
-Farquhar,The Beaux' Stratagem,21334,1707,first performed 1707,verified: Wikipedia + library catalogues (Lintott 1707),_Enter Boniface running_.,,play,,,,,,,
-Goldsmith,She Stoops to Conquer,383,1773,first performed 1773,verified: Wikipedia + wikidata + library catalogues (Newbery 1773),Enter MRS. HARDCASTLE and MR. HARDCASTLE.,,play,,Q2324782,She Stoops to Conquer,1773,Oliver Goldsmith,1728,1774
-Sheridan,The Rivals,24761,1775,first performed 1775,verified: Wikipedia + Morgan Library (Wilkie 1775),[Enter THOMAS; he crosses the stage; FAG follows,,play,,,,,,,
-Wilde,The Importance of Being Earnest,844,1899,first performed 1895,verified: Wikipedia + library/dealer records (Smithers 1899); one catalogue gives December 1898,Morning-room in Algernon’s flat in Half-Moon Street.,,play,,,,,,,
-Wilde,An Ideal Husband,885,1899,first performed 1895,verified: Wikipedia + wikidata,_The octagon room at Sir Robert Chiltern’s house,,play,,Q1143075,An Ideal Husband,1899,Oscar Wilde,1854,1900
-Wilde,Lady Windermere's Fan,790,1893,first performed 1892,verified: Wikipedia + Gutenberg edition imprint (First Published 1893),_Morning-room of Lord Windermere’s house,,play,,Q1469224,Lady Windermere's Fan,,Oscar Wilde,1854,1900
-Shaw,Arms and the Man,3618,1898,in Plays Pleasant; first performed 1894,"verified: Wikipedia; no source found stating an earlier printing, but none states 1898 was the first either",Night. A lady’s bedchamber in Bulgaria,,play,,,,,,,
-Shaw,Major Barbara,3790,1907,first performed 1905,verified: Wikipedia,It is after dinner on a January night,,play,,Q6738028,Major Barbara,,George Bernard Shaw,1856,1950
-Shaw,Mrs. Warren's Profession,1097,1898,"in Plays Unpleasant; written 1893, first performed privately 1902","verified: Wikipedia + wikidata; Plays Unpleasant (Grant Richards, April 1898) confirmed by Brown University Library exhibit",[Summer afternoon in a cottage garden,,play,,Q955587,Mrs. Warren's Profession,,George Bernard Shaw,1856,1950
-Pinero,The Second Mrs. Tanqueray,40736,1895,first performed 1893,"verified: Wikipedia; publication year from the Gutenberg edition's imprint (Heinemann, first impression 1895)",AUBREY TANQUERAY's _Chambers in the Albany,,play,,,,,,,
-Synge,The Playboy of the Western World,1240,1907,first performed 1907,verified: Wikipedia + Maunsel 1907 title page (archive.org),SCENE: Country public-house or shebeen,,play,,,,,,,
-Synge,Riders to the Sea,994,1905,printed 1903 in Samhain; first performed 1904,"verified: Wikipedia; book 1905 (Elkin Mathews, with The Shadow of the Glen) and Samhain 1903 confirmed by Lady Gregory's Our Irish Theatre, Literary Encyclopedia and dealer listings",An Island off the West of Ireland.,,play,,,,,,,
-Galsworthy,Strife,2908,1909,in Plays; first performed 1909,"verified: Wikipedia + Nobel Prize bibliography (Duckworth 1909, in Plays)",It is noon.  In the Underwoods' dining-room,,play,,,,,,,
-Galsworthy,Justice,2911,1910,first performed 1910,"verified: Encyclopedia.com + Nobel Prize bibliography + Gutenberg edition (Duke of York's, 21 Feb 1910)",The scene is the managing clerk's room,,play,,,,,,,
-Barrie,The Admirable Crichton,3490,1914,first performed 1902,verified: Wikipedia; NEEDS CHECK: 1914 Hodder & Stoughton edition is called the first edition only by dealer listings; not confirmed in a Barrie bibliography,"A moment before the curtain rises, the Hon. Ernest Woolley",,play,,,,,,,
-Barrie,What Every Woman Knows,5654,1918,first performed 1908,"verified: Wikipedia; publication 1918 (Hodder & Stoughton; Scribner's also 1918) from dealer listing, Open Library and Internet Archive scan",James Wylie is about to make a move on the dambrod,,play,,,,,,,
-O'Neill,Beyond the Horizon,58569,1920,first performed 1920,verified: Wikipedia + Project MUSE / first-edition copyright page (Boni & Liveright 1920),_A section of country highway.,,play,,Q68081753,Beyond the Horizon,,,,
-O'Neill,Anna Christie,4025,1922,with The Hairy Ape and The First Man; first performed 1921,verified: Wikipedia; publication 1922 (Boni & Liveright) from eOneill.com bibliography and auction record,"SCENE--""Johnny-The-Priest's"" saloon near South Street",,play,,,,,,,
-Richardson,"Pamela, or Virtue Rewarded",6124,1740,,verified: wikidata; Gutenberg edition does not name its source text (Richardson revised Pamela several times),"I have great trouble, and some comfort",,novel,,Q2048624,"Pamela; or, Virtue Rewarded",1740,Samuel Richardson,1687,1761
-Smollett,The Expedition of Humphry Clinker,2160,1771,,verified: wikidata,The pills are good for nothing,,novel,,Q3203413,The Expedition of Humphry Clinker,1771,Tobias Smollett,1721,1771
-Burney,Evelina,6053,1778,,verified: wikidata,"CAN any thing, my good Sir",,novel,,Q1635110,Evelina,1778,Frances Burney,1752,1840
-Walpole,The Castle of Otranto,696,1764,,verified: wikidata,"Manfred, Prince of Otranto, had one son",,novel,,Q548576,The Castle of Otranto,1764,Horace Walpole,1717,1797
-Radcliffe,The Mysteries of Udolpho,3268,1794,,verified: wikidata,On the pleasant banks of the Garonne,,novel,,Q2600909,The Mysteries of Udolpho,1794,Ann Radcliffe,1764,1823
-Edgeworth,Castle Rackrent,1424,1800,,verified: wikidata,"Having, out of friendship for the family",^\s*GLOSSARY\s*$,novel,,Q5050238,Castle Rackrent,1800,Maria Edgeworth,1768,1849
-Meredith,The Egoist,1684,1879,,verified: wikidata,There was an ominously anxious watch,,novel,,Q7731638,The Egoist,1879,George Meredith,1828,1909
-Gissing,New Grub Street,1709,1891,,verified: wikidata,As the Milvains sat down to breakfast,,novel,,Q29053296,New Grub Street,1891,George Gissing,1857,1903
-Butler,The Way of All Flesh,2084,1903,published after the author's death,verified: wikidata,When I was a small boy at the beginning,,novel,,Q255074,The Way of All Flesh,1903,Samuel Butler,1835,1902
-Braddon,Lady Audley's Secret,8954,1862,serialized 1861–62,"verified: wikidata + web (Robin Goodfellow 1861, Sixpenny Magazine 1862; Tinsley, Oct 1862)","It lay down in a hollow, rich with fine old timber",,novel,,Q2738351,Lady Audley's Secret,1862,Mary Elizabeth Braddon,1835,1915
-Le Fanu,Uncle Silas,14851,1864,serialized 1864,"verified: wikidata + web (Dublin University Magazine, July–Dec 1864; Bentley, Dec 1864)","It was winter--that is, about the second week",,novel,,Q3835925,Uncle Silas,1864,Sheridan Le Fanu,1814,1873
-Haggard,King Solomon's Mines,2166,1885,,verified: wikidata,It is a curious thing that at my age,,novel,,Q1137494,King Solomon's Mines,1885,H. Rider Haggard,1856,1925
-Jerome,Three Men in a Boat,308,1889,,verified: wikidata,There were four of us—George,,novel,,Q955910,Three Men in a Boat,1889,Jerome K. Jerome,1859,1927
-Chesterton,The Man Who Was Thursday,1695,1908,,verified: wikidata,The suburb of Saffron Park lay on the sunset side,,novel,,Q959816,The Man Who Was Thursday,1908,G. K. Chesterton,1874,1936
-Bennett,The Old Wives' Tale,5247,1908,,verified: wikidata,"Those two girls, Constance and Sophia Baines",,novel,,Q7754941,The Old Wives' Tale,1908,Arnold Bennett,1867,1931
-Ford,The Good Soldier,2775,1915,,verified: wikidata,THIS is the saddest story I have ever heard,,novel,,Q767802,The Good Soldier,1915,Ford Madox Ford,1873,1939
-Maugham,Of Human Bondage,351,1915,,verified: wikidata,The day broke gray and dull,,novel,,Q1195793,Of Human Bondage,1915,William Somerset Maugham,1874,1965
-Wodehouse,"Psmith, Journalist",2607,1915,,verified: wikidata,The man in the street would not have known it,,novel,,Q7256098,"Psmith, Journalist",1915,P. G. Wodehouse,1881,1975
-Buchan,The Thirty-Nine Steps,558,1915,serialized 1915,"verified: wikidata + web (All-Story Weekly, June 1915; Blackwood's 1915; book Oct 1915)",I returned from the City about three,,novel,,Q2609365,The Thirty-nine Steps,1915,John Buchan,1875,1940
-Grahame,The Wind in the Willows,289,1908,,"verified: web (Methuen, 8 Oct 1908)",The Mole had been working very hard,,novel,,,,,,,
-Burnett,The Secret Garden,113,1911,serialized 1910–11,"verified: web (American Magazine, Nov 1910–Aug 1911; book 1911)",When Mary Lennox was sent to Misselthwaite,,novel,,,,,,,
-Cooper,The Last of the Mohicans,940,1826,,"verified: web (Carey & Lea, Philadelphia, Feb 1826); wikidata says 1824, which does not match any source found",It was a feature peculiar to the colonial wars,,novel,,Q493574,The Last of the Mohicans,1824,James Fenimore Cooper,1789,1851
-Stowe,Uncle Tom's Cabin,203,1852,serialized 1851–52,"verified: wikidata + web (National Era, June 1851–Apr 1852; Jewett, Mar 1852)",Late in the afternoon of a chilly day in February,,novel,,Q2222,Uncle Tom's Cabin,1852,Harriet Beecher Stowe,1811,1896
-Howells,The Rise of Silas Lapham,154,1885,serialized 1884–85,"verified: wikidata + web (Century, 1884–85; sources differ on the months)",WHEN Bartley Hubbard went to interview,,novel,,Q7760892,The Rise of Silas Lapham,1885,William Dean Howells,1837,1920
-Dreiser,Sister Carrie,233,1900,,"verified: web (Doubleday, Page, Nov 1900)",When Caroline Meeber boarded the afternoon train,,novel,,,,,,,
-Norris,McTeague,165,1899,,verified: wikidata,"It was Sunday, and, according to his custom",,novel,,Q11772710,McTeague,1899,Frank Norris,1870,1902
-Sinclair,The Jungle,140,1906,serialized 1905,"verified: web (Appeal to Reason, Feb–Nov 1905; Doubleday, Feb 1906); wikidata gives the serial year 1905",It was four o’clock when the ceremony was over,,novel,,Q260205,The Jungle,1905,Upton Sinclair,1878,1968
-Lewis,Main Street,543,1920,,verified: wikidata,ON a hill by the Mississippi,,novel,,Q6736091,Main Street,1920,Sinclair Lewis,1885,1951
-Tarkington,The Magnificent Ambersons,8867,1918,,verified: wikidata,Major Amberson had “made a fortune”,,novel,,Q5239187,The Magnificent Ambersons,1918,Booth Tarkington,1869,1946
-Glasgow,Barren Ground,66191,1925,,"verified: web (Doubleday, Page, 1925)",A girl in an orange-coloured shawl stood,,novel,,,,,,,
-Chesnutt,The Marrow of Tradition,11228,1901,,"verified: web (Houghton Mifflin, Oct 1901)","""Stay here beside her, major.",,novel,,,,,,,
-Dunbar,The Sport of the Gods,17854,1902,"first printed in a magazine, 1901","verified: wikidata + web (Lippincott's, May 1901, one source; Dodd, Mead 1902)",Fiction has said so much in regret,,novel,,Q7766020,The Sport of the Gods,1902,Paul Laurence Dunbar,1872,1906
-Hemingway,The Sun Also Rises,67138,1926,,verified: wikidata,Robert Cohn was once middleweight,^\s*THE END\s*$,novel,,Q501351,The Sun Also Rises,1926,Ernest Hemingway,1899,1961
-Faulkner,The Sound and the Fury,75170,1929,,"verified: web (Cape & Smith, 7 Oct 1929)","Through the fence, between the curling flower spaces",Transcriber,novel,,,,,,,
-Hammett,The Maltese Falcon,77600,1930,serialized 1929–30,"verified: web (Black Mask, Sept 1929–Jan 1930; Knopf, Feb 1930); wikidata gives the serial year 1929",SAMUEL SPADE’S jaw was long and bony,^\s*THE END\s*$,novel,,Q870551,The Maltese Falcon,1929,Dashiell Hammett,1894,1961
-Toomer,Cane,60093,1923,,verified: wikidata,"Men had always wanted her, this Karintha",Transcriber,novel,,Q3655399,Cane,1923,Jean Toomer,1894,1967
-Poe,The Fall of the House of Usher,932,1840,"first printed in a magazine, 1839","verified: web (Burton's Gentleman's Magazine, Sept 1839; collected in Tales of the Grotesque and Arabesque, dated 1840)","During the whole of a dull, dark, and soundless day",^\* Watson,novel,,,,,,,
-O. Henry,The Four Million,2776,1906,,"verified: web (McClure, Phillips, Apr 1906)","Tobin and me, the two of us",,novel,,,,,,,
-Bierce,Can Such Things Be?,4366,1893,"first edition 1893; quoted from the revised collected edition of 1909, whose contents differ",verified: web (Cassell 1893); Gutenberg text is the 1918 Boni & Liveright reprint of the Neale edition copyrighted 1909,For by death is wrought greater change,^\s*FOOTNOTES\s*$,novel,,,,,,,
-Saki,The Chronicles of Clovis,3688,1911,,"verified: web (John Lane, Oct 1911)","""All hunting stories are the same,"" said Clovis",^\s*ACKNOWLEDGEMENT\s*$,novel,,,,,,,
-Mansfield,"The Garden Party, and Other Stories",1429,1922,,"verified: web (Constable, 1922)",Very early morning. The sun was not yet risen,,novel,,Q7735828,The Garden Party,,Katherine Mansfield,1888,1923
-Jewett,The Country of the Pointed Firs,367,1896,serialized 1896,"verified: wikidata + web (Atlantic Monthly, 1896; Houghton Mifflin, Nov 1896)",THERE WAS SOMETHING about the coast town,,novel,,Q7727811,The Country of the Pointed Firs,1896,Sarah Orne Jewett,1849,1909
-Gilman,The Yellow Wallpaper,1952,1899,"first printed in a magazine, 1892","verified: web (New England Magazine, 1892, month uncertain; Small, Maynard, 1899)",It is very seldom that mere ordinary people,,novel,,,,,,,
-Anderson,"Winesburg, Ohio",416,1919,,verified: wikidata,"The writer, an old man with a white mustache",,novel,,Q10958564,"Winesburg, Ohio",1919,Sherwood Anderson,1876,1941
-Irving,"The Sketch Book of Geoffrey Crayon, Gent.",2048,1820,"issued in parts, 1819–20; quoted from Irving's revised edition of 1848","verified: web (seven parts, June 1819–Sept 1820); text checked: Gutenberg #2048 has the Preface to the Revised Edition and the two essays added in 1848",I was always fond of visiting new scenes,,novel,,,,,,,
-Schreiner,The Story of an African Farm,1441,1883,,verified: wikidata,The full African moon poured down,,novel,,Q7766827,The Story of an African Farm,1883,Olive Schreiner,1855,1920
-Franklin,My Brilliant Career,11620,1901,,verified: wikidata,"“Boo, hoo! Ow, ow; Oh! oh!",,novel,,Q1249439,My Brilliant Career,1901,Miles Franklin,1879,1954
-Montgomery,Anne of Green Gables,45,1908,,verified: wikidata,MRS. Rachel Lynde lived just where,,novel,,Q565911,Anne of Green Gables,1908,Lucy Maud Montgomery,1874,1942
-Leacock,Sunshine Sketches of a Little Town,3533,1912,,verified: wikidata,I don't know whether you know Mariposa,,novel,,Q7641568,Sunshine Sketches of a Little Town,1912,Stephen Leacock,1869,1944
-Centlivre,The Busie Body,16740,1709,first performed 1709,"verified: web (Drury Lane, 12 May 1709; printed for Lintott, 1709); Gutenberg text is the Augustan Reprint Society facsimile of the 1709 edition",ACT I. SCENE _The Park_.,^\s*FINIS\s*$,play,,,,,,,
-Granville-Barker,Waste,15788,1909,"privately performed 1907; this is the original text, not the 1926 revision","verified: web (Stage Society, Nov 1907; revised 1926); text checked: title page reads Sidgwick & Jackson, MCMIX","At Shapters, GEORGE FARRANT'S house",,play,,,,,,,
-Fitch,The Climbers,16635,1905,first performed 1901,"verified: web (Bijou Theatre, 21 Jan 1901; Macmillan scan reads 'Published December, 1905'); Gutenberg text is a Samuel French reprint, copyright 1905 Little, Brown","_A drawing-room at the Hunters', handsomely",,play,,,,,,,
-Jones,Dolly Reforming Herself,27271,1910,first performed 1908,"verified: Haymarket, 3 Nov 1908 (cast list in the text); publication year from the text's copyright line, 1910",SCENE: _Drawing-room at_ HARRY TELFER'S,^\s*Page \d+: ,play,,,,,,,
-Gilbert,H.M.S. Pinafore,808,1878,first performed 1878,"partly verified: premiere 25 May 1878 (web); an 1878 libretto printing is a cataloguer's estimate (Morgan Library, '[1878?]'). Gutenberg #808 does not name its source edition",SCENE—Quarter-deck of H.M.S. Pinafore. Sailors,^IOLANTHE\s*$,play,,,,,,,
-Swift,A Tale of a Tub,4737,1704,,verified: wikidata,I HERE present your Highness,^THE HISTORY OF MARTIN\.,novel,,Q2353123,A Tale of a Tub,1704,Jonathan Swift,1667,1745
-Sterne,A Sentimental Journey,804,1768,,verified: wikidata,"THEY order, said I, this matter better in France",^\s+THE END,novel,,Q768792,A Sentimental Journey Through France and Italy,1768,Laurence Sterne,1713,1768
-Shelley,The Last Man,18247,1826,,verified: wikidata,I visited Naples in the year 1818,^\s*THE END\.,novel,,Q2323961,The Last Man,1826,Mary Shelley,1797,1851
-Scott,Waverley,5998,1814,,verified: wikidata,The title of this work has not been chosen without,^\s*NOTES—Volume I\.,novel,,Q678251,Waverley,1814,Walter Scott,1771,1832
-Thackeray,The History of Henry Esmond,2511,1852,,verified: wikidata,"The estate of Castlewood, in Virginia, which was given",,novel,,Q3203517,The History of Henry Esmond,1852,William Makepeace Thackeray,1811,1863
-Stoker,The Snake's Pass,68966,1890,,verified: wikidata,Between two great mountains of grey and green,^\s*\[Colophon\],novel,,Q7764969,The Snake's Pass,1890,Bram Stoker,1847,1912
-Alcott,Little Men,2788,1871,,"verified: web (Roberts Brothers 1871; LoC, HathiTrust)","Please, sir, is this Plumfield?",,novel,,,,,,,
-Crane,Maggie: A Girl of the Streets,447,1893,quoted from Crane's revised text of 1896,"verified: web (1893 private printing; 1896 Appleton revision deletes the 'torn and greasy garments' paragraph, which this text lacks)",A very little boy stood upon a heap of gravel,,novel,,,,,,,
-Chopin,Bayou Folk,46650,1894,,"verified: web (Houghton, Mifflin 1894; DocSouth)",One agreeable afternoon in late autumn two young men,,novel,,,,,,,
-Farquhar,The Recruiting Officer,37012,1706,first performed 1706,"verified: web (Drury Lane premiere 8 Apr 1706, London Stage Database; Lintott 1706 edition)",Drum beats the Grenadier's March,^\s*THE END\.,play,,,,,,,
-Sheridan,The Critic,7108,1781,first performed 1779,"verified: Britannica (produced 1779, published 1781)",SCENE I.--_A Room in_ DANGLE's _House_.,,play,,,,,,,
-Pinero,Trelawny of the 'Wells',47561,1898,first performed 1898,"partly verified: premiere Jan 1898 (Court Theatre); earliest printing dated 1898 in some catalogues (Heinemann; Dramatic Publishing Co.), 1899 in others; the Gutenberg edition is dated 1899",The scene represents a sitting room on the first floor of a respectable,^\s*THE END\.,play,,,,,,,
-Richardson,Clarissa,9296 9798 9881 10462 10799 11364 11889 12180 12398,1748,"published in instalments, 1747–48","verified: web (seven volumes, Dec 1747–Dec 1748; Britannica)","I am extremely concerned, my dearest friend, for the disturbances || My heart fluttered with the hope and the fear of seeing my mother || I write, because you enjoin me to do so. Love you still! || At length, my dearest Miss Howe, I am in London, and in my new lodgings. || Just returned from an airing with my charmer || No rest, says a text that I once heard preached upon || I write, my dearest creature, I cannot but write, to express my concern || I can write but just now a few lines. || The lady is still alive.",^POSTSCRIPT\s+REFERRED TO IN THE PREFACE|^\s*END OF VOL,novel,,,,,,,
-Smollett,Roderick Random,4085,1748,,verified: wikidata,I was born in the northern part of this united kingdom,,novel,,Q7712626,The Adventures of Roderick Random,1748,Tobias Smollett,1721,1771
-Burney,Cecilia,6346 7146 7152,1782,,verified: web (July 1782; Wikipedia),"Peace to the spirits of my honoured parents || Unable to relieve herself from this perplexity, Cecilia || Scarce less unhappy in her decision",,novel,,,,,,,
-Walpole,Hieroglyphic Tales,14098,1785,privately printed; published 1798,"verified: web (Strawberry Hill, T. Kirgate 1785; Works vol. IV, 1798)",As the invaluable present I am making to the world,^\s*FINIS\.,novel,,,,,,,
-Radcliffe,The Romance of the Forest,64701,1791,,verified: web (Hookham and Carpenter 1791),When once sordid interest seizes on the heart,,novel,,,,,,,
-Edgeworth,The Absentee,1473,1812,,verified: wikidata,Are you to be at Lady Clonbrony's gala next week?,,novel,,Q7712149,The Absentee,1812,Maria Edgeworth,1768,1849
-Meredith,The Ordeal of Richard Feverel,4412,1859,quoted from a later text; Meredith condensed the opening chapters in 1878,verified: web (1859 first edition; 1878 Kegan Paul revision per ODNB as quoted by Type & Forme); Gutenberg text is a 1905 printing,Some years ago a book was published under the title of,^\s*THE END,novel,,,,,,,
-Gissing,The Odd Women,4313,1893,,verified: wikidata,"So to-morrow, Alice,",,novel,,Q7754692,The Odd Women,1893,George Gissing,1857,1903
-Butler,Erewhon,1906,1872,quoted from Butler's revised and enlarged text of 1901,verified: wikidata + web (revised-edition preface dated 1901),"If the reader will excuse me, I will say nothing of my antecedents",,novel,,Q1350048,Erewhon,1872,Samuel Butler,1835,1902
-Braddon,Aurora Floyd,48020 48021 48022,1863,serialized 1862–63,verified: web (Temple Bar Jan 1862–Jan 1863; Tinsley 1863),"Faint streaks of crimson glimmer here and there amidst the rich || Talbot Bulstrode yielded at last to John's repeated invitations || Mr. William Dork, the constable, reached Doncaster",,novel,,,,,,,
-Le Fanu,Carmilla,10007,1872,,verified: wikidata,Upon a paper attached to the Narrative which follows,^Other books by J\. Sheridan LeFanu,novel,,Q1043792,Carmilla,1872,Sheridan Le Fanu,1814,1873
-Haggard,She,3155,1887,,verified: wikidata,In giving to the world the record of what,,novel,,Q640513,She: A History of Adventure,1887,H. Rider Haggard,1856,1925
-Jerome,Three Men on the Bummel,2183,1900,,verified: wikidata,"""What we want,"" said Harris, ""is a change.""",,novel,,Q948984,Three Men on the Bummel,1900,Jerome K. Jerome,1859,1927
-Chesterton,The Innocence of Father Brown,204,1911,,verified: web (Cassell 1911; Spectator review Aug 1911),Between the silver ribbon of morning,,novel,,,,,,,
-Bennett,Clayhanger,21249,1910,,verified: wikidata,Edwin Clayhanger stood on the steep-sloping,,novel,,Q2503198,The Clayhanger Family,1910,Arnold Bennett,1867,1931
-Ford,Some Do Not...,64248,1924,,verified: wikidata,The two young men--they were of the English public official class--sat,^\s*THE END,novel,,Q7559385,Some Do Not …,1924,Ford Madox Ford,1873,1939
-Maugham,The Moon and Sixpence,222,1919,,verified: wikidata,I confess that when first I made acquaintance with Charles Strickland,,novel,,Q1792726,The Moon and Sixpence,1919,William Somerset Maugham,1874,1965
-Wodehouse,The Inimitable Jeeves,59254,1923,,verified: wikidata,said Jeeves. He put the good old cup of tea softly,"^\+-{20,}",novel,,Q7742044,The Inimitable Jeeves,1923,P. G. Wodehouse,1881,1975
-Buchan,Greenmantle,559,1916,,verified: wikidata,I had just finished breakfast and was filling my pipe,,novel,,Q5604315,Greenmantle,1916,John Buchan,1875,1940
-Grahame,The Golden Age,291,1895,,verified: web (Stone & Kimball May 1895; John Lane),"Looking back to those days of old, ere the gate shut behind me",,novel,,,,,,,
-Burnett,A Little Princess,146,1905,,verified: wikidata,"Once on a dark winter's day, when the yellow fog",,novel,,Q10483376,A Little Princess,1905,Frances Hodgson Burnett,1849,1924
-Cooper,The Deerslayer,3285,1841,,verified: wikidata,On the human imagination events produce the effects of time.,,novel,,Q855801,The Deerslayer,1841,James Fenimore Cooper,1789,1851
-Stowe,The Minister's Wooing,47958,1859,serialized 1858–59,verified: web (Atlantic Monthly Dec 1858–Dec 1859; Derby & Jackson / Sampson Low 1859),MRS. KATY SCUDDER had invited Mrs. Brown,^Transcriber’s Notes:,novel,,,,,,,
-Howells,A Hazard of New Fortunes,4600,1890,,verified: wikidata,"""Now, you think this thing over, March,",^PG EDITOR'S BOOKMARKS:,novel,,Q4657268,A Hazard of New Fortunes,1890,William Dean Howells,1837,1920
-Dreiser,Jennie Gerhardt,28988,1911,,verified: wikidata,"One morning, in the fall of 1880, a middle-aged woman, accompanied",^\s*THE END,novel,,Q2671379,Jennie Gerhardt,1911,Theodore Dreiser,1871,1945
-Norris,The Octopus,268,1901,,verified: wikidata,"Just after passing Caraher's saloon, on the County Road",,novel,,Q7754678,The Octopus: A Story of California,1901,Frank Norris,1870,1902
-Sinclair,Oil!,70379,1927,serialized 1926–27,verified: web (Daily Worker serial Jun 1926–Mar 1927; A. & C. Boni 1927); wikidata gives 1926,"The road ran, smooth and flawless, precisely fourteen feet wide",^\s*THE END,novel,,Q7081270,Oil!,1926,Upton Sinclair,1878,1968
-Lewis,Babbitt,1156,1922,,verified: wikidata,The towers of Zenith aspired above the morning mist,,novel,,Q1107000,Babbitt,1922,Sinclair Lewis,1885,1951
-Tarkington,Alice Adams,980,1921,,verified: wikidata,"The patient, an old-fashioned man, thought the nurse made a mistake",,novel,,Q4725707,Alice Adams,1921,Booth Tarkington,1869,1946
-Glasgow,Virginia,26316,1913,,"verified: web (Doubleday, Page 1913; DocSouth)","Toward the close of a May afternoon in the year 1884, Miss Priscilla",^\s*THE END,novel,,,,,,,
-Chesnutt,The House Behind the Cedars,472,1900,,"verified: web (Houghton Mifflin, Oct 1900)",Time touches all things with destroying hand,,novel,,,,,,,
-Dunbar,The Uncalled,25171,1898,,"verified: web (Dodd, Mead 1898)",It was about six o'clock of a winter's morning.,^\s*THE END,novel,,,,,,,
-Hemingway,A Farewell to Arms,75201,1929,,verified: web (Scribner's Magazine May–Oct 1929; Scribner 1929),In the late summer of that year we lived in a house in a village that,^\s*THE END,novel,,,,,,,
-Poe,The Narrative of Arthur Gordon Pym,51060,1838,"opening chapters printed in a magazine, 1837","verified: web (Southern Literary Messenger Jan–Feb 1837; Harper, July 1838)",Upon my return to the United States a few months ago,^\[Transcriber's Note:,novel,,,,,,,
-O. Henry,Cabbages and Kings,2777,1904,,verified: wikidata,"They will tell you in Anchuria, that President Miraflores",,novel,,Q4233781,Cabbages and Kings,1904,O. Henry,1862,1910
-Bierce,In the Midst of Life,13334,1909,first collected as Tales of Soldiers and Civilians (dated 1891); quoted from Bierce's revised collected edition of 1909,"verified: web (Neale, Collected Works vol. II, 1909; first edition E.L.G. Steele, dated 1891)",One sunny afternoon in the autumn of the year 1861,,novel,,,,,,,
-Saki,Beasts and Super-Beasts,269,1914,,verified: wikidata,Leonard Bilsiter was one of those people,,novel,,Q4876883,Beasts and Super-Beasts,1914,Saki,1870,1916
-Mansfield,"Bliss, and Other Stories",44385,1920,,verified: web (Constable 1920),There was not an inch of room for Lottie and Kezia in the buggy.,^Transcriber’s Note,novel,,,,,,,
-Jewett,Deephaven,15985,1877,,verified: web (James R. Osgood 1877),"I had been spending the winter in Boston, and Kate Lancaster and I",^SELECTED STORIES AND SKETCHES\s*$,novel,,,,,,,
-Gilman,What Diantha Did,3016,1910,serialized 1909–10,verified: web (The Forerunner 1909–10; Charlton Co. 1910),The Warden house was more impressive in appearance than its neighbors.,,novel,,,,,,,
-Anderson,Poor White,7414,1920,,verified: web (B. W. Huebsch 1920),Hugh McVey was born in a little hole of a town,,novel,,,,,,,
-Irving,Tales of a Traveller,13514,1824,,verified: wikidata,The following adventures were related to me by the same nervous,,novel,,Q7679380,Tales of a Traveller,1824,Washington Irving,1783,1859
-Schreiner,Trooper Peter Halket of Mashonaland,1431,1897,,verified: web (T. Fisher Unwin 1897),It was a dark night; a chill breath was coming from the east,,novel,,,,,,,
-Franklin,Some Everyday Folk and Dawn,21659,1909,,verified: web (Blackwood 1909),The summer sun streamed meltingly down on the asphalted siding,^\s*THE END\.,novel,,,,,,,
-Montgomery,The Blue Castle,67979,1926,,verified: wikidata,If it had not rained on a certain May morning,^\s*THE END,novel,,Q7718738,The Blue Castle,1926,Lucy Maud Montgomery,1874,1942
-Leacock,Arcadian Adventures with the Idle Rich,4020,1914,,verified: web (John Lane 1914),The Mausoleum Club stands on the quietest corner,,novel,,Q4785183,Arcadian Adventures with the Idle Rich,,Stephen Leacock,1869,1944
-Centlivre,The Stolen Heiress,36234,1703,first performed 1702,verified: web (Lincoln's Inn Fields 31 Dec 1702; Turner and Nutt [1703]),_Enter Count_ Gravello _and_ Rosco.,^TRANSCRIBER'S NOTE,play,,,,,,,
-Granville-Barker,The Voysey Inheritance,35640,1909,first performed 1905,verified: web (Court Theatre 7 Nov 1905; Sidgwick & Jackson 1909),The Office of Voysey and Son is in the best part of Lincoln's Inn,^\s+WASTE\s*$,play,,,,,,,
-Fitch,The Girl with the Green Eyes,19101,1905,first performed 1902,verified: web (Savoy Theatre NY 25 Dec 1902; Macmillan 1905),Three smart-looking SERVANTS are peering through the crack of the,^REPRESENTATIVE PLAYS,play,,,,,,,
-Jones,Michael and His Lost Angel,47331,1896,first performed 1896,"verified: web (premiere Jan 1896; Macmillan, May 1896)",The Vicarage parlour at Cleveheddon. An old-fashioned,^Printed in the United States of America\.,play,,,,,,,
-Gilbert,The Mikado,808,1885,first performed 1885,verified: web (Savoy 14 Mar 1885; Chappell libretto [1885]),SCENE.—Courtyard of Ko-Ko's Palace in Titipu.,^\s+CURTAIN\.,play,,,,,,,
-Dryden,Marriage A-la-Mode,15349,1673,first performed 1672,"verified: Britannica + London Stage Database (performed 1672, published 1673)",SCENE I.--_Walks near the Court._,^\s+EPILOGUE\.,play,,,,,,,
-Bacon,"The Essays or Counsels, Civil and Moral",575,1625,enlarged final edition; first edition 1597,to verify,^Of Truth\s*$,^A Glossary Of Archaic Words,essay,,,,,,,
-Johnson (Samuel),The Rambler,43656,1750–52,periodical essays,to verify,"^No\. 1\. TUESDAY, MARCH 20, 1749-50",,essay,^No\. (?:10|30|44|97|100)\. >> ^No\. \d+\. ,,,,,,
-Johnson (Samuel),The Idler,12050,1758–60,periodical essays,to verify,"^^No\. 1\. SATURDAY, APRIL 15, 1758",,essay,^\s*No\. (?:9|15|33|42|54|67|76|79|82|93|96|98)\. >> ^\s*No\. \d+\. ,,,,,,
-Hume,"Essays, Moral and Political",36120,1741–42,,to verify,^OF THE DELICACY OF TASTE AND PASSION,,essay,^OF THE ORIGIN OF GOVERNMENT\s*$ >> ^OF THE INDEPENDENCY,,,,,,
-Lamb,Essays of Elia,10343,1823,,to verify,^THE SOUTH-SEA HOUSE\s*$,^THE LAST ESSAYS OF ELIA\s*$,essay,,,,,,,
-Lamb,The Last Essays of Elia,10343,1833,,to verify,BY A FRIEND OF THE LATE ELIA,^APPENDIX\s*$,essay,,,,,,,
-Hazlitt,Table-Talk,3020,1821–22,,to verify,^ESSAY I\. ON THE PLEASURE OF PAINTING,,essay,,Q7673114,Table-Talk,1821,William Hazlitt,1778,1830
-Hazlitt,The Plain Speaker,58408,1826,,to verify,^\s+ON THE PROSE-STYLE OF POETS\s*$,^\s+AN ESSAY ON THE PRINCIPLES OF HUMAN ACTION\s*$,essay,,,,,,,
-Emerson,Essays: First Series,2944,1841,,to verify,^I\.\s*$,^\s*Next Volume,essay,,Q5399394,Essays: First Series,1841,Ralph Waldo Emerson,1803,1882
-Emerson,Essays: Second Series,2945,1844,,to verify,^\s*THE POET\.\s*$,,essay,,Q5399395,Essays: Second Series,,Ralph Waldo Emerson,1803,1882
-Thoreau,Walden,205,1854,,to verify,^WALDEN\s*$,^ON THE DUTY OF CIVIL DISOBEDIENCE,essay,,,,,,,
-Thoreau,Excursions,9846,1863,published after his death,to verify,^NATURAL HISTORY OF MASSACHUSETTS\.,^THE END\.,essay,,Q5419729,Excursions,1863,Henry David Thoreau,1817,1862
-Macaulay,Critical and Historical Essays,2332,1843,,to verify,^HALLAM\s*$,^INDEX AND GLOSSARY OF ALLUSIONS,essay,^THE EARL OF CHATHAM\s*$ >> ^LORD CLIVE\s*$,,,,,,
-Arnold,"Essays in Criticism, Second Series",77244,1888,published after his death,to verify,^^\s*THE STUDY OF POETRY\.,^\s*THE END\.\s*$,essay,,,,,,,
-Pater,Appreciations,4037,1889,,to verify,^STYLE\s*$,,essay,"^FEUILLET'S >> ^POSTSCRIPT\s*$ ;; ^NOTES\s*$ >> ^\s*[\""“]?[A-Z][A-Z'’\"" ,]{3,}\*?\s*$",,,,,,
-Meynell,The Rhythm of Life,1276,1893,,to verify,^THE RHYTHM OF LIFE\s*$,,essay,,,,,,,
-Meynell,The Colour of Life,1205,1896,,to verify,^THE COLOUR OF LIFE\s*$,,essay,,,,,,,
-Repplier,Points of View,59018,1891,,to verify,^A PLEA FOR HUMOR\.,^Transcriber’s Notes,essay,,,,,,,
-Repplier,Essays in Idleness,59430,1893,,to verify,^\s*AGRIPPINA\.\s*$,Transcriber’s Notes,essay,,Q59693438,Essays in idleness,1897,Agnes Repplier,1855,1950
-Beerbohm,The Works of Max Beerbohm,1859,1896,,to verify,^Dandies and Dandies\s*$,^THE WORKS OF MAX BEERBOHM A BIBLIOGRAPHY,essay,,Q7775858,The Works of Max Beerbohm,1896,Max Beerbohm,1872,1956
-Beerbohm,And Even Now,1956,1920,,to verify,^A RELIC 1918\.,,essay,,,,,,,
-Belloc,On Nothing and Kindred Subjects,7432,1908,,to verify,^ON NOTHING\s*$,^FINIS\s*$,essay,,,,,,,
-Du Bois,The Souls of Black Folk,408,1903,,to verify,^The Forethought\s*$,^THE END\s*$,essay,^XIII\.\s*$ >> ^XIV\.\s*$,Q1253660,The Souls of Black Folk,1903,W. E. B. Du Bois,1868,1963
-Mencken,Prejudices: First Series,53538,1919,,to verify,^\s+I\. CRITICISM OF CRITICISM OF CRITICISM,^\s+THE END\s*$,essay,,,,,,,
-Mencken,Prejudices: Second Series,53467,1920,,to verify,^I\. THE NATIONAL LETTERS,^\s+INDEX\s*$,essay,,,,,,,
-Goldsmith,Essays,79560,1765,,to verify,^ESSAYS\.\s*$,^INDEX\.\s*$,essay,,,,,,,
-Stevenson,Virginibus Puerisque,386,1881,,to verify,^“VIRGINIBUS PUERISQUE”,^FOOTNOTES\s*$,essay,,,,,,,
-Wilde,Intentions,887,1891,,to verify,"^PEN, PENCIL AND POISON\s*$",,essay,^THE CRITIC AS ARTIST\s*$ >> ^THE TRUTH OF MASKS\s*$,,,,,,
-Jerome,The Idle Thoughts of an Idle Fellow,849,1886,,to verify,^ON BEING IDLE\.,^THE END\.,essay,,,,,,,
-Jerome,The Second Thoughts of an Idle Fellow,1915,1898,,to verify,^ON THE ART OF MAKING UP ONE’S MIND,,essay,,,,,,,
-Chesterton,All Things Considered,11505,1908,,to verify,^THE CASE FOR THE EPHEMERAL\s*$,,essay,,,,,,,
-Woolf,Mr. Bennett and Mrs. Brown,63022,1924,,to verify,MRS. BROWN[1],^\[Footnote 1:,essay,,,,,,,
+author_key,title,pg_ids,pub_display,pub_note,date_status,start_marker,end_marker,form,exclude,poems,wd_item,wd_title,wd_year,wd_author,wd_birth,wd_death
+Defoe,Robinson Crusoe,521,1719,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,,
+Defoe,Moll Flanders,370,1722,,agree: wikidata + my list; no serialization known (not individually web-checked),My true name is so well known in the records,,novel,,,Q612523,Moll Flanders,1722,Daniel Defoe,1660,1731
+Swift,Gulliver's Travels,829,1726,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,,
+Fielding,The History of Tom Jones,6593,1749,,agree: wikidata + my list; no serialization known (not individually web-checked),An author ought to consider himself,,novel,,,,,,,,
+Fielding,Joseph Andrews,9611 9609,1742,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,,
+Sterne,Tristram Shandy,1079,1759–67,published in nine volumes,verified: web (vols 1–2 1759 [one source Jan 1760] … vol 9 1767),I WISH either my father or my mother,,novel,,,Q1164083,"The Life and Opinions of Tristram Shandy, Gentleman",1759,Laurence Sterne,1713,1768
+Goldsmith,The Vicar of Wakefield,2667,1766,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q1196205,The Vicar of Wakefield,1766,Oliver Goldsmith,1728,1774
+Austen,Pride and Prejudice,1342,1813,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q170583,Pride and Prejudice,1813,Jane Austen,1775,1817
+Austen,Emma,158,1815,title page dated 1816,"verified: wikidata + web (published 23 Dec 1815 (one source: 29 Dec), title page 1816)",,,novel,,,Q223880,Emma,1815,Jane Austen,1775,1817
+Austen,Persuasion,105,1817,title page dated 1818,"verified: wikidata + web (published 20 Dec 1817 with Northanger Abbey, title page 1818)",,,novel,,,Q333179,Persuasion,1817,Jane Austen,1775,1817
+Shelley,Frankenstein,84,1818,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q150827,"Frankenstein; or, The Modern Prometheus",1818,Mary Shelley,1797,1851
+Scott,Ivanhoe,82,1819,title page dated 1820,"verified: web (released Dec 1819, title page 1820)",,,novel,,,Q840974,Ivanhoe,1819,Walter Scott,1771,1832
+Dickens,Great Expectations,1400,1861,serialized 1860–61,"verified: wikidata + web (weekly in All the Year Round, Dec 1860–Aug 1861)",,,novel,,,Q219552,Great Expectations,1861,Charles Dickens,1812,1870
+Dickens,Bleak House,1023,1853,monthly parts 1852–53,verified: wikidata + web (monthly numbers Mar 1852–Sep 1853),,,novel,,,Q883305,Bleak House,1853,Charles Dickens,1812,1870
+Dickens,David Copperfield,766,1850,monthly parts 1849–50,verified: wikidata + web (monthly parts May 1849–Nov 1850),,,novel,,,Q189811,David Copperfield,1850,Charles Dickens,1812,1870
+"Brontë, Charlotte",Jane Eyre,1260,1847,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q182961,Jane Eyre,1847,Charlotte Brontë,1816,1855
+"Brontë, Charlotte",Villette,9182,1853,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q2449570,Villette,1853,Charlotte Brontë,1816,1855
+"Brontë, Emily",Wuthering Heights,768,1847,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,,
+"Brontë, Anne",The Tenant of Wildfell Hall,969,1848,,agree: wikidata + my list; no serialization known (not individually web-checked),^\s*CHAPTER I\s*$,,novel,,,Q44701,The Tenant of Wildfell Hall,1848,Q44520,1820,1849
+"Brontë, Anne",Agnes Grey,767,1847,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q517172,Agnes Grey,1847,Q44520,1820,1849
+Eliot,Middlemarch,145,1872,"issued in eight parts, 1871–72",verified: web (parts Dec 1871–Dec 1872; 4-vol edition late 1872),,,novel,,,Q313129,Middlemarch,1871,George Eliot,1819,1880
+Eliot,The Mill on the Floss,6688,1860,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,,
+Eliot,Silas Marner,550,1861,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q638327,Silas Marner,1861,George Eliot,1819,1880
+Hardy,Tess of the d'Urbervilles,110,1891,serialized 1891,"verified: wikidata + web (The Graphic, Jul–Dec 1891 (censored version))",On an evening in the latter part of May,,novel,,,,,,,,
+Hardy,Far from the Madding Crowd,27,1874,serialized 1874,"verified: wikidata + web (Cornhill, Jan–Dec 1874)",,,novel,,,,,,,,
+Hardy,Jude the Obscure,153,1895,title page dated 1896; serialized 1894–95,"verified: web (Osgood McIlvaine 1 Nov 1895, postdated 1896)",The schoolmaster was leaving the village,,novel,,,Q1248773,Jude the Obscure,1895,Thomas Hardy,1840,1928
+Gaskell,North and South,4276,1855,serialized 1854–55,verified: web (Chapman & Hall 1855),,,novel,,,Q1853142,North and South,1855,Elizabeth Gaskell,1810,1865
+Gaskell,Cranford,394,1853,serialized 1851–53,verified: web (Household Words Dec 1851–May 1853; Chapman & Hall June 1853),,,novel,,,Q265100,Cranford,1851,Elizabeth Gaskell,1810,1865
+Trollope,The Warden,619,1855,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,,
+Trollope,Barchester Towers,2432,1857,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,,
+Thackeray,Vanity Fair,599,1848,monthly parts 1847–48,verified: web (Bradbury & Evans 1848),,,novel,,,Q612836,Vanity Fair,1848,William Makepeace Thackeray,1811,1863
+Collins,The Woman in White,583,1860,serialized 1859–60,verified: web + wikidata,This is the story of what a Woman’s patience can endure,,novel,,,,,,,,
+Collins,The Moonstone,155,1868,serialized 1868,"verified: wikidata + web (All the Year Round, Jan–Aug 1868; book July 1868)",,,novel,,,Q2362563,The Moonstone,1868,Wilkie Collins,1824,1889
+Carroll,Alice's Adventures in Wonderland,11,1865,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q92640,Alice's Adventures in Wonderland,1865,Lewis Carroll,1832,1898
+Carroll,Through the Looking-Glass,12,1871,title page dated 1872,"verified: wikidata + web (published Dec 1871, title page 1872)",,,novel,,,Q220331,Through the Looking-Glass,1871,Lewis Carroll,1832,1898
+Stevenson,Treasure Island,120,1883,serialized 1881–82,"verified: wikidata + web (Young Folks, Oct 1881–Jan 1882)","Squire Trelawney, Dr. Livesey, and the rest",,novel,,,Q185118,Treasure Island,1883,Robert Louis Stevenson,1850,1894
+Stevenson,Strange Case of Dr Jekyll and Mr Hyde,43,1886,,agree: wikidata + my list; no serialization known (not individually web-checked),Mr. Utterson the lawyer was a man,,novel,,,Q217352,Strange Case of Dr Jekyll and Mr Hyde,1886,Robert Louis Stevenson,1850,1894
+Stevenson,Kidnapped,421,1886,serialized 1886,"verified: wikidata + web (Young Folks, May–Jul 1886)",,,novel,,,Q2349094,Kidnapped,1886,Robert Louis Stevenson,1850,1894
+Wilde,The Picture of Dorian Gray,174,1891,"first version in a magazine, 1890; this text is the revised 1891 book",verified: text has 1891 Preface + 20 chapters,,,novel,,,,,,,,
+Doyle,The Hound of the Baskervilles,2852,1902,serialized 1901–02,"verified: wikidata + web (Strand, Aug 1901–Apr 1902; book 25 Mar 1902)",,,novel,,,,,,,,
+Doyle,A Study in Scarlet,244,1888,"first published in Beeton’s Christmas Annual, 1887",verified: web (Beeton's Nov 1887; Ward Lock book 1888),,,novel,,,Q223131,A Study in Scarlet,1887,Arthur Conan Doyle,1859,1930
+Stoker,Dracula,345,1897,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q41542,Dracula,1897,Bram Stoker,1847,1912
+Wells,The Time Machine,35,1895,serialized 1895; an earlier version appeared in 1894,verified: wikidata + web (New Review Jan–May 1895; National Observer 1894),The Time Traveller (for so it will be convenient,,novel,,,Q627333,The Time Machine,1895,H. G. Wells,1866,1946
+Wells,The War of the Worlds,36,1898,serialized 1897,verified: web (Heinemann 1898),No one would have believed in the last years,,novel,,,Q213019,The War of the Worlds,1897,H. G. Wells,1866,1946
+Kipling,Kim,2226,1901,serialized 1900–01,"verified: wikidata + web (McClure's Dec 1900–Oct 1901, Cassell's Jan–Nov 1901)",,,novel,,,Q589868,Kim,1901,Q34743,1865,1936
+Kipling,The Jungle Book,236,1894,"stories first published in magazines, 1893–94",verified: wikidata + web (stories in periodicals 1893–94 (incl. St. Nicholas)),Now Rann the Kite brings home the night,,novel,,,Q189509,The Jungle Book,1894,Q34743,1865,1936
+Conrad,Heart of Darkness,219,1902,"serialized in Blackwood’s Magazine, 1899",verified: web (Blackwood's Feb–Apr 1899; Youth volume 1902),"The Nellie, a cruising yawl",,novel,,,Q129778,Heart of Darkness,1899,Joseph Conrad,1857,1924
+Conrad,Lord Jim,5658,1900,serialized 1899–1900,"verified: wikidata + web (Blackwood's, Oct 1899–Nov 1900)",,,novel,,,Q727408,Lord Jim,1900,Joseph Conrad,1857,1924
+Forster,A Room with a View,2641,1908,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q120288,A Room with a View,1908,E. M. Forster,1879,1970
+Forster,Howards End,2891,1910,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q1146642,Howards End,1910,E. M. Forster,1879,1970
+Woolf,Mrs. Dalloway,71865,1925,,agree: wikidata + my list; no serialization known (not individually web-checked),Mrs. Dalloway said she would buy the flowers herself.,,novel,,,,,,,,
+Woolf,The Voyage Out,144,1915,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q599198,The Voyage Out,1915,Virginia Woolf,1882,1941
+Joyce,Dubliners,2814,1914,,agree: wikidata + my list; no serialization known (not individually web-checked),There was no hope for him this time,,novel,,,Q459592,Dubliners,1914,James Joyce,1882,1941
+Joyce,A Portrait of the Artist as a Young Man,4217,1916,serialized 1914–15,verified: web (Huebsch 29 Dec 1916),,,novel,,,Q465360,A Portrait of the Artist as a Young Man,1918,James Joyce,1882,1941
+Lawrence,Sons and Lovers,217,1913,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q80771,Sons and Lovers,1913,D. H. Lawrence,1885,1930
+Lawrence,The Rainbow,28948,1915,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q3288936,The Rainbow,1915,D. H. Lawrence,1885,1930
+Hawthorne,The Scarlet Letter,33,1850,,agree: wikidata + my list; no serialization known (not individually web-checked),A throng of bearded men,,novel,,,Q907568,The Scarlet Letter,1850,Nathaniel Hawthorne,1804,1864
+Hawthorne,The House of the Seven Gables,77,1851,,agree: wikidata + my list; no serialization known (not individually web-checked),Halfway down a by-street of one of our New England towns,,novel,,,Q1141732,The House of the Seven Gables,1851,Nathaniel Hawthorne,1804,1864
+Melville,Moby-Dick,15,1851,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,,
+Melville,Typee,28656,1846,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,,,,,,
+Twain,Adventures of Huckleberry Finn,76,1884,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q215410,Adventures of Huckleberry Finn,1884,Mark Twain,1835,1910
+Twain,The Adventures of Tom Sawyer,74,1876,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q326914,The Adventures of Tom Sawyer,1876,Mark Twain,1835,1910
+James,The Portrait of a Lady,2833 2834,1881,serialized 1880–81; quoted from James's revised text of 1908,verified: wikidata + web (Macmillan's Oct 1880–Nov 1881; Atlantic Nov 1880–Dec 1881); text checked: Gutenberg #2833/#2834 is the 1908 New York Edition revision (preface present; wording differs from 1881 Boston and London first editions),"Under certain circumstances there are few hours || On the morrow, in the evening, Lord Warburton",,novel,,,Q861017,The Portrait of a Lady,1881,Henry James,1843,1916
+James,The Turn of the Screw,42486,1898,serialized 1898,"verified: wikidata + web (Collier's Weekly, Jan–Apr 1898; book Oct 1898)",The story had held us,^\s*COVERING END\s*$,novel,,,,,,,,
+Wharton,The Age of Innocence,541,1920,serialized 1920,"verified: wikidata + web (Pictorial Review, Jul–Oct 1920)",On a January evening of the early seventies,,novel,,,Q1045464,The Age of Innocence,1920,Edith Wharton,1862,1937
+Wharton,The House of Mirth,284,1905,serialized 1905,"verified: wikidata + web (Scribner's, Jan–Nov 1905; book 14 Oct 1905)",,,novel,,,Q6474536,The House of Mirth,1905,Edith Wharton,1862,1937
+Wharton,Ethan Frome,4517,1911,serialized 1911,"verified: wikidata + web (Scribner's, Aug–Oct 1911; book Sep 1911)","I had the story, bit by bit",,novel,,,Q5402934,Ethan Frome,1911,Edith Wharton,1862,1937
+Alcott,Little Women,514,1868–69,"Part 1, 1868; Part 2, 1869",verified: web (Roberts Bros Sept 1868 / Apr 1869); Gutenberg text has both parts,,,novel,,,Q523076,Little Women,1868,Louisa May Alcott,1832,1888
+Crane,The Red Badge of Courage,73,1895,abridged newspaper serial 1894,verified: web (Appleton Oct 1895),,,novel,,,Q1219239,The Red Badge of Courage,1894,Stephen Crane,1871,1900
+London,The Call of the Wild,215,1903,serialized 1903,"verified: wikidata + web (Saturday Evening Post, Jun–Jul 1903)",,,novel,,,Q476871,The Call of the Wild,1903,Jack London,1876,1916
+London,White Fang,910,1906,serialized 1906,"verified: wikidata + web (Outing, May–Oct 1906; book Oct 1906)",,,novel,,,Q152267,White Fang,1906,Jack London,1876,1916
+Chopin,The Awakening,160,1899,,agree: wikidata + my list; no serialization known (not individually web-checked),^THE AWAKENING\s*$,^BEYOND THE BAYOU\s*$,novel,,,Q1567505,The Awakening,1899,Kate Chopin,1850,1904
+Cather,My Ántonia,242,1918,,agree: wikidata + my list; no serialization known (not individually web-checked),Last summer I happened to be crossing the plains,,novel,,,Q2776448,My Ántonia,1918,Willa Cather,1873,1947
+Cather,O Pioneers!,24,1913,,agree: wikidata + my list; no serialization known (not individually web-checked),"One January day, thirty years ago",,novel,,,Q2008343,O Pioneers!,1913,Willa Cather,1873,1947
+Fitzgerald,The Great Gatsby,64317,1925,,agree: wikidata + my list; no serialization known (not individually web-checked),In my younger and more vulnerable years,,novel,,,Q214371,The Great Gatsby,1925,F. Scott Fitzgerald,1896,1940
+Fitzgerald,This Side of Paradise,805,1920,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,,Q2581681,This Side of Paradise,1920,F. Scott Fitzgerald,1896,1940
+Shakespeare,Hamlet,1524,1603,First Quarto; written c. 1599–1601,verified: Wikipedia,"Enter Francisco and Barnardo, two sentinels.",,play,,,,,,,,
+Shakespeare,Macbeth,1533,1623,First Folio; first performed c. 1606,verified: Wikipedia (article also mentions 1607; shown as c. 1606),Thunder and Lightning. Enter three Witches.,,play,,,,,,,,
+Shakespeare,The Tempest,1540,1623,First Folio; written c. 1610–11,verified: Wikipedia,Enter a Shipmaster and a Boatswain severally.,,play,,,,,,,,
+Shakespeare,Twelfth Night,1526,1623,"First Folio; written c. 1601–02, first recorded performance 1602",verified: Wikipedia,"Enter Orsino, Duke of Illyria, Curio",,play,,,,,,,,
+Marlowe,Doctor Faustus,779,1604,written c. 1592–93,"verified: Wikipedia (performance dates vary: c. 1592 infobox, c. 1594 lead)",CHORUS. Not marching now in fields of Thrasymene,,play,,,,,,,,
+Marlowe,The Jew of Malta,901,1633,earliest surviving edition; written c. 1589–90,verified: Wikipedia,BARABAS discovered in his counting-house,,play,,,,,,,,
+Jonson,Volpone,4039,1607,first performed 1606,verified: Wikipedia,ENTER VOLPONE AND MOSCA.,,play,,,,,,,,
+Jonson,The Alchemist,4081,1612,first performed 1610,verified: Wikipedia,"ENTER FACE, IN A CAPTAIN'S UNIFORM",,play,,,,,,,,
+Webster,The Duchess of Malfi,2232,1623,first performed 1613–14,verified: Wikipedia + wikidata,"DELIO.  You are welcome to your country, dear Antonio;",,play,,,Q3408612,The Duchess of Malfi,1623,John Webster,1578,1634
+Webster,The White Devil,12915,1612,first performed 1612,verified: Wikipedia,"Enter Count Lodovico, Antonelli, and Gasparo",,play,,,,,,,,
+Kyd,The Spanish Tragedy,35330,c. 1592,undated first quarto; written c. 1582–92,verified: Wikipedia (date of writing uncertain),"Enter the GHOST OF ANDREA, and with him REVENGE.",,play,,,,,,,,
+Dryden,All for Love,2062,1678,first performed 1677,verified: Wikipedia,"Enter SERAPION, MYRIS, Priests of Isis",,play,,,,,,,,
+Congreve,The Way of the World,1292,1700,first performed 1700,verified: Wikipedia (publication year from the article's reference to the 1700 edition); publication confirmed by library catalogues and Christie's (Tonson 1700),MIRABELL _and_ FAINALL _rising from cards_.,,play,,,,,,,,
+Congreve,Love for Love,1244,1695,first performed 1695,verified: web (Britannica; library catalogues: Tonson 1695),VALENTINE _in his chamber reading_.,,play,,,,,,,,
+Farquhar,The Beaux' Stratagem,21334,1707,first performed 1707,verified: Wikipedia + library catalogues (Lintott 1707),_Enter Boniface running_.,,play,,,,,,,,
+Goldsmith,She Stoops to Conquer,383,1773,first performed 1773,verified: Wikipedia + wikidata + library catalogues (Newbery 1773),Enter MRS. HARDCASTLE and MR. HARDCASTLE.,,play,,,Q2324782,She Stoops to Conquer,1773,Oliver Goldsmith,1728,1774
+Sheridan,The Rivals,24761,1775,first performed 1775,verified: Wikipedia + Morgan Library (Wilkie 1775),[Enter THOMAS; he crosses the stage; FAG follows,,play,,,,,,,,
+Wilde,The Importance of Being Earnest,844,1899,first performed 1895,verified: Wikipedia + library/dealer records (Smithers 1899); one catalogue gives December 1898,Morning-room in Algernon’s flat in Half-Moon Street.,,play,,,,,,,,
+Wilde,An Ideal Husband,885,1899,first performed 1895,verified: Wikipedia + wikidata,_The octagon room at Sir Robert Chiltern’s house,,play,,,Q1143075,An Ideal Husband,1899,Oscar Wilde,1854,1900
+Wilde,Lady Windermere's Fan,790,1893,first performed 1892,verified: Wikipedia + Gutenberg edition imprint (First Published 1893),_Morning-room of Lord Windermere’s house,,play,,,Q1469224,Lady Windermere's Fan,,Oscar Wilde,1854,1900
+Shaw,Arms and the Man,3618,1898,in Plays Pleasant; first performed 1894,"verified: Wikipedia; no source found stating an earlier printing, but none states 1898 was the first either",Night. A lady’s bedchamber in Bulgaria,,play,,,,,,,,
+Shaw,Major Barbara,3790,1907,first performed 1905,verified: Wikipedia,It is after dinner on a January night,,play,,,Q6738028,Major Barbara,,George Bernard Shaw,1856,1950
+Shaw,Mrs. Warren's Profession,1097,1898,"in Plays Unpleasant; written 1893, first performed privately 1902","verified: Wikipedia + wikidata; Plays Unpleasant (Grant Richards, April 1898) confirmed by Brown University Library exhibit",[Summer afternoon in a cottage garden,,play,,,Q955587,Mrs. Warren's Profession,,George Bernard Shaw,1856,1950
+Pinero,The Second Mrs. Tanqueray,40736,1895,first performed 1893,"verified: Wikipedia; publication year from the Gutenberg edition's imprint (Heinemann, first impression 1895)",AUBREY TANQUERAY's _Chambers in the Albany,,play,,,,,,,,
+Synge,The Playboy of the Western World,1240,1907,first performed 1907,verified: Wikipedia + Maunsel 1907 title page (archive.org),SCENE: Country public-house or shebeen,,play,,,,,,,,
+Synge,Riders to the Sea,994,1905,printed 1903 in Samhain; first performed 1904,"verified: Wikipedia; book 1905 (Elkin Mathews, with The Shadow of the Glen) and Samhain 1903 confirmed by Lady Gregory's Our Irish Theatre, Literary Encyclopedia and dealer listings",An Island off the West of Ireland.,,play,,,,,,,,
+Galsworthy,Strife,2908,1909,in Plays; first performed 1909,"verified: Wikipedia + Nobel Prize bibliography (Duckworth 1909, in Plays)",It is noon.  In the Underwoods' dining-room,,play,,,,,,,,
+Galsworthy,Justice,2911,1910,first performed 1910,"verified: Encyclopedia.com + Nobel Prize bibliography + Gutenberg edition (Duke of York's, 21 Feb 1910)",The scene is the managing clerk's room,,play,,,,,,,,
+Barrie,The Admirable Crichton,3490,1914,first performed 1902,verified: Wikipedia; NEEDS CHECK: 1914 Hodder & Stoughton edition is called the first edition only by dealer listings; not confirmed in a Barrie bibliography,"A moment before the curtain rises, the Hon. Ernest Woolley",,play,,,,,,,,
+Barrie,What Every Woman Knows,5654,1918,first performed 1908,"verified: Wikipedia; publication 1918 (Hodder & Stoughton; Scribner's also 1918) from dealer listing, Open Library and Internet Archive scan",James Wylie is about to make a move on the dambrod,,play,,,,,,,,
+O'Neill,Beyond the Horizon,58569,1920,first performed 1920,verified: Wikipedia + Project MUSE / first-edition copyright page (Boni & Liveright 1920),_A section of country highway.,,play,,,Q68081753,Beyond the Horizon,,,,
+O'Neill,Anna Christie,4025,1922,with The Hairy Ape and The First Man; first performed 1921,verified: Wikipedia; publication 1922 (Boni & Liveright) from eOneill.com bibliography and auction record,"SCENE--""Johnny-The-Priest's"" saloon near South Street",,play,,,,,,,,
+Richardson,"Pamela, or Virtue Rewarded",6124,1740,,verified: wikidata; Gutenberg edition does not name its source text (Richardson revised Pamela several times),"I have great trouble, and some comfort",,novel,,,Q2048624,"Pamela; or, Virtue Rewarded",1740,Samuel Richardson,1687,1761
+Smollett,The Expedition of Humphry Clinker,2160,1771,,verified: wikidata,The pills are good for nothing,,novel,,,Q3203413,The Expedition of Humphry Clinker,1771,Tobias Smollett,1721,1771
+Burney,Evelina,6053,1778,,verified: wikidata,"CAN any thing, my good Sir",,novel,,,Q1635110,Evelina,1778,Frances Burney,1752,1840
+Walpole,The Castle of Otranto,696,1764,,verified: wikidata,"Manfred, Prince of Otranto, had one son",,novel,,,Q548576,The Castle of Otranto,1764,Horace Walpole,1717,1797
+Radcliffe,The Mysteries of Udolpho,3268,1794,,verified: wikidata,On the pleasant banks of the Garonne,,novel,,,Q2600909,The Mysteries of Udolpho,1794,Ann Radcliffe,1764,1823
+Edgeworth,Castle Rackrent,1424,1800,,verified: wikidata,"Having, out of friendship for the family",^\s*GLOSSARY\s*$,novel,,,Q5050238,Castle Rackrent,1800,Maria Edgeworth,1768,1849
+Meredith,The Egoist,1684,1879,,verified: wikidata,There was an ominously anxious watch,,novel,,,Q7731638,The Egoist,1879,George Meredith,1828,1909
+Gissing,New Grub Street,1709,1891,,verified: wikidata,As the Milvains sat down to breakfast,,novel,,,Q29053296,New Grub Street,1891,George Gissing,1857,1903
+Butler,The Way of All Flesh,2084,1903,published after the author's death,verified: wikidata,When I was a small boy at the beginning,,novel,,,Q255074,The Way of All Flesh,1903,Samuel Butler,1835,1902
+Braddon,Lady Audley's Secret,8954,1862,serialized 1861–62,"verified: wikidata + web (Robin Goodfellow 1861, Sixpenny Magazine 1862; Tinsley, Oct 1862)","It lay down in a hollow, rich with fine old timber",,novel,,,Q2738351,Lady Audley's Secret,1862,Mary Elizabeth Braddon,1835,1915
+Le Fanu,Uncle Silas,14851,1864,serialized 1864,"verified: wikidata + web (Dublin University Magazine, July–Dec 1864; Bentley, Dec 1864)","It was winter--that is, about the second week",,novel,,,Q3835925,Uncle Silas,1864,Sheridan Le Fanu,1814,1873
+Haggard,King Solomon's Mines,2166,1885,,verified: wikidata,It is a curious thing that at my age,,novel,,,Q1137494,King Solomon's Mines,1885,H. Rider Haggard,1856,1925
+Jerome,Three Men in a Boat,308,1889,,verified: wikidata,There were four of us—George,,novel,,,Q955910,Three Men in a Boat,1889,Jerome K. Jerome,1859,1927
+Chesterton,The Man Who Was Thursday,1695,1908,,verified: wikidata,The suburb of Saffron Park lay on the sunset side,,novel,,,Q959816,The Man Who Was Thursday,1908,G. K. Chesterton,1874,1936
+Bennett,The Old Wives' Tale,5247,1908,,verified: wikidata,"Those two girls, Constance and Sophia Baines",,novel,,,Q7754941,The Old Wives' Tale,1908,Arnold Bennett,1867,1931
+Ford,The Good Soldier,2775,1915,,verified: wikidata,THIS is the saddest story I have ever heard,,novel,,,Q767802,The Good Soldier,1915,Ford Madox Ford,1873,1939
+Maugham,Of Human Bondage,351,1915,,verified: wikidata,The day broke gray and dull,,novel,,,Q1195793,Of Human Bondage,1915,William Somerset Maugham,1874,1965
+Wodehouse,"Psmith, Journalist",2607,1915,,verified: wikidata,The man in the street would not have known it,,novel,,,Q7256098,"Psmith, Journalist",1915,P. G. Wodehouse,1881,1975
+Buchan,The Thirty-Nine Steps,558,1915,serialized 1915,"verified: wikidata + web (All-Story Weekly, June 1915; Blackwood's 1915; book Oct 1915)",I returned from the City about three,,novel,,,Q2609365,The Thirty-nine Steps,1915,John Buchan,1875,1940
+Grahame,The Wind in the Willows,289,1908,,"verified: web (Methuen, 8 Oct 1908)",The Mole had been working very hard,,novel,,,,,,,,
+Burnett,The Secret Garden,113,1911,serialized 1910–11,"verified: web (American Magazine, Nov 1910–Aug 1911; book 1911)",When Mary Lennox was sent to Misselthwaite,,novel,,,,,,,,
+Cooper,The Last of the Mohicans,940,1826,,"verified: web (Carey & Lea, Philadelphia, Feb 1826); wikidata says 1824, which does not match any source found",It was a feature peculiar to the colonial wars,,novel,,,Q493574,The Last of the Mohicans,1824,James Fenimore Cooper,1789,1851
+Stowe,Uncle Tom's Cabin,203,1852,serialized 1851–52,"verified: wikidata + web (National Era, June 1851–Apr 1852; Jewett, Mar 1852)",Late in the afternoon of a chilly day in February,,novel,,,Q2222,Uncle Tom's Cabin,1852,Harriet Beecher Stowe,1811,1896
+Howells,The Rise of Silas Lapham,154,1885,serialized 1884–85,"verified: wikidata + web (Century, 1884–85; sources differ on the months)",WHEN Bartley Hubbard went to interview,,novel,,,Q7760892,The Rise of Silas Lapham,1885,William Dean Howells,1837,1920
+Dreiser,Sister Carrie,233,1900,,"verified: web (Doubleday, Page, Nov 1900)",When Caroline Meeber boarded the afternoon train,,novel,,,,,,,,
+Norris,McTeague,165,1899,,verified: wikidata,"It was Sunday, and, according to his custom",,novel,,,Q11772710,McTeague,1899,Frank Norris,1870,1902
+Sinclair,The Jungle,140,1906,serialized 1905,"verified: web (Appeal to Reason, Feb–Nov 1905; Doubleday, Feb 1906); wikidata gives the serial year 1905",It was four o’clock when the ceremony was over,,novel,,,Q260205,The Jungle,1905,Upton Sinclair,1878,1968
+Lewis,Main Street,543,1920,,verified: wikidata,ON a hill by the Mississippi,,novel,,,Q6736091,Main Street,1920,Sinclair Lewis,1885,1951
+Tarkington,The Magnificent Ambersons,8867,1918,,verified: wikidata,Major Amberson had “made a fortune”,,novel,,,Q5239187,The Magnificent Ambersons,1918,Booth Tarkington,1869,1946
+Glasgow,Barren Ground,66191,1925,,"verified: web (Doubleday, Page, 1925)",A girl in an orange-coloured shawl stood,,novel,,,,,,,,
+Chesnutt,The Marrow of Tradition,11228,1901,,"verified: web (Houghton Mifflin, Oct 1901)","""Stay here beside her, major.",,novel,,,,,,,,
+Dunbar,The Sport of the Gods,17854,1902,"first printed in a magazine, 1901","verified: wikidata + web (Lippincott's, May 1901, one source; Dodd, Mead 1902)",Fiction has said so much in regret,,novel,,,Q7766020,The Sport of the Gods,1902,Paul Laurence Dunbar,1872,1906
+Hemingway,The Sun Also Rises,67138,1926,,verified: wikidata,Robert Cohn was once middleweight,^\s*THE END\s*$,novel,,,Q501351,The Sun Also Rises,1926,Ernest Hemingway,1899,1961
+Faulkner,The Sound and the Fury,75170,1929,,"verified: web (Cape & Smith, 7 Oct 1929)","Through the fence, between the curling flower spaces",Transcriber,novel,,,,,,,,
+Hammett,The Maltese Falcon,77600,1930,serialized 1929–30,"verified: web (Black Mask, Sept 1929–Jan 1930; Knopf, Feb 1930); wikidata gives the serial year 1929",SAMUEL SPADE’S jaw was long and bony,^\s*THE END\s*$,novel,,,Q870551,The Maltese Falcon,1929,Dashiell Hammett,1894,1961
+Toomer,Cane,60093,1923,,verified: wikidata,"Men had always wanted her, this Karintha",Transcriber,novel,,,Q3655399,Cane,1923,Jean Toomer,1894,1967
+Poe,The Fall of the House of Usher,932,1840,"first printed in a magazine, 1839","verified: web (Burton's Gentleman's Magazine, Sept 1839; collected in Tales of the Grotesque and Arabesque, dated 1840)","During the whole of a dull, dark, and soundless day",^\* Watson,novel,,,,,,,,
+O. Henry,The Four Million,2776,1906,,"verified: web (McClure, Phillips, Apr 1906)","Tobin and me, the two of us",,novel,,,,,,,,
+Bierce,Can Such Things Be?,4366,1893,"first edition 1893; quoted from the revised collected edition of 1909, whose contents differ",verified: web (Cassell 1893); Gutenberg text is the 1918 Boni & Liveright reprint of the Neale edition copyrighted 1909,For by death is wrought greater change,^\s*FOOTNOTES\s*$,novel,,,,,,,,
+Saki,The Chronicles of Clovis,3688,1911,,"verified: web (John Lane, Oct 1911)","""All hunting stories are the same,"" said Clovis",^\s*ACKNOWLEDGEMENT\s*$,novel,,,,,,,,
+Mansfield,"The Garden Party, and Other Stories",1429,1922,,"verified: web (Constable, 1922)",Very early morning. The sun was not yet risen,,novel,,,Q7735828,The Garden Party,,Katherine Mansfield,1888,1923
+Jewett,The Country of the Pointed Firs,367,1896,serialized 1896,"verified: wikidata + web (Atlantic Monthly, 1896; Houghton Mifflin, Nov 1896)",THERE WAS SOMETHING about the coast town,,novel,,,Q7727811,The Country of the Pointed Firs,1896,Sarah Orne Jewett,1849,1909
+Gilman,The Yellow Wallpaper,1952,1899,"first printed in a magazine, 1892","verified: web (New England Magazine, 1892, month uncertain; Small, Maynard, 1899)",It is very seldom that mere ordinary people,,novel,,,,,,,,
+Anderson,"Winesburg, Ohio",416,1919,,verified: wikidata,"The writer, an old man with a white mustache",,novel,,,Q10958564,"Winesburg, Ohio",1919,Sherwood Anderson,1876,1941
+Irving,"The Sketch Book of Geoffrey Crayon, Gent.",2048,1820,"issued in parts, 1819–20; quoted from Irving's revised edition of 1848","verified: web (seven parts, June 1819–Sept 1820); text checked: Gutenberg #2048 has the Preface to the Revised Edition and the two essays added in 1848",I was always fond of visiting new scenes,,novel,,,,,,,,
+Schreiner,The Story of an African Farm,1441,1883,,verified: wikidata,The full African moon poured down,,novel,,,Q7766827,The Story of an African Farm,1883,Olive Schreiner,1855,1920
+Franklin,My Brilliant Career,11620,1901,,verified: wikidata,"“Boo, hoo! Ow, ow; Oh! oh!",,novel,,,Q1249439,My Brilliant Career,1901,Miles Franklin,1879,1954
+Montgomery,Anne of Green Gables,45,1908,,verified: wikidata,MRS. Rachel Lynde lived just where,,novel,,,Q565911,Anne of Green Gables,1908,Lucy Maud Montgomery,1874,1942
+Leacock,Sunshine Sketches of a Little Town,3533,1912,,verified: wikidata,I don't know whether you know Mariposa,,novel,,,Q7641568,Sunshine Sketches of a Little Town,1912,Stephen Leacock,1869,1944
+Centlivre,The Busie Body,16740,1709,first performed 1709,"verified: web (Drury Lane, 12 May 1709; printed for Lintott, 1709); Gutenberg text is the Augustan Reprint Society facsimile of the 1709 edition",ACT I. SCENE _The Park_.,^\s*FINIS\s*$,play,,,,,,,,
+Granville-Barker,Waste,15788,1909,"privately performed 1907; this is the original text, not the 1926 revision","verified: web (Stage Society, Nov 1907; revised 1926); text checked: title page reads Sidgwick & Jackson, MCMIX","At Shapters, GEORGE FARRANT'S house",,play,,,,,,,,
+Fitch,The Climbers,16635,1905,first performed 1901,"verified: web (Bijou Theatre, 21 Jan 1901; Macmillan scan reads 'Published December, 1905'); Gutenberg text is a Samuel French reprint, copyright 1905 Little, Brown","_A drawing-room at the Hunters', handsomely",,play,,,,,,,,
+Jones,Dolly Reforming Herself,27271,1910,first performed 1908,"verified: Haymarket, 3 Nov 1908 (cast list in the text); publication year from the text's copyright line, 1910",SCENE: _Drawing-room at_ HARRY TELFER'S,^\s*Page \d+: ,play,,,,,,,,
+Gilbert,H.M.S. Pinafore,808,1878,first performed 1878,"partly verified: premiere 25 May 1878 (web); an 1878 libretto printing is a cataloguer's estimate (Morgan Library, '[1878?]'). Gutenberg #808 does not name its source edition",SCENE—Quarter-deck of H.M.S. Pinafore. Sailors,^IOLANTHE\s*$,play,,,,,,,,
+Swift,A Tale of a Tub,4737,1704,,verified: wikidata,I HERE present your Highness,^THE HISTORY OF MARTIN\.,novel,,,Q2353123,A Tale of a Tub,1704,Jonathan Swift,1667,1745
+Sterne,A Sentimental Journey,804,1768,,verified: wikidata,"THEY order, said I, this matter better in France",^\s+THE END,novel,,,Q768792,A Sentimental Journey Through France and Italy,1768,Laurence Sterne,1713,1768
+Shelley,The Last Man,18247,1826,,verified: wikidata,I visited Naples in the year 1818,^\s*THE END\.,novel,,,Q2323961,The Last Man,1826,Mary Shelley,1797,1851
+Scott,Waverley,5998,1814,,verified: wikidata,The title of this work has not been chosen without,^\s*NOTES—Volume I\.,novel,,,Q678251,Waverley,1814,Walter Scott,1771,1832
+Thackeray,The History of Henry Esmond,2511,1852,,verified: wikidata,"The estate of Castlewood, in Virginia, which was given",,novel,,,Q3203517,The History of Henry Esmond,1852,William Makepeace Thackeray,1811,1863
+Stoker,The Snake's Pass,68966,1890,,verified: wikidata,Between two great mountains of grey and green,^\s*\[Colophon\],novel,,,Q7764969,The Snake's Pass,1890,Bram Stoker,1847,1912
+Alcott,Little Men,2788,1871,,"verified: web (Roberts Brothers 1871; LoC, HathiTrust)","Please, sir, is this Plumfield?",,novel,,,,,,,,
+Crane,Maggie: A Girl of the Streets,447,1893,quoted from Crane's revised text of 1896,"verified: web (1893 private printing; 1896 Appleton revision deletes the 'torn and greasy garments' paragraph, which this text lacks)",A very little boy stood upon a heap of gravel,,novel,,,,,,,,
+Chopin,Bayou Folk,46650,1894,,"verified: web (Houghton, Mifflin 1894; DocSouth)",One agreeable afternoon in late autumn two young men,,novel,,,,,,,,
+Farquhar,The Recruiting Officer,37012,1706,first performed 1706,"verified: web (Drury Lane premiere 8 Apr 1706, London Stage Database; Lintott 1706 edition)",Drum beats the Grenadier's March,^\s*THE END\.,play,,,,,,,,
+Sheridan,The Critic,7108,1781,first performed 1779,"verified: Britannica (produced 1779, published 1781)",SCENE I.--_A Room in_ DANGLE's _House_.,,play,,,,,,,,
+Pinero,Trelawny of the 'Wells',47561,1898,first performed 1898,"partly verified: premiere Jan 1898 (Court Theatre); earliest printing dated 1898 in some catalogues (Heinemann; Dramatic Publishing Co.), 1899 in others; the Gutenberg edition is dated 1899",The scene represents a sitting room on the first floor of a respectable,^\s*THE END\.,play,,,,,,,,
+Richardson,Clarissa,9296 9798 9881 10462 10799 11364 11889 12180 12398,1748,"published in instalments, 1747–48","verified: web (seven volumes, Dec 1747–Dec 1748; Britannica)","I am extremely concerned, my dearest friend, for the disturbances || My heart fluttered with the hope and the fear of seeing my mother || I write, because you enjoin me to do so. Love you still! || At length, my dearest Miss Howe, I am in London, and in my new lodgings. || Just returned from an airing with my charmer || No rest, says a text that I once heard preached upon || I write, my dearest creature, I cannot but write, to express my concern || I can write but just now a few lines. || The lady is still alive.",^POSTSCRIPT\s+REFERRED TO IN THE PREFACE|^\s*END OF VOL,novel,,,,,,,,
+Smollett,Roderick Random,4085,1748,,verified: wikidata,I was born in the northern part of this united kingdom,,novel,,,Q7712626,The Adventures of Roderick Random,1748,Tobias Smollett,1721,1771
+Burney,Cecilia,6346 7146 7152,1782,,verified: web (July 1782; Wikipedia),"Peace to the spirits of my honoured parents || Unable to relieve herself from this perplexity, Cecilia || Scarce less unhappy in her decision",,novel,,,,,,,,
+Walpole,Hieroglyphic Tales,14098,1785,privately printed; published 1798,"verified: web (Strawberry Hill, T. Kirgate 1785; Works vol. IV, 1798)",As the invaluable present I am making to the world,^\s*FINIS\.,novel,,,,,,,,
+Radcliffe,The Romance of the Forest,64701,1791,,verified: web (Hookham and Carpenter 1791),When once sordid interest seizes on the heart,,novel,,,,,,,,
+Edgeworth,The Absentee,1473,1812,,verified: wikidata,Are you to be at Lady Clonbrony's gala next week?,,novel,,,Q7712149,The Absentee,1812,Maria Edgeworth,1768,1849
+Meredith,The Ordeal of Richard Feverel,4412,1859,quoted from a later text; Meredith condensed the opening chapters in 1878,verified: web (1859 first edition; 1878 Kegan Paul revision per ODNB as quoted by Type & Forme); Gutenberg text is a 1905 printing,Some years ago a book was published under the title of,^\s*THE END,novel,,,,,,,,
+Gissing,The Odd Women,4313,1893,,verified: wikidata,"So to-morrow, Alice,",,novel,,,Q7754692,The Odd Women,1893,George Gissing,1857,1903
+Butler,Erewhon,1906,1872,quoted from Butler's revised and enlarged text of 1901,verified: wikidata + web (revised-edition preface dated 1901),"If the reader will excuse me, I will say nothing of my antecedents",,novel,,,Q1350048,Erewhon,1872,Samuel Butler,1835,1902
+Braddon,Aurora Floyd,48020 48021 48022,1863,serialized 1862–63,verified: web (Temple Bar Jan 1862–Jan 1863; Tinsley 1863),"Faint streaks of crimson glimmer here and there amidst the rich || Talbot Bulstrode yielded at last to John's repeated invitations || Mr. William Dork, the constable, reached Doncaster",,novel,,,,,,,,
+Le Fanu,Carmilla,10007,1872,,verified: wikidata,Upon a paper attached to the Narrative which follows,^Other books by J\. Sheridan LeFanu,novel,,,Q1043792,Carmilla,1872,Sheridan Le Fanu,1814,1873
+Haggard,She,3155,1887,,verified: wikidata,In giving to the world the record of what,,novel,,,Q640513,She: A History of Adventure,1887,H. Rider Haggard,1856,1925
+Jerome,Three Men on the Bummel,2183,1900,,verified: wikidata,"""What we want,"" said Harris, ""is a change.""",,novel,,,Q948984,Three Men on the Bummel,1900,Jerome K. Jerome,1859,1927
+Chesterton,The Innocence of Father Brown,204,1911,,verified: web (Cassell 1911; Spectator review Aug 1911),Between the silver ribbon of morning,,novel,,,,,,,,
+Bennett,Clayhanger,21249,1910,,verified: wikidata,Edwin Clayhanger stood on the steep-sloping,,novel,,,Q2503198,The Clayhanger Family,1910,Arnold Bennett,1867,1931
+Ford,Some Do Not...,64248,1924,,verified: wikidata,The two young men--they were of the English public official class--sat,^\s*THE END,novel,,,Q7559385,Some Do Not …,1924,Ford Madox Ford,1873,1939
+Maugham,The Moon and Sixpence,222,1919,,verified: wikidata,I confess that when first I made acquaintance with Charles Strickland,,novel,,,Q1792726,The Moon and Sixpence,1919,William Somerset Maugham,1874,1965
+Wodehouse,The Inimitable Jeeves,59254,1923,,verified: wikidata,said Jeeves. He put the good old cup of tea softly,"^\+-{20,}",novel,,,Q7742044,The Inimitable Jeeves,1923,P. G. Wodehouse,1881,1975
+Buchan,Greenmantle,559,1916,,verified: wikidata,I had just finished breakfast and was filling my pipe,,novel,,,Q5604315,Greenmantle,1916,John Buchan,1875,1940
+Grahame,The Golden Age,291,1895,,verified: web (Stone & Kimball May 1895; John Lane),"Looking back to those days of old, ere the gate shut behind me",,novel,,,,,,,,
+Burnett,A Little Princess,146,1905,,verified: wikidata,"Once on a dark winter's day, when the yellow fog",,novel,,,Q10483376,A Little Princess,1905,Frances Hodgson Burnett,1849,1924
+Cooper,The Deerslayer,3285,1841,,verified: wikidata,On the human imagination events produce the effects of time.,,novel,,,Q855801,The Deerslayer,1841,James Fenimore Cooper,1789,1851
+Stowe,The Minister's Wooing,47958,1859,serialized 1858–59,verified: web (Atlantic Monthly Dec 1858–Dec 1859; Derby & Jackson / Sampson Low 1859),MRS. KATY SCUDDER had invited Mrs. Brown,^Transcriber’s Notes:,novel,,,,,,,,
+Howells,A Hazard of New Fortunes,4600,1890,,verified: wikidata,"""Now, you think this thing over, March,",^PG EDITOR'S BOOKMARKS:,novel,,,Q4657268,A Hazard of New Fortunes,1890,William Dean Howells,1837,1920
+Dreiser,Jennie Gerhardt,28988,1911,,verified: wikidata,"One morning, in the fall of 1880, a middle-aged woman, accompanied",^\s*THE END,novel,,,Q2671379,Jennie Gerhardt,1911,Theodore Dreiser,1871,1945
+Norris,The Octopus,268,1901,,verified: wikidata,"Just after passing Caraher's saloon, on the County Road",,novel,,,Q7754678,The Octopus: A Story of California,1901,Frank Norris,1870,1902
+Sinclair,Oil!,70379,1927,serialized 1926–27,verified: web (Daily Worker serial Jun 1926–Mar 1927; A. & C. Boni 1927); wikidata gives 1926,"The road ran, smooth and flawless, precisely fourteen feet wide",^\s*THE END,novel,,,Q7081270,Oil!,1926,Upton Sinclair,1878,1968
+Lewis,Babbitt,1156,1922,,verified: wikidata,The towers of Zenith aspired above the morning mist,,novel,,,Q1107000,Babbitt,1922,Sinclair Lewis,1885,1951
+Tarkington,Alice Adams,980,1921,,verified: wikidata,"The patient, an old-fashioned man, thought the nurse made a mistake",,novel,,,Q4725707,Alice Adams,1921,Booth Tarkington,1869,1946
+Glasgow,Virginia,26316,1913,,"verified: web (Doubleday, Page 1913; DocSouth)","Toward the close of a May afternoon in the year 1884, Miss Priscilla",^\s*THE END,novel,,,,,,,,
+Chesnutt,The House Behind the Cedars,472,1900,,"verified: web (Houghton Mifflin, Oct 1900)",Time touches all things with destroying hand,,novel,,,,,,,,
+Dunbar,The Uncalled,25171,1898,,"verified: web (Dodd, Mead 1898)",It was about six o'clock of a winter's morning.,^\s*THE END,novel,,,,,,,,
+Hemingway,A Farewell to Arms,75201,1929,,verified: web (Scribner's Magazine May–Oct 1929; Scribner 1929),In the late summer of that year we lived in a house in a village that,^\s*THE END,novel,,,,,,,,
+Poe,The Narrative of Arthur Gordon Pym,51060,1838,"opening chapters printed in a magazine, 1837","verified: web (Southern Literary Messenger Jan–Feb 1837; Harper, July 1838)",Upon my return to the United States a few months ago,^\[Transcriber's Note:,novel,,,,,,,,
+O. Henry,Cabbages and Kings,2777,1904,,verified: wikidata,"They will tell you in Anchuria, that President Miraflores",,novel,,,Q4233781,Cabbages and Kings,1904,O. Henry,1862,1910
+Bierce,In the Midst of Life,13334,1909,first collected as Tales of Soldiers and Civilians (dated 1891); quoted from Bierce's revised collected edition of 1909,"verified: web (Neale, Collected Works vol. II, 1909; first edition E.L.G. Steele, dated 1891)",One sunny afternoon in the autumn of the year 1861,,novel,,,,,,,,
+Saki,Beasts and Super-Beasts,269,1914,,verified: wikidata,Leonard Bilsiter was one of those people,,novel,,,Q4876883,Beasts and Super-Beasts,1914,Saki,1870,1916
+Mansfield,"Bliss, and Other Stories",44385,1920,,verified: web (Constable 1920),There was not an inch of room for Lottie and Kezia in the buggy.,^Transcriber’s Note,novel,,,,,,,,
+Jewett,Deephaven,15985,1877,,verified: web (James R. Osgood 1877),"I had been spending the winter in Boston, and Kate Lancaster and I",^SELECTED STORIES AND SKETCHES\s*$,novel,,,,,,,,
+Gilman,What Diantha Did,3016,1910,serialized 1909–10,verified: web (The Forerunner 1909–10; Charlton Co. 1910),The Warden house was more impressive in appearance than its neighbors.,,novel,,,,,,,,
+Anderson,Poor White,7414,1920,,verified: web (B. W. Huebsch 1920),Hugh McVey was born in a little hole of a town,,novel,,,,,,,,
+Irving,Tales of a Traveller,13514,1824,,verified: wikidata,The following adventures were related to me by the same nervous,,novel,,,Q7679380,Tales of a Traveller,1824,Washington Irving,1783,1859
+Schreiner,Trooper Peter Halket of Mashonaland,1431,1897,,verified: web (T. Fisher Unwin 1897),It was a dark night; a chill breath was coming from the east,,novel,,,,,,,,
+Franklin,Some Everyday Folk and Dawn,21659,1909,,verified: web (Blackwood 1909),The summer sun streamed meltingly down on the asphalted siding,^\s*THE END\.,novel,,,,,,,,
+Montgomery,The Blue Castle,67979,1926,,verified: wikidata,If it had not rained on a certain May morning,^\s*THE END,novel,,,Q7718738,The Blue Castle,1926,Lucy Maud Montgomery,1874,1942
+Leacock,Arcadian Adventures with the Idle Rich,4020,1914,,verified: web (John Lane 1914),The Mausoleum Club stands on the quietest corner,,novel,,,Q4785183,Arcadian Adventures with the Idle Rich,,Stephen Leacock,1869,1944
+Centlivre,The Stolen Heiress,36234,1703,first performed 1702,verified: web (Lincoln's Inn Fields 31 Dec 1702; Turner and Nutt [1703]),_Enter Count_ Gravello _and_ Rosco.,^TRANSCRIBER'S NOTE,play,,,,,,,,
+Granville-Barker,The Voysey Inheritance,35640,1909,first performed 1905,verified: web (Court Theatre 7 Nov 1905; Sidgwick & Jackson 1909),The Office of Voysey and Son is in the best part of Lincoln's Inn,^\s+WASTE\s*$,play,,,,,,,,
+Fitch,The Girl with the Green Eyes,19101,1905,first performed 1902,verified: web (Savoy Theatre NY 25 Dec 1902; Macmillan 1905),Three smart-looking SERVANTS are peering through the crack of the,^REPRESENTATIVE PLAYS,play,,,,,,,,
+Jones,Michael and His Lost Angel,47331,1896,first performed 1896,"verified: web (premiere Jan 1896; Macmillan, May 1896)",The Vicarage parlour at Cleveheddon. An old-fashioned,^Printed in the United States of America\.,play,,,,,,,,
+Gilbert,The Mikado,808,1885,first performed 1885,verified: web (Savoy 14 Mar 1885; Chappell libretto [1885]),SCENE.—Courtyard of Ko-Ko's Palace in Titipu.,^\s+CURTAIN\.,play,,,,,,,,
+Dryden,Marriage A-la-Mode,15349,1673,first performed 1672,"verified: Britannica + London Stage Database (performed 1672, published 1673)",SCENE I.--_Walks near the Court._,^\s+EPILOGUE\.,play,,,,,,,,
+Bacon,"The Essays or Counsels, Civil and Moral",575,1625,"final, enlarged edition (58 essays); first edition 1597","verified: web (Wikipedia: 10 essays 1597, 38 in 1612, 58 in 1625; Gutenberg #575 contents run to 58)",^Of Truth\s*$,^A Glossary Of Archaic Words,essay,,,,,,,,
+Johnson (Samuel),The Rambler,43656,1750–52,periodical essays,"verified: Britannica + Wikipedia (twice weekly, 1750–52); text: Works vol. 1 (Nos. 1–105), papers by other writers omitted per the edition's notes","^No\. 1\. TUESDAY, MARCH 20, 1749-50",,essay,^No\. (?:10|30|44|97|100)\. >> ^No\. \d+\. ,,,,,,,
+Johnson (Samuel),The Idler,12050,1758–60,periodical essays,"verified: Britannica + Wikipedia (Universal Chronicle, 1758–60; EBSCO gives 1759 end); papers by other writers omitted per the edition's advertisement","^^No\. 1\. SATURDAY, APRIL 15, 1758",,essay,^\s*No\. (?:9|15|33|42|54|67|76|79|82|93|96|98)\. >> ^\s*No\. \d+\. ,,,,,,,
+Hume,"Essays, Moral and Political",36120,1741–42,,"verified: web (vol. 1 Edinburgh 1741, vol. 2 1742; Wellcome/USI catalogue + Liberty Fund); text: John Long selection (later revised text); 'Of the Origin of Government' omitted as first published 1777 (Kingston synopsis)",^OF THE DELICACY OF TASTE AND PASSION,,essay,^OF THE ORIGIN OF GOVERNMENT\s*$ >> ^OF THE INDEPENDENCY,,,,,,,
+Lamb,Essays of Elia,10343,1823,published as Elia,verified: web (Taylor and Hessey 1823; Gutenberg #10343 follows the first editions),^THE SOUTH-SEA HOUSE\s*$,^THE LAST ESSAYS OF ELIA\s*$,essay,,,,,,,,
+Lamb,The Last Essays of Elia,10343,1833,,verified: web (Moxon 1833; WorldCat),BY A FRIEND OF THE LATE ELIA,^APPENDIX\s*$,essay,,,,,,,,
+Hazlitt,Table-Talk,3020,1821–22,,"verified: wikidata 1821 + web (vol. 1 Apr 1821, vol. 2 Jun 1822)",^ESSAY I\. ON THE PLEASURE OF PAINTING,,essay,,,Q7673114,Table-Talk,1821,William Hazlitt,1778,1830
+Hazlitt,The Plain Speaker,58408,1826,,"verified: web (Colburn, 1826, 2 vols; Gutenberg vol. 7 note)",^\s+ON THE PROSE-STYLE OF POETS\s*$,^\s+AN ESSAY ON THE PRINCIPLES OF HUMAN ACTION\s*$,essay,,,,,,,,
+Emerson,Essays: First Series,2944,1841,,verified: wikidata 1841,^I\.\s*$,^\s*Next Volume,essay,,,Q5399394,Essays: First Series,1841,Ralph Waldo Emerson,1803,1882
+Emerson,Essays: Second Series,2945,1844,,"verified: web (James Munroe, Boston, copyright 1844, title page dated 1845; Spectator review Nov 1844)",^\s*THE POET\.\s*$,,essay,,,Q5399395,Essays: Second Series,,Ralph Waldo Emerson,1803,1882
+Thoreau,Walden,205,1854,,verified: Britannica (1854; 'a series of 18 essays'); Wikipedia classes it as memoir,^WALDEN\s*$,^ON THE DUTY OF CIVIL DISOBEDIENCE,essay,,,,,,,,
+Thoreau,Excursions,9846,1863,published after his death,"verified: wikidata 1863 + web (Ticknor and Fields 1863, collected by Sophia Thoreau)",^NATURAL HISTORY OF MASSACHUSETTS\.,^THE END\.,essay,,,Q5419729,Excursions,1863,Henry David Thoreau,1817,1862
+Macaulay,Critical and Historical Essays,2332,1843,,"verified: web (Longman, 3 vols, 1843; Spectator Mar 1843); text: Everyman vol. 1; 'The Earl of Chatham' (Oct 1844) omitted as later than 1843",^HALLAM\s*$,^INDEX AND GLOSSARY OF ALLUSIONS,essay,^THE EARL OF CHATHAM\s*$ >> ^LORD CLIVE\s*$,,,,,,,
+Arnold,"Essays in Criticism, Second Series",77244,1888,published after his death,"verified: web (Macmillan, Nov 1888; Arnold died Apr 1888; Spectator review Dec 1888)",^^\s*THE STUDY OF POETRY\.,^\s*THE END\.\s*$,essay,,,,,,,,
+Pater,Appreciations,4037,1889,,"verified: web (1st ed. 1889; 2nd ed. 1890 dropped 'Aesthetic Poetry', added 'Feuillet's La Morte'); text: 1910 Library Edition, Feuillet essay omitted",^STYLE\s*$,,essay,"^FEUILLET'S >> ^POSTSCRIPT\s*$ ;; ^NOTES\s*$ >> ^\s*[\""“]?[A-Z][A-Z'’\"" ,]{3,}\*?\s*$",,,,,,,
+Meynell,The Rhythm of Life,1276,1893,,verified: web (John Lane 1893; Gutenberg text from the 1893 edition),^THE RHYTHM OF LIFE\s*$,,essay,,,,,,,,
+Meynell,The Colour of Life,1205,1896,,"verified: web (John Lane 1896, Spectator review Aug 1896; Gutenberg text from an 1897 printing)",^THE COLOUR OF LIFE\s*$,,essay,,,,,,,,
+Repplier,Points of View,59018,1891,,"verified: title page in text (Houghton, Mifflin 1891)",^A PLEA FOR HUMOR\.,^Transcriber’s Notes,essay,,,,,,,,
+Repplier,Essays in Idleness,59430,1893,,"verified: TAMU catalogue (Houghton, Mifflin 1893) + copyright page in text; wikidata 1897 is the 7th edition printing",^\s*AGRIPPINA\.\s*$,Transcriber’s Notes,essay,,,Q59693438,Essays in idleness,1897,Agnes Repplier,1855,1950
+Beerbohm,The Works of Max Beerbohm,1859,1896,,verified: wikidata 1896,^Dandies and Dandies\s*$,^THE WORKS OF MAX BEERBOHM A BIBLIOGRAPHY,essay,,,Q7775858,The Works of Max Beerbohm,1896,Max Beerbohm,1872,1956
+Beerbohm,And Even Now,1956,1920,,"verified: web (Heinemann, Dec 1920; Spectator)",^A RELIC 1918\.,,essay,,,,,,,,
+Belloc,On Nothing and Kindred Subjects,7432,1908,,verified: web (Methuen 1908; Spectator review Apr 1908),^ON NOTHING\s*$,^FINIS\s*$,essay,,,,,,,,
+Du Bois,The Souls of Black Folk,408,1903,,verified: wikidata 1903; 'Of the Coming of John' (a story) omitted,^The Forethought\s*$,^THE END\s*$,essay,^XIII\.\s*$ >> ^XIV\.\s*$,,Q1253660,The Souls of Black Folk,1903,W. E. B. Du Bois,1868,1963
+Mencken,Prejudices: First Series,53538,1919,,"verified: web (Knopf, Sept 1919; copyright page in text)",^\s+I\. CRITICISM OF CRITICISM OF CRITICISM,^\s+THE END\s*$,essay,,,,,,,,
+Mencken,Prejudices: Second Series,53467,1920,,"verified: web (Knopf 1920); text: Jonathan Cape London edition, 1921",^I\. THE NATIONAL LETTERS,^\s+INDEX\s*$,essay,,,,,,,,
+Goldsmith,Essays,79560,1765,,"verified: web (W. Griffin, London, 1765; enlarged 2nd ed. 1766); text: 1819 Sharpe reprint with 24 numbered essays, contents not checked against 1765",^ESSAYS\.\s*$,^INDEX\.\s*$,essay,,,,,,,,
+Stevenson,Virginibus Puerisque,386,1881,,verified: web (C. Kegan Paul 1881; NLS + Britannica),^“VIRGINIBUS PUERISQUE”,^FOOTNOTES\s*$,essay,,,,,,,,
+Wilde,Intentions,887,1891,,verified: web (1891; Methuen 1913 reprint is the text); dialogues 'The Decay of Lying' and 'The Critic as Artist' omitted (speaker names),"^PEN, PENCIL AND POISON\s*$",,essay,^THE CRITIC AS ARTIST\s*$ >> ^THE TRUTH OF MASKS\s*$,,,,,,,
+Jerome,The Idle Thoughts of an Idle Fellow,849,1886,,verified: Wikipedia (1886),^ON BEING IDLE\.,^THE END\.,essay,,,,,,,,
+Jerome,The Second Thoughts of an Idle Fellow,1915,1898,,verified: web (first printed Aug 1898 per Gutenberg; Hurst and Blackett London ed. 1899),^ON THE ART OF MAKING UP ONE’S MIND,,essay,,,,,,,,
+Chesterton,All Things Considered,11505,1908,,verified: web (Methuen 1908; Spectator review Nov 1908); text: 9th edition 1915,^THE CASE FOR THE EPHEMERAL\s*$,,essay,,,,,,,,
+Woolf,Mr. Bennett and Mrs. Brown,63022,1924,,verified: title page in text (Hogarth Press 1924),MRS. BROWN[1],^\[Footnote 1:,essay,,,,,,,,
+Spenser,The Shepheardes Calender,42607,1579,,,^\s*JANUARIE\. ÆGLOGA PRIMA,^\s*EPILOGUE\.,poetry,,re:([A-Z]+)\. ÆGLOGA [A-Z]+\. ARGUMENT\.,,,,,,
+Spenser,The Faerie Queene,15272,1590,Books I–III 1590; Books IV–VI 1596. Quoted from Book I.,,^\s*CANTO I\s*$,^NOTES\s*$,poetry,,single,,,,,,
+Sidney,Astrophel and Stella,56375,1591,Published after Sidney's death; written in the early 1580s.,,^SIR P\. S\. HIS ASTROPHEL AND _STELLA_\.\s*$,^Finis Syr P\. S\.,poetry,,single,,,,,,
+Shakespeare,Sonnets,1041,1609,,,^ *I\s*$,,poetry,,sonnet,,,,,,
+Marlowe,Hero and Leander,18781,1598,Published after Marlowe's death.,,^\s*FIRST SESTIAD,,poetry,,single,,,,,,
+Donne,Songs and Sonnets,48688,1633,"First printed in Poems (1633), after Donne's death; quoted from Grierson's 1912 edition.",,^SONGS _AND_ SONETS\.\s*$,^EPIGRAMS\.,poetry,,re:_([^_]+?)\.?_\.?+apparatus,,,,,,
+Herrick,Hesperides,22421,1648,,,^HESPERIDES\.\s*$,^NOTES\.\s*$,poetry,,,,,,,,
+Milton,Paradise Lost,20,1667,"Quoted from the first edition, in ten books; the second edition (1674) has twelve.",,^\s*BOOK I\.\s*$,,poetry,,single,,,,,,
+Milton,Paradise Regained,58,1671,,,^THE FIRST BOOK\s*$,,poetry,,single,Q2307419,Paradise Regained,1671,John Milton,1608,1674
+Pope,The Rape of the Lock,9800,1714,A two-canto version appeared in 1712; the five-canto version of 1714 is quoted.,,^CANTO I\s*$,^CONTENTS OF THE ESSAY ON CRITICISM,poetry,,single,,,,,,
+Pope,An Essay on Criticism,7409,1711,,,^PART I\.\s*$,^LINE NOTES,poetry,,single,,,,,,
+Pope,An Essay on Man,2428,1733–34,,,^EPISTLE I\.\s*$,^THE UNIVERSAL PRAYER,poetry,,single,Q3121862,An Essay on Man,1733,Alexander Pope,1688,1744
+Wheatley,"Poems on Various Subjects, Religious and Moral",409,1773,,,^\s*O N  V I R T U E\.,"^\s*A REBUS, by I\. B\.",poetry,,,,,,,,
+Cowper,The Task,3698,1785,,,^BOOK I\.\s*$,^THE DIVERTING HISTORY OF JOHN GILPIN,poetry,,single,,,,,,
+Blake,Songs of Innocence and of Experience,1934,1794,Songs of Innocence appeared alone in 1789.,,^SONGS OF INNOCENCE\s*$,,poetry,,,Q7718702,The Blossom,,William Blake,1757,1827
+Wordsworth,"Poems, in Two Volumes",8774 8824,1807,,,^TO THE DAISY\.\s*$ || ^POEMS _WRITTEN DURING A TOUR_ IN SCOTLAND\.,^NOTE I\.\s*$|^END OF THE FIRST VOLUME,poetry,^10\. FROM THE ITALIAN OF MICHAEL ANGELO\. >> ^13\.\s*$,+stars+capsub,,,,,,
+Coleridge,The Rime of the Ancient Mariner,151,1798,First published in Lyrical Ballads (1798); quoted from Coleridge's later revised text.,,^PART THE FIRST\.\s*$,,poetry,,single,Q708177,The Rime of the Ancient Mariner,1798,Samuel Taylor Coleridge,1772,1834
+Coleridge,Christabel,8208,1816,,,^CHRISTABEL\s*$,^KUBLA KHAN,poetry,,single,,,,,,
+Byron,Childe Harold's Pilgrimage,5131,1812–18,"Published in four cantos, 1812–18.",,^CANTO THE FIRST\.\s*$,^Footnotes:,poetry,,single,Q1072741,Childe Harold's Pilgrimage,1812,Lord Byron,1788,1824
+Byron,Don Juan,21700,1819–24,"Published in parts, 1819–24.",,^CANTO THE FIRST\s*$,,poetry,,single,,,,,,
+Shelley (Percy),Alastor,4797,1816,,,"^ALASTOR: OR, THE SPIRIT OF SOLITUDE\.\s*$",^NOTE ON ALASTOR,poetry,,single,,,,,,
+Shelley (Percy),Adonais,10119,1821,,,I weep for Adonais--he is dead!,^CANCELLED PASSAGES OF ADONAIS,poetry,,single,,,,,,
+Keats,Poems,8209,1817,,,^DEDICATION\.\s*$,^_Finis_\.,poetry,,,,,,,,
+Keats,Endymion,24280,1818,,,^BOOK I\.\s*$,^\s*THE END\.,poetry,,single,,,,,,
+Keats,"Lamia, Isabella, The Eve of St. Agnes, and Other Poems",23684,1820,,,^LAMIA\.\s*$,^THE END\.\s*$,poetry,,sub,,,,,,
+Browning (Elizabeth),Sonnets from the Portuguese,2002,1850,First published in Poems (1850).,,^ *I\s*$,,poetry,,sonnet,Q945069,Sonnets from the Portuguese,1850,Elizabeth Barrett Browning,1806,1861
+Browning (Elizabeth),Aurora Leigh,56621,1856,,,^\s*FIRST BOOK\.\s*$,^\s*THE END\.\s*$,poetry,,single,Q3629872,Aurora Leigh,1856,Elizabeth Barrett Browning,1806,1861
+Tennyson,In Memoriam A. H. H.,70950,1850,,,^\s*IN MEMORIAM\.\s*$,^\s*THE END\.\s*$,poetry,,single,,,,,,
+Tennyson,"Maud, and Other Poems",56913,1855,"Quoted from a later printing (""A New Edition"").",,^MAUD\.?\s*$,"^BRADBURY AND EVANS, PRINTERS",poetry,,,,,,,,
+Tennyson,Idylls of the King,610,1859–85,"The first four idylls appeared in 1859; the full sequence of twelve, quoted here, was completed in 1885.",,^\s+Dedication\s*$,,poetry,,re:(Dedication|The Coming of Arthur|Gareth and Lynette|The Marriage of Geraint|Geraint and Enid|Balin and Balan|Merlin and Vivien|Lancelot and Elaine|The Holy Grail|Pelleas and Ettarre|The Last Tournament|Guinevere|The Passing of Arthur|To the Queen),,,,,,
+Browning (Robert),The Pied Piper of Hamelin,18343,1842,First published in Dramatic Lyrics (1842).,,^THE PIED PIPER OF HAMELIN\s*$,^\s*First published 1888,poetry,,single,,,,,,
+Browning (Robert),Christmas-Eve,6670,1850,First published in Christmas-Eve and Easter-Day (1850).,,^\s*I\s*$,,poetry,,single,,,,,,
+Longfellow,Evangeline,2039,1847,,,THIS is the forest primeval,,poetry,,single,,,,,,
+Longfellow,The Song of Hiawatha,30795,1855,,,^INTRODUCTION\.\s*$,^THE SKELETON IN ARMOR\.,poetry,,,,,,,,
+Whittier,Snow-Bound,20226,1866,,,^SNOW BOUND\.\s*$,,poetry,,single,,,,,,
+Whitman,Leaves of Grass,1322,1855,"First edition 1855; quoted from the text of the final edition (1891–92), which Whitman had revised and greatly enlarged.",,^BOOK I\.  INSCRIPTIONS,,poetry,,+col0+wrap,Q132042,Leaves of Grass,1855,Walt Whitman,1819,1892
+Arnold,The Scholar-Gypsy,54985,1853,First published in Poems (1853); quoted from a later collected edition.,,^^_THE SCHOLAR-GYPSY\._,^_THYRSIS\._,poetry,,single,,,,,,
+Rossetti,Goblin Market and Other Poems,16950,1862,"Quoted from the collected Poems (1904), edited by W. M. Rossetti.",,"^GOBLIN MARKET, AND OTHER POEMS, 1862\s*$","^THE PRINCE'S PROGRESS, AND OTHER POEMS, 1866",poetry,,+speakers,,,,,,
+Rossetti,The Prince's Progress and Other Poems,16950,1866,"Quoted from the collected Poems (1904), edited by W. M. Rossetti.",,"^^THE PRINCE'S PROGRESS, AND OTHER POEMS, 1866","^MISCELLANEOUS POEMS, 1848-69",poetry,,,,,,,,
+Swinburne,Poems and Ballads,35402,1866,,,^A BALLAD OF LIFE\s*$,,poetry,^SONG BEFORE DEATH\s*$ >> ^ROCOCO\s*$ ;; ^MAY JANET\s*$ >> ^THE SEA-SWALLOWS\s*$ ;; ^ +EXPLICIT LAUS VENERIS\. >> ^THE TRIUMPH OF TIME\s*$ ;; ^THE MASQUE OF QUEEN BERSABE\s*$ >> ^ST\. DOROTHY\s*$,sub+wraplc,,,,,,
+Swinburne,Songs before Sunrise,4072,1871,,,^PRELUDE\s*$,^NOTES\s*$,poetry,^THE LITANY OF NATIONS\s*$ >> ^HERTHA\s*$,sub+numparts,,,,,,
+Dickinson,Poems,2678,1890,"Published after Dickinson's death; quoted from the 1890 text edited by Mabel Loomis Todd and T. W. Higginson, who regularised some of her wording and punctuation.",,^\s+LIFE\.\s*$,,poetry,,firstline,,,,,,
+Dickinson,"Poems, Second Series",2679,1891,"Published after Dickinson's death; quoted from the 1891 text edited by T. W. Higginson and Mabel Loomis Todd, who regularised some of her wording and punctuation.",,^\s+LIFE\.\s*$,,poetry,,firstline,,,,,,
+Hopkins,Poems,22403,1918,"Published after Hopkins's death, edited by Robert Bridges.",,^_EARLY POEMS_,^UNFINISHED POEMS,poetry,^To Christ our Lord_ >> ^I CAUGHT,re:_\d+\n([^\n]+?(?:(?<= of)\n[^\n]+?|(?<= we)\n[^\n]+?|(?<=Beautiful)\n[^\n]+?|\n(?=OF )[^\n]+?)?)[_:]?(?:\n[^\n]+)*+lead,,,,,,
+Hardy,Wessex Poems and Other Verses,3167,1898,Quoted from a 1919 Macmillan printing.,,^THE TEMPORARY THE ALL\s*$,,poetry,,,,,,,,
+Hardy,Poems of the Past and the Present,3168,1901,Quoted from a 1919 Macmillan printing.,,^WAR POEMS\s*$,^FOOTNOTES\s*$,poetry,"^IMITATIONS, ETC\.\s*$ >> ^RETROSPECT\s*$",,,,,,,
+Poe,The Raven and Other Poems,10031,1845,Quoted from John H. Ingram's later edition of Poe's poems.,,^THE RAVEN\.\s*$,^\s*DOUBTFUL POEMS,poetry,"^THE BELLS,\s*$ >> ^TO F--\s*$ ;; ^ELDORADO\.\s*$ >> ^EULALIE\. ;; ^A DREAM WITHIN A DREAM\. >> ^THE CITY IN THE SEA\. ;; ^TO----\n(?=\s*I heed not) >> ^TO----\s*$ ;; ^SPIRITS OF THE DEAD\. >> ^A DREAM\.\s*$ ;; ^EVENING STAR\. >> ^NOTES\.\s*$ ;; ^NOTES\.\s*$ >> ^\s*POEMS OF MANHOOD|^SONNET--TO SCIENCE|^\s*DOUBTFUL POEMS",,,,,,,
+Kipling,Barrack-Room Ballads,2819,1892,The first series only; quoted from Project Gutenberg's text.,,^Danny Deever\s*$,^Second Series \(1896\),poetry,,+col0,,,,,,
+Housman,A Shropshire Lad,5720,1896,,,^\s+I\s*$,,poetry,,,Q4659502,A Shropshire Lad,1896,Alfred Edward Housman,1859,1936
+Housman,Last Poems,7848,1922,,,"^\s+We'll to the woods no more,\s*$",,poetry,,,Q6494580,Last Poems,1922,Alfred Edward Housman,1859,1936
+Wilde,The Ballad of Reading Gaol,301,1898,Published under the name C.3.3.,,^Version One\s*$,^Version Two\s*$,poetry,,single,Q2119279,The Ballad of Reading Gaol,1898,Oscar Wilde,1854,1900
+Crane,The Black Riders and Other Lines,40786,1895,Quoted from a 1905 reprint.,,^\s+I\s*$,,poetry,,firstline,,,,,,
+Yeats,The Wind Among the Reeds,32233,1899,Quoted from the fourth edition (1903).,,^THE HOSTING OF THE SIDHE\s*$,^NOTES\s*$,poetry,,,,,,,,
+Yeats,Responsibilities,36865,1914,"Quoted from the 1916 Macmillan edition, Responsibilities and Other Poems.",,"^  _Pardon, old fathers",^FROM THE GREEN HELMET AND OTHER POEMS\s*$,poetry,,+speakers,,,,,,
+Yeats,The Wild Swans at Coole,32491,1919,This enlarged edition followed a shorter one of 1917.,,^THE WILD SWANS AT COOLE\s*$,^NOTE\s*$,poetry,^THE SAINT AND THE HUNCHBACK\s*$ >> ^TWO SONGS OF A FOOL\s*$,+speakers,,,,,,
+Robinson,The Children of the Night,313,1897,Quoted from a 1905 printing.,,^The Children of the Night\s*$,,poetry,,+col0,Q17113422,The Children of The Night,,Edwin Arlington Robinson,1869,1935
+Robinson,The Man Against the Sky,1035,1916,,,^Flammonde\s*$,,poetry,,+col0,Q30918305,The Man Against the Sky,,Edwin Arlington Robinson,1869,1935
+Masters,Spoon River Anthology,1280,1915,"Quoted from the enlarged edition of 1916, which added further epitaphs.",,^The Hill\s*$,^The Spooniad\s*$,poetry,,"re:([A-Z][A-Za-z’'. ,-]{0,44}[A-Za-z])+joinlong",Q461760,Spoon River Anthology,1915,Edgar Lee Masters,1868,1950
+Frost,A Boy's Will,3021,1913,,,^Into My Own\s*$,,poetry,,+col0,,,,,,
+Frost,North of Boston,3026,1914,,,^THE PASTURE\s*$,,poetry,^CONTENTS\s*$ >> ^Mending Wall\s*$,+col0,,,,,,
+Frost,Mountain Interval,29345,1916,Quoted from a 1931 printing.,,^_THE ROAD NOT TAKEN_\s*$,^SOME RECENT POETRY\s*$,poetry,,sub,,,,,,
+Brooke,1914 and Other Poems,33902,1915,Published after Brooke's death.,,^I\. PEACE\s*$,^\s*PRINTED AT THE COMPLETE PRESS,poetry,,,,,,,,
+Owen,Poems,1034,1920,"Published after Owen's death, with an introduction by Siegfried Sassoon.",,^Strange Meeting\s*$,^Appendix\s*$,poetry,,+col0,,,,,,
+Sassoon,Counter-Attack and Other Poems,8930,1918,,,^^PRELUDE: THE TROOPS\s*$,,poetry,,,,,,,,
+Thomas,Poems,22423,1917,Published after Thomas's death.,,^THE TRUMPET\s*$,^THE END\s*$,poetry,,,,,,,,
+Eliot (T. S.),Prufrock and Other Observations,1459,1917,,,^The Love Song of J. Alfred Prufrock\s*$,,poetry,^  _S’io credesse >> ^ Let us go then,+col0,Q3924786,Prufrock and Other Observations,1917,T. S. Eliot,1888,1965
+H. D.,Sea Garden,28665,1916,,,^SEA ROSE\s*$,^CHISWICK PRESS,poetry,,,,,,,,
+H. D.,Hymen,28666,1921,,,^^HYMEN\s*$,^_Printed in England,poetry,,,,,,,,
+Lowell,Sword Blades and Poppy Seed,1020,1914,,,^Sword Blades And Poppy Seed\s*$,^\[End of original text\.\],poetry,^The Basket\s*$ >> ^The Book of Hours of Sister Clotilde\s*$,+col0,,,,,,
+Lowell,"Men, Women and Ghosts",841,1916,,,^^FIGURINES IN OLD SAXE\s*$,^Some Books by Amy Lowell,poetry,^The Cross-Roads\s*$ >> ^A Roxbury Garden\s*$ ;; ^Malmaison\s*$ >> ^The Hammers\s*$ ;; ^The Allies\s*$ >> ^The Painter on Silk\s*$ ;; ^The Paper Windmill\s*$ >> ^The Red Lacquer Music-Stand\s*$ ;; ^Spring Day\s*$ >> ^The Dinner-Party\s*$ ;; ^ +I\s*\n\s*\n Red Slippers\s*$ >> ^ +II\s*$,+col0,,,,,,
+Teasdale,Rivers to the Sea,596,1915,,,^  I\s*$,,poetry,^  \.\s*$ >> ^  [A-Z],,Q19099163,Rivers to the Sea,,Sara Teasdale,1884,1933
+Teasdale,Flame and Shadow,591,1920,,,^^      I\s*$,^  \[End of original text,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])",Q19109694,Flame and Shadow,1920,Sara Teasdale,1884,1933
+Millay,Renascence and Other Poems,109,1917,,,^^  Renascence\s*$,,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])",,,,,,
+Millay,A Few Figs from Thistles,4399,1920,"Quoted from the enlarged edition of 1922, which added several poems.",,^  First Fig\s*$,,poetry,,"re:(?:[IVXLC]+\.?\s+)?(?![IVXLC]+\.?$)([“\""]?[A-Z][A-Za-z’'. ,:?!-]{0,50}[A-Za-z?!”\""])",,,,,,
+Millay,Second April,1247,1921,,,^SPRING\s*$,,poetry,,,,,,,,
+Stevens,Harmonium,78743,1923,,,^Earthy Anecdote\s*$,^THE END\s*$,poetry,,+col0,,,,,,
+Williams,Al Que Quiere!,51997,1917,,,^ +SUB TERRA\s*$,,poetry,^        (?:_A Rococo Study_|ADVENT|CLARITY|BROADWAY|PATERSON--THE STRIKE|ABROAD|SOOTHSAY|ST\. JAMES’ GROVE)\s*$ >> ^    \S,,,,,,,
+Williams,Sour Grapes,35667,1921,,,^THE LATE SINGER\s*$,,poetry,,,,,,,,
+Moore,Poems,62833,1921,Published in London by the Egoist Press.,,^PEDANTIC LITERALIST\s*$,^ +Printed at the Pelican Press,poetry,,+runon,,,,,,
+McKay,Harlem Shadows,64989,1922,,,^ +THE EASTER FLOWER\s*$,,poetry,,,,,,,,
+Johnson (James Weldon),Fifty Years and Other Poems,17884,1917,,,^FIFTY YEARS\s*$,,poetry,^SONNET\s+\(_From the Spanish >> ^BEFORE A PAINTING\s*$,+longverse,,,,,,
+Hughes,The Weary Blues,74745,1926,,,^^ +PROEM\s*$,^ +Transcriber’s Notes,poetry,^ +♦ “[^\n]*” replaced with “[^\n]*$ >> ^\s*$,+center,,,,,,
+Cullen,Color,70543,1925,,,^^_To You Who Read My Book_\s*$,^TRANSCRIBER’S NOTES,poetry,,+col0,,,,,,
+Cullen,The Black Christ and Other Poems,77442,1929,,,^^_Varia_\s*$,^Transcriber's Notes,poetry,,+col0,,,,,,
