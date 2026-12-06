@@ -122,8 +122,10 @@ NEW = [
  ("Benet", "Heavens and Earth", "74579", "1920", P, "", r"^^\s*CHARIOTS AND HORSEMEN\s*$", r"^\s*TRANSCRIBER’S NOTES", ""),
  ("Gilbert", 'Fifty "Bab" Ballads', "757", "1876", P, "", r"^CAPTAIN REECE\.\s*$", r"^FOOTNOTES\s*$",
      "Gilbert's own selection from his two earlier Bab Ballads collections. Quoted from an 1884 printing."),
+ ("Parker", "Enough Rope", "68353", "1926", P, "", r"^^\s*PART ONE\s*$", "", ""),
 ]
 STATUS = {
+ ('Parker', 'Enough Rope'): 'verified: web (Boni & Liveright, 1926: Poets.org and the Gutenberg title page, first printing December 1926)',
  ('Gilbert', 'Fifty "Bab" Ballads'): 'verified: web (Wikipedia: Routledge, 1876; Gilbert\'s preface is dated August 1876; a Morgan Library copy is dated 1877); the Gutenberg text is from the 1884 Routledge printing',
  ('Benet', 'Five Men and Pompey'): 'verified: web (The Four Seas Company, Boston, 1915: title page of the Gutenberg edition and its catalog record)',
  ('Benet', 'Young Adventure'): 'verified: web (Yale University Press, 1918; the Gutenberg edition was transcribed from the 1918 first edition)',

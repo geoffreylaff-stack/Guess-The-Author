@@ -123,7 +123,8 @@ Plays (`form` = `play` in `works.csv`) are quoted from spoken lines only:
 
 - Speaker labels are found automatically. A label is a capitalised name at the start of a line
   ("HAMLET.", "MRS. MAR.", "VOLP:", "ANNA--", "Mrs. MALAPROP", "VIVIE [decisively]") or, in some
-  editions, an abbreviation ("Lodo.", "_Arch_.") that recurs through the play.
+  editions, an abbreviation ("Lodo.", "_Arch_.") or an italic name with a colon ("_Magistrate_:",
+  "_Darby:_", in Lady Gregory's plays) that recurs through the play.
 - Speaker labels, stage directions, act and scene headings, cast lists, prologues before the first
   scene's opening words, and epilogues, notes or appendices after the play are never quoted.
 - A stage direction splits a speech into separate pieces, and an excerpt never joins two pieces,
@@ -137,7 +138,9 @@ Plays (`form` = `play` in `works.csv`) are quoted from spoken lines only:
 - Lines for several speakers at once ("ALL.", "BOTH.") are not speaker labels, so a passage that
   contains one is skipped rather than quoted with the label inside it.
 - Early 18th-century printings capitalise most nouns but italicise names ("a Man that wants Money",
-  "_Charles_"). When a play prints names this way, the italicised words are the banned names,
+  "_Charles_"). When a play prints names this way, the italicised words are the banned names
+  (as also in prose printed this way, such as Behn's *Oroonoko*, where over 12% of the words after a
+  lower-case word are capitalised),
   except words that are italic less than half the times they are capitalised, or are common words
   such as "And": stage directions and songs are italic too.
 - Banned names also include the words of speaker labels (unless they are roles such as "King" or
@@ -165,6 +168,12 @@ Essays (`form` = `essay` in `works.csv`) follow the novel rules, with these diff
   (for example the one story in *The Souls of Black Folk*, and the two dialogues in Wilde's
   *Intentions*, whose speaker names would appear in the excerpts).
 - A passage that contains any quotation marks is never used, because essays quote other writers.
+  Nor is any passage from a paragraph that opens with a quotation mark: a long quotation can run
+  over several paragraphs with the marks only at their starts. (Adding this rule replaced 29
+  excerpts that were in fact other writers' words quoted by Arnold, Woolf, Hume and others.)
+- Two book-length essays are included as well: Wollstonecraft's *A Vindication of the Rights of
+  Woman* and Fuller's *Woman in the Nineteenth Century* (which Fuller's preface calls "the
+  following essay"). Each is its author's best-known work.
 - Papers by other writers in periodical series (*The Rambler*, *The Idler*) are excluded, as are
   essays first published later than the dated collection (Hume's "Of the Origin of Government",
   1777; Macaulay's second Chatham essay, 1844; Pater's essay on Feuillet, added in 1890).
