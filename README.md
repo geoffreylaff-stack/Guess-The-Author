@@ -104,16 +104,26 @@ and they are spread through the book. The rest are narration, chosen for varied 
 reflect the author's style rather than plot details. Text is verbatim from the Gutenberg edition,
 except that whitespace is normalised and the underscores Gutenberg uses for italics are removed.
 
-One work is not from Gutenberg: Nella Larsen's *Quicksand* (1928), which is not in the Gutenberg catalog used for the build.
-The project owner asked for the copy in Lehigh University's African American Fiction digital
-anthology. That site blocks automated downloads, so the owner supplied the text as a file,
-`build/sources/larsen-quicksand.txt`. The file is kept exactly as supplied; the build reads it as
-one paragraph per line and removes its invisible word-joiner characters (U+2060). Its typesetting
-(word joiners beside dashes; spellings such as "today", "tonight" and "goodbye") matches Standard
-Ebooks' style, whose tools modernise some spellings and hyphenated compounds, so its passages may
-not match the 1928 Knopf printing letter for letter. This has not been checked against a 1928 copy.
-On the answer card a work like this, with no Gutenberg ebook number, shows no "Read the full text"
-link.
+Two works are not from Gutenberg: Nella Larsen's *Quicksand* (1928) and *Passing* (1929), which are
+not in the Gutenberg catalog. The project owner supplied both texts as files,
+`build/sources/larsen-quicksand.txt` and `build/sources/larsen-passing.txt` (for *Quicksand* they
+had asked for the copy in Lehigh University's African American Fiction digital anthology, which
+blocks automated downloads). The files are kept exactly as supplied; the build reads each as one
+paragraph per line, removes invisible word-joiner characters (U+2060) and turns non-breaking
+hyphens (U+2011) into plain ones. On the answer card a work with no Gutenberg ebook number shows no
+"Read the full text" link.
+
+Both files follow Standard Ebooks' typesetting, whose tools modernise some spellings and hyphenated
+compounds. *Passing* was compared word for word with the OCR text of the Internet Archive's scan of
+the 1929 Knopf printing (`build/sources/larsen-passing-1929-ocr.txt`, item `passing00lars`): 99.5%
+of the file's words match. The differences are partly OCR misreadings and partly real changes in
+the file, such as "goodbye" for the printing's "good-bye", "forever" for "for ever", "weekend" for
+"week-end" and "Redfelds" for "Redfields". `build/sources/check_against_print.py` marks every
+difference, of either kind, as unverified and adds any *Passing* excerpt that touches one to the
+drop list, so every *Passing* excerpt matches the 1929 printing word for word. Punctuation is not
+compared, since the OCR's is unreliable. *Quicksand* has not been checked against a 1928 copy, so
+its passages may differ from the printing in spellings like these. (The 1929 printing of *Passing*
+itself uses "today", "tonight" and "someone", so those spellings are not signs of modernisation.)
 
 Every author gets at least 50 excerpts where the texts allow (`AUTHOR_MIN` in
 `build_excerpts.py`). An author whose works give fewer, such as a poet with one collection, gets

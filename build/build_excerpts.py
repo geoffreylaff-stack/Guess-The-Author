@@ -68,8 +68,9 @@ def source_body(src):
     if src.startswith("file:"):
         # These files hold one paragraph per line. Word joiners (U+2060), which some
         # ebook typesetting puts beside dashes and ellipses, are invisible: removed.
+        # Non-breaking hyphens (U+2011, as in "N‑no") become plain hyphens.
         text = (here / "sources" / src[5:]).read_text(encoding="utf-8-sig").replace("\r\n", "\n")
-        return "\n\n".join(text.replace("\u2060", "").split("\n"))
+        return "\n\n".join(text.replace("\u2060", "").replace("\u2011", "-").split("\n"))
     return strip_gutenberg((here / "cache" / f"pg{src}.txt").read_text(encoding="utf-8-sig"))
 
 
