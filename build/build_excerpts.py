@@ -731,6 +731,7 @@ def is_poem_verse(lines):
 def title_case(heading):
     """'ODE TO A NIGHTINGALE' -> 'Ode to a Nightingale'. Headings already in mixed case are kept."""
     heading = re.sub(r"\s*\[[^\]]*\]\s*$", "", heading)  # "MEMORIAL TO D. C. [Vassar College, 1918]"
+    heading = re.sub(r"\b[A-Z](?: [A-Z]\b)+", lambda m: m.group(0).replace(" ", ""), heading)  # letter-spaced: "O D E" -> "ODE"
     initials = re.search(r"(?:\b[A-Z]\. ?){2,}$", heading.replace("_", "").strip())
     heading = re.sub(r"\s+", " ", heading.replace("_", "")).strip().rstrip(".:;,")
     if initials:
@@ -739,10 +740,14 @@ def title_case(heading):
     heading = re.sub(r"\s+([\"”’])$", r"\1", heading)  # '"I AM NOT YOURS "'
     heading = re.sub(rf"^(?:\d+|{ROMAN})\.\s+(?=\S)(?![A-Z]\.)", "", heading)  # "1. THE ARGUMENT OF HIS BOOK", "XIII. ADDRESSED TO HAYDON"; not "M. B."
     letters = [c for c in heading if c.isalpha()]
-    if not letters or sum(c.isupper() for c in letters) / len(letters) < 0.8:
-        return heading
     small = {"a", "an", "the", "and", "or", "but", "nor", "of", "to", "in", "on", "at", "by", "for", "with",
              "from", "as", "o'er", "into", "upon"}
+    if not letters or sum(c.isupper() for c in letters) / len(letters) < 0.8:
+        # Mixed case: words set in capitals for emphasis are lowered ("On the Death of the Rev. Mr.
+        # GEORGE WHITEFIELD" -> "... George Whitefield"); Roman numerals and initials stay.
+        return re.sub(r"(?<![\w'’])(?![MDCLXVI]+\b)([A-Z])([A-Z]+)\b",
+                      lambda m: m.group(0).lower() if m.start() and m.group(0).lower() in small
+                      else m.group(1) + m.group(2).lower(), heading)
     words = []
     for k, w in enumerate(heading.split(" ")):
         if re.fullmatch(ROMAN + r"[.,:;]?", w) or re.fullmatch(r"[(“‘\"']?(?:[A-Z]\.){2,}[)”’\"',]?", w):
@@ -1154,23 +1159,31 @@ def load_dropped():
     return {r["excerpt_id"] for r in csv.DictReader(open(path, encoding="utf-8")) if r["decision"] == "drop"}
 
 
-def choose(paras, cands):
+def choose(paras, cands, form=None):
     """Best candidate per slice. In prose works every third slice prefers dialogue
     (up to MAX_DIALOGUE); in plays every passage is speech, so each slice simply
-    takes its best verse or prose passage."""
+    takes its best verse or prose passage. In poetry a passage near the end of one
+    slice can run into the next, so a verse or speech passage is skipped if its lines
+    overlap a passage already chosen (see span())."""
     slices = collections.defaultdict(lambda: collections.defaultdict(list))
     for idx, kind, t in cands:
-        slices[idx * EXCERPTS_PER_WORK // len(paras)][kind].append(t)
-    chosen, dialogue = [], 0
+        slices[idx * EXCERPTS_PER_WORK // len(paras)][kind].append((idx, t))
+    chosen, dialogue, used = [], 0, []
+    free = lambda sp: all(sp[1] < a or sp[0] > b for a, b in used)
     for s in sorted(slices):
-        pools = slices[s]
-        if pools["verse"] or pools["speech"]:
-            best = max(((k, t) for k in ("verse", "speech") for t in pools[k]), key=lambda kt: style_score(kt[1]))
-            chosen.append(best)
-        elif s % 3 == 1 and dialogue < MAX_DIALOGUE and pools["dialogue"]:
+        pools = {k: [t for _, t in v] for k, v in slices[s].items()}
+        lined = [(k, idx, t) for k in ("verse", "speech") for idx, t in slices[s].get(k, [])
+                 if free(span(k, idx, t, form))]
+        if lined:
+            k, idx, t = max(lined, key=lambda c: style_score(c[2]))
+            used.append(span(k, idx, t, form))
+            chosen.append((k, t))
+        elif slices[s].get("verse") or slices[s].get("speech"):
+            continue  # every verse passage here overlaps one already chosen
+        elif s % 3 == 1 and dialogue < MAX_DIALOGUE and pools.get("dialogue"):
             chosen.append(("dialogue", max(pools["dialogue"], key=style_score)))
             dialogue += 1
-        elif pools["narration"]:
+        elif pools.get("narration"):
             chosen.append(("narration", max(pools["narration"], key=style_score)))
     return chosen[:EXCERPTS_PER_WORK]
 
@@ -1341,7 +1354,7 @@ def main():
             errors.append(f"{w['title']}: no text found")
             continue
         npos = positions if w.get("form") == "poetry" else len(paras)
-        chosen = choose(range(npos), cands)
+        chosen = choose(range(npos), cands, w.get("form"))
         work_id = f"w{n + 1}"
         out_works.append({"id": work_id, "author_id": a["author_id"], "title": w["title"],
                           "published": w["pub_display"], "note": w["pub_note"], "form": w.get("form") or "novel",
