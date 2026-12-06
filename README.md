@@ -180,8 +180,36 @@ non-fiction. Notes on their texts:
   at the table: the essay rules leave out every passage in quotation marks.
 
 Of the other fourteen names, three have no text on Gutenberg (John Ford, George Herbert, Andrew
-Marvell). Burns is left out because he wrote mostly in Scots. The ten remaining poets and
-playwrights were not finished when that work was paused.
+Marvell). Burns is left out because he wrote mostly in Scots. Of the remaining ten, nine were
+added later the same month; the tenth, William Cullen Bryant, is not included.
+
+- Six poets: John Clare (*Poems Chiefly from Manuscript*), Thomas Gray, Edward Lear (*Nonsense
+  Songs* and *Laughable Lyrics*), Vachel Lindsay (*General William Booth Enters into Heaven* and
+  *The Chinese Nightingale*), Isaac Rosenberg (*Poems*, 1922) and D. G. Rossetti (*The Blessed
+  Damozel* and *The House of Life*). Two more works by authors already in the quiz were added with
+  them: William Morris's *The Defence of Guenevere* and James Russell Lowell's *A Fable for
+  Critics*.
+- Gray is quoted from W. J. Rolfe's *Select Poems* (1876) as two works, each as first published:
+  the *Elegy* (1751) and the two Pindaric *Odes* (1757). Rolfe's collection as a whole is a later
+  regrouping, which the poetry rules do not quote as one work.
+- *The House of Life* is dated 1881, when the complete sequence appeared in *Ballads and Sonnets*;
+  the note gives its earlier, partial printings.
+- Lindsay's "The Booker Washington Trilogy" and the sermon after it in *The Chinese Nightingale* are
+  left out for their racial caricature.
+- Bryant is left out because Gutenberg's texts of his poems are later collected editions (such as
+  the 1854 *Poems*), not his original collections, the same reason Dunbar is left out. *The Little
+  People of the Snow* (1873) is a separate book, but the poem had already appeared in his *Poems*
+  of 1871.
+- Four playwrights: Middleton (*A Trick to Catch the Old One*, *A Mad World, My Masters*, *A
+  Chaste Maid in Cheapside* and *Women Beware Women*, from Alexander Dyce's edition, 1840),
+  Steele (*The Funeral*, *The Lying Lover*, *The Tender Husband* and *The Conscious Lovers*, from
+  G. A. Aitken's Mermaid edition, 1894), Wycherley (*The Country Wife* and *The Plain Dealer*,
+  from W. C. Ward's edition, 1893) and Addison, whose *Cato* (1713) joins his essays. Middleton's
+  collaborations (*The Changeling* with Rowley, *The Roaring Girl* with Dekker) are left out.
+- *Cato* is quoted from Gutenberg's only text, Mrs. Inchbald's acting edition ("as performed at
+  the Theatre Royal, Covent Garden", from the prompt book), as the answer card notes. An acting
+  text can cut lines; it has not been compared with the 1713 printing. Farquhar's *The Recruiting
+  Officer*, added earlier, is also an Inchbald acting text.
 
 Every author gets at least 50 excerpts where the texts allow (`AUTHOR_MIN` in
 `build_excerpts.py`). An author whose works give fewer, such as a poet with one collection, gets
@@ -189,8 +217,8 @@ more from passages the slices did not choose, one at a time to whichever of its 
 fewest so far. Within a work the extra passages are again spread over equal slices, never overlap
 a chosen passage or each other, never repeat one (a refrain, a returning stanza), and keep dialogue
 to a third of the work's excerpts. The 25 chosen per work are unchanged by this. The build lists
-any author still under 50; at present only Marianne Moore (20), whose one collection on Gutenberg,
-*Poems* (1921), has no more usable passages.
+any author still under 50; at present Marianne Moore (20), whose one collection on Gutenberg,
+*Poems* (1921), has no more usable passages, Edward Lear (15) and Thomas Gray (49).
 
 Name filtering is automatic, so a name used only once or twice in a book can still slip through.
 New excerpts are checked automatically for leftover names (rare capitalised words), repeated
@@ -203,7 +231,10 @@ Plays (`form` = `play` in `works.csv`) are quoted from spoken lines only:
 - Speaker labels are found automatically. A label is a capitalised name at the start of a line
   ("HAMLET.", "MRS. MAR.", "VOLP:", "ANNA--", "Mrs. MALAPROP", "VIVIE [decisively]") or, in some
   editions, an abbreviation ("Lodo.", "_Arch_.") or an italic name with a colon ("_Magistrate_:",
-  "_Darby:_", in Lady Gregory's plays) that recurs through the play.
+  "_Darby:_", in Lady Gregory's plays) that recurs through the play. A label may include an
+  initial followed by a full stop ("SIR B.", "C. GIRL." in Dyce's Middleton). A minor
+  character's label used fewer than three times is not recognised, so the automatic checks look
+  for leftover labels.
 - Speaker labels, stage directions, act and scene headings, cast lists, prologues before the first
   scene's opening words, and epilogues, notes or appendices after the play are never quoted.
 - A stage direction splits a speech into separate pieces, and an excerpt never joins two pieces,
@@ -283,7 +314,8 @@ Poetry (`form` = `poetry` in `works.csv`) is quoted as verse, with its line brea
   "Ode to a Nightingale," in *Lamia, Isabella, The Eve of St. Agnes, and Other Poems*, 1820.
   A poem known only by its first line (Dickinson, Shakespeare's sonnets) is shown by that line or
   number.
-- Excerpts are spread through the work by line count, up to 25 per work.
+- Excerpts are spread through the work by line count, up to 25 per work. Two excerpts never share
+  a line: a stanza already used for one excerpt (alone or as half of a pair) is not used again.
 
 The `poems` column of `works.csv` tells the build how the edition sets out its poems:
 
@@ -330,8 +362,8 @@ Some poets and works are not included:
 - Sandburg (*Chicago Poems* is not on Gutenberg), George Herbert (*The Temple* is not on Gutenberg),
   Marvell (nothing on Gutenberg) and Paul Laurence Dunbar (only the posthumous *Complete Poems*, not
   the original collections);
-- Pound and D. G. Rossetti, not yet considered in detail: Gutenberg has *Personae*, *Lustra* and
-  *Hugh Selwyn Mauberley*, and *The House of Life*, so they could be added later;
+- Pound, not yet considered in detail: Gutenberg has *Personae*, *Lustra* and *Hugh Selwyn
+  Mauberley*, so he could be added later;
 - *The Waste Land*, because of its heavy quotation in other languages and Eliot's notes;
 - Teasdale's *Love Songs*, which reprints many poems from *Rivers to the Sea*.
 
