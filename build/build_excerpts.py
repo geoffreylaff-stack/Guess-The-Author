@@ -26,6 +26,7 @@ The excerpt text is verbatim from the Gutenberg edition except for whitespace
 normalisation and removal of the underscores Gutenberg uses to mark italics.
 """
 import collections, csv, hashlib, json, pathlib, re, unicodedata
+import stamp_version  # build/stamp_version.py
 
 EXCERPTS_PER_WORK = 25
 # At most this many excerpts per work may contain dialogue. Dialogue is offered
@@ -1133,6 +1134,8 @@ def main():
         print(f"{len(dropped)} excerpts excluded by review decisions (build/review.csv)")
     print(f"\n{len(out_authors)} authors, {len(out_works)} works, {len(out_excerpts)} excerpts "
           f"({n_dialogue} with dialogue) -> {dest}")
+    # New data means a new site version: re-stamp the file links and version.json.
+    print(f"site version {stamp_version.write()}")
 
 
 if __name__ == "__main__":
