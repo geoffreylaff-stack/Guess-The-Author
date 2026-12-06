@@ -17,10 +17,10 @@ Pipeline per work:
      of the book, so excerpts are spread across the whole work. Every third
      slice prefers a dialogue excerpt, up to MAX_DIALOGUE per work.
 
-Excerpts marked "drop" in build/review.csv (written by import_review.py from
-the review workbook) are never chosen; their slice uses its next-best passage.
-Each excerpt's ID is derived from its work and text, so it stays the same
-across rebuilds and review decisions keep pointing at the right passage.
+Excerpts marked "drop" in build/review.csv (the drop list; see the README)
+are never chosen; their slice uses its next-best passage. Each excerpt's ID is
+derived from its work and text, so it stays the same across rebuilds and a
+drop keeps pointing at the right passage.
 
 The excerpt text is verbatim from the Gutenberg edition except for whitespace
 normalisation and removal of the underscores Gutenberg uses to mark italics.
@@ -1010,7 +1010,7 @@ def excerpt_id(title, text):
 
 
 def load_dropped():
-    """IDs of excerpts a reviewer marked "drop" (build/review.csv, if present)."""
+    """IDs of excerpts marked "drop" in the drop list (build/review.csv, if present)."""
     path = here / "review.csv"
     if not path.exists():
         return set()
@@ -1131,7 +1131,7 @@ def main():
         raise SystemExit(f"{len(errors)} works failed; quiz.json written without them")
     n_dialogue = sum(1 for e in out_excerpts if e["kind"] == "dialogue")
     if dropped:
-        print(f"{len(dropped)} excerpts excluded by review decisions (build/review.csv)")
+        print(f"{len(dropped)} excerpts excluded by the drop list (build/review.csv)")
     print(f"\n{len(out_authors)} authors, {len(out_works)} works, {len(out_excerpts)} excerpts "
           f"({n_dialogue} with dialogue) -> {dest}")
     # New data means a new site version: re-stamp the file links and version.json.

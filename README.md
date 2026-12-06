@@ -216,22 +216,21 @@ Some poets and works are not included:
 - *The Waste Land*, because of its heavy quotation in other languages and Eliot's notes;
 - Teasdale's *Love Songs*, which reprints many poems from *Rivers to the Sea*.
 
-## Reviewing excerpts
+## Dropping excerpts
 
-Excerpts are chosen automatically, so a person should read them before they go live.
+Excerpts are chosen and checked automatically; there is no manual review step. To exclude a
+particular excerpt (for example, one an automated check or later research finds unsuitable), add a
+row to `build/review.csv`, creating it with this header if it does not exist:
 
-1. `python3 build/make_review_sheet.py` writes `review/excerpt-review.xlsx`, with one row per
-   excerpt. The reviewer marks each row **keep** or **drop** (column H) and gives a reason for drops
-   (column I). Column G lists capitalised words in mid-sentence, which are the likeliest missed
-   names. Decisions already recorded are filled in.
-2. `python3 build/import_review.py path/to/excerpt-review.xlsx` copies the decisions into
-   `build/review.csv`, the permanent record. Rows left blank are ignored.
-3. `python3 build/build_excerpts.py` rebuilds the quiz. Dropped excerpts are never chosen again;
-   each is replaced by the next-best passage from the same part of the book.
-4. Run `make_review_sheet.py` again. The replacements appear with a blank Decision.
+```
+excerpt_id,decision,reason
+x1a2b3c4d5,drop,names a character
+```
 
-Each excerpt's ID is derived from its work and text, so decisions stay attached to the right
-passage across rebuilds.
+`excerpt_id` is the excerpt's `id` in `docs/data/quiz.js`. Then run
+`python3 build/build_excerpts.py`: a dropped excerpt is never chosen again, and its place is
+taken by the next-best passage from the same part of the work. Each ID is derived from the
+excerpt's work and text, so a drop stays attached to the right passage across rebuilds.
 
 ## Adding works
 
