@@ -29,9 +29,11 @@ make updates reliable:
 - **An update check for open tabs.** A tab left open keeps running the version it loaded. The
   script also writes the site version into `index.html` and `docs/version.json`. When a round
   starts, `app.js` fetches `version.json`, bypassing the cache. If the live version differs, it
-  loads the new page and starts the round there. It reloads at most once per version, and it
-  carries on without reloading if the check fails, takes over 3 seconds, or the site was opened
-  from disk.
+  loads the new page and starts the round there. If the server still sends the old page (its
+  caches can lag behind), the tab tries again at a later round start: at most 5 loads per new
+  version, at least 1, 2, 4 and then 8 minutes apart, each from a new address so no saved copy
+  is reused. It never reloads mid-round, and it carries on without reloading if the check fails,
+  takes over 3 seconds, browser storage is blocked, or the site was opened from disk.
 
 `build_excerpts.py` runs the stamp automatically. **After editing any other file in `docs/`, run
 `python3 build/stamp_version.py`** before committing. `python3 build/stamp_version.py --check`
