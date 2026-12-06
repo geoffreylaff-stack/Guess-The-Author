@@ -104,16 +104,36 @@ and they are spread through the book. The rest are narration, chosen for varied 
 reflect the author's style rather than plot details. Text is verbatim from the Gutenberg edition,
 except that whitespace is normalised and the underscores Gutenberg uses for italics are removed.
 
-One work is not from Gutenberg: Nella Larsen's *Quicksand* (1928), which is not in the Gutenberg catalog used for the build.
-The project owner asked for the copy in Lehigh University's African American Fiction digital
-anthology. That site blocks automated downloads, so the owner supplied the text as a file,
-`build/sources/larsen-quicksand.txt`. The file is kept exactly as supplied; the build reads it as
-one paragraph per line and removes its invisible word-joiner characters (U+2060). Its typesetting
-(word joiners beside dashes; spellings such as "today", "tonight" and "goodbye") matches Standard
-Ebooks' style, whose tools modernise some spellings and hyphenated compounds, so its passages may
-not match the 1928 Knopf printing letter for letter. This has not been checked against a 1928 copy.
-On the answer card a work like this, with no Gutenberg ebook number, shows no "Read the full text"
-link.
+Three works are not from Gutenberg: Nella Larsen's novels *Quicksand* (1928) and *Passing* (1929),
+and her short story "Sanctuary" (*The Forum*, January 1930), none of which is in the Gutenberg
+catalog. The project owner supplied all three texts as files in `build/sources/` (for *Quicksand*
+they had asked for the copy in Lehigh University's African American Fiction digital anthology,
+which blocks automated downloads). The files are kept exactly as supplied; the build reads each as
+one paragraph per line, removes invisible word-joiner characters (U+2060) and turns non-breaking
+hyphens (U+2011) into plain ones. On the answer card a work with no Gutenberg ebook number shows no
+"Read the full text" link.
+
+The files follow Standard Ebooks' typesetting, whose tools modernise some spellings and hyphenated
+compounds. Two of them were compared word for word with OCR texts of Internet Archive scans of the
+first printings, kept beside them: *Passing* with the 1929 Knopf printing
+(`larsen-passing-1929-ocr.txt`, item `passing00lars`) and "Sanctuary" with the January 1930 *Forum*
+(`larsen-sanctuary-1930-ocr.txt`, from item `sim_forum-and-century_1930-01_83_1`). For *Passing*
+99.5% of the file's words match; the differences are partly OCR misreadings and partly real changes
+in the file, such as "goodbye" for the printing's "good-bye", "forever" for "for ever", "weekend"
+for "week-end" and "Redfelds" for "Redfields". For "Sanctuary" 99.2% match, and the differences
+seen are OCR misreadings (words run together, the large opening capital, page headings).
+`build/sources/check_against_print.py` marks every difference, of either kind, as unverified and
+adds any excerpt that touches one to the drop list, so every excerpt from these two works matches
+its first printing word for word. Punctuation is not compared, since the OCR's is unreliable.
+*Quicksand* has not been checked against a 1928 copy, so its passages may differ from the printing
+in spellings like these. (The 1929 printing of *Passing* itself uses "today", "tonight" and
+"someone", so those spellings are not signs of modernisation.)
+
+"Sanctuary" was Larsen's last publication. Soon after it appeared, readers pointed out its close
+resemblance to "Mrs. Adis", a story by the English novelist Sheila Kaye-Smith; *The Forum*'s
+editors accepted Larsen's account that the resemblance was coincidental, and scholars still debate
+it. The story is included as Larsen's, as published. Its dialect spelling "niggah" was added to the
+slur filter.
 
 Every author gets at least 50 excerpts where the texts allow (`AUTHOR_MIN` in
 `build_excerpts.py`). An author whose works give fewer, such as a poet with one collection, gets
