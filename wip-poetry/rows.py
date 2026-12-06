@@ -120,8 +120,11 @@ NEW = [
      # A prize committee's note and an epigraph quoting a letter by George Keats.
      r'^Prefatory Note\.\s*$ >> ^\s*Night falls;'),
  ("Benet", "Heavens and Earth", "74579", "1920", P, "", r"^^\s*CHARIOTS AND HORSEMEN\s*$", r"^\s*TRANSCRIBER’S NOTES", ""),
+ ("Gilbert", 'Fifty "Bab" Ballads', "757", "1876", P, "", r"^CAPTAIN REECE\.\s*$", r"^FOOTNOTES\s*$",
+     "Gilbert's own selection from his two earlier Bab Ballads collections. Quoted from an 1884 printing."),
 ]
 STATUS = {
+ ('Gilbert', 'Fifty "Bab" Ballads'): 'verified: web (Wikipedia: Routledge, 1876; Gilbert\'s preface is dated August 1876; a Morgan Library copy is dated 1877); the Gutenberg text is from the 1884 Routledge printing',
  ('Benet', 'Five Men and Pompey'): 'verified: web (The Four Seas Company, Boston, 1915: title page of the Gutenberg edition and its catalog record)',
  ('Benet', 'Young Adventure'): 'verified: web (Yale University Press, 1918; the Gutenberg edition was transcribed from the 1918 first edition)',
  ('Benet', 'Heavens and Earth'): 'verified: web (Henry Holt, 1920: title page of the Gutenberg edition, MSU library record, ABAA dealer first edition)',
