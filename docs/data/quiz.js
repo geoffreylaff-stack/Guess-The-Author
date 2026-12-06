@@ -5998,7 +5998,7 @@ window.QUIZ_DATA = {
    "author_id": "agrey",
    "title": "The Lone Star Ranger",
    "published": "1915",
-   "note": "",
+   "note": "copyright 1914",
    "form": "novel",
    "gutenberg_ids": [
     "1027"
@@ -6196,7 +6196,7 @@ window.QUIZ_DATA = {
    "author_id": "amorris",
    "title": "News from Nowhere",
    "published": "1890",
-   "note": "serialized in Commonweal, 1890",
+   "note": "serialized in Commonweal, 1890; first printed as a book in Boston, 1890",
    "form": "novel",
    "gutenberg_ids": [
     "3261"
@@ -6283,8 +6283,8 @@ window.QUIZ_DATA = {
    "id": "w434",
    "author_id": "aaddison",
    "title": "Essays and Tales",
-   "published": "1709–14",
-   "note": "papers from The Tatler, The Spectator and The Guardian, collected by Henry Morley, 1888",
+   "published": "1711–12",
+   "note": "papers from The Spectator, 1711–12, selected by Henry Morley, 1888",
    "form": "essay",
    "gutenberg_ids": [
     "2791"
@@ -6338,7 +6338,7 @@ window.QUIZ_DATA = {
    "id": "w439",
    "author_id": "acarlyle",
    "title": "Sartor Resartus",
-   "published": "1833–34",
+   "published": "1836",
    "note": "serialized in Fraser's Magazine, 1833–34; first book edition Boston, 1836",
    "form": "essay",
    "gutenberg_ids": [
@@ -6371,8 +6371,8 @@ window.QUIZ_DATA = {
    "id": "w442",
    "author_id": "adequincey",
    "title": "Confessions of an English Opium-Eater",
-   "published": "1821",
-   "note": "the London Magazine text, September–October 1821; book edition 1822",
+   "published": "1822",
+   "note": "first printed in The London Magazine, 1821; quoted from that text",
    "form": "essay",
    "gutenberg_ids": [
     "2040"
@@ -6383,7 +6383,7 @@ window.QUIZ_DATA = {
    "author_id": "adequincey",
    "title": "The English Mail-Coach and Joan of Arc",
    "published": "1847–49",
-   "note": "Joan of Arc in Tait's Magazine, 1847; The English Mail-Coach in Blackwood's Magazine, 1849",
+   "note": "magazine essays: Joan of Arc in Tait's Magazine, 1847; The English Mail-Coach in Blackwood's Magazine, 1849",
    "form": "essay",
    "gutenberg_ids": [
     "6359"
@@ -6405,7 +6405,7 @@ window.QUIZ_DATA = {
    "author_id": "agibbon",
    "title": "Memoirs of My Life and Writings",
    "published": "1796",
-   "note": "published after his death by Lord Sheffield",
+   "note": "put together after his death by Lord Sheffield from Gibbon's drafts",
    "form": "essay",
    "gutenberg_ids": [
     "6031"
@@ -6493,7 +6493,7 @@ window.QUIZ_DATA = {
    "author_id": "aruskin",
    "title": "Sesame and Lilies",
    "published": "1865",
-   "note": "the third lecture was added in 1871",
+   "note": "quoted from a later edition, which adds a third lecture",
    "form": "essay",
    "gutenberg_ids": [
     "1293"
@@ -6515,7 +6515,7 @@ window.QUIZ_DATA = {
    "author_id": "aruskin",
    "title": "The King of the Golden River",
    "published": "1851",
-   "note": "a fairy tale, written 1841",
+   "note": "a fairy tale written in 1841; issued for Christmas 1850, dated 1851",
    "form": "novel",
    "gutenberg_ids": [
     "701"

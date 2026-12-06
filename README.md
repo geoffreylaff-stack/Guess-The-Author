@@ -153,6 +153,29 @@ out, since the prose rules would quote their speaker labels and stage directions
 leave out four poems in French (*Jonah*), two translations from the French (*The Defeat of
 Youth*) and three poems that first appeared in *Jonah* and were printed again in the later books.
 
+Thirty authors were added together in December 2026, from a list of 44 that the quiz's owner
+asked for. Eighteen are quoted from fiction, memoirs and nature writing, and twelve from other
+non-fiction. Notes on their texts:
+
+- Pepys's diary is quoted from Lord Braybrooke's selection (first published 1825), and Boswell's
+  *Life of Johnson* from Charles Grosvenor Osgood's abridgement (1917). Both use the authors'
+  own words, but less of them than the full texts.
+- Gibbon's *Decline and Fall* is quoted from the Milman edition, whose Gutenberg text has no
+  notes; his *Memoirs* stop before Lord Sheffield's postscript and the letters he added.
+- Addison's *Essays and Tales* (Morley's selection, 1888) holds only Addison's *Spectator* papers;
+  their Latin mottoes and the verse translations below them are never quoted.
+- Strachey's bibliographies, Ruskin's footnotes and the transcribers' notes of several books are
+  cut with markers or `exclude`.
+- Ruskin's *The King of the Golden River*, a fairy tale, uses the novel rules; his other books and
+  all the other non-fiction use the essay rules, so their many quotations from other writers are
+  never excerpted.
+- Holmes's *The Autocrat of the Breakfast-Table* is quoted as essays, though some of it is talk
+  at the table: the essay rules leave out every passage in quotation marks.
+
+Of the other fourteen names, three have no text on Gutenberg (John Ford, George Herbert, Andrew
+Marvell). Burns is left out because he wrote mostly in Scots. The ten remaining poets and
+playwrights were not finished when that work was paused.
+
 Every author gets at least 50 excerpts where the texts allow (`AUTHOR_MIN` in
 `build_excerpts.py`). An author whose works give fewer, such as a poet with one collection, gets
 more from passages the slices did not choose, one at a time to whichever of its works has the
@@ -212,8 +235,12 @@ leaves out.
 
 Essays (`form` = `essay` in `works.csv`) follow the novel rules, with these differences:
 
-- Only collections of essays are included: no sketches, treatises, biographies, letters or
-  journals. Where a collection mixes in something else, that part is left out with `exclude`
+- The form was first used only for collections of essays. It now covers other non-fiction prose
+  as well: histories (Gibbon, Carlyle), biographies (Boswell, Strachey), treatises and pamphlets
+  (Burke, Paine, William James), memoirs and autobiographies (Douglass, Washington, Hudson,
+  Gibbon), nature writing (Muir) and one diary (Pepys). They were added at the request of the
+  quiz's owner, and the same rules apply to them. Letters are still not included.
+  Where a book mixes in something else, that part is left out with `exclude`
   (for example the one story in *The Souls of Black Folk*, and the two dialogues in Wilde's
   *Intentions*, whose speaker names would appear in the excerpts).
 - A passage that contains any quotation marks is never used, because essays quote other writers.
