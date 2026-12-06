@@ -66,7 +66,10 @@ def source_body(src):
     """A work's text without Gutenberg's header and licence. src is a Gutenberg ebook ID, or
     file:NAME for a public-domain text not on Gutenberg, kept in build/sources/NAME."""
     if src.startswith("file:"):
-        return (here / "sources" / src[5:]).read_text(encoding="utf-8-sig")
+        # These files hold one paragraph per line. Word joiners (U+2060), which some
+        # ebook typesetting puts beside dashes and ellipses, are invisible: removed.
+        text = (here / "sources" / src[5:]).read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+        return "\n\n".join(text.replace("\u2060", "").split("\n"))
     return strip_gutenberg((here / "cache" / f"pg{src}.txt").read_text(encoding="utf-8-sig"))
 
 
