@@ -59,7 +59,8 @@ The quiz data (`docs/data/quiz.js`) is generated once, offline, by the scripts i
 3. **`build_excerpts.py`** strips the Gutenberg header and footer and cuts each text to the
    author's own words, starting at its opening words and skipping introductions by other people,
    contents pages and bundled extra material. It then picks up to 25 excerpts per work, spread
-   evenly through the book or play, and writes `docs/data/quiz.js`. It then runs
+   evenly through the book or play, tops up any author left with fewer than 50 (see "Excerpt
+   rules" below), and writes `docs/data/quiz.js`. It then runs
    `stamp_version.py` (see "Updates and browser caching" above).
 
 ```bash
@@ -103,8 +104,18 @@ and they are spread through the book. The rest are narration, chosen for varied 
 reflect the author's style rather than plot details. Text is verbatim from the Gutenberg edition,
 except that whitespace is normalised and the underscores Gutenberg uses for italics are removed.
 
+Every author gets at least 50 excerpts where the texts allow (`AUTHOR_MIN` in
+`build_excerpts.py`). An author whose works give fewer, such as a poet with one collection, gets
+more from passages the slices did not choose, one at a time to whichever of its works has the
+fewest so far. Within a work the extra passages are again spread over equal slices, never overlap
+a chosen passage or each other, never repeat one (a refrain, a returning stanza), and keep dialogue
+to a third of the work's excerpts. The 25 chosen per work are unchanged by this. The build lists
+any author still under 50; at present only Marianne Moore (20), whose one collection on Gutenberg,
+*Poems* (1921), has no more usable passages.
+
 Name filtering is automatic, so a name used only once or twice in a book can still slip through.
-Read new excerpts before publishing.
+New excerpts are checked automatically for leftover names (rare capitalised words), repeated
+passages and quotation marks; names found this way go in `build/banned_names.csv`.
 
 ### Play rules
 
@@ -126,7 +137,9 @@ Plays (`form` = `play` in `works.csv`) are quoted from spoken lines only:
 - Lines for several speakers at once ("ALL.", "BOTH.") are not speaker labels, so a passage that
   contains one is skipped rather than quoted with the label inside it.
 - Early 18th-century printings capitalise most nouns but italicise names ("a Man that wants Money",
-  "_Charles_"). When a play prints names this way, the italicised words are the banned names.
+  "_Charles_"). When a play prints names this way, the italicised words are the banned names,
+  except words that are italic less than half the times they are capitalised, or are common words
+  such as "And": stage directions and songs are italic too.
 - Banned names also include the words of speaker labels (unless they are roles such as "King" or
   are mostly used in lower case), the full names behind abbreviated labels ("CORB" → Corbaccio),
   and the names in the cast list.

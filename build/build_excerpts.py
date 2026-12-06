@@ -16,6 +16,8 @@ Pipeline per work:
      and keep the best candidate from each of EXCERPTS_PER_WORK equal slices
      of the book, so excerpts are spread across the whole work. Every third
      slice prefers a dialogue excerpt, up to MAX_DIALOGUE per work.
+  6. An author with fewer than AUTHOR_MIN excerpts gets more from its works'
+     unused passages (top_up_author); the excerpts chosen in step 5 stay.
 
 Excerpts marked "drop" in build/review.csv (the drop list; see the README)
 are never chosen; their slice uses its next-best passage. Each excerpt's ID is
@@ -29,6 +31,8 @@ import collections, csv, hashlib, json, pathlib, re, unicodedata
 import stamp_version  # build/stamp_version.py
 
 EXCERPTS_PER_WORK = 25
+# An author with fewer excerpts than this gets more from its works (top_up_author).
+AUTHOR_MIN = 50
 # At most this many excerpts per work may contain dialogue. Dialogue is offered
 # in every third slice of the book, so it is spread through the whole work.
 MAX_DIALOGUE = EXCERPTS_PER_WORK // 3
@@ -502,7 +506,7 @@ General Governor Chairman Secretary Butler Footman Parlourmaid Housemaid Cook La
 Bartender Blacksmith Shepherd Huntsman Murderer Murderers Lords Ladies Attendants Neighbour Neighbours""".split())
 
 
-def play_names(body, labels, title, author_name, front=""):
+def play_names(body, labels, title, author_name, front="", stage_italics=True):
     """Banned names for a play: recurring capitalised words that are not at the
     start of a line or sentence (verse capitalises every line); the words of
     the speaker labels, unless they are roles ("King", "Witch") or mostly used
@@ -527,10 +531,14 @@ def play_names(body, labels, title, author_name, front=""):
     # but italicise proper names ("_Charles_"). There, the italicised words are the names.
     italic = collections.Counter(re.findall(r"_([A-Z][a-zà-ÿ]+)", text) +
                                  re.findall(r"_[A-Z][a-zà-ÿ]+ ([A-Z][a-zà-ÿ]+)_", text))
-    if len(names) > 150 and sum(italic.values()) >= 50:
-        names = {w for w in italic if w not in ALWAYS_OK_CAPS and w not in ROLES}
     every_cap = collections.Counter(re.findall(r"\b[A-Z][a-zà-ÿ]+\b", text))
     lower_all = collections.Counter(re.findall(r"\b[a-zà-ÿ]+\b", text))
+    if len(names) > 150 and sum(italic.values()) >= 50:
+        # In a play, stage directions and songs are italic too ("_And so she did_"), so
+        # a word that is italic only now and then ("And", "Love") is not a name there: a
+        # name is italic at least half the times it is capitalised.
+        names = {w for w in italic if w not in ALWAYS_OK_CAPS and w not in ROLES
+                 and not (stage_italics and (w.lower() in STOPWORDS or italic[w] * 2 < every_cap[w]))}
 
     def namelike(word):
         return (word not in ROLES and word not in ALWAYS_OK_CAPS and word.upper() not in NOT_SPEAKERS
@@ -1088,7 +1096,7 @@ def poem_candidates(poems, names):
 def poetry_names(text, title, author_name):
     """Names for a poetry work: as for plays (verse capitalises every line), and
     the words of the work's title, except generic ones such as "Poems"."""
-    names = play_names(text, set(), "", author_name)
+    names = play_names(text, set(), "", author_name, stage_italics=False)
     for w in re.findall(r"[A-Za-zÀ-ɏ]+", title):
         if len(w) > 3 and w.lower() not in STOPWORDS and w.capitalize() not in GENERIC_TITLE_WORDS:
             names.add(w)
@@ -1135,6 +1143,82 @@ def choose(paras, cands):
     return chosen[:EXCERPTS_PER_WORK]
 
 
+def shingles(text):
+    """Runs of six words, to spot a passage that repeats another."""
+    w = re.findall(r"[a-z']+", text.lower())
+    return {" ".join(w[i:i + 6]) for i in range(len(w) - 5)}
+
+
+def span(kind, idx, text, form):
+    """Positions an excerpt covers: lines in poetry, otherwise its paragraph or speech."""
+    return (idx, idx + text.count("\n")) if form == "poetry" else (idx, idx)
+
+
+def top_up(r, m):
+    """Up to m more excerpts for one work, none overlapping the work's chosen ones or
+    each other. The work is cut into m equal slices and each takes its best unused
+    passage, so the extra excerpts are spread over the whole work too; a slice with
+    nothing left is filled afterwards from the best passages anywhere in the work.
+    Dialogue stays at most a third of the work's excerpts, as in choose()."""
+    form = r["work"].get("form")
+    texts = {t for _, t in r["chosen"]}
+    used = []
+    for idx, kind, t in r["cands"]:
+        if t in texts:
+            used.append(span(kind, idx, t, form))
+    free = lambda sp: all(sp[1] < a or sp[0] > b for a, b in used)
+    seen = [shingles(t) for t in texts]
+    # A passage repeated in the work (a refrain, a stanza that returns) is not used twice.
+    fresh = lambda t: all(len(shingles(t) & s) <= 0.3 * min(len(shingles(t)), len(s)) for s in seen if s)
+    pool = sorted(((style_score(t), idx, kind, t) for idx, kind, t in r["cands"] if t not in texts),
+                  key=lambda c: (-c[0], c[1], c[3]))
+    dialogue = sum(1 for kind, _ in r["chosen"] if kind == "dialogue")
+    max_dialogue = (len(r["chosen"]) + m) // 3
+    extra = []
+
+    def take(ok):
+        nonlocal dialogue
+        for c in pool:
+            _, idx, kind, t = c
+            sp = span(kind, idx, t, form)
+            if ok(idx) and free(sp) and (kind != "dialogue" or dialogue < max_dialogue) and fresh(t):
+                used.append(sp)
+                seen.append(shingles(t))
+                pool.remove(c)
+                extra.append((kind, t))
+                dialogue += kind == "dialogue"
+                return True
+        return False
+
+    missed = 0
+    for s in range(m):
+        if not take(lambda idx: idx * m // max(1, r["npos"]) == s):
+            missed += 1
+    for _ in range(missed):
+        if not take(lambda idx: True):
+            break
+    return extra
+
+
+def top_up_author(recs):
+    """Give an author with fewer than AUTHOR_MIN excerpts more from its works' unused
+    passages: one at a time to the work with the fewest excerpts so far, until the
+    author reaches AUTHOR_MIN or no work has a usable passage left. The excerpts
+    chosen by choose() are kept unchanged."""
+    short = AUTHOR_MIN - sum(len(r["chosen"]) for r in recs)
+    alloc = {id(r): 0 for r in recs}
+    open_ = list(recs)
+    while short > 0 and open_:
+        r = min(open_, key=lambda r: (len(r["chosen"]) + alloc[id(r)], recs.index(r)))
+        if len(top_up(r, alloc[id(r)] + 1)) > alloc[id(r)]:
+            alloc[id(r)] += 1
+            short -= 1
+        else:
+            open_.remove(r)
+    for r in recs:
+        r["extra"] = top_up(r, alloc[id(r)]) if alloc[id(r)] else []
+
+
 def load_banned_names():
     """Extra banned names per work (build/banned_names.csv, if present): names the
     automatic filter misses, such as names used only once or set at the start of a
@@ -1172,7 +1256,7 @@ def main():
         out_authors.append({"id": a["author_id"], "name": a["display_name"], "born": a["born_display"],
                             "died": a["died_display"], "birth_year": int(a["birth_year"])})
 
-    errors = []
+    errors, records = [], []
     dropped = load_dropped()
     banned = load_banned_names()
     unknown = set(banned) - {(w["author_key"], w["title"]) for w in works}
@@ -1221,26 +1305,46 @@ def main():
         if not paras:
             errors.append(f"{w['title']}: no text found")
             continue
-        chosen = choose(range(positions) if w.get("form") == "poetry" else paras, cands)
+        npos = positions if w.get("form") == "poetry" else len(paras)
+        chosen = choose(range(npos), cands)
         work_id = f"w{n + 1}"
         out_works.append({"id": work_id, "author_id": a["author_id"], "title": w["title"],
                           "published": w["pub_display"], "note": w["pub_note"], "form": w.get("form") or "novel",
                           "gutenberg_ids": w["pg_ids"].split()})
+        records.append({"work": w, "work_id": work_id, "npos": npos, "cands": cands,
+                        "chosen": chosen, "poem_of": poem_of, "extra": []})
+
+    # Authors with fewer than AUTHOR_MIN excerpts get more from their works' unused passages.
+    by_author = collections.defaultdict(list)
+    for r in records:
+        by_author[r["work"]["author_key"]].append(r)
+    for recs in by_author.values():
+        top_up_author(recs)
+
+    for r in records:
+        w, chosen = r["work"], r["chosen"] + r["extra"]
         for kind, t in chosen:
-            ex = {"id": excerpt_id(w["title"], t), "work_id": work_id, "kind": kind, "text": t}
-            if poem_of.get(t):
-                ex["poem"] = poem_of[t]
+            ex = {"id": excerpt_id(w["title"], t), "work_id": r["work_id"], "kind": kind, "text": t}
+            if r["poem_of"].get(t):
+                ex["poem"] = r["poem_of"][t]
             out_excerpts.append(ex)
-        report.append((w["title"], len(paras), len(cands), len(chosen),
+        report.append((w["title"], r["npos"], len(r["cands"]), len(r["chosen"]), len(r["extra"]),
                        sum(1 for kind, _ in chosen if kind in ("dialogue", "verse"))))
 
     data = {"authors": out_authors, "works": out_works, "excerpts": out_excerpts}
     # Written as a script so the site also works when opened straight from disk (file://).
     dest = root / "docs" / "data" / "quiz.js"
     dest.write_text("window.QUIZ_DATA = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
-    for title, p, c, k, d in report:
+    for title, p, c, k, x, d in report:
         flag = "  <-- few excerpts" if k < EXCERPTS_PER_WORK else ""
-        print(f"{title[:40]:40} pieces {p:5}  candidates {c:6}  kept {k:2} (dialogue/verse {d}){flag}")
+        extra = f" +{x:2} top-up" if x else ""
+        print(f"{title[:40]:40} pieces {p:5}  candidates {c:6}  kept {k:2}{extra} (dialogue/verse {d}){flag}")
+    names_by_id = {a["id"]: a["name"] for a in out_authors}
+    author_of = {w["id"]: w["author_id"] for w in out_works}
+    per_author = collections.Counter(author_of[e["work_id"]] for e in out_excerpts)
+    for aid, name in names_by_id.items():
+        if per_author[aid] < AUTHOR_MIN:
+            print(f"SHORT {name}: {per_author[aid]} excerpts (fewer than {AUTHOR_MIN}; its works have no more usable passages)")
     for e in errors:
         print("ERROR", e)
     if errors:
