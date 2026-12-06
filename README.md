@@ -1,9 +1,16 @@
 # Guess the Author
 
 A static quiz website. Each question shows a short passage quoted word for word from a classic
-English-language novel, story, play, poem or essay. The player picks the author from five options. After each
+English-language novel, story, play, poem or essay, and the player picks its author. After each
 answer the site shows the author's name and dates, plus the title and date of the work (and, for poetry,
 the title of the poem).
+
+Before a round the player chooses two settings, which the browser remembers:
+
+- **Questions Per Round:** 5, 10, 15, 20 or 25 (default 10).
+- **Degree of Difficulty:** Easy, Medium or Hard (default Easy), which show 3, 4 or 5 answer
+  choices per question. The wrong choices are drawn at random from the authors born nearest the
+  right one.
 
 Every work was written and first published in English. Translations are excluded.
 

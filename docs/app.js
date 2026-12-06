@@ -4,10 +4,18 @@
   "use strict";
 
   // Questions per round: the player picks one of these; the choice is remembered.
-  const ROUND_SIZES = [5, 10, 20, 30, 40, 50];
+  const ROUND_SIZES = [5, 10, 15, 20, 25];
   const DEFAULT_ROUND_SIZE = 10;
   const ROUND_SIZE_KEY = "gta-round-size";
-  const CHOICES = 5;
+  // Degree of difficulty: the number of answer choices shown with each question.
+  // The player picks one; the choice is remembered.
+  const DIFFICULTIES = [
+    { value: "easy", label: "Easy", choices: 3 },
+    { value: "medium", label: "Medium", choices: 4 },
+    { value: "hard", label: "Hard", choices: 5 },
+  ];
+  const DEFAULT_DIFFICULTY = "easy";
+  const DIFFICULTY_KEY = "gta-difficulty";
   // Distractors are drawn at random from the authors born nearest the correct one.
   const NEAREST_POOL = 10;
   const SEEN_KEY = "gta-seen-excerpts";
@@ -65,6 +73,8 @@
   };
 
   let roundLength = loadRoundSize();
+  let difficulty = loadDifficulty();
+  let choiceCount = choicesFor(difficulty);  // fixed for a round when it starts
   let round = [];
   let index = 0;
   let score = 0;
@@ -106,6 +116,27 @@
     sel.addEventListener("change", () => setRoundSize(Number(sel.value)));
   }
 
+  function choicesFor(value) {
+    return DIFFICULTIES.find((d) => d.value === value).choices;
+  }
+  function loadDifficulty() {
+    let v = DEFAULT_DIFFICULTY;
+    try { v = localStorage.getItem(DIFFICULTY_KEY) || v; } catch { /* storage unavailable */ }
+    return DIFFICULTIES.some((d) => d.value === v) ? v : DEFAULT_DIFFICULTY;
+  }
+
+  // Both selectors (start screen and end-of-round screen) show the same setting.
+  const difficultySelects = [$("difficulty"), $("difficulty-again")];
+  function setDifficulty(v) {
+    difficulty = v;
+    for (const sel of difficultySelects) sel.value = v;
+    try { localStorage.setItem(DIFFICULTY_KEY, v); } catch { /* storage unavailable */ }
+  }
+  for (const sel of difficultySelects) {
+    sel.replaceChildren(...DIFFICULTIES.map((d) => new Option(`${d.label} (${d.choices} choices)`, d.value)));
+    sel.addEventListener("change", () => setDifficulty(sel.value));
+  }
+
   // Pick roundLength excerpts, each from a different author, preferring ones not shown before.
   // When the unseen passages cover too few authors for a full round, start afresh.
   function buildRound() {
@@ -132,7 +163,7 @@
       .filter((a) => a.id !== author.id)
       .sort((a, b) => Math.abs(a.birth_year - author.birth_year) - Math.abs(b.birth_year - author.birth_year))
       .slice(0, NEAREST_POOL);
-    return shuffle(others).slice(0, CHOICES - 1);
+    return shuffle(others).slice(0, choiceCount - 1);
   }
 
   function lifeDates(a) {
@@ -145,6 +176,7 @@
 
   function startRound() {
     round = buildRound();
+    choiceCount = choicesFor(difficulty);
     index = 0;
     score = 0;
     results = [];
@@ -162,23 +194,18 @@
     els.count.textContent = `Question ${index + 1} of ${round.length}`;
     els.score.textContent = `Score: ${score}`;
     els.excerpt.textContent = excerpt.text;
-    els.choices.replaceChildren(...options.map((a, i) => {
+    els.choices.replaceChildren(...options.map((a) => {
       const li = document.createElement("li");
       const btn = document.createElement("button");
       btn.type = "button";
       btn.dataset.authorId = a.id;
-      const key = document.createElement("span");
-      key.className = "key";
-      key.textContent = String(i + 1);
-      const name = document.createElement("span");
-      name.textContent = a.name;
-      btn.append(key, name);
+      btn.textContent = a.name;
       btn.addEventListener("click", () => answer(a.id));
       li.append(btn);
       return li;
     }));
     els.reveal.hidden = true;
-    els.choices.querySelector("button").focus();
+    els.choices.scrollIntoView({ block: "nearest" });
   }
 
   // A poem's own title before the book it comes from: "“Ode to a Nightingale,” in ".
@@ -220,7 +247,7 @@
     els.score.textContent = `Score: ${score}`;
     els.next.textContent = index + 1 < round.length ? "Next question" : "See results";
     els.reveal.hidden = false;
-    els.next.focus();
+    els.next.scrollIntoView({ block: "nearest" });
   }
 
   function next() {
@@ -243,10 +270,10 @@
       if (!r.right) li.append(` — you chose ${r.chosen.name}`);
       return li;
     }));
-    $("again-btn").focus();
+    $("again-btn").scrollIntoView({ block: "nearest" });
   }
 
-  // Abandon the round and go back to the start screen (the round-size choice is kept).
+  // Abandon the round and go back to the start screen (the round-size and difficulty choices are kept).
   function startOver() {
     round = [];
     index = 0;
@@ -255,20 +282,7 @@
     answered = false;
     show(els.start);
     window.scrollTo(0, 0);
-    $("start-btn").focus();
   }
-
-  document.addEventListener("keydown", (ev) => {
-    if (els.question.hidden || ev.altKey || ev.ctrlKey || ev.metaKey) return;
-    const n = Number(ev.key);
-    if (!answered && n >= 1 && n <= CHOICES) {
-      const btn = els.choices.querySelectorAll("button")[n - 1];
-      if (btn) btn.click();
-    } else if (answered && ev.key === "Enter" && !(document.activeElement instanceof HTMLButtonElement)) {
-      // A focused button (Next, Start Over) handles Enter itself.
-      next();
-    }
-  });
 
   // --- Updates ----------------------------------------------------------------
   // A tab left open keeps running the version it loaded. Before each new round, compare
@@ -358,6 +372,7 @@
   sessionRemove(AUTOSTART_KEY);
 
   setRoundSize(roundLength);
+  setDifficulty(difficulty);
   $("start-btn").addEventListener("click", requestRound);
   els.next.addEventListener("click", next);
   $("start-over-btn").addEventListener("click", startOver);
