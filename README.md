@@ -104,6 +104,17 @@ and they are spread through the book. The rest are narration, chosen for varied 
 reflect the author's style rather than plot details. Text is verbatim from the Gutenberg edition,
 except that whitespace is normalised and the underscores Gutenberg uses for italics are removed.
 
+One work is not from Gutenberg: Nella Larsen's *Quicksand* (1928), which is not in the Gutenberg catalog used for the build.
+The project owner asked for the copy in Lehigh University's African American Fiction digital
+anthology. That site blocks automated downloads, so the owner supplied the text as a file,
+`build/sources/larsen-quicksand.txt`. The file is kept exactly as supplied; the build reads it as
+one paragraph per line and removes its invisible word-joiner characters (U+2060). Its typesetting
+(word joiners beside dashes; spellings such as "today", "tonight" and "goodbye") matches Standard
+Ebooks' style, whose tools modernise some spellings and hyphenated compounds, so its passages may
+not match the 1928 Knopf printing letter for letter. This has not been checked against a 1928 copy.
+On the answer card a work like this, with no Gutenberg ebook number, shows no "Read the full text"
+link.
+
 Every author gets at least 50 excerpts where the texts allow (`AUTHOR_MIN` in
 `build_excerpts.py`). An author whose works give fewer, such as a poet with one collection, gets
 more from passages the slices did not choose, one at a time to whichever of its works has the
@@ -304,6 +315,10 @@ also bans words that start with it. The build stops if a row names a work that i
 3. Check that the work was written and first published in English, and that the Gutenberg file
    follows a standard edition (its front matter usually names the source).
 4. Run the three scripts, then read the new excerpts in `docs/data/quiz.js` before publishing.
+
+A public-domain work that Gutenberg does not have can be added from a text file in
+`build/sources/`, named in `pg_ids` as `file:NAME`; see `build/sources/README.md`. Its dates are
+checked on the web, since `verify_wikidata.py` has no ebook number to look it up by.
 
 For works still under copyright, which Gutenberg mostly does not carry, short fair-use excerpts
 would need to be entered by hand. That path is not built yet.

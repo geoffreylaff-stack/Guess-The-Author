@@ -60,6 +60,11 @@ cat = {r["Text#"]: r for r in csv.DictReader(open(catalog, encoding="utf-8"))}
 ids, problems = [], []
 for row in csv.DictReader(open(here / "works.csv", encoding="utf-8")):
     for pg_id in row["pg_ids"].split():
+        if pg_id.startswith("file:"):
+            # A text not on Gutenberg, kept in the repository (see build/sources/README.md).
+            if not (here / "sources" / pg_id[5:]).exists():
+                problems.append(f"{row['title']}: build/sources/{pg_id[5:]} is missing")
+            continue
         entry = cat.get(pg_id)
         if entry is None:
             problems.append(f"{row['title']}: ebook {pg_id} is not in the catalog")
