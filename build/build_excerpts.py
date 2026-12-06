@@ -752,7 +752,7 @@ def title_case(heading):
             words.append(w.lower())
         else:
             # Capitals after opening punctuation and hyphens, not after an apostrophe: "Girl's", "“I"
-            words.append(re.sub(r"(?:^[(“‘\"']*|(?<=-))[A-Za-zÀ-ɏ]+", lambda m: m.group(0)[:-len(m.group(0).lstrip("(“‘\"'"))]
+            words.append(re.sub(r"(?:^[(“‘\"']*|(?<=-)|(?<=^[Ll]['’]))[A-Za-zÀ-ɏ]+", lambda m: m.group(0)[:-len(m.group(0).lstrip("(“‘\"'"))]
                                 + m.group(0).lstrip("(“‘\"'").capitalize(), w.lower()))
     return " ".join(words)
 
@@ -808,11 +808,12 @@ def split_poems(body, mode):
           (a sung refrain); "runon" - sentences run on across stanza breaks, so an
           excerpt may cross a break (the break is kept); "longverse" - a block whose
           lines all start with a capital and run to 90 characters at most is verse
-          (long-line couplets). Number-only headings are
+          (long-line couplets); "headline" - a line in capitals at the top of a
+          block of verse, with no blank line below it, is the poem's title. Number-only headings are
           parts of the current poem if it starts with part 1; otherwise each
           is a separate untitled poem, known by its first line."""
     # Only known flags at the very end count: a "re:" pattern may itself contain "+".
-    m = re.match(r"^(.*?)((?:\+(?:col0|wraplc|wrap2|wrap|apparatus|stars|capsub|numparts|speakers|lead|joinlong|center|runon|longverse))*)$", mode, re.S)
+    m = re.match(r"^(.*?)((?:\+(?:col0|wraplc|wrap2|wrap|apparatus|stars|capsub|numparts|speakers|lead|joinlong|center|runon|longverse|headline))*)$", mode, re.S)
     mode, flags = m.group(1), set(filter(None, m.group(2).split("+")))
     blocks, col0, raws, lowcaps = [], set(), {}, set()
     title_re = re.compile(mode[3:]) if mode.startswith("re:") else None
@@ -888,6 +889,9 @@ def split_poems(body, mode):
             continue
         if len(lines) > 3 and NUMBER_HEADING.match(lines[0]):
             blocks.append([lines[0]])  # a number with no blank line before its poem
+            lines, raw = lines[1:], raw[1:]
+        if "headline" in flags and len(lines) > 3 and is_heading(lines[:1]) and not is_heading(lines[1:2]):
+            blocks.append([lines[0]])  # a title with no blank line before its poem ("LEDA")
             lines, raw = lines[1:], raw[1:]
         if is_heading(lines):
             # Letter-spaced titles ("O N  V I R T U E."): letters one space apart, words two.

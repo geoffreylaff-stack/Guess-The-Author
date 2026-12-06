@@ -145,6 +145,14 @@ under copyright; these magazine stories are in the US public domain because thei
 not renewed, as Gutenberg's transcriber's notes record. Three of the Gutenberg texts open with the
 magazine editor's blurb, which the start markers skip.
 
+Aldous Huxley is quoted from eleven books of 1916–1925: four of poems, three novels, three
+collections of stories and the essays of *On the Margin*. His later books, *Brave New World* (1932)
+among them, are still under US copyright. Two short plays inside the story collections
+("Happy Families" in *Limbo*, "Permutations among the Nightingales" in *Mortal Coils*) are left
+out, since the prose rules would quote their speaker labels and stage directions. The poetry books
+leave out four poems in French (*Jonah*), two translations from the French (*The Defeat of
+Youth*) and three poems that first appeared in *Jonah* and were printed again in the later books.
+
 Every author gets at least 50 excerpts where the texts allow (`AUTHOR_MIN` in
 `build_excerpts.py`). An author whose works give fewer, such as a poet with one collection, gets
 more from passages the slices did not choose, one at a time to whichever of its works has the
@@ -258,9 +266,9 @@ Flags can follow, each starting with `+`, for example `+col0+wrap`. They cover l
 as titles (`col0`), long lines wrapped by the edition (`wrap`, `wraplc`, `wrap2`, `joinlong`), editors'
 textual notes (`apparatus`), rows of asterisks between poems (`stars`), subtitles and dedications
 (`capsub`, `lead`), numbered parts (`numparts`), speaker headings in dialogue poems (`speakers`),
-centred titles (`center`), sentences that run on across stanza breaks (`runon`) and long-line
-couplets (`longverse`). The docstring of `split_poems` in `build/build_excerpts.py` defines each
-one.
+centred titles (`center`), sentences that run on across stanza breaks (`runon`), long-line
+couplets (`longverse`) and a title printed above the verse with no blank line between
+(`headline`). The docstring of `split_poems` in `build/build_excerpts.py` defines each one.
 
 Some editions are later than the first printing. Where the text differs from the dated first
 edition, the note says so, for example:
@@ -273,7 +281,9 @@ edition, the note says so, for example:
 
 Some poems are left out of a work with `exclude`:
 
-- translations (for example J. W. Johnson's from Spanish and German);
+- translations (for example J. W. Johnson's from Spanish and German, and Huxley's from Mallarmé
+  and Rimbaud);
+- poems not written in English (four in Huxley's *Jonah*);
 - Amy Lowell's "polyphonic prose" pieces;
 - epigraphs in other languages;
 - the two "Visions of Helen" in Benét's *Heavens and Earth*, whose lines carry printed margin
