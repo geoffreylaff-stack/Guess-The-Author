@@ -115,8 +115,16 @@ NEW = [
  ("Hughes", "The Weary Blues", "74745", "1926", P, "+center", r"^^ +PROEM\s*$", r"^ +Transcriber’s Notes", "", r"^ +♦ “[^\n]*” replaced with “[^\n]*$ >> ^\s*$"),
  ("Cullen", "Color", "70543", "1925", P, "+col0", r"^^_To You Who Read My Book_\s*$", r"^TRANSCRIBER’S NOTES", ""),
  ("Cullen", "The Black Christ and Other Poems", "77442", "1929", P, "+col0", r"^^_Varia_\s*$", r"^Transcriber's Notes", ""),
+ ("Benet", "Five Men and Pompey", "62494", "1915", P, "", r"^^THE LAST BANQUET\s*$", r"^TRANSCRIBER’S NOTES", ""),
+ ("Benet", "Young Adventure", "312", "1918", P, "+col0+wrap2", r"^^I\. The Drug-Shop", r"^Biographical Note:", "",
+     # A prize committee's note and an epigraph quoting a letter by George Keats.
+     r'^Prefatory Note\.\s*$ >> ^\s*Night falls;'),
+ ("Benet", "Heavens and Earth", "74579", "1920", P, "", r"^^\s*CHARIOTS AND HORSEMEN\s*$", r"^\s*TRANSCRIBER’S NOTES", ""),
 ]
 STATUS = {
+ ('Benet', 'Five Men and Pompey'): 'verified: web (The Four Seas Company, Boston, 1915: title page of the Gutenberg edition and its catalog record)',
+ ('Benet', 'Young Adventure'): 'verified: web (Yale University Press, 1918; the Gutenberg edition was transcribed from the 1918 first edition)',
+ ('Benet', 'Heavens and Earth'): 'verified: web (Henry Holt, 1920: title page of the Gutenberg edition, MSU library record, ABAA dealer first edition)',
  ('Milton', 'Paradise Regained'): 'agree: wikidata + my list',
  ('Pope', 'An Essay on Man'): 'agree: wikidata + my list (1733)',
  ('Coleridge', 'The Rime of the Ancient Mariner'): 'agree: wikidata + my list (in Lyrical Ballads, 1798)',

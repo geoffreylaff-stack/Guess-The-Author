@@ -79,7 +79,12 @@ rejected if it:
   courtesy title followed by a name ("Mr. Darcy"). Pronouns are fine.
 - contains a word from the book's title or the author's name;
 - quotes speech that starts or ends outside the excerpt. Dialogue is allowed only when every
-  quotation opens and closes inside the passage;
+  quotation opens and closes inside the passage. Straight quotation marks (`"`) must also face the
+  right way: one after a space or dash and before a word opens a quotation, any other closes one,
+  so `...at Poona," he continued, "I managed...` (which starts partway through a speech) is
+  rejected. In verse, a `"` at the start of a line may continue an open quotation, the old
+  convention for speeches over several lines. (Straight single quotes are not checked, because
+  they cannot be told apart from elisions such as 'tis and 'em.)
 - comes from verse or a chapter epigraph (often written by someone else);
 - is mostly non-English, or contains headings, footnotes or illustration markers. A footnote's own text
   (a paragraph starting "{4}" or "[4]", and any indented paragraphs that continue it) is never quoted.
@@ -182,7 +187,7 @@ The `poems` column of `works.csv` tells the build how the edition sets out its p
 | `re:REGEX` | blocks matching REGEX are titles (group 1 if any); other headings are only breaks |
 
 Flags can follow, each starting with `+`, for example `+col0+wrap`. They cover lines set flush left
-as titles (`col0`), long lines wrapped by the edition (`wrap`, `wraplc`, `joinlong`), editors'
+as titles (`col0`), long lines wrapped by the edition (`wrap`, `wraplc`, `wrap2`, `joinlong`), editors'
 textual notes (`apparatus`), rows of asterisks between poems (`stars`), subtitles and dedications
 (`capsub`, `lead`), numbered parts (`numparts`), speaker headings in dialogue poems (`speakers`),
 centred titles (`center`), sentences that run on across stanza breaks (`runon`) and long-line
@@ -202,7 +207,9 @@ Some poems are left out of a work with `exclude`:
 
 - translations (for example J. W. Johnson's from Spanish and German);
 - Amy Lowell's "polyphonic prose" pieces;
-- epigraphs in other languages.
+- epigraphs in other languages;
+- the two "Visions of Helen" in Benét's *Heavens and Earth*, whose lines carry printed margin
+  glosses, and the prize committee's note and the epigraph before his "The Drug-Shop".
 
 Some poets and works are not included:
 
@@ -216,22 +223,37 @@ Some poets and works are not included:
 - *The Waste Land*, because of its heavy quotation in other languages and Eliot's notes;
 - Teasdale's *Love Songs*, which reprints many poems from *Rivers to the Sea*.
 
-## Reviewing excerpts
+Benét's *The Bat* (1926) is not included either: it is a novelisation of a play by Mary Roberts
+Rinehart and Avery Hopwood, and Gutenberg credits all three.
 
-Excerpts are chosen automatically, so a person should read them before they go live.
+## Dropping excerpts
 
-1. `python3 build/make_review_sheet.py` writes `review/excerpt-review.xlsx`, with one row per
-   excerpt. The reviewer marks each row **keep** or **drop** (column H) and gives a reason for drops
-   (column I). Column G lists capitalised words in mid-sentence, which are the likeliest missed
-   names. Decisions already recorded are filled in.
-2. `python3 build/import_review.py path/to/excerpt-review.xlsx` copies the decisions into
-   `build/review.csv`, the permanent record. Rows left blank are ignored.
-3. `python3 build/build_excerpts.py` rebuilds the quiz. Dropped excerpts are never chosen again;
-   each is replaced by the next-best passage from the same part of the book.
-4. Run `make_review_sheet.py` again. The replacements appear with a blank Decision.
+Excerpts are chosen and checked automatically; there is no manual review step. To exclude a
+particular excerpt (for example, one an automated check or later research finds unsuitable), add a
+row to `build/review.csv`, creating it with this header if it does not exist:
 
-Each excerpt's ID is derived from its work and text, so decisions stay attached to the right
-passage across rebuilds.
+```
+excerpt_id,decision,reason
+x1a2b3c4d5,drop,names a character
+```
+
+`excerpt_id` is the excerpt's `id` in `docs/data/quiz.js`. Then run
+`python3 build/build_excerpts.py`: a dropped excerpt is never chosen again, and its place is
+taken by the next-best passage from the same part of the work. Each ID is derived from the
+excerpt's work and text, so a drop stays attached to the right passage across rebuilds.
+
+A name the automatic filter misses (one used only once or twice, or set at the start of a verse
+line) can turn up again in a neighbouring passage once its excerpt is dropped. To ban it from a
+whole work, add it to `build/banned_names.csv`:
+
+```
+author_key,title,names,reason
+Benet,Heavens and Earth,Palomides;Tristram;Spanish Main,characters and places at line starts
+```
+
+Names are separated by semicolons. As with the automatic list, a name of five or more letters
+also bans words that start with it. The build stops if a row names a work that is not in
+`works.csv`.
 
 ## Adding works
 

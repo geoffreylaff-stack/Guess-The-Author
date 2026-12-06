@@ -75,6 +75,8 @@ Cather,My Ántonia,242,1918,,agree: wikidata + my list; no serialization known (
 Cather,O Pioneers!,24,1913,,agree: wikidata + my list; no serialization known (not individually web-checked),"One January day, thirty years ago",,novel,,
 Fitzgerald,The Great Gatsby,64317,1925,,agree: wikidata + my list; no serialization known (not individually web-checked),In my younger and more vulnerable years,,novel,,
 Fitzgerald,This Side of Paradise,805,1920,,agree: wikidata + my list; no serialization known (not individually web-checked),,,novel,,
+Benet,Young People's Pride,8403,1922,serialized 1922,"verified: web (Henry Holt, first printing August 1922, per the Gutenberg edition's title page; serialized in Harper's Bazar, Jun–Sep 1922, per Wikisource's transcription); not on Wikidata by Gutenberg number",It is one of Johnny Chipman's parties at the Harlequin Club,^THE END\s*$,novel,,
+Benet,Spanish Bayonet,78890,1926,,"verified: web (George H. Doran, 1926: HathiTrust and Internet Archive records; Heinemann, London, reviewed in The Spectator 13 Nov 1926); no serialization found (searched, not certain); not on Wikidata by Gutenberg number",They were dancing in the streets of Port Mahon.,^THE END\s*$,novel,,
 Shakespeare,Hamlet,1524,1603,First Quarto; written c. 1599–1601,verified: Wikipedia,"Enter Francisco and Barnardo, two sentinels.",,play,,
 Shakespeare,Macbeth,1533,1623,First Folio; first performed c. 1606,verified: Wikipedia (article also mentions 1607; shown as c. 1606),Thunder and Lightning. Enter three Witches.,,play,,
 Shakespeare,The Tempest,1540,1623,First Folio; written c. 1610–11,verified: Wikipedia,Enter a Shipmaster and a Boatswain severally.,,play,,
@@ -341,3 +343,6 @@ Johnson (James Weldon),Fifty Years and Other Poems,17884,1917,,"verified: verifi
 Hughes,The Weary Blues,74745,1926,,"verified: Wikidata Q7774000 (1926) + verified: the edition's own title page/copyright (Gutenberg #74745) (Knopf, 1926)",^^ +PROEM\s*$,^ +Transcriber’s Notes,poetry,^ +♦ “[^\n]*” replaced with “[^\n]*$ >> ^\s*$,+center
 Cullen,Color,70543,1925,,"verified: verified: the edition's own title page/copyright (Gutenberg #70543) (Harper & Brothers, 1925) + Lehigh anthology",^^_To You Who Read My Book_\s*$,^TRANSCRIBER’S NOTES,poetry,,+col0
 Cullen,The Black Christ and Other Poems,77442,1929,,"verified: verified: the edition's own title page/copyright (Gutenberg #77442) (Harper & Brothers, 1929, 'First edition')",^^_Varia_\s*$,^Transcriber's Notes,poetry,,+col0
+Benet,Five Men and Pompey,62494,1915,,"verified: web (The Four Seas Company, Boston, 1915: title page of the Gutenberg edition and its catalog record)",^^THE LAST BANQUET\s*$,^TRANSCRIBER’S NOTES,poetry,,
+Benet,Young Adventure,312,1918,,"verified: web (Yale University Press, 1918; the Gutenberg edition was transcribed from the 1918 first edition)",^^I\. The Drug-Shop,^Biographical Note:,poetry,^Prefatory Note\.\s*$ >> ^\s*Night falls;,+col0+wrap2
+Benet,Heavens and Earth,74579,1920,,"verified: web (Henry Holt, 1920: title page of the Gutenberg edition, MSU library record, ABAA dealer first edition)",^^\s*CHARIOTS AND HORSEMEN\s*$,^\s*TRANSCRIBER’S NOTES,poetry,,
