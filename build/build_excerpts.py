@@ -168,9 +168,11 @@ def sentences(para):
     return out
 
 
-def banned_words(paras, title, author_name):
+def banned_words(paras, title, author_name, raw=""):
     """Capitalised words that are names: they appear capitalised mid-sentence
-    at least 3 times and rarely appear in lower case."""
+    at least 3 times and rarely appear in lower case. In a 17th- or 18th-century
+    printing that capitalises most nouns but italicises names ("the _Prince_ lov'd
+    his Arms"), the italicised words are the names instead, as for plays."""
     caps, lower = collections.Counter(), collections.Counter()
     for p in paras:
         for i, tok in enumerate(re.findall(r"[A-Za-zÀ-ɏ]+", p)):
@@ -184,6 +186,16 @@ def banned_words(paras, title, author_name):
                 lower[w] += 1
     names = {w for w, n in caps.items()
              if n >= 3 and lower[w.lower()] < n * 0.2 and w not in ALWAYS_OK_CAPS and len(w) > 1}
+    italic = collections.Counter(re.findall(r"_([A-Z][a-zà-ÿ]+)", raw) +
+                                 re.findall(r"_[A-Z][a-zà-ÿ]+ ([A-Z][a-zà-ÿ]+)_", raw))
+    # Such a printing capitalises over 12% of the words that follow a lower-case word
+    # or a comma (Oroonoko: 17%); later texts, even with many names, stay under 8%.
+    after_lower = re.findall(r"(?<=[a-z,;] )[A-Za-z]", raw)
+    old_printing = sum(c.isupper() for c in after_lower) > 0.12 * max(1, len(after_lower))
+    if old_printing and len(names) > 150 and sum(italic.values()) >= 50:
+        every_cap = collections.Counter(re.findall(r"\b[A-Z][a-zà-ÿ]+\b", raw))
+        names = {w for w in italic if w not in ALWAYS_OK_CAPS and w.lower() not in STOPWORDS
+                 and italic[w] * 2 >= every_cap[w]}
     for w in re.findall(r"[A-Za-zÀ-ɏ]+", title + " " + author_name):
         if len(w) > 3 and w.lower() not in STOPWORDS:
             names.add(w)
@@ -391,6 +403,8 @@ CAPS_LABEL = re.compile(rf"^_?((?:{COURTESY})?(?:\d\s+)?[A-Z][A-Z’'\-]+\.?(?:\
 # "Lodo.   Your sister…" / "_Arch_. Why…"
 # Also "_Cha._ Ha!" (full stop inside the italics) and "Sir _Geo._ There…" (title before the label).
 TITLE_LABEL = re.compile(r"^(?:(?:Sir|Lady|Mrs?\.) )?_?([A-Z][a-z]+(?:\.\s?[A-Z][a-z]+)?)(?:_?\.|\._)(?=\s{2,}|\s+\S|\s*$)")
+# "_Magistrate_: So that is…" / "_Darby:_ God save you." / "_Taig: (At door.)_ God save…"
+COLON_LABEL = re.compile(r"^_((?:(?:Mrs?|Dr|St)\.\s)?[A-Z][a-z’']+(?:\s[A-Z][a-z’']+){0,2})(?::_|_:|:(?=\s))")
 DIRECTION_LINE = re.compile(r"^(?:\[|_?(?:Enter|Exit|Exeunt|Re-enter|Re-Enter|Manet|Manent|Flourish|Sennet|Alarum|Alarums|Trumpets?|"
                             r"Thunder|Music|Hautboys|They|He|She)\b)")
 
@@ -405,12 +419,14 @@ DIRECTION_PAREN = re.compile(r"\((?:_|[a-z]|(?:To|Aside|Exit|Exeunt|Enter|Reads|
 def label_of(line, style):
     """The speaker label at the start of a line and the rest of the line, or (None, line)."""
     s = line.strip()
-    m = (CAPS_LABEL if style == "caps" else TITLE_LABEL).match(s)
+    m = {"caps": CAPS_LABEL, "title": TITLE_LABEL, "colon": COLON_LABEL}[style].match(s)
     if not m:
         return None, line
     label = m.group(1).strip().rstrip(".")
     if style == "caps" and (label.split()[0].rstrip(".") in NOT_SPEAKERS or label.rstrip(".") in NOT_SPEAKERS):
         return None, line
+    if style == "colon" and label.upper() in NOT_SPEAKERS:
+        return None, line  # "_Scene: A Shed near where a coach stops…_"
     rest = s[m.end():].lstrip()
     rest = re.sub(r"^(?:_?\.|:|--|—)\s*", "", rest)
     return label, rest
@@ -419,7 +435,7 @@ def label_of(line, style):
 def speaker_labels(lines):
     """Labels that recur often enough to be speakers, and the label style the play uses."""
     best = (0, "caps", set())
-    for style, minimum in (("caps", 3), ("title", 5)):
+    for style, minimum in (("caps", 3), ("title", 5), ("colon", 5)):
         counts = collections.Counter(label_of(l, style)[0] for l in lines)
         counts.pop(None, None)
         labels = {k for k, n in counts.items() if n >= minimum}
@@ -1296,11 +1312,15 @@ def main():
                 found.append((idx, kind, t))
         else:
             paras = list(paragraphs(text))
-            names = Names(banned_words(paras, w["title"], a["display_name"]) | extra)
+            names = Names(banned_words(paras, w["title"], a["display_name"], text) | extra)
             found = candidates(paras, names)
             if w.get("form") == "essay":
-                # Essays quote other writers; a passage with any quotation marks is never used.
-                found = [(idx, kind, t) for idx, kind, t in found if kind == "narration" and not QUOTE_MARKS.search(t)]
+                # Essays quote other writers; a passage with any quotation marks is never used,
+                # nor any passage from a paragraph that opens with one: a long quotation can
+                # run over several paragraphs with the marks only at their starts.
+                quoted = {idx for idx, para in enumerate(paras) if re.match(r"\s*[\"“‘]", para)}
+                found = [(idx, kind, t) for idx, kind, t in found
+                         if kind == "narration" and not QUOTE_MARKS.search(t) and idx not in quoted]
         cands = [(idx, kind, t) for idx, kind, t in found if excerpt_id(w["title"], t) not in dropped]
         if not paras:
             errors.append(f"{w['title']}: no text found")
