@@ -1420,6 +1420,90 @@ window.QUIZ_DATA = {
    "born": "1838",
    "died": "1914",
    "birth_year": 1838
+  },
+  {
+   "id": "aaddison",
+   "name": "Joseph Addison",
+   "born": "1672",
+   "died": "1719",
+   "birth_year": 1672
+  },
+  {
+   "id": "aboswell",
+   "name": "James Boswell",
+   "born": "1740",
+   "died": "1795",
+   "birth_year": 1740
+  },
+  {
+   "id": "aburke",
+   "name": "Edmund Burke",
+   "born": "1729",
+   "died": "1797",
+   "birth_year": 1729
+  },
+  {
+   "id": "acarlyle",
+   "name": "Thomas Carlyle",
+   "born": "1795",
+   "died": "1881",
+   "birth_year": 1795
+  },
+  {
+   "id": "adequincey",
+   "name": "Thomas De Quincey",
+   "born": "1785",
+   "died": "1859",
+   "birth_year": 1785
+  },
+  {
+   "id": "agibbon",
+   "name": "Edward Gibbon",
+   "born": "1737",
+   "died": "1794",
+   "birth_year": 1737
+  },
+  {
+   "id": "ajameswilliam",
+   "name": "William James",
+   "born": "1842",
+   "died": "1910",
+   "birth_year": 1842
+  },
+  {
+   "id": "alowelljamesrussell",
+   "name": "James Russell Lowell",
+   "born": "1819",
+   "died": "1891",
+   "birth_year": 1819
+  },
+  {
+   "id": "apaine",
+   "name": "Thomas Paine",
+   "born": "1737",
+   "died": "1809",
+   "birth_year": 1737
+  },
+  {
+   "id": "apepys",
+   "name": "Samuel Pepys",
+   "born": "1633",
+   "died": "1703",
+   "birth_year": 1633
+  },
+  {
+   "id": "aruskin",
+   "name": "John Ruskin",
+   "born": "1819",
+   "died": "1900",
+   "birth_year": 1819
+  },
+  {
+   "id": "astrachey",
+   "name": "Lytton Strachey",
+   "born": "1880",
+   "died": "1932",
+   "birth_year": 1880
   }
  ],
  "works": [
@@ -6193,6 +6277,270 @@ window.QUIZ_DATA = {
    "form": "essay",
    "gutenberg_ids": [
     "10012"
+   ]
+  },
+  {
+   "id": "w434",
+   "author_id": "aaddison",
+   "title": "Essays and Tales",
+   "published": "1709–14",
+   "note": "papers from The Tatler, The Spectator and The Guardian, collected by Henry Morley, 1888",
+   "form": "essay",
+   "gutenberg_ids": [
+    "2791"
+   ]
+  },
+  {
+   "id": "w435",
+   "author_id": "aboswell",
+   "title": "The Journal of a Tour to the Hebrides with Samuel Johnson, LL.D.",
+   "published": "1785",
+   "note": "",
+   "form": "essay",
+   "gutenberg_ids": [
+    "6018"
+   ]
+  },
+  {
+   "id": "w436",
+   "author_id": "aboswell",
+   "title": "The Life of Samuel Johnson, LL.D.",
+   "published": "1791",
+   "note": "quoted from Charles Grosvenor Osgood's abridgement, 1917",
+   "form": "essay",
+   "gutenberg_ids": [
+    "1564"
+   ]
+  },
+  {
+   "id": "w437",
+   "author_id": "aburke",
+   "title": "A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful",
+   "published": "1757",
+   "note": "quoted from the second edition (1759), with the author's additions",
+   "form": "essay",
+   "gutenberg_ids": [
+    "15043"
+   ]
+  },
+  {
+   "id": "w438",
+   "author_id": "aburke",
+   "title": "Reflections on the Revolution in France",
+   "published": "1790",
+   "note": "",
+   "form": "essay",
+   "gutenberg_ids": [
+    "15679"
+   ]
+  },
+  {
+   "id": "w439",
+   "author_id": "acarlyle",
+   "title": "Sartor Resartus",
+   "published": "1833–34",
+   "note": "serialized in Fraser's Magazine, 1833–34; first book edition Boston, 1836",
+   "form": "essay",
+   "gutenberg_ids": [
+    "1051"
+   ]
+  },
+  {
+   "id": "w440",
+   "author_id": "acarlyle",
+   "title": "The French Revolution: A History",
+   "published": "1837",
+   "note": "",
+   "form": "essay",
+   "gutenberg_ids": [
+    "1301"
+   ]
+  },
+  {
+   "id": "w441",
+   "author_id": "acarlyle",
+   "title": "On Heroes, Hero-Worship, and the Heroic in History",
+   "published": "1841",
+   "note": "lectures given in 1840",
+   "form": "essay",
+   "gutenberg_ids": [
+    "1091"
+   ]
+  },
+  {
+   "id": "w442",
+   "author_id": "adequincey",
+   "title": "Confessions of an English Opium-Eater",
+   "published": "1821",
+   "note": "the London Magazine text, September–October 1821; book edition 1822",
+   "form": "essay",
+   "gutenberg_ids": [
+    "2040"
+   ]
+  },
+  {
+   "id": "w443",
+   "author_id": "adequincey",
+   "title": "The English Mail-Coach and Joan of Arc",
+   "published": "1847–49",
+   "note": "Joan of Arc in Tait's Magazine, 1847; The English Mail-Coach in Blackwood's Magazine, 1849",
+   "form": "essay",
+   "gutenberg_ids": [
+    "6359"
+   ]
+  },
+  {
+   "id": "w444",
+   "author_id": "agibbon",
+   "title": "The History of the Decline and Fall of the Roman Empire, Volume 1",
+   "published": "1776",
+   "note": "",
+   "form": "essay",
+   "gutenberg_ids": [
+    "890"
+   ]
+  },
+  {
+   "id": "w445",
+   "author_id": "agibbon",
+   "title": "Memoirs of My Life and Writings",
+   "published": "1796",
+   "note": "published after his death by Lord Sheffield",
+   "form": "essay",
+   "gutenberg_ids": [
+    "6031"
+   ]
+  },
+  {
+   "id": "w446",
+   "author_id": "ajameswilliam",
+   "title": "Pragmatism",
+   "published": "1907",
+   "note": "lectures given in 1906–07",
+   "form": "essay",
+   "gutenberg_ids": [
+    "5116"
+   ]
+  },
+  {
+   "id": "w447",
+   "author_id": "ajameswilliam",
+   "title": "The Will to Believe, and Other Essays in Popular Philosophy",
+   "published": "1897",
+   "note": "",
+   "form": "essay",
+   "gutenberg_ids": [
+    "26659"
+   ]
+  },
+  {
+   "id": "w448",
+   "author_id": "alowelljamesrussell",
+   "title": "Among My Books",
+   "published": "1870",
+   "note": "",
+   "form": "essay",
+   "gutenberg_ids": [
+    "8503"
+   ]
+  },
+  {
+   "id": "w449",
+   "author_id": "alowelljamesrussell",
+   "title": "My Study Windows",
+   "published": "1871",
+   "note": "",
+   "form": "essay",
+   "gutenberg_ids": [
+    "73710"
+   ]
+  },
+  {
+   "id": "w450",
+   "author_id": "apaine",
+   "title": "Common Sense",
+   "published": "1776",
+   "note": "",
+   "form": "essay",
+   "gutenberg_ids": [
+    "147"
+   ]
+  },
+  {
+   "id": "w451",
+   "author_id": "apaine",
+   "title": "The Age of Reason",
+   "published": "1794–95",
+   "note": "Part I, 1794; Part II, 1795",
+   "form": "essay",
+   "gutenberg_ids": [
+    "3743"
+   ]
+  },
+  {
+   "id": "w452",
+   "author_id": "apepys",
+   "title": "The Diary of Samuel Pepys",
+   "published": "1825",
+   "note": "kept 1660–69; first published in Lord Braybrooke's selection, 1825",
+   "form": "essay",
+   "gutenberg_ids": [
+    "3331"
+   ]
+  },
+  {
+   "id": "w453",
+   "author_id": "aruskin",
+   "title": "Sesame and Lilies",
+   "published": "1865",
+   "note": "the third lecture was added in 1871",
+   "form": "essay",
+   "gutenberg_ids": [
+    "1293"
+   ]
+  },
+  {
+   "id": "w454",
+   "author_id": "aruskin",
+   "title": "Unto This Last",
+   "published": "1862",
+   "note": "first printed in The Cornhill Magazine, 1860",
+   "form": "essay",
+   "gutenberg_ids": [
+    "36541"
+   ]
+  },
+  {
+   "id": "w455",
+   "author_id": "aruskin",
+   "title": "The King of the Golden River",
+   "published": "1851",
+   "note": "a fairy tale, written 1841",
+   "form": "novel",
+   "gutenberg_ids": [
+    "701"
+   ]
+  },
+  {
+   "id": "w456",
+   "author_id": "astrachey",
+   "title": "Eminent Victorians",
+   "published": "1918",
+   "note": "",
+   "form": "essay",
+   "gutenberg_ids": [
+    "2447"
+   ]
+  },
+  {
+   "id": "w457",
+   "author_id": "astrachey",
+   "title": "Queen Victoria",
+   "published": "1921",
+   "note": "",
+   "form": "essay",
+   "gutenberg_ids": [
+    "1265"
    ]
   }
  ],
@@ -76793,6 +77141,3870 @@ window.QUIZ_DATA = {
    "work_id": "w433",
    "kind": "narration",
    "text": "These were falling one by one in slow, sure starvation along the banks of the hot, sluggish streams, while thousands of buzzards correspondingly fat were sailing above them, or standing gorged on the ground beneath the trees, waiting with easy faith for fresh carcasses."
+  },
+  {
+   "id": "x2f50cf406e",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "The horror with which we entertain the thoughts of death, or indeed of any future evil, and the uncertainty of its approach, fill a melancholy mind with innumerable apprehensions and suspicions, and consequently dispose it to the observation of such groundless prodigies and predictions."
+  },
+  {
+   "id": "xaec86d3e24",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "She had for several years received the addresses of a gentleman, whom, after a long and intimate acquaintance, she forsook upon the account of this shining equipage, which had been offered to her by one of great riches but a crazy constitution."
+  },
+  {
+   "id": "x598b6103aa",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "She does not receive any satisfaction from the applauses which she gives herself, but from the admiration she raises in others. She flourishes in courts and palaces, theatres and assemblies, and has no existence but when she is looked upon."
+  },
+  {
+   "id": "x1d7b2257bf",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "One would have thought it very difficult to have carried on dialogues after this manner without an interpreter between the persons that conversed together; but this was the state of the English stage for about three years."
+  },
+  {
+   "id": "x2c192d7181",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "Though in the various examples which I have here drawn together, these several great men behaved themselves very differently towards the wits of the age who had reproached them, they all of them plainly showed that they were very sensible of their reproaches, and consequently that they received them as very great injuries."
+  },
+  {
+   "id": "x45070134ff",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "The author then proceeds to show the absurdity of breeches and petticoats, with many other curious observations, which I shall reserve for another occasion: I cannot, however, conclude this paper without taking notice that amidst these wild remarks there now and then appears something very reasonable."
+  },
+  {
+   "id": "xf62f4a95c9",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "It was impossible for a man to succeed in these performances who was not a kind of painter, or at least a designer. He was first of all to draw the outline of the subject which he intended to write upon, and afterwards conform the description to the figure of his subject."
+  },
+  {
+   "id": "x9225c30752",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "But to return to our ancient poems in picture. I would humbly propose, for the benefit of our modern smatterers in poetry, that they would imitate their brethren among the ancients in those ingenious devices."
+  },
+  {
+   "id": "xb93a46b7c5",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "There is another near relation of the anagrams and acrostics, which is commonly called a chronogram. This kind of wit appears very often on many modern medals, especially those of Germany, when they represent in the inscription the year in which they were coined."
+  },
+  {
+   "id": "xc61e3bd627",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "That learned monarch was himself a tolerable punster, and made very few bishops or Privy Councillors that had not some time or other signalised themselves by a clinch, or a conundrum. It was, therefore, in this age that the pun appeared with pomp and dignity."
+  },
+  {
+   "id": "x7441a64d02",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "In one part of it I saw a regiment of anagrams, who were continually in motion, turning to the right or to the left, facing about, doubling their ranks, shifting their stations, and throwing themselves into all the figures and counter-marches of the most changeable and perplexed exercise."
+  },
+  {
+   "id": "x2dfbcc0dc1",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "One would think that the larger the company is, in which we are engaged, the greater variety of thoughts and subjects would be started in discourse; but instead of this, we find that conversation is never so much straitened and confined as in numerous assemblies."
+  },
+  {
+   "id": "xc96acfb9c9",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "This way of considering the misfortunes which this battle would bring upon posterity, not only on those who were born immediately after the battle, and lost their fathers in it, but on those also who perished in future battles which took their rise from this quarrel of the two earls, is wonderfully beautiful and conformable to the way of thinking among the ancient poets."
+  },
+  {
+   "id": "x44df9f7a3b",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "One may observe, likewise, that in the catalogue of the slain, the author has followed the example of the greatest ancient poets, not only in giving a long list of the dead, but by diversifying it with little characters of particular persons."
+  },
+  {
+   "id": "x614c4df853",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "The persons that owed their being to these several masters appeared all of them to be real and alive, and differed among one another only in the variety of their shapes, complexions, and clothes; so that they looked like different nations of the same species."
+  },
+  {
+   "id": "x87793a4016",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "But this I shall only touch upon, because it in some measure interferes with the third method, which I shall propose in another paper, for the employment of our dead, inactive hours, and which I shall only mention in general to be the pursuit of knowledge."
+  },
+  {
+   "id": "x2f35786a9c",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "It is therefore the privilege of posterity to adjust the characters of illustrious persons, and to set matters right between those antagonists who by their rivalry for greatness divided a whole age into factions."
+  },
+  {
+   "id": "xabb7adc3c1",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "As I have frequently reflected on my good fortune in this particular, I shall communicate to the public my speculations upon the English tongue, not doubting but they will be acceptable to all my curious readers."
+  },
+  {
+   "id": "xb70c3462a2",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "There is another particular in our language which is a great instance of our frugality in words, and that is the suppressing of several particles which must be produced in other tongues to make a sentence intelligible."
+  },
+  {
+   "id": "xbd8943a3a7",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "An imitation of the best authors is not to compare with a good original; and I believe we may observe that very few writers make an extraordinary figure in the world who have not something in their way of thinking or expressing themselves, that is peculiar to them, and entirely their own."
+  },
+  {
+   "id": "x31d6dfaeb1",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "Having in his youth made a good progress in learning, that he might dedicate himself more entirely to religion, he entered into holy orders, and in a few years became renowned for his sanctity of life, and those pious sentiments which he inspired into all who conversed with him."
+  },
+  {
+   "id": "xee95d70dce",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "It is but sometimes sacrificing a diversion or convenience to the poor, and turning the usual course of our expenses into a better channel. This is, I think, not only the most prudent and convenient, but the most meritorious piece of charity which we can put in practice."
+  },
+  {
+   "id": "x1fc200d07b",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "Pursuant to those passages in Holy Scripture, I have somewhere met with the epitaph of a charitable man, which has very much pleased me. I cannot recollect the words, but the sense of it is to this purpose: What I spent I lost; what I possessed is left to others; what I gave away remains with me."
+  },
+  {
+   "id": "xeb2745eaf0",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "At the same time that he reflects upon his own weakness and imperfection he comforts himself with the contemplation of those Divine attributes which are employed for his safety and his welfare. He finds his want of foresight made up by the Omniscience of Him who is his support."
+  },
+  {
+   "id": "xe71ad07e99",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "She appeared, indeed, infinitely timorous in all her behaviour: and whether it was from the delicacy of her constitution, or that she was troubled with vapours, as I was afterwards told by one who I found was none of her well-wishers, she changed colour and startled at everything she heard."
+  },
+  {
+   "id": "x03edc62f65",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "But before I communicate my discoveries, I must acquaint the reader that upon my walking behind the scenes last winter, as I was thinking on something else, I accidentally jostled against a monstrous animal that extremely startled me, and, upon my nearer survey of it, appeared to be a lion rampant."
+  },
+  {
+   "id": "x85e1dd80d0",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "She considers her husband as her steward, and looks upon discretion and good housewifery as little domestic virtues unbecoming a woman of quality. She thinks life lost in her own family, and fancies herself out of the world when she is not in the ring, the playhouse, or the drawing-room."
+  },
+  {
+   "id": "xb603c84bc9",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "It does not want any great measure of sense to see the ridicule of this monstrous practice; but what makes it the more astonishing, it is not the taste of the rabble, but of persons of the greatest politeness, which has established it."
+  },
+  {
+   "id": "xb9f11b0a7f",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "If, besides the accomplishments of being witty and ill- natured, a man is vicious into the bargain, he is one of the most mischievous creatures that can enter into a civil society. His satire will then chiefly fall upon those who ought to be the most exempt from it."
+  },
+  {
+   "id": "xbcf5516189",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "This is the only exception which I shall make to the general rule I have prescribed myself, of attacking multitudes; since every honest man ought to look upon himself as in a natural state of war with the libeller and lampooner, and to annoy them wherever they fall in his way."
+  },
+  {
+   "id": "x4500c409a3",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "With this thought he resolved to travel through this intricate wood, when by degrees he felt a gale of perfumes breathing upon him, that grew stronger and sweeter in proportion as he advanced."
+  },
+  {
+   "id": "x2bd6ea4183",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "When I was last at Oxford I perused one of the whiskers, and was reading the other, but could not go so far in it as I would have done, by reason of the impatience of my friends and fellow-travellers, who all of them pressed to see such a piece of curiosity."
+  },
+  {
+   "id": "x72604ff541",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "The acrostic was probably invented about the same time with the anagram, though it is impossible to decide whether the inventor of the one or the other were the greater blockhead."
+  },
+  {
+   "id": "x3d159cbb23",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "The moderns cannot reach their beauties, but can avoid their imperfections. When the world was furnished with these authors of the first eminence, there grew up another set of writers, who gained themselves a reputation by the remarks which they made on the works of those who preceded them."
+  },
+  {
+   "id": "xd859ff6183",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "This is that natural way of writing, that beautiful simplicity which we so much admire in the compositions of the ancients, and which nobody deviates from but those who want strength of genius to make a thought shine in its own natural beauties."
+  },
+  {
+   "id": "x7336a0daa5",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "Rhetoric was known by her thunderbolt, and Comedy by her mask. After several other figures, Epigram marched up in the rear, who had been posted there at the beginning of the expedition, that he might not revolt to the enemy, whom he was suspected to favour in his heart."
+  },
+  {
+   "id": "x615c305b5b",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "At the time the poem we are now treating of was written, the dissensions of the barons, who were then so many petty princes, ran very high, whether they quarrelled among themselves or with their neighbours, and produced unspeakable calamities to the country."
+  },
+  {
+   "id": "x9bfe5d30f0",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "But of all the descriptive parts of this song, there are none more beautiful than the four following stanzas, which have a great force and spirit in them, and are filled with very natural circumstances."
+  },
+  {
+   "id": "xeda6b1cd78",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "On the side of the living, I saw several persons busy in drawing, colouring, and designing. On the side of the dead painters, I could not discover more than one person at work, who was exceeding slow in his motions, and wonderfully nice in his touches."
+  },
+  {
+   "id": "x6a061d5c19",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "The third artist that I looked over was Fantasque, dressed like a Venetian scaramouch. He had an excellent hand at chimera, and dealt very much in distortions and grimaces. He would sometimes affright himself with the phantoms that flowed from his pencil."
+  },
+  {
+   "id": "xac0e165773",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "We might carry this thought further, and consider a man as on one side, shortening his time by thinking on nothing, or but a few things; so, on the other, as lengthening it, by employing his thoughts on many subjects, or by entertaining a quick and constant succession of ideas."
+  },
+  {
+   "id": "x93813f42c3",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "Their personal friendships and enmities must cease, and the parties they were engaged in be at an end, before their faults or their virtues can have justice done them. When writers have the least opportunity of knowing the truth, they are in the best disposition to tell it."
+  },
+  {
+   "id": "xbec8c2f7d0",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "This is the more remarkable because the want of vowels in our language has been the general complaint of our politest authors, who nevertheless are the men that have made these retrenchments, and consequently very much increased our former scarcity."
+  },
+  {
+   "id": "x06c66bf655",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "Among great geniuses those few draw the admiration of all the world upon them, and stand up as the prodigies of mankind, who, by the mere strength of natural parts, and without any assistance of art or learning, have produced works that were the delight of their own times and the wonder of posterity."
+  },
+  {
+   "id": "x1b6ff4a7db",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "The father, who by this time had pretty well composed himself, burst out again in tears upon hearing that name to which he had been so long disused, and upon receiving this instance of an unparalleled fidelity from one who he thought had several years since given herself up to the possession of another."
+  },
+  {
+   "id": "xe20747068d",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "His manner of life was this: to bear with everybody's humours; to comply with the inclinations and pursuits of those he conversed with; to contradict nobody; never to assume a superiority over others. This is the ready way to gain applause without exciting envy."
+  },
+  {
+   "id": "xd5e063e1b4",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "There is more rhetoric in that one sentence, says he, than in a library of sermons; and indeed, if those sentences were understood by the reader with the same emphasis as they are delivered by the author, we needed not those volumes of instructions, but might be honest by an epitome."
+  },
+  {
+   "id": "x912a959019",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "I must not, however, omit a ploughman, who lived in the further part of the county, and being very lucky in a pair of long lantern jaws, wrung his face into such a hideous grimace that every feature of it appeared under a different distortion."
+  },
+  {
+   "id": "x542878e769",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "Man, considered in himself, is a very helpless and a very wretched being. He is subject every moment to the greatest calamities and misfortunes. He is beset with dangers on all sides, and may become unhappy by numberless casualties which he could not foresee, nor have prevented had he foreseen them."
+  },
+  {
+   "id": "xcaa2a88ad7",
+   "work_id": "w434",
+   "kind": "narration",
+   "text": "There is no doubt but the ear of a foreigner, which is the best judge in this case, would very much disapprove of such innovations, which indeed we do ourselves in some measure, by retaining the old termination in writing, and in all the solemn offices of our religion."
+  },
+  {
+   "id": "xf955ee7766",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "He could, when he chose it, be the greatest sophist that ever wielded a weapon in the schools of declamation; but he indulged this only in conversation; for he owned he sometimes talked for victory; he was too conscientious to make errour permanent and pernicious, by deliberately writing it."
+  },
+  {
+   "id": "x744f402788",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "Think then, of a gentleman of ancient blood, the pride of which was his predominant passion. He was then in his thirty-third year, and had been about four years happily married. His inclination was to be a soldier; but his father, a respectable judge, had pressed him into the profession of the law."
+  },
+  {
+   "id": "xd0f3af8214",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "It was somewhat dispiriting, to see this ancient archiepiscopal city now sadly deserted. We saw in one of its streets a remarkable proof of liberal toleration; a nonjuring clergyman, strutting about in his canonicals, with a jolly countenance and a round belly, like a well-fed monk."
+  },
+  {
+   "id": "xaa0f091594",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "I cannot account for its striking me more now than any other day: but it was as if new to me; and I listened to every sentence which he spoke, as to a musical composition."
+  },
+  {
+   "id": "x0fe6e25410",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "When a man is in real distress, he flies into the arms of his relations. An old lawyer, who had much experience in making wills, told me, that after people had deliberated long, and thought of many for their executors, they settled at last by fixing on their relations."
+  },
+  {
+   "id": "x1b56829472",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "I know nothing more beneficial, more comfortable, more agreeable, than that the little societies of each family should regularly assemble, and unite in praise and prayer to our heavenly Father, from whom we daily receive so much good, and may hope for more in a higher state of existence."
+  },
+  {
+   "id": "x17d5759422",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "Here too, I had another very pleasing proof how much my father is regarded. The governour expressed the highest respect for him, and bade me tell him, that, if he would come that way on the northern circuit, he would do him all the honours of the garrison."
+  },
+  {
+   "id": "x7eb4336c2c",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "As he narrated the particulars of that ill-advised, but brave attempt, I could not refrain from tears. There is a certain association of ideas in my mind upon that subject, by which I am strongly affected."
+  },
+  {
+   "id": "x479d542f89",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "Nothing is more painful to the mind than a state of suspence, especially when it depends upon the weather, concerning which there can be so little calculation."
+  },
+  {
+   "id": "x31ed5e5d26",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "The sea having scooped it out, it seems strange and unaccountable that the interior part, where the water must have operated with less force, should be loftier than that which is more immediately exposed to its violence."
+  },
+  {
+   "id": "xaafedf1edf",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "To his astonishment, only one witness could be found against him, though he had been so openly engaged; and therefore, for want of sufficient evidence, he was set at liberty. He added, that he thought himself in such danger, that he would gladly have compounded for banishment."
+  },
+  {
+   "id": "x3eb1325078",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "Irregularity in the first foundation of a state, or subsequent violence, fraud, or injustice, in getting possession of the supreme power, are not sufficient reasons for resistance, after the government is once peaceably settled."
+  },
+  {
+   "id": "x5de49fd25d",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "Nature seems to have implanted gratitude in all living creatures. The lion, mentioned by Aulus Gellius, had it. It appears to me that culture, which brings luxury and selfishness with it, has a tendency rather to weaken than promote this affection."
+  },
+  {
+   "id": "x46c8da5a8c",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "I enticed him into the subject, by connecting it with the various researches into the manners and customs of uncivilized nations, that have been made by our late navigators into the South Seas."
+  },
+  {
+   "id": "x2ae4d1879f",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "He first thought to treat him rudely, on account of his meddling in that business; but then he considered, he had meant to do him all the service in his power, and he took another resolution; he told him he would do what he could for him, and did so, and the boy was satisfied."
+  },
+  {
+   "id": "x3b24442edf",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "When we got in full view of the point of Ardnamurchan, the wind changed, and was directly against our getting into the sound. We were then obliged to tack, and get forward in that tedious manner. As we advanced, the storm grew greater, and the sea very rough."
+  },
+  {
+   "id": "xb922c5143d",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "Their bonnets come from the main land. Hard-ware and several small articles are brought annually from Greenock, and sold in the only shop in the island, which is kept near the house, or rather hut, used for publick worship, there being no church in the island."
+  },
+  {
+   "id": "x39dffcdd50",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "His speaking to himself, or rather repeating, is a common habit with studious men accustomed to deep thinking; and, in consequence of their being thus rapt, they will even laugh by themselves, if the subject which they are musing on is a merry one."
+  },
+  {
+   "id": "xe6d618d06c",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "We only regretted that he could not be prevailed with to partake of the social glass. One of his arguments against drinking, appears to me not convincing."
+  },
+  {
+   "id": "x6619c85a0a",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "It is not to be wondered at, that he was provoked by people carelessly telling him, with the utmost readiness and confidence, what he found, on questioning them a little more, was erroneous. Of this there were innumerable instances."
+  },
+  {
+   "id": "x5f26150345",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "An egg contains water within its beautiful smooth surface; and an unformed mass, by the incubation of the parent, becomes a regular animal, furnished with bones and sinews, and covered with feathers. Let us consider; can there be more wanting to complete the Meditation on a Pudding?"
+  },
+  {
+   "id": "xa08d7fc8e0",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "Our satisfaction of finding ourselves again in a comfortable carriage was very great. We had a pleasing conviction of the commodiousness of civilization, and heartily laughed at the ravings of those absurd visionaries who have attempted to persuade us of the superior advantages of a state of nature."
+  },
+  {
+   "id": "xfb27eaba20",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "Though good and ingenious men, they had that unsettled speculative mode of conversation which is offensive to a man regularly taught at an English school and university. I found that, instead of listening to the dictates of the Sage, they had teazed him with questions and doubtful disputations."
+  },
+  {
+   "id": "x5255266530",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "Lest it should be supposed that I have suppressed one of his sallies against my country, it may not be improper here to correct a mistaken account that has been circulated, as to his conversation this day."
+  },
+  {
+   "id": "xa57230c2be",
+   "work_id": "w435",
+   "kind": "narration",
+   "text": "You, and the rest of the company who were with us at supper, have often taken notice that he was uncommonly bland and gay that evening, and gave much pleasure to all who were present. This is all that I can recollect distinctly of that long conversation."
+  },
+  {
+   "id": "x7ef0d1741c",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "His own acquisitions had been made by fits and starts, by violent irruptions into the regions of knowledge; and it could not be expected that his impatience would be subdued, and his impetuosity restrained, so as to fit him for a quiet guide to novices."
+  },
+  {
+   "id": "xccb6f7c469",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "That part of his labour which consisted in emendation and improvement of the productions of other contributors, like that employed in levelling ground, can be perceived only by those who had an opportunity of comparing the original with the altered copy."
+  },
+  {
+   "id": "x18da1f6999",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "I hope it is no very cynical asperity not to confess obligations where no benefit has been received, or to be unwilling that the Publick should consider me as owing that to a Patron, which Providence has enabled me to do for myself."
+  },
+  {
+   "id": "x1d25d3b4ad",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "Let it, however, be remembered, that this indulgence does not display itself only in sarcasm towards others, but sometimes in playful allusion to the notions commonly entertained of his own laborious task."
+  },
+  {
+   "id": "x7de427c67d",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "Were that to be the only distinction amongst mankind, we should soon quarrel about the degrees of it. Were all distinctions abolished, the strongest would not long acquiesce, but would endeavour to obtain a superiority by their bodily strength."
+  },
+  {
+   "id": "x893506d0c3",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "Some of these, the persons who were favoured with them are unwilling should be mentioned, from a too anxious apprehension, as I think, that they might be suspected of having received larger assistance; and some, after all the diligence I have bestowed, have escaped my enquiries."
+  },
+  {
+   "id": "x6af77dc377",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "The diminished appearance of the boats, and other circumstances, are all very good descriptions; but do not impress the mind at once with the horrible idea of immense height. The impression is divided; you pass on by computation, from one stage of the tremendous space to another."
+  },
+  {
+   "id": "xc1c80507d4",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "He listened to it very attentively, and said he should be glad to have some instances of that faculty well authenticated. His elevated wish for more and more evidence for spirit, in opposition to the groveling belief of materialism, led him to a love of such mysterious disquisitions."
+  },
+  {
+   "id": "xc73ff5bb3d",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "He disapproved of introducing scripture phrases into secular discourse. This seemed to me a question of some difficulty. A scripture expression may be used, like a highly classical phrase, to produce an instantaneous strong impression; and it may be done without being at all improper."
+  },
+  {
+   "id": "xad2a102a09",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "His zeal on this subject was a circumstance in his character exceedingly remarkable, when it is considered that he himself had no pretensions to blood."
+  },
+  {
+   "id": "x42e35c89eb",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "All the miserable cavillings against his Journey, in newspapers, magazines, and other fugitive publications, I can speak from certain knowledge, only furnished him with sport."
+  },
+  {
+   "id": "x52e5d12660",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "He was, perhaps, above suffering from such spurious publications; but I could not help thinking, that many men would be much injured in their reputation, by having absurd and vicious sayings imputed to them; and that redress ought in such cases to be given."
+  },
+  {
+   "id": "x7189fd2418",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "Volumes would be required to contain a list of his numerous and various acquaintance, none of whom he ever forgot; and could describe and discriminate them all with precision and vivacity. He associated with persons the most widely different in manners, abilities, rank, and accomplishments."
+  },
+  {
+   "id": "x1992e2457c",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "To avoid a tedious minuteness, I shall group together what I have preserved of his conversation during this period also, without specifying each scene where it passed, except one, which will be found so remarkable as certainly to deserve a very particular relation."
+  },
+  {
+   "id": "x3d50b0dfc4",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "Upon examining the volumes which were printed, the type was found so extremely small, that many persons could not read them; not only this inconvenience attended it, but the inaccuracy of the press was very conspicuous."
+  },
+  {
+   "id": "x34ed9334bb",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "I regret that any of them escaped my retention and diligence. I found, from experience, that to collect my friend's conversation so as to exhibit it with any degree of its original flavour, it was necessary to write it down without delay."
+  },
+  {
+   "id": "xaabbcb5e10",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "He talked with an uncommon animation of travelling into distant countries; that the mind was enlarged by it, and that an acquisition of dignity of character was derived from it. He expressed a particular enthusiasm with respect to visiting the wall of China."
+  },
+  {
+   "id": "x7548386cfc",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "But I am nevertheless ashamed and vexed to think how much has been lost. It is not that there was a bad crop this year; but that I was not sufficiently careful in gathering it in. I, therefore, in some instances can only exhibit a few detached fragments."
+  },
+  {
+   "id": "x27e14b2869",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "The continuity of being is lacerated; the settled course of sentiment and action is stopped; and life stands suspended and motionless, till it is driven by external causes into a new channel. But the time of suspense is dreadful."
+  },
+  {
+   "id": "xfb20912e12",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "As he was so good as to make me a present of the greatest part of the original and indeed only manuscript of this admirable work, I have an opportunity of observing with wonder, the correctness with which he rapidly struck off such glowing composition."
+  },
+  {
+   "id": "x7529df9b04",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "He had, however, all his life habituated himself to consider conversation as a trial of intellectual vigour and skill; and to this, I think, we may venture to ascribe that unexampled richness and brilliancy which appeared in his own."
+  },
+  {
+   "id": "x9ac8c251b3",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "His uncommon kindness to his servants, and serious concern, not only for their comfort in this world, but their happiness in the next, was another unquestionable evidence of what all, who were intimately acquainted with him, knew to be true."
+  },
+  {
+   "id": "xb82fe8518b",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "The stroke of the palsy has been related circumstantially; but he was also afflicted with the gout, and was besides troubled with a complaint which not only was attended with immediate inconvenience, but threatened him with a chirurgical operation, from which most men would shrink."
+  },
+  {
+   "id": "xff93b2f49a",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "We talked of a certain clergyman of extraordinary character, who by exerting his talents in writing on temporary topicks, and displaying uncommon intrepidity, had raised himself to affluence."
+  },
+  {
+   "id": "x5cb2d22b49",
+   "work_id": "w436",
+   "kind": "narration",
+   "text": "Not that I suppose we have thus been deprived of any compositions which he had ever intended for the publick eye; but, from what escaped the flames, I judge that many curious circumstances relating both to himself and other literary characters have perished."
+  },
+  {
+   "id": "x989c38d142",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "But it is common to pass over both the premises and conclusion in silence, and to produce, as an objection, some poetical passage which does not seem easily accounted for upon the principles I endeavor to establish. This manner of proceeding I should think very improper."
+  },
+  {
+   "id": "x9e41d6babf",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "And it is upon this principle, that the most ignorant and barbarous nations have frequently excelled in similitudes, comparisons, metaphors, and allegories, who have been weak and backward in distinguishing and sorting their ideas."
+  },
+  {
+   "id": "x37b2b73bcb",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "Besides, that ignorance, inattention, prejudice, rashness, levity, obstinacy, in short, all those passions, and all those vices, which pervert the judgment in other matters, prejudice it no less in this its more refined and elegant province."
+  },
+  {
+   "id": "x501163e92a",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "The fashion of the countenance and the gesture of the body on such occasions is so correspondent to this state of mind, that any person, a stranger to the cause of the appearance, would rather judge us under some consternation, than in the enjoyment of anything like positive pleasure."
+  },
+  {
+   "id": "xe20ef511b9",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "The delight we have in such things hinders us from shunning scenes of misery; and the pain we feel prompts us to relieve ourselves in relieving those who suffer; and all this antecedent to any reasoning, by an instinct that works us to its own purposes without our concurrence."
+  },
+  {
+   "id": "xfd15548f99",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "This forms our manners, our opinions, our lives. It is one of the strongest links of society; it is a species of mutual compliance, which all men yield to each other, without constraint to themselves, and which is extremely flattering to all."
+  },
+  {
+   "id": "x8a16ae5b8d",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "In this description, the useful character of the horse entirely disappears, and the terrible and sublime blaze out together. We have continually about us animals of a strength that is considerable, but not pernicious."
+  },
+  {
+   "id": "x06143edaca",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "I have ever observed, that colonnades and avenues of trees of a moderate length were, without comparison, far grander than when they were suffered to run to immense distances. A true artist should put a generous deceit on the spectators, and effect the noblest designs by easy methods."
+  },
+  {
+   "id": "xaba8e710c2",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "The number is certainly the cause. The apparent disorder augments the grandeur, for the appearance of care is highly contrary to our ideas of magnificence. Besides, the stars lie in such apparent confusion, as makes it impossible on ordinary occasions to reckon them."
+  },
+  {
+   "id": "x72e27863ae",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "A low, tremulous, intermitting sound, though it seems, in some respects, opposite to that just mentioned, is productive of the sublime. It is worth while to examine this a little. The fact itself must be determined by every man's own experience and reflection."
+  },
+  {
+   "id": "xc0339bb6f2",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "But previous to this, we must take a short review of the opinions already entertained of this quality; which I think are hardly to be reduced to any fixed principles; because men are used to talk of beauty in a figurative manner, that is to say, in a manner extremely uncertain, and indeterminate."
+  },
+  {
+   "id": "x314767bb04",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "Therefore it was necessary for this theory to insist that not only artificial, but natural objects took their beauty from the fitness of the parts for their several purposes. But in framing this theory, I am apprehensive that experience was not sufficiently consulted."
+  },
+  {
+   "id": "xebafdc37d5",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "In short, the ideas of the sublime and the beautiful stand on foundations so different, that it is hard, I had almost said impossible, to think of reconciling them in the same subject, without considerably lessening the effect of the one or the other upon the passions."
+  },
+  {
+   "id": "x90ea5e12bc",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "It is the delicate myrtle, it is the orange, it is the almond, it is the jasmine, it is the vine which we look on as vegetable beauties. It is the flowery species, so remarkable for its weakness and momentary duration, that gives us the liveliest idea of beauty and elegance."
+  },
+  {
+   "id": "x82e088bc97",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "It is closely allied to the beautiful, differing from it only in this regularity; which, however, as it makes a very material difference in the affection produced, may very well constitute another species."
+  },
+  {
+   "id": "x22ede68f4f",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "Fear or terror, which is an apprehension of pain or death, exhibits exactly the same effects, approaching in violence to those just mentioned, in proportion to the nearness of the cause, and the weakness of the subject."
+  },
+  {
+   "id": "x541d18c646",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "And I shall here, once for all, observe, that an investigation of the natural and mechanical causes of our passions, besides the curiosity of the subject, gives, if they are discovered, a double strength and lustre to any rules we deliver on such matters."
+  },
+  {
+   "id": "x7c9add1d8f",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "And if it must be allowed us, that the appearance of the human body, when all these constituents are united together before the sensory, further favors this opinion, we may venture, I believe, to conclude that the passion called love is produced by this relaxation."
+  },
+  {
+   "id": "x8e1a4661f4",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "The only thing which could possibly interpose to check our pleasure is, that such creatures, however formed, are unusual, and are often therefore considered as something monstrous. The large and gigantic, though very compatible with the sublime, is contrary to the beautiful."
+  },
+  {
+   "id": "x22c787d99c",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "Natural objects affect us by the laws of that connection which Providence has established between certain motions and configurations of bodies, and certain consequent feelings in our mind. Painting affects in the same manner, but with the superadded pleasure of imitation."
+  },
+  {
+   "id": "x8bd1e9ec6c",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "Words, by strongly conveying the passions by those means which we have already mentioned, fully compensate for their weakness in other respects. It may be observed, that very polished languages, and such as are praised for their superior clearness and perspicuity, are generally deficient in strength."
+  },
+  {
+   "id": "xb668c9359c",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "In his favorite author he is not shocked with the continual breaches of probability, the confusion of times, the offences against manners, the trampling upon geography; for he knows nothing of geography and chronology, and he has never examined the grounds of probability."
+  },
+  {
+   "id": "x8d501570ab",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "It is thus in real calamities. In imitated distresses the only difference is the pleasure resulting from the effects of imitation; for it is never so perfect, but we can perceive it is imitation, and on that principle are somewhat pleased with it."
+  },
+  {
+   "id": "xfbea02e64b",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "Herein is placed the real power of fitness and proportion; they operate on the understanding considering them, which approves the work and acquiesces in it. The passions, and the imagination which principally raises them, have here very little to do."
+  },
+  {
+   "id": "x27f7ab1363",
+   "work_id": "w437",
+   "kind": "narration",
+   "text": "It might be expected, from the fertility of the subject, that I should consider poetry, as it regards the sublime and beautiful, more at large; but it must be observed, that in this light it has been often and well handled already."
+  },
+  {
+   "id": "xb2c1758ca3",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "Is it because liberty in the abstract may be classed amongst the blessings of mankind, that I am seriously to felicitate a madman who has escaped from the protecting restraint and wholesome darkness of his cell on his restoration to the enjoyment of light and liberty?"
+  },
+  {
+   "id": "x16672543a8",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "Such arrangements, however favorable to the cause of compulsory freedom, civil and religious, may not be equally conducive to the national tranquillity. These few restrictions I hope are no great stretches of intolerance, no very violent exertions of despotism."
+  },
+  {
+   "id": "xb39e5f2954",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "They threw a politic, well-wrought veil over every circumstance tending to weaken the rights which in the meliorated order of succession they meant to perpetuate, or which might furnish a precedent for any future departure from what they had then settled forever."
+  },
+  {
+   "id": "x15cb3e90c8",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "It carries an imposing and majestic aspect. It has a pedigree and illustrating ancestors. It has its bearings and its ensigns armorial. It has its gallery of portraits, its monumental inscriptions, its records, evidences, and titles."
+  },
+  {
+   "id": "xd6f7deddc3",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "You would have shamed despotism from the earth, by showing that freedom was not only reconcilable, but, as, when well disciplined, it is, auxiliary to law. You would have had an unoppressive, but a productive revenue. You would have had a flourishing commerce to feed it."
+  },
+  {
+   "id": "xe86aa86c88",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "Turbulent, discontented men of quality, in proportion as they are puffed up with personal pride and arrogance, generally despise their own order. One of the first symptoms they discover of a selfish and mischievous ambition is a profligate disregard of a dignity which they partake with others."
+  },
+  {
+   "id": "x8e0fdca659",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "Indeed, in the gross and complicated mass of human passions and concerns, the primitive rights of men undergo such a variety of refractions and reflections that it becomes absurd to talk of them as if they continued in the simplicity of their original direction."
+  },
+  {
+   "id": "x2c5dd9db88",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "Tenderness to individuals is considered as treason to the public. Liberty is always to be estimated perfect as property is rendered insecure. Amidst assassination, massacre, and confiscation, perpetrated or meditated, they are forming plans for the good order of future society."
+  },
+  {
+   "id": "xa03d86e689",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "Nothing is left which engages the affections on the part of the commonwealth. On the principles of this mechanic philosophy, our institutions can never be embodied, if I may use the expression, in persons,--so as to create in us love, veneration, admiration, or attachment."
+  },
+  {
+   "id": "x825106560c",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "They always speak as if they were of opinion that there is a singular species of compact between them and their magistrates, which binds the magistrate, but which has nothing reciprocal in it, but that the majesty of the people has a right to dissolve it without any reason but its will."
+  },
+  {
+   "id": "x1c613ef062",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "The municipal corporations of that universal kingdom are not morally at liberty, at their pleasure, and on their speculations of a contingent improvement, wholly to separate and tear asunder the bands of their subordinate community, and to dissolve it into an unsocial, uncivil, unconnected chaos of elementary principles."
+  },
+  {
+   "id": "xe5a8406991",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "The fortunes of individuals, whether possessed by acquisition, or by descent, or in virtue of a participation in the goods of some community, were no part of the creditor's security, expressed or implied. They never so much as entered into his head, when he made his bargain."
+  },
+  {
+   "id": "xacba20b67c",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "The world had done them justice, and in favor of general talents forgave the evil tendency of their peculiar principles. This was true liberality; which they returned by endeavoring to confine the reputation of sense, learning, and taste to themselves or their followers."
+  },
+  {
+   "id": "x7b941dea75",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "The instructions to the representatives to the States-General, from every district in that kingdom, were filled with projects for the reformation of that government, without the remotest suggestion of a design to destroy it."
+  },
+  {
+   "id": "xaed452cf43",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "It was an old establishment, and not frequently revised. But I saw no crimes in the individuals that merited confiscation of their substance, nor those cruel insults and degradations, and that unnatural persecution, which have been substituted in the place of meliorating regulation."
+  },
+  {
+   "id": "xcffda49a59",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "I believe the instances of eminent depravity may be as rare amongst them as those of transcendent goodness. Examples of avarice and of licentiousness may be picked out, I do not question it, by those who delight in the investigation which leads to such discoveries."
+  },
+  {
+   "id": "xf81b96fc2e",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "If to this be added an expulsion from their habitations and a confiscation of all their goods, I am not sagacious enough to discover how this despotic sport made of the feelings, consciences, prejudices, and properties of men can be discriminated from the rankest tyranny."
+  },
+  {
+   "id": "xd2e4dac6ae",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "In all this process, which in its fundamental elements affects to consider only population, upon a principle of natural right, there is a manifest attention to property,--which, however just and reasonable on other schemes, is on theirs perfectly unsupportable."
+  },
+  {
+   "id": "x9619c6fb38",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "I do not enter into the internal government of the departments, and their genealogy through the communes and cantons. These local governments are, in the original plan, to be as nearly as possible composed in the same manner and on the same principles with the elective assemblies."
+  },
+  {
+   "id": "x2c552b50bd",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "All these districts would themselves be subordinate to some standing authority, existing independently of them,--an authority in which their representation, and everything that belongs to it, originated, and to which it was pointed."
+  },
+  {
+   "id": "x6ef6dfc8e4",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "The present, by destroying and altering everything, will leave to their successors apparently nothing popular to do. They will be roused by emulation and example to enterprises the boldest and the most absurd."
+  },
+  {
+   "id": "xf8f5922a23",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "They possessed one fundamental excellence: they were independent. The most doubtful circumstance attendant on their office, that of its being vendible, contributed, however, to this independency of character."
+  },
+  {
+   "id": "x3eba9c7327",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "But I should question whether all this civic swearing, clubbing, and feasting would dispose them, more than at present they are disposed, to an obedience to their officers, or teach them better to submit to the austere rules of military discipline."
+  },
+  {
+   "id": "x8135907c71",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "Who but the most desperate adventurers in philosophy and finance could at all have thought of destroying the settled revenue of the state, the sole security for the public credit, in the hope of rebuilding it with the materials of confiscated property?"
+  },
+  {
+   "id": "xe11a955ebc",
+   "work_id": "w438",
+   "kind": "narration",
+   "text": "The examples of bankrupts. But defeated, baffled, disgraced, when their breath, their strength, their inventions, their fancies desert them, their confidence still maintains its ground. In the manifest failure of their abilities, they take credit for their benevolence."
+  },
+  {
+   "id": "x55a90cfa4e",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "A vehicle all strewed (figuratively speaking) with the maddest Waterloo-Crackers, exploding distractively and destructively, wheresoever the mystified passenger stands or sits; nay, in any case, understood to be, of late years, a vehicle full to overflowing, and inexorably shut!"
+  },
+  {
+   "id": "x4542d442e4",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "He was a stranger there, wafted thither by what is called the course of circumstances; concerning whose parentage, birthplace, prospects, or pursuits, curiosity had indeed made inquiries, but satisfied herself with the most indistinct replies."
+  },
+  {
+   "id": "xf0d704f298",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "Apart from its multifarious sections and subdivisions, the Work naturally falls into two Parts; a Historical-Descriptive, and a Philosophical-Speculative: but falls, unhappily, by no firm line of demarcation; in that labyrinthic combination, each Part overlaps, and indents, and indeed runs quite through the other."
+  },
+  {
+   "id": "xafa8169285",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "By what chains, or indeed infinitely complected tissues, of Meditation this grand Theorem is here unfolded, and innumerable practical Corollaries are drawn therefrom, it were perhaps a mad ambition to attempt exhibiting."
+  },
+  {
+   "id": "x20cba37c81",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "Imagination, choked as in mephitic air, recoils on itself, and will not forward with the picture. The Woolsack, the Ministerial, the Opposition Benches--infandum! infandum! And yet why is the thing impossible?"
+  },
+  {
+   "id": "x920fb1149b",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "The reader shall now fancy with what hot haste it was broken up, with what breathless expectation glanced over; and, alas, with what unquiet disappointment it has, since then, been often thrown down, and again taken up."
+  },
+  {
+   "id": "x124b5c9783",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "Unhappily, indeed, he seems to be of quite obscure extraction; uncertain, we might almost say, whether of any: so that this Genesis of his can properly be nothing but an Exodus (or transit out of Invisibility into Visibility); whereof the preliminary portion is nowhere forthcoming."
+  },
+  {
+   "id": "x2f8807cc24",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "It is maintained, by Helvetius and his set, that an infant of genius is quite the same as any other infant, only that certain surprisingly favorable influences accompany him through life, especially through childhood, and expand him, while others lie close-folded and continue dunces."
+  },
+  {
+   "id": "x25a8484bbd",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "Nevertheless in an atmosphere of Poverty and manifold Chagrin, the Humor of that young Soul, what character is in him, first decisively reveals itself; and, like strong sunshine in weeping skies, gives out variety of colors, some of which are prismatic."
+  },
+  {
+   "id": "x2d752e4ad1",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "This fact stands recorded, quite incidentally, in a certain Discourse on Epitaphs, huddled into the present Bag, among so much else; of which Essay the learning and curious penetration are more to be approved of than the spirit."
+  },
+  {
+   "id": "xfe64e783aa",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "Disbelieving all things, the poor youth had never learned to believe in himself. Withdrawn, in proud timidity, within his own fastnesses; solitary from men, yet baited by night-spectres enough, he saw himself, with a sad indignation, constrained to renounce the fairest hopes of existence."
+  },
+  {
+   "id": "x3546142d78",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "Curious it is, indeed, how with such vivacity of conception, such intensity of feeling, above all, with these unconscionable habits of Exaggeration in speech, he combines that wonderful stillness of his, that stoicism in external procedure."
+  },
+  {
+   "id": "xfbe688e28d",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "To the unregenerate Prometheus Vinctus of a man, it is ever the bitterest aggravation of his wretchedness that he is conscious of Virtue, that he feels himself the victim not of suffering only, but of injustice. What then?"
+  },
+  {
+   "id": "xfce0b690f0",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "Should we, at a future day, find circumstances altered, and the time come for Publication, then may these glimpses into the privacy of the Illustrious be conceded; which for the present were little better than treacherous, perhaps traitorous Eavesdroppings."
+  },
+  {
+   "id": "xc12443ea38",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "The most, in our time, have to go content with a simple, incomplete enough Suppression of this controversy; to a few some Solution of it is indispensable."
+  },
+  {
+   "id": "x70fce8ece8",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "For strangely in this so solid-seeming World, which nevertheless is in continual restless flux, it is appointed that Sound, to appearance the most fleeting, should be the most continuing of all things."
+  },
+  {
+   "id": "x360feb5386",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "By which change Huddersfield and Manchester, and Coventry and Paisley, and the Fancy-Bazaar, were reduced to hungry solitudes; and only Day and Martin could profit."
+  },
+  {
+   "id": "x86b91a93f8",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "Nowhere, in that quarter of his intellectual world, is there light; nothing but a grim shadow of Hunger; open mouths opening wider and wider; a world to terminate by the frightfullest consummation: by its too dense inhabitants, famished into delirium, universally eating one another."
+  },
+  {
+   "id": "x0a622203ea",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "And then with such an indifference, such a prophetic peacefulness (accounting the inevitably coming as already here, to him all one whether it be distant by centuries or only by days), does he sit;--and live, you would say, rather in any other age than in his own!"
+  },
+  {
+   "id": "xff45b9f990",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "This stupendous Section we, after long painful meditation, have found not to be unintelligible; but, on the contrary, to grow clear, nay radiant, and all-illuminating."
+  },
+  {
+   "id": "x7d03ecc116",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "Nevertheless, may not here and there one of a thousand, provided with a discursiveness of intellect rare in our day, have cleared the passage, in spite of all? Happy few! little band of Friends! be welcome, be of courage."
+  },
+  {
+   "id": "x819b022c67",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "Solely, we may say, that you would recognize his existence; would admit him to be a living object; or even failing this, a visual object, or thing that will reflect rays of light."
+  },
+  {
+   "id": "x5ae496a54e",
+   "work_id": "w439",
+   "kind": "narration",
+   "text": "A laborious, perhaps a thankless enterprise; in which, however, something of hope has occasionally cheered us, and of which we can now wash our hands not altogether without satisfaction."
+  },
+  {
+   "id": "x2329f5c9af",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Much lay therein! Thereby, for one thing, could D’Aiguillon postpone the rebuilding of his Château, and rebuild his fortunes first. For stout Choiseul would discern in the Dubarry nothing but a wonderfully dizened Scarlet-woman; and go on his way as if she were not."
+  },
+  {
+   "id": "xca8ddb4f89",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Not a place can be suppressed, but some purse is the lighter for it; and more than one heart the heavier; for did it not employ the working-classes too,—manufacturers, male and female, of laces, essences; of Pleasure generally, whosoever could manufacture Pleasure?"
+  },
+  {
+   "id": "x7e242b5848",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "But the effect on Paris, on the world generally? From the dens of Stock-brokerage, from the heights of Political Economy, of Neckerism and Philosophism; from all articulate and inarticulate throats, rise hootings and howlings, such as ear had not yet heard."
+  },
+  {
+   "id": "xedab2fbc73",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Battles and bloodshed, September Massacres, Bridges of Lodi, retreats of Moscow, Waterloos, Peterloos, Tenpound Franchises, Tarbarrels and Guillotines;—and from this present date, if one might prophesy, some two centuries of it still to fight!"
+  },
+  {
+   "id": "xfc774761a5",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Wise as serpents; harmless as doves: what a spectacle for France! Six Hundred inorganic individuals, essential for its regeneration and salvation, sit there, on their elliptic benches, longing passionately towards life; in painful durance; like souls waiting to be born."
+  },
+  {
+   "id": "xbcdf8f13f1",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Thuriot shews himself from some pinnacle, to comfort the multitude becoming suspicious, fremescent: then descends; departs with protest; with warning addressed also to the Invalides,—on whom, however, it produces but a mixed indistinct impression."
+  },
+  {
+   "id": "x607caf5625",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Intermediate is Anglomaniac Constitutionalism, or Two-Chamber Royalism; with its Mouniers, its Lallys,—fast verging towards nonentity. Preeminent, on the Right Side, pleads and perorates Cazalès, the Dragoon-captain, eloquent, mildly fervent; earning for himself the shadow of a name."
+  },
+  {
+   "id": "xf6c22bac8a",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "They receive him in a half-circle; twelve speakers behind cannons, with lighted torches in hand, the cannon-mouths towards Lecointre: a picture for Salvator! He asks, in temperate but courageous language: What they, by this their journey to Versailles, do specially want?"
+  },
+  {
+   "id": "xd9f36bb536",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "A Marquis Toulongeon, whose Pen we yet thank, sits there; in stoical meditative humour, oftenest silent, accepts what destiny will send. Thouret and Parlementary Duport produce mountains of Reformed Law; liberal, Anglomaniac, available and unavailable. Mortals rise and fall."
+  },
+  {
+   "id": "xa7f3349803",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "The Provinces, the Southern Cities feel it in their turn; and what it brings: Exasperation, preternatural Suspicion. In Paris some halcyon days of abundance followed the Menadic Insurrection, with its Versailles grain-carts, and recovered Restorer of Liberty; but they could not continue."
+  },
+  {
+   "id": "x302d00f5c9",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "He finds the accounts of Château-Vieux to be complex; to require delay and reference: he takes to haranguing, to reprimanding; ends amid audible grumbling. Next morning, he resumes session, not at the Townhall as prudent Municipals counselled, but once more at the barracks."
+  },
+  {
+   "id": "x01d12d974e",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "The truth that was yesterday a restless Problem, has today grown a Belief burning to be uttered: on the morrow, contradiction has exasperated it into mad Fanaticism; obstruction has dulled it into sick Inertness; it is sinking towards silence, of satisfaction or of resignation."
+  },
+  {
+   "id": "xa2f46cdb50",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Dissident Priests, passing along with their sacred wafer for the dying, seem wishful to be massacred in the streets; wherein Patriotism will not gratify them. Slighter palm of martyrdom, however, shall not be denied: martyrdom not of massacre, yet of fustigation."
+  },
+  {
+   "id": "x5d74a3e28d",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Then as to changes in the Constitution itself? This, impossible for any Legislative, or common biennial Parliament, and possible solely for some resuscitated Constituent or National Convention,—is evidently one of the most ticklish points."
+  },
+  {
+   "id": "x142bcd72eb",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "In all places too are Dissident Priests; whom the Legislative will have to deal with: contumacious individuals, working on that angriest of passions; plotting, enlisting for Coblentz; or suspected of plotting: fuel of a universal unconstitutional heat. What to do with them?"
+  },
+  {
+   "id": "xda2976a604",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Lafayette himself is looking altogether dubious; in place of beating the Austrians, is about writing to denounce the Jacobins. Rochambeau, all disconsolate, quits the service: there remains only Lückner, the babbling old Prussian Grenadier."
+  },
+  {
+   "id": "xb7c9e635e7",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Insurrection is difficult: each individual uncertain even of his next neighbour; totally uncertain of his distant neighbours, what strength is with him, what strength is against him; certain only that, in case of failure, his individual portion is the gallows!"
+  },
+  {
+   "id": "x43dbd8d876",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "The Legislative did send Deputation to the Prisons, to the Street-Courts; and poor M. Dusaulx did harangue there; but produced no conviction whatsoever: nay, at last, as he continued haranguing, the Street-Court interposed, not without threats; and he had to cease, and withdraw."
+  },
+  {
+   "id": "x03d31e8a10",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Wise surely to decline: for, besides this of Grains and all the rest, there is in these times an Improvised insurrectionary Commune passing into an Elected legal one; getting their accounts settled,—not without irritancy! Pétion has declined: nevertheless many do covet and canvass."
+  },
+  {
+   "id": "xcda59ae29c",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "He pretends to be complaining of Minister Pache, and Hassenfratz dilapidations; to be concerting measures for the spring campaign: one finds him much in the company of the Girondins. Plotting with them against Jacobinism, against Equality, and the Punishment of Louis!"
+  },
+  {
+   "id": "x873591347c",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "And then Dumouriez himself, what his intents may be? Wicked seemingly and not charitable! His despatches to Committee openly denounce a factious Convention, for the woes it has brought on France and him. And his speeches—for the General has no reticence!"
+  },
+  {
+   "id": "xe328624414",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "On all housetops flicker little tricolor Flags, their flagstaff a Pike and Liberty-Cap. On all house-walls, for no Patriot, not suspect, will be behind another, there stand printed these words: Republic one and indivisible, Liberty, Equality, Fraternity, or Death."
+  },
+  {
+   "id": "xd4d908aa1e",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "The Generals go fast to the guillotine; justly and unjustly. From which what inference? This among others: That ill-success is death; that in victory alone is life! To conquer or die is no theatrical palabra, in these circumstances: but a practical truth and necessity."
+  },
+  {
+   "id": "xc9a48854bb",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "There sit Robespierre and Company, embraced by Municipals and Jacobins, in sacred right of Insurrection; redacting Proclamations; sounding tocsins; corresponding with Sections and Mother Society."
+  },
+  {
+   "id": "x99a683bd3d",
+   "work_id": "w440",
+   "kind": "narration",
+   "text": "Assassinated, decimated; stabbed at, shot at, in baths, on streets and staircases; which has been the nucleus of Chaos. Has it not heard the chimes at midnight? It has deliberated, beset by a Hundred thousand armed men with artillery-furnaces and provision-carts."
+  },
+  {
+   "id": "x3ad224c5ab",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Of a man or of a nation we inquire, therefore, first of all, What religion they had? Was it Heathenism,--plurality of gods, mere sensuous representation of this Mystery of Life, and for chief recognized element therein Physical Force?"
+  },
+  {
+   "id": "xc1e8b3e8bf",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Such small critics do what they can to promote unbelief and universal spiritual paralysis: but happily they cannot always completely succeed. In all times it is possible for a man to arise great enough to feel that they and their doctrines are chimeras and cobwebs."
+  },
+  {
+   "id": "x58672a988c",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Only that it had such a history we can all know. Wheresover a thinker appeared, there in the thing he thought of was a contribution, accession, a change or revolution made."
+  },
+  {
+   "id": "x323a9c24fe",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Probably enough; indeed we may say undoubtedly, these things will have a kindred with the remotest lands, with the earliest times. Thought does not die, but only is changed. The first man that began to think in this Planet of ours, he was the beginner of all."
+  },
+  {
+   "id": "xfd1743d99d",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Their country itself is notable; the fit habitation for such a race. Savage inaccessible rock-mountains, great grim deserts, alternating with beautiful strips of verdure: wherever water is, there is greenness, beauty; odoriferous balm-shrubs, date-trees, frankincense-trees."
+  },
+  {
+   "id": "x452c704640",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "But indeed, have we not from of old the noblest of proofs, still palpable to every one of us, of what devoutness and noble-mindedness had dwelt in these rustic thoughtful peoples? Biblical critics seem agreed that our own Book of Job was written in that region of the world."
+  },
+  {
+   "id": "x9a93e769a5",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "The meaning that is in him shapes itself into no form of composition, is stated in no sequence, method, or coherence;--they are not shaped at all, these thoughts of his; flung out unshaped, as they struggle and tumble there, in their chaotic inarticulate state."
+  },
+  {
+   "id": "x659b35cf83",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "The great heart, the clear deep-seeing eye: there it lies; no man whatever, in what province soever, can prosper at all without these. Petrarch and Boccaccio did diplomatic messages, it seems, quite well: one can easily believe it; they had done things a little harder than these!"
+  },
+  {
+   "id": "xb47f24c559",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "There is in it, as foundation of it, the softness, tenderness, gentle affection as of a child; but all this is as if congealed into sharp contradiction, into abnegation, isolation, proud hopeless pain."
+  },
+  {
+   "id": "x6b25b106d0",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "One reads along naturally with a sort of lilt. But I add, that it could not be otherwise; for the essence and material of the work are themselves rhythmic. Its depth, and rapt passion and sincerity, makes it musical;--go deep enough, there is music everywhere."
+  },
+  {
+   "id": "x91875658b4",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "No narrow superstition, harsh asceticism, intolerance, fanatical fierceness or perversion: a Revelation, so far as it goes, that such a thousand-fold hidden beauty and divineness dwells in all Nature; which let all men worship as they can!"
+  },
+  {
+   "id": "xe97266d442",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "There is no regiment of highest Dignitaries that we would sell him for. He is the grandest thing we have yet done. For our honor among foreign nations, as an ornament to our English Household, what item is there that we would not surrender rather than him?"
+  },
+  {
+   "id": "x9cb8036b9e",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "I should despair of the world altogether, if so. One of my deepest convictions is, that it is not so. Without sovereigns, true sovereigns, temporal and spiritual, I see nothing possible but an anarchy; the hatefulest of things."
+  },
+  {
+   "id": "xfc2c74e9e1",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "As to what was his own, human infirmity entered into it; unguarded anger, blindness, many things doubtless which it were a blessing for him could he abolish altogether. But as to what stood on sound truth and the Word of God, he could not recant it. How could he?"
+  },
+  {
+   "id": "x2b151d9dbd",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "The basis of his life was Sadness, Earnestness. In his latter days, after all triumphs and victories, he expresses himself heartily weary of living; he considers that God alone can and will regulate the course things are taking, and that perhaps the Day of Judgment is not far."
+  },
+  {
+   "id": "x37ee2246f9",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "When the two Prelates, entering Glasgow Cathedral, quarrel about precedence; march rapidly up, take to hustling one another, twitching one another's rochets, and at last flourishing their crosiers like quarter-staves, it is a great sight for him every way!"
+  },
+  {
+   "id": "x652fb10e64",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "It was itself founded on Poverty, on Sorrow, Contradiction, Crucifixion, every species of worldly Distress and Degradation. We may say, that he who has not known those things, and learned from them the priceless lessons they have to teach, has missed a good opportunity of schooling."
+  },
+  {
+   "id": "x9f83439f1a",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Consider them, with their tumid sentimental vaporing about virtue, benevolence,--the wretched Quack-squadron, Cagliostro at the head of them! Few men were without quackery; they had got to consider it a necessary ingredient and amalgam for truth."
+  },
+  {
+   "id": "xb4ab90518d",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Combined with such an intellectual gift as his, it makes pictures of a certain gorgeous attractiveness: but they are not genuinely poetical. Not white sunlight: something operatic; a kind of rose-pink, artificial bedizenment."
+  },
+  {
+   "id": "x7ec25dbbf7",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "He could not get his Lionism forgotten, honestly as he was disposed to do so. He falls into discontents, into miseries, faults; the world getting ever more desolate for him; health, character, peace of mind, all gone;--solitary enough now. It is tragical to think of!"
+  },
+  {
+   "id": "x0be63b1e1b",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Once more the voice of awakened nations;--starting confusedly, as out of nightmare, as out of death-sleep, into some dim feeling that Life was real; that God's-world was not an expediency and diplomacy! Infernal;--yes, since they would not have it otherwise."
+  },
+  {
+   "id": "x530d943271",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "What little we know of his earlier obscure years, distorted as it has come down to us, does it not all betoken an earnest, affectionate, sincere kind of man? His nervous melancholic temperament indicates rather a seriousness too deep for him."
+  },
+  {
+   "id": "x785d66510b",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Rude, confused, struggling to utter himself, with his savage depth, with his wild sincerity; and he looked so strange, among the elegant Euphemisms, dainty little Falklands, didactic Chillingworths, diplomatic Clarendons! Consider him."
+  },
+  {
+   "id": "x6b49ff92d6",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Most rude, chaotic, all these Speeches are; but most earnest-looking. You would say, it was a sincere helpless man; not used to speak the great inorganic thought of him, but to act it rather! A helplessness of utterance, in such bursting fulness of meaning."
+  },
+  {
+   "id": "x5e7ad28002",
+   "work_id": "w441",
+   "kind": "narration",
+   "text": "Across these outer manoeuverings and quackeries of his, which were many and most blamable, let us discern withal that the man had a certain instinctive ineradicable feeling for reality; and did base himself upon fact, so long as he had any basis."
+  },
+  {
+   "id": "x076b9666da",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "In that hope it is that I have drawn it up; and that must be my apology for breaking through that delicate and honourable reserve which, for the most part, restrains us from the public exposure of our own errors and infirmities."
+  },
+  {
+   "id": "xcc2efe65b4",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "As creating some previous interest of a personal sort in the confessing subject, apart from the matter of the confessions, which cannot fail to render the confessions themselves more interesting."
+  },
+  {
+   "id": "x9d7a44f5b9",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "As the youthful sufferings which first produced this derangement of the stomach were interesting in themselves, and in the circumstances that attended them, I shall here briefly retrace them."
+  },
+  {
+   "id": "xc6721cecb7",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "I contrived so to temper my expressions as to reconcile the gratification of both feelings; and they were as much pleased with the way in which I had expressed their thoughts as (in their simplicity) they were astonished at my having so readily discovered them."
+  },
+  {
+   "id": "x3f455e03b4",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "The next day I received from him a £10 bank-note. The letter enclosing it was delivered with other letters of business to the attorney, but though his look and manner informed me that he suspected its contents, he gave it up to me honourably and without demur."
+  },
+  {
+   "id": "x243d33937e",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "A smaller sum I had given to my friend the attorney (who was connected with the money-lenders as their lawyer), to which, indeed, he was entitled for his unfurnished lodgings. About fifteen shillings I had employed in re-establishing (though in a very humble way) my dress."
+  },
+  {
+   "id": "xd7aeca86d1",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "These are my honours of descent, I have no other; and I have thanked God sincerely that I have not, because, in my judgment, a station which raises a man too eminently above the level of his fellow-creatures is not the most favourable to moral or to intellectual qualities."
+  },
+  {
+   "id": "x82e0405f9a",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "I therefore, who participated, as it were, in the troubles of Orestes (excepting only in his agitated conscience), participated no less in all his supports."
+  },
+  {
+   "id": "xa09666d577",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "I happened to say to him that his enemies (as I had heard) charged him with talking nonsense on politics, and that his friends apologized for him by suggesting that he was constantly in a state of intoxication from opium."
+  },
+  {
+   "id": "x466efa80fb",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "Gradually I became familiar with their wishes, their difficulties, and their opinions. Sometimes there might be heard murmurs of discontent, but far oftener expressions on the countenance, or uttered in words, of patience, hope, and tranquillity."
+  },
+  {
+   "id": "x11bd6e50bc",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "This is the dilemma, the first horn of which would be sufficient to toss and gore any column of patient readers, though drawn up sixteen deep and constantly relieved by fresh men; consequently that is not to be thought of. It remains, then, that I postulate so much as is necessary for my purpose."
+  },
+  {
+   "id": "x2a35b71a8d",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "And it is evident that most of these delicacies, like ice-cream, require a very low temperature of the atmosphere to produce them; they are fruits which cannot be ripened without weather stormy or inclement in some way or other."
+  },
+  {
+   "id": "x17875f69f8",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "Some of them point to their own date, some I have dated, and some are undated. Whenever it could answer my purpose to transplant them from the natural or chronological order, I have not scrupled to do so. Sometimes I speak in the present, sometimes in the past tense."
+  },
+  {
+   "id": "xfd61a6f611",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "It has no resemblance to the sufferings caused by renouncing wine. It is a state of unutterable irritation of stomach (which surely is not much like dejection), accompanied by intense perspirations, and feelings such as I shall not attempt to describe without more space at my command."
+  },
+  {
+   "id": "xff4055d645",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "This exertion, however, was but a temporary flash, as the sequel showed; for I designed to publish my work. Arrangements were made at a provincial press, about eighteen miles distant, for printing it. An additional compositor was retained for some days on this account."
+  },
+  {
+   "id": "x74559fa7b1",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "The minutest incidents of childhood, or forgotten scenes of later years, were often revived: I could not be said to recollect them, for if I had been told of them when waking, I should not have been able to acknowledge them as parts of my past experience."
+  },
+  {
+   "id": "xbf20bf6a2a",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "I was buried for a thousand years in stone coffins, with mummies and sphynxes, in narrow chambers at the heart of eternal pyramids. I was kissed, with cancerous kisses, by crocodiles; and laid, confounded with all unutterable slimy things, amongst reeds and Nilotic mud."
+  },
+  {
+   "id": "x02d253c30e",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "Her looks were tranquil, but with unusual solemnity of expression, and I now gazed upon her with some awe; but suddenly her countenance grew dim, and turning to the mountains I perceived vapours rolling between us."
+  },
+  {
+   "id": "xa977300b90",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "Medical account, therefore, of my emancipation I have not much to give, and even that little, as managed by a man so ignorant of medicine as myself, would probably tend only to mislead. At all events, it would be misplaced in this situation."
+  },
+  {
+   "id": "x37b1d8e877",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "This opinion was plausible; and the unintermitting nature of the suffering disposes me to think that it was true, for if it had been any mere irregular affection of the stomach, it should naturally have intermitted occasionally, and constantly fluctuated as to degree."
+  },
+  {
+   "id": "x8778dea7a1",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "Is it for a Transcendental Philosopher to feel any curiosity on such an occasion? Or can I, whose life is worth only eight and a half years’ purchase, be supposed to have leisure for such trivial employments?"
+  },
+  {
+   "id": "x1f70caeedb",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "Of necessity, however, I must have appeared in her eyes very inadequately impressed with the bishop’s importance, and, perhaps to punish me for my indifference, or possibly by accident, she one day repeated to me a conversation in which I was indirectly a party concerned."
+  },
+  {
+   "id": "x9b6d659b60",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "But the expansion of the benigner feelings incident to opium is no febrile access, but a healthy restoration to that state which the mind would naturally recover upon the removal of any deep-seated irritation of pain that had disturbed and quarrelled with the impulses of a heart originally just and good."
+  },
+  {
+   "id": "x850d213c35",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "Over every form, and threat, and punishment, and dim sightless incarceration, brooded a sense of eternity and infinity that drove me into an oppression as of madness. Into these dreams only it was, with one or two slight exceptions, that any circumstances of physical horror entered."
+  },
+  {
+   "id": "xa6e0ed94e5",
+   "work_id": "w442",
+   "kind": "narration",
+   "text": "Casuistry dismissed, however, the author throws himself on the indulgent consideration of all who may conceive themselves aggrieved by his delay, in the following account of his own condition from the end of last year, when the engagement was made, up nearly to the present time."
+  },
+  {
+   "id": "x7ddd6ae999",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "But the soundness of this analogy we disputed. In the case of the theatre, it cannot be pretended that the inferior situations have any separate attractions, unless the pit may be supposed to have an advantage for the purposes of the critic or the dramatic reporter."
+  },
+  {
+   "id": "xc5e948595c",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "What! shall it be within benefit of clergy to delay the king's message on the high road?--to interrupt the great respirations, ebb and flood, systole and diastole, of the national intercourse?--to endanger the safety of tidings running day and night between all nations and languages?"
+  },
+  {
+   "id": "x1a5066fae7",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "Thus have perished multiform openings for public expressions of interest, scenical yet natural, in great national tidings,--for revelations of faces and groups that could not offer themselves amongst the fluctuating mobs of a railway station."
+  },
+  {
+   "id": "x69b1ad2ddc",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "Ulysses even, with the unfair advantage of his accursed bow, could hardly have undertaken that amount of suitors. So the danger might have seemed slight--only that woman is universally aristocratic; it is amongst her nobilities of heart that she is so."
+  },
+  {
+   "id": "xc53834270f",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "The crocodile made the ridiculous blunder of supposing man to be meant chiefly for his own eating. Man, taking a different view of the subject, naturally met that mistake by another: he viewed the crocodile as a thing sometimes to worship, but always to run away from."
+  },
+  {
+   "id": "x83b1a857b0",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "The absolute perfection of all the appointments about the carriages and the harness, their strength, their brilliant cleanliness, their beautiful simplicity--but, more than all, the royal magnificence of the horses--were what might first have fixed the attention."
+  },
+  {
+   "id": "x5d8f5dbc6e",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "The victory which we were carrying down to the provinces on this occasion was the imperfect one of Talavera--imperfect for its results, such was the virtual treachery of the Spanish general, Cuesta, but not imperfect in its ever-memorable heroism."
+  },
+  {
+   "id": "xa14b494774",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "In dreams, perhaps under some secret conflict of the midnight sleeper, lighted up to the consciousness at the time, but darkened to the memory as soon as all is finished, each several child of our mysterious race completes for himself the treason of the aboriginal fall."
+  },
+  {
+   "id": "xe942bd1ba4",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "During the day he was waiting for his own summons as a witness on the trial in which he was interested, or else, lest he should be missing at the critical moment, was drinking with the other witnesses under the pastoral surveillance of the attorneys."
+  },
+  {
+   "id": "x5bdf8e9224",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "In the clouds and on the earth prevailed the same majestic peace; and, in spite of all that the villain of a schoolmaster has done for the ruin of our sublimer thoughts, which are the thoughts of our infancy, we still believe in no such nonsense as a limited atmosphere."
+  },
+  {
+   "id": "x3ee50bea7d",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "Thus far his condition was not improved; except as a first step had been taken towards the possibility of a second. If no more were done, nothing was done; for the little carriage still occupied the very centre of our path, though in an altered direction."
+  },
+  {
+   "id": "x3b4a398e99",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "In the twinkling of an eye, our flying horses had carried us to the termination of the umbrageous aisle; at the right angles we wheeled into our former direction; the turn of the road carried the scene out of my eyes in an instant, and swept it into my dreams for ever."
+  },
+  {
+   "id": "x684390e1d3",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "But then, as at some signal from heaven, the music, and the carols, and the sweet echoing of girlish laughter--all are hushed. What evil has smitten the pinnace, meeting or overtaking her? Did ruin to our friends couch within our own dreadful shadow?"
+  },
+  {
+   "id": "xe849dc65f4",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "The morning twilight even then was breaking; and, by the dusky revelations which it spread, I saw a girl, adorned with a garland of white roses about her head for some great festival, running along the solitary strand in extremity of haste."
+  },
+  {
+   "id": "x958a863590",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "These tidings we that sat upon the laurelled car had it for our privilege to publish amongst all nations. And already, by signs audible through the darkness, by snortings and tramplings, our angry horses, that knew no fear or fleshly weariness, upbraided us with delay."
+  },
+  {
+   "id": "x1ffb2da453",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "All the hosts of jubilation, like armies that ride in pursuit, moved with one step. Us, that, with laurelled heads, were passing from the cathedral, they overtook, and, as with a garment, they wrapped us round with thunders greater than our own."
+  },
+  {
+   "id": "x3e9299e93f",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "Enemies it was that made the difference between their subsequent fortunes. The boy rose to a splendour and a noonday prosperity, both personal and public, that rang through the records of his people, and became a byword among his posterity for a thousand years, until the sceptre was departing from Judah."
+  },
+  {
+   "id": "x99985a21b6",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "But my purpose is narrower. There have been great thinkers, disdaining the careless judgments of contemporaries, who have thrown themselves boldly on the judgment of a far posterity, that should have had time to review, to ponder, to compare."
+  },
+  {
+   "id": "xb123e8650e",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "Observe, I don't absolutely vouch for all these things: my own opinion varies. On a fine breezy forenoon I am audaciously sceptical; but as twilight sets in my credulity grows steadily, till it becomes equal to anything that could be desired."
+  },
+  {
+   "id": "x9b8e04253b",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "But, apart from all distinct stories of that order, in any solitary frontier between two great empires--as here, for instance, or in the desert between Syria and the Euphrates--there is an inevitable tendency, in minds of any deep sensibility, to people the solitudes with phantom images of powers that were of old so vast."
+  },
+  {
+   "id": "x5026354315",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "But the poor child from Domremy, shrinking under the gaze of a dazzling court--not because dazzling (for in visions she had seen those that were more so), but because some of them wore a scoffing smile on their features--how should she throw her line into so deep a river to angle for a king, where many a gay creature was sporting that masqueraded as kings in dress!"
+  },
+  {
+   "id": "x572f47ec93",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "Henceforward she was thwarted; and the worst error that she committed was to lend the sanction of her presence to counsels which she had ceased to approve. But she had now accomplished the capital objects which her own visions had dictated. These involved all the rest."
+  },
+  {
+   "id": "x9bcda264c6",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "General questions were proposed to her on points of casuistical divinity; two-edged questions, which not one of themselves could have answered, without, on the one side, landing himself in heresy (as then interpreted), or, on the other, in some presumptuous expression of self-esteem."
+  },
+  {
+   "id": "x99186c912c",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "She was conducted before mid-day, guarded by eight hundred spearmen, to a platform of prodigious height, constructed of wooden billets supported by occasional walls of lath and plaster, and traversed by hollow spaces in every direction for the creation of air currents."
+  },
+  {
+   "id": "x00d17b3fed",
+   "work_id": "w443",
+   "kind": "narration",
+   "text": "When the mortal mists were gathering fast upon you two, bishop and shepherd girl--when the pavilions of life were closing up their shadowy curtains about you--let us try, through the gigantic glooms, to decipher the flying features of your separate visions."
+  },
+  {
+   "id": "x461bccdcc9",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "The fiercest barbarians frequently submitted their differences to the arbitration of the emperor; and we are informed by a contemporary historian that he had seen ambassadors who were refused the honor which they came to solicit of being admitted into the rank of subjects."
+  },
+  {
+   "id": "xcb23a5b03a",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "A republic of gods of such opposite tempers and interests required, in every system, the moderating hand of a supreme magistrate, who, by the progress of knowledge and flattery, was gradually invested with the sublime perfections of an Eternal Parent, and an Omnipotent Monarch."
+  },
+  {
+   "id": "x86601854ac",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "Without interpreting, in their utmost strictness, the liberal appellations of legions and myriads, we may venture to pronounce, that the proportion of slaves, who were valued as property, was more considerable than that of servants, who can be computed only as an expense."
+  },
+  {
+   "id": "xab1cd40216",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "The assemblies of the people were forever abolished, and the emperors were delivered from a dangerous multitude, who, without restoring liberty, might have disturbed, and perhaps endangered, the established government."
+  },
+  {
+   "id": "x517aa3a027",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "The governors of the provinces, who had long been the spectators, and perhaps the partners, of his depredations, were, at length, roused from their supine indolence by the threatening commands of the emperor. Maternus found that he was encompassed, and foresaw that he must be overpowered."
+  },
+  {
+   "id": "xb7132684d6",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "The measures of the conspirators were conducted with the deliberate coolness and celerity which the greatness of the occasion required. They resolved instantly to fill the vacant throne with an emperor whose character would justify and maintain the action that had been committed."
+  },
+  {
+   "id": "xab94654ff5",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "They have generally been justified by some principle, or, at least, colored by some pretext, of religion, freedom, or loyalty. The leaders were nobles of independent property and hereditary influence."
+  },
+  {
+   "id": "x54ba4c9450",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "A rational voluptuary adheres with invariable respect to the temperate dictates of nature, and improves the gratifications of sense by social intercourse, endearing connections, and the soft coloring of taste and the imagination."
+  },
+  {
+   "id": "x995c4369c3",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "They were divided and perplexed. He insinuated to them, that their obstinacy would oblige him to propose a general land tax and capitation. They acquiesced in silence. The new imposition on legacies and inheritances was, however, mitigated by some restrictions."
+  },
+  {
+   "id": "xf838f8e626",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "The superior prerogative of birth, when it has obtained the sanction of time and popular opinion, is the plainest and least invidious of all distinctions among mankind. The acknowledged right extinguishes the hopes of faction, and the conscious security disarms the cruelty of the monarch."
+  },
+  {
+   "id": "xe8bc9a64cd",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "Nor can it be said that the soldiers only partook of the government by their disobedience and rebellions. The speeches made to them by the emperors, were they not at length of the same nature as those formerly pronounced to the people by the consuls and the tribunes?"
+  },
+  {
+   "id": "x1c30d7297f",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "Such are the circumstances of this ostentatious and improbable relation, dictated, as it too plainly appears, by the vanity of the monarch, adorned by the unblushing servility of his flatterers, and received without contradiction by a distant and obsequious senate."
+  },
+  {
+   "id": "x2e04311535",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "The defects of civil policy were sometimes supplied by the interposition of ecclesiastical authority. The latter was constantly exerted to maintain silence and decency in the popular assemblies; and was sometimes extended to a more enlarged concern for the national welfare."
+  },
+  {
+   "id": "x68d50e0933",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "None were permitted to enter the holy precincts, without confessing, by their servile bonds and suppliant posture, the immediate presence of the sovereign Deity. Patriotism contributed, as well as devotion, to consecrate the Sonnenwald, or wood of the Semnones."
+  },
+  {
+   "id": "x45a01faaca",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "We may content ourselves with investigating some general characters, that most strongly mark the condition of the times, and the manners of the men, their pretensions, their motives, their fate, and the destructive consequences of their usurpation."
+  },
+  {
+   "id": "xe20740a172",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "His military regulations are contained in a very concise epistle to one of his inferior officers, who is commanded to enforce them, as he wishes to become a tribune, or as he is desirous to live. Gaming, drinking, and the arts of divination, were severely prohibited."
+  },
+  {
+   "id": "x621c93e0b9",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "His mother had been an inferior priestess in a chapel of the Sun; a peculiar devotion to the god of Light was a sentiment which the fortunate peasant imbibed in his infancy; and every step of his elevation, every victory of his reign, fortified superstition by gratitude."
+  },
+  {
+   "id": "xd80423dff8",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "They esteemed themselves sufficiently fortunate to purchase, by the restitution of all their booty, the permission of an undisturbed retreat. They attempted to elude that article of the treaty. Their punishment was immediate and terrible."
+  },
+  {
+   "id": "x3ea78a98ea",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "The rage of the troops subsided as soon as it had been gratified. They then lamented their fatal rashness, forgot the severity of the emperor whom they had massacred, and hastened to perpetuate, by an honorable monument, the memory of his virtues and victories."
+  },
+  {
+   "id": "x2051890637",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "As this was the only article to which he refused his consent, it was no longer insisted on; and the emperors either suffered the trade to flow in its natural channels, or contented themselves with such restrictions, as it depended on their own authority to establish."
+  },
+  {
+   "id": "x2f1f1d37ff",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "The avenues of the palace were strictly guarded by the various schools, as they began to be called, of domestic officers. The interior apartments were intrusted to the jealous vigilance of the eunuchs, the increase of whose numbers and influence was the most infallible symptom of the progress of despotism."
+  },
+  {
+   "id": "x16d96a4849",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "Her estates were confiscated, her eunuchs and domestics devoted to the most inhuman tortures; and several innocent and respectable matrons, who were honored with her friendship, suffered death, on a false accusation of adultery."
+  },
+  {
+   "id": "xd2396c558e",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "According to the rules of tyranny, he was accused of forming a conspiracy, and of holding a treasonable correspondence with the barbarians; but as he was never convicted, either by his own conduct or by any legal evidence, we may perhaps be allowed, from his weakness, to presume his innocence."
+  },
+  {
+   "id": "x823f2f1869",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "A regular correspondence was established between the provincial councils, which mutually communicated and approved their respective proceedings; and the catholic church soon assumed the form, and acquired the strength, of a great fœderative republic."
+  },
+  {
+   "id": "xc44ff3de6e",
+   "work_id": "w444",
+   "kind": "narration",
+   "text": "A sentence of perpetual excommunication was, however, reserved for some crimes of an extraordinary magnitude, and particularly for the inexcusable relapses of those penitents who had already experienced and abused the clemency of their ecclesiastical superiors."
+  },
+  {
+   "id": "x97e5f145fd",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "Wherever the distinction of birth is allowed to form a superior order in the state, education and example should always, and will often, produce among them a dignity of sentiment and propriety of conduct, which is guarded from dishonour by their own and the public esteem."
+  },
+  {
+   "id": "x7bf04f3c4c",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "By an uncle whom another stroke of fortune had transplanted to Leghorn, he was educated in the naval service of the Emperor; and his valour and conduct in the command of the Tuscan frigates protected the retreat of the Spaniards from Algiers."
+  },
+  {
+   "id": "x85d20300eb",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "To preserve and to rear so frail a being, the most tender assiduity was scarcely sufficient, and my mother's attention was somewhat diverted by an exclusive passion for her husband, and by the dissipation of the world, in which his taste and authority obliged her to mingle."
+  },
+  {
+   "id": "xb6517b3eb1",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "A strange nervous affection, which alternately contracted my legs, and produced, without any visible symptoms, the most excruciating pain, was ineffectually opposed by the various methods of bathing and pumping."
+  },
+  {
+   "id": "x362c1a5060",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "The use of academical degrees, as old as the thirteenth century, is visibly borrowed from the mechanic corporations; in which an apprentice, after serving his time, obtains a testimonial of his skill, and a licence to practise his trade and mystery."
+  },
+  {
+   "id": "x4f90a657f2",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "My insufficient age excused me, however, from the immediate performance of this legal ceremony; and the vice-chancellor directed me to return, as soon as I should have accomplished my fifteenth year; recommending me, in the mean while, to the instruction of my college."
+  },
+  {
+   "id": "x368deddbe4",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "But Nature had designed him to think as he pleased, and to speak as he thought: his piety was offended by the excessive worship of creatures; and the study of physics convinced him of the impossibility of transubstantiation, which is abundantly refuted by the testimony of our senses."
+  },
+  {
+   "id": "xe3d0c8b3b6",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "According to the nature of their respective works, the schools of argument and objection, I carefully went through the Essay on Human Understanding, and occasionally consulted the most interesting articles of the Philosophic Dictionary."
+  },
+  {
+   "id": "xc235f1df2e",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "The report of such a prodigy awakened my curiosity; I saw and loved. I found her learned without pedantry, lively in conversation, pure in sentiment, and elegant in manners; and the first sudden emotion was fortified by the habits and knowledge of a more familiar acquaintance."
+  },
+  {
+   "id": "x1c9fe75c07",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "The favourite companions of my leisure were our English writers since the Revolution: they breathe the spirit of reason and liberty; and they most seasonably contributed to restore the purity of my own language, which had been corrupted by the long use of a foreign idiom."
+  },
+  {
+   "id": "xf273b05481",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "The patriotic and political design of the Georgics is happily conceived; and any probable conjecture, which tends to raise the dignity of the poet and the poem, deserves to be adopted, without a rigid scrutiny. Some dawnings of a philosophic spirit enlighten the general remarks on the study of history and of man."
+  },
+  {
+   "id": "x8dbb6fa532",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "On the interesting subjects of composition and imitation of epic and dramatic poetry, I presumed to think for myself; and thirty close-written pages in folio could scarcely comprise my full and free discussion of the sense of the master and the pedantry of the servant."
+  },
+  {
+   "id": "x5f4d0f556e",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "But in a foreign country, curiosity is our business and our pleasure; and the traveller, conscious of his ignorance, and covetous of his time, is diligent in the search and the view of every object that can deserve his attention."
+  },
+  {
+   "id": "xa7630e541b",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "But after supposing the previous and indispensable requisites of age, judgment, a competent knowledge of men and books, and a freedom from domestic prejudices, I will briefly describe the qualifications which I deem most essential to a traveller."
+  },
+  {
+   "id": "x2b104d3164",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "Experience shewed me the use of grafting my private consequence on the importance of a great professional body; the benefits of those firm connections which are cemented by hope and interest, by gratitude and emulation, by the mutual exchange of services and favours."
+  },
+  {
+   "id": "x8ffe7e055f",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "It is more especially incumbent on me to mark the employment, or to confess the waste of time, from my travels to my father's death, an interval in which I was not diverted by any professional duties from the labours and pleasures of a studious life. 1."
+  },
+  {
+   "id": "x8d63f8f233",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "My conscience does not accuse me of any act of extravagance or injustice, and the remnant of my estate affords an ample and honourable provision for my declining age. I shall not expatiate on my oeconomical affairs, which cannot be instructive or amusing to the reader."
+  },
+  {
+   "id": "xefdff447f3",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "The favour of mankind is most freely bestowed on a new acquaintance of any original merit; and the mutual surprise of the public and their favourite is productive of those warm sensibilities, which at a second meeting can no longer be rekindled."
+  },
+  {
+   "id": "x588c71379e",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "His private fortune enabled him to support a liberal establishment, and his wife, whose talents and virtues I had long admired, was admirably qualified to preside in the conversation of her table and drawing-room."
+  },
+  {
+   "id": "xa1133898fc",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "The aspect of the next session of parliament was stormy and perilous; county meetings, petitions, and committees of correspondence, announced the public discontent; and instead of voting with a triumphant majority, the friends of government were often exposed to a struggle, and sometimes to a defeat."
+  },
+  {
+   "id": "xb6967d7e7f",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "But the public is seldom wrong; and I am inclined to believe that, especially in the beginning, they are more prolix and less entertaining than the first: my efforts had not been relaxed by success, and I had rather deviated into the opposite fault of minute and superfluous diligence."
+  },
+  {
+   "id": "x5eeaf62363",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "But the same manners were transmitted from one generation to another: my friend alone was an inestimable treasure; my name was not totally forgotten, and all were ambitious to welcome the arrival of a stranger and the return of a fellow-citizen."
+  },
+  {
+   "id": "x1e7a0d90a6",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "I am justified in painting the manners of the times; the vices of Theodora form an essential feature in the reign and character of Justinian. 3. My English text is chaste, and all licentious passages are left in the obscurity of a learned language."
+  },
+  {
+   "id": "xec3dff160d",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "I should probably have been tempted by the daemon of property, if some legal difficulties had not been started against my title; a contest would have been vexatious, doubtful, and invidious; and the heir most gratefully subscribed an agreement, which rendered my life-possession more perfect, and his future condition more advantageous."
+  },
+  {
+   "id": "x668908a3c7",
+   "work_id": "w445",
+   "kind": "narration",
+   "text": "I cannot boast of the friendship or favour of princes; the patronage of English literature has long since been devolved on our booksellers, and the measure of their liberality is the least ambiguous test of our common success. Perhaps the golden mediocrity of my fortune has contributed to fortify my application."
+  },
+  {
+   "id": "x081124612e",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "There arises thus a certain insincerity in our philosophic discussions: the potentest of all our premises is never mentioned. I am sure it would contribute to clearness if in these lectures we should break this rule and mention it, and I accordingly feel free to do so."
+  },
+  {
+   "id": "x8565f96421",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "This philosophy has greatly influenced the more studious members of our protestant ministry. It is pantheistic, and undoubtedly it has already blunted the edge of the traditional theism in protestantism at large."
+  },
+  {
+   "id": "x5f7f58b64b",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "Expertness in philosophy is measured by the definiteness of our summarizing reactions, by the immediate perceptive epithet with which the expert hits such complex objects off."
+  },
+  {
+   "id": "x54343c9f1f",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "It agrees with nominalism for instance, in always appealing to particulars; with utilitarianism in emphasizing practical aspects; with positivism in its disdain for verbal solutions, useless questions, and metaphysical abstractions."
+  },
+  {
+   "id": "xcb1cd46158",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "An outree explanation, violating all our preconceptions, would never pass for a true account of a novelty. We should scratch round industriously till we found something less excentric. The most violent revolutions in an individual's beliefs leave most of his old order standing."
+  },
+  {
+   "id": "x5dd19e7f79",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "I hope that as these lectures go on, the concreteness and closeness to facts of the pragmatism which they advocate may be what approves itself to you as its most satisfactory peculiarity. It only follows here the example of the sister-sciences, interpreting the unobserved by the observed."
+  },
+  {
+   "id": "xcf88491c5b",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "In my last lecture I shall return again to the relations of pragmatism with religion. But you see already how democratic she is. Her manners are as various and flexible, her resources as rich and endless, and her conclusions as friendly as those of mother nature."
+  },
+  {
+   "id": "x7a237f21ea",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "The notion of God, on the other hand, however inferior it may be in clearness to those mathematical notions so current in mechanical philosophy, has at least this practical superiority over them, that it guarantees an ideal order that shall be permanently preserved."
+  },
+  {
+   "id": "x7fb9db9347",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "He showed the enormous waste of nature in producing results that get destroyed because of their unfitness. He also emphasized the number of adaptations which, if designed, would argue an evil rather than a good designer. Here all depends upon the point of view."
+  },
+  {
+   "id": "x857ab34a8b",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "We saw in the last lecture that the pragmatic method, in its dealings with certain concepts, instead of ending with admiring contemplation, plunges forward into the river of experience with them and prolongs the perspective by their means."
+  },
+  {
+   "id": "x601b5a1f3c",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "The character of the absolute knower's picture is however so impossible for us to represent clearly, that we may fairly suppose that the authority which absolute monism undoubtedly possesses, and probably always will possess over some persons, draws its strength far less from intellectual than from mystical grounds."
+  },
+  {
+   "id": "xe1d2358911",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "The temper of monists has been so vehement, as almost at times to be convulsive; and this way of holding a doctrine does not easily go with reasonable discussion and the drawing of distinctions. The theory of the Absolute, in particular, has had to be an article of faith, affirmed dogmatically and exclusively."
+  },
+  {
+   "id": "xa3a83e6be4",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "The identical figures which Euclid defined by intrinsic relations were defined by Descartes by the relations of their points to adventitious co-ordinates, the result being an absolutely different and vastly more potent way of handling curves."
+  },
+  {
+   "id": "x08e5edb5a5",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "For all utilitarian practical purposes these conceptions amply suffice; but that they began at special points of discovery and only gradually spread from one thing to another, seems proved by the exceedingly dubious limits of their application to-day."
+  },
+  {
+   "id": "xb4fb55e174",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "In answering these questions the pragmatists are more analytic and painstaking, the intellectualists more offhand and irreflective. The popular notion is that a true idea must copy its reality. Like other popular views, this one follows the analogy of the most usual experience."
+  },
+  {
+   "id": "x56bfe6af3f",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "We relate one abstract idea with another, framing in the end great systems of logical and mathematical truth, under the respective terms of which the sensible facts of experience eventually arrange themselves, so that our eternal truths hold good of realities also."
+  },
+  {
+   "id": "xcf33263784",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "But now, if I may be allowed so vulgar an expression, we begin to taste the milk in the cocoanut. Our rationalist critics here discharge their batteries upon us, and to reply to them will take us out from all this dryness into full sight of a momentous philosophical alternative."
+  },
+  {
+   "id": "xb3cd7f8f98",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "Reality stands complete and ready-made from all eternity, rationalism insists, and the agreement of our ideas with it is that unique unanalyzable virtue in them of which she has already told us. As that intrinsic excellence, their truth has nothing to do with our experiences."
+  },
+  {
+   "id": "x1e9c0f86f7",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "It is high time to urge the use of a little imagination in philosophy. The unwillingness of some of our critics to read any but the silliest of possible meanings into our statements is as discreditable to their imaginations as anything I know in recent philosophic history."
+  },
+  {
+   "id": "x6d4b4c5518",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "It is identically our pragmatistic conception. In our cognitive as well as in our active life we are creative. We ADD, both to the subject and to the predicate part of reality. The world stands really malleable, waiting to receive its final touches at our hands."
+  },
+  {
+   "id": "x5b351a359a",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "It is a definite instrument abstracted from experience, a conceptual reality that you must take account of, and which reflects you totally back into sensible realities. The pragmatist is the last person to deny the reality of such abstractions."
+  },
+  {
+   "id": "x2105a431cd",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "The absolutistic hypothesis, that perfection is eternal, aboriginal, and most real, has a perfectly definite meaning, and it works religiously. To examine how, will be the subject of my next and final lecture."
+  },
+  {
+   "id": "x1b7d122190",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "Intellectually, rationalism invokes its absolute principle of unity as a ground of possibility for the many facts. Emotionally, it sees it as a container and limiter of possibilities, a guarantee that the upshot shall be good."
+  },
+  {
+   "id": "x235bde97d6",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "But this talk of rationality is a parenthesis and a digression. What we were discussing was the idea of a world growing not integrally but piecemeal by the contributions of its several parts. Take the hypothesis seriously and as a live one."
+  },
+  {
+   "id": "xfc05d4ec1b",
+   "work_id": "w446",
+   "kind": "narration",
+   "text": "I said in my fourth lecture that I believed the monistic-pluralistic alternative to be the deepest and most pregnant question that our minds can frame. Can it be that the disjunction is a final one? that only one side can be true? Are a pluralism and monism genuine incompatibles?"
+  },
+  {
+   "id": "x0a1e1e895e",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "This is pluralism, somewhat rhapsodically expressed. He who takes for his hypothesis the notion that it is the permanent form of the world is what I call a radical empiricist. For him the crudity of experience remains an eternal element thereof."
+  },
+  {
+   "id": "x309bda3440",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Such trivial options abound in the scientific life. A chemist finds an hypothesis live enough to spend a year in its verification: he believes in it to that extent. But if his experiments prove inconclusive either way, he is quit for his loss of time, no vital harm being done."
+  },
+  {
+   "id": "x37f504c480",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "No concrete test of what is really true has ever been agreed upon. Some make the criterion external to the moment of perception, putting it either in revelation, the consensus gentium, the instincts of the heart, or the systematized experience of the race."
+  },
+  {
+   "id": "x988fd8c4e0",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Were we scholastic absolutists, there might be more excuse. If we had an infallible intellect with its objective certitudes, we might feel ourselves disloyal to such a perfect organ of knowledge in not trusting to it exclusively, in not waiting for its releasing word."
+  },
+  {
+   "id": "x662dbd387c",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Where suicide is the result of insanity or sudden frenzied impulse, reflection is impotent to arrest its headway; and cases like these belong to the ultimate mystery of evil, concerning which I can only offer considerations tending toward religious patience at the end of this hour."
+  },
+  {
+   "id": "x623b6bade5",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Is it credible that such a mushroom knowledge, such a growth overnight as this, can represent more than the minutest glimpse of what the universe will really prove to be when adequately understood? No! our science is a drop, our ignorance a sea."
+  },
+  {
+   "id": "x5f6b514535",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "This is the passion for distinguishing; it is the impulse to be acquainted with the parts rather than to comprehend the whole. Loyalty to clearness and integrity of perception, dislike of blurred outlines, of vague identifications, are its characteristics."
+  },
+  {
+   "id": "x64108fff44",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "If thought is not to stand forever pointing at the universe in wonder, if its movement is to be diverted from the issueless channel of purely theoretic contemplation, let us ask what conception of the universe will awaken active impulses capable of effecting this diversion."
+  },
+  {
+   "id": "xbf1dc0e2a5",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "These mental instincts in different men are the spontaneous variations upon which the intellectual struggle for existence is based. The fittest conceptions survive, and with them the names of their champions shining to all futurity."
+  },
+  {
+   "id": "x5510e55281",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Theism, whatever its objective warrant, would thus be seen to have a subjective anchorage in its congruity with our nature as thinkers; and, however it may fare with its truth, to derive from this subjective adequacy the strongest possible guaranty of its permanence."
+  },
+  {
+   "id": "xde3cce6ae3",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Philosophies and denials of philosophy, religions and atheisms, scepticisms and mysticisms, confirmed emotional moods and habitual practical biases, jostle one another; for all are alike trials, hasty, prolix, or of seemly length, to answer this momentous question."
+  },
+  {
+   "id": "x80742c9143",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "To co-operate with his creation by the best and rightest response seems all he wants of us. In such co-operation with his purposes, not in any chimerical speculative conquest of him, not in any theoretic drinking of him up, must lie the real meaning of our destiny."
+  },
+  {
+   "id": "x752bc1d1e0",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Themselves it is rather who seem to make nature continuous; and in their strange and intense function of granting consent to one possibility and withholding it from another, to transform an equivocal and double future into an inalterable and simple past."
+  },
+  {
+   "id": "x2a192e258e",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Can murders and treacheries, considered as mere outward happenings, or motions of matter, be bad without any one to feel their badness? And could paradise properly be good in the absence of a sentient principle by which the goodness was perceived?"
+  },
+  {
+   "id": "xc2f0c4d982",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Our ideals have certainly many sources. They are not all explicable as signifying corporeal pleasures to be gained, and pains to be escaped. And for having so constantly perceived this psychological fact, we must applaud the intuitionist school."
+  },
+  {
+   "id": "x34529959c8",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Some of these will no doubt be more pungent and appealing than the rest, their goodness will have a profounder, more penetrating taste; they will return to haunt him with more obstinate regrets if violated."
+  },
+  {
+   "id": "xf98fedccbc",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "It will be best to prepare the ground for my thesis by a few very general remarks on the method of getting at scientific truth. It is a common platitude that a complete acquaintance with any one thing, however small, would require a knowledge of the entire universe."
+  },
+  {
+   "id": "x2d792678b8",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "We find this condition of things in ail organic matter. Chemists are distracted by the difficulties which the instability of albuminoid compounds opposes to their study. Two specimens, treated in what outwardly seem scrupulously identical conditions, behave in quite different ways."
+  },
+  {
+   "id": "x53e61c4019",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "To conclude: The evolutionary view of history, when it denies the vital importance of individual initiative, is, then, an utterly vague and unscientific conception, a lapse from modern scientific determinism into the most ancient oriental fatalism."
+  },
+  {
+   "id": "x2da1c9a339",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "The problem for the sociologist is as to what produces the average man; the extraordinary men and what they produce may by the philosophers be taken for granted, as too trivial variations to merit deep inquiry."
+  },
+  {
+   "id": "x00e2b8cf73",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "A fearful jolting begins. Even if we simplify the world by reducing it to its mechanical bare poles,--atoms and their motions,--the discontinuity is bad enough. The laws of clash, the effects of distance upon attraction and repulsion, all seem arbitrary collocations of data."
+  },
+  {
+   "id": "xaaccd3f48e",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "Generalizing this, empiricism contends that we must everywhere distinguish between the intrinsic being of a thing and its relations, and, among these, between those that are essential to our knowing it at all and those that may be called adventitious."
+  },
+  {
+   "id": "xcafc9fbf2a",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "That there are such real conflicts, irreducible to any intelligence, and giving rise to an excess of possibility over actuality, is an hypothesis, but a credible one. No philosophy should pretend to be anything more."
+  },
+  {
+   "id": "xa8a67f82dc",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "No part of the unclassified residuum has usually been treated with a more contemptuous scientific disregard than the mass of phenomena generally called mystical. Physiology will have nothing to do with them. Orthodox psychology turns its back upon them."
+  },
+  {
+   "id": "x6d8880c423",
+   "work_id": "w447",
+   "kind": "narration",
+   "text": "I confess that it is on this, its humanizing mission, that the Society's best claim to the gratitude of our generation seems to me to depend. It has restored continuity to history. It has shown some reasonable basis for the most superstitious aberrations of the foretime."
+  },
+  {
+   "id": "xbed08af2ff",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "He confessed his errors, and was not ashamed to retrace his steps in search of that better knowledge which the omniscience of superficial study had disparaged. Surely an intellect that is still pliable at seventy is a phenomenon as interesting as it is rare."
+  },
+  {
+   "id": "x87afdcdd8e",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "His taste was not an instinct, but the slow result of reflection and of the manfulness with which he always acknowledged to himself his own mistakes. In this latter respect few men deal so magnanimously with themselves as he, and accordingly few have been so happily inconsistent."
+  },
+  {
+   "id": "x20ae03471a",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "His comedies lack everything that a comedy should have,--lightness, quickness of transition, unexpectedness of incident, easy cleverness of dialogue, and humorous contrast of character brought out by identity of situation."
+  },
+  {
+   "id": "x7d6b25aebe",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "In what makes the chief merit of his later versification, he but rediscovered the secret of his predecessors in giving to rhymed pentameters something of the freedom of blank verse, and not mistaking metre for rhythm."
+  },
+  {
+   "id": "x0da267a1c0",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "Where he is imaginative, it is in that lower sense which the poverty of our language, for want of a better word, compels us to call picturesque, and even then he shows little of that finer instinct which suggests so much more than it tells, and works the more powerfully as it taxes more the imagination of the reader."
+  },
+  {
+   "id": "xd58a4d8e37",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "There is no malice in it. I shall not enter into his literary quarrels further than to say that he seems to me, on the whole, to have been forbearing, which is the more striking as he tells us repeatedly that he was naturally vindictive."
+  },
+  {
+   "id": "x24f76781db",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "Nightmare, for example, will explain the testimony of witnesses in trials for witchcraft, that they had been hag-ridden by the accused. But to prove the possibility, nay, the probability, of this confusion of objective with subjective is not enough."
+  },
+  {
+   "id": "xccf06dd0b4",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "From one of the letters appended to his book we learn that Jacobus Savagius, a physician of Antwerp, had twenty years before written a treatise with the same design, but confining himself to the medical argument exclusively. He was, however, prevented from publishing it by death."
+  },
+  {
+   "id": "x32b604ef68",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "He is shown to us pedantic and something of a martinet in church discipline and ceremony, somewhat inclined to magnify his office, fond of controversy as he was skilful and rather unscrupulous in the conduct of it, and glad of any occasion to make himself prominent."
+  },
+  {
+   "id": "x8fa15bd9f1",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "The passions, actions, sentiments, whose character and results he delighted to watch and to reproduce, are those of man in society as it existed; and it no more occurred to him to question the right of that society to exist than to criticise the divine ordination of the seasons."
+  },
+  {
+   "id": "x11cafe1826",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "For this there are no existing laws of rhetoric, for it is from such felicities that the rhetoricians deduce and codify their statutes. It is something which cannot be improved upon or cultivated, for it is immediate and intuitive."
+  },
+  {
+   "id": "xf6c21d0bad",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "And what shall we forebode of so many modern poems, full of splendid passages, beginning everywhere and leading nowhere, reminding us of nothing so much as the amateur architect who planned his own house, and forgot the staircase that should connect one floor with another, putting it as an afterthought on the outside?"
+  },
+  {
+   "id": "x413b3233ed",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "This gives to his characters their universality, to his thought its irradiating property, while the artistic purpose running through and combining the endless variety of scene and character will alone account for his power of dramatic effect."
+  },
+  {
+   "id": "xe50465a086",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "His continual iteration of resolve shows that he has no resolution. He is capable of passionate energy where the occasion presents itself suddenly from without, because nothing is so irritable as conscious irresolution with a duty to perform."
+  },
+  {
+   "id": "xf0b4ec6d77",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "From the outset they were builders, without need of first pulling down, whether to make room or to provide material. For thirty years after the colonization of the Bay, they had absolute power to mould as they would the character of their adolescent commonwealth."
+  },
+  {
+   "id": "xdb8089e76d",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "I do not object to a wholesome pride of ancestry, though a little mythical, if it be accompanied with the feeling that noblesse oblige, and do not result merely in a placid self-satisfaction with our own mediocrity, as if greatness, like righteousness, could be imputed."
+  },
+  {
+   "id": "x8af21cf37c",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "They show him to have been a thoroughly faithful, grateful, and unselfish servant. He does not seem to have prospered except in winning respect, for when he died his funeral charges were paid by the public."
+  },
+  {
+   "id": "xbc28e6bb94",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "We suspect that the attraction thitherward had its source in a perhaps equally catholic, but less theological magnet,--the Mademoiselle Lorenz above mentioned. Let us remember the perfectly innocent passion of Mozart for an actress, and be comforted."
+  },
+  {
+   "id": "x2da36c1fb4",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "In the numeris lege solutis he is often snatched beyond himself, and becomes truly dithyrambic; in his pentameters the march of the thought is comparatively hampered and irresolute. His best things are not poetically delicate, but have the tougher fibre of proverbs."
+  },
+  {
+   "id": "x3e0565fddd",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "He had all that abstract political wisdom which may be naturally secreted by a magnanimous nature and a sensitive temperament, absolutely none of that rough-and-tumble kind which is so needful for the conduct of affairs."
+  },
+  {
+   "id": "x11a5b1c9eb",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "Had he come earlier, he might have founded an order. His was precisely the nature on which religious enthusiasm takes the strongest hold,--a temperament which finds a sensuous delight in spiritual things, and satisfies its craving for excitement with celestial debauch."
+  },
+  {
+   "id": "x890d1068f8",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "He cannot always distinguish between enthusiasm and extravagance when he sees them. But apart from these influences which I have adduced in exculpation, there was certainly a vein of coarseness in him, a want of that exquisite sensitiveness which is the conscience of the artist."
+  },
+  {
+   "id": "x6e506e1415",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "In the sixteenth, these holocausts were appealed to as conclusive evidence of the reality of the crime, terror was again aroused, the more vindictive that its sources were so vague and intangible, and cruelty was the natural consequence."
+  },
+  {
+   "id": "x6bed77d9b0",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "In the purely historical or chronicle plays, the conditions are different, and his imagination submits itself to the necessary restrictions on its freedom of movement. Outside the tragedies also, the Tempest makes an exception worthy of notice."
+  },
+  {
+   "id": "x42e67ea61f",
+   "work_id": "w448",
+   "kind": "narration",
+   "text": "Could he have written such a poem as he was capable of conceiving, his influence would have been far greater. It is the living soul, and not the metaphysical abstraction of it, that is genetic in literature. If to do were as easy as to know what were good to be done!"
+  },
+  {
+   "id": "xbad59d9069",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "C. whose sole knowledge of the subject has been derived from a lifelong success in getting a living out of the public without paying any equivalent therefor, will perhaps be of interest hereafter to some explorer of our cloaca maxima, whenever it is cleansed."
+  },
+  {
+   "id": "xfb50a2d68b",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "Several times their unconscious victims repaired damages, but at length, after counsel taken together, they gave it up. Perhaps, like other unlettered folk, they came to the conclusion that the Devil was in it, and yielded to the invisible persecutions of witchcraft."
+  },
+  {
+   "id": "xff37c1ba0c",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "A purer current mounts to the brain, courses sparkling through it, and rinses it thoroughly of all dejected stuff. There is nothing left to breed an exhalation of ill-humor, or despondency. They say that this rarefied atmosphere has lessened the capacity of our lungs."
+  },
+  {
+   "id": "x82226706c7",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "They were butter-firkins, swillers of beer and schnaps, and their vrouws from whom Holbein painted the all-but loveliest of Madonnas, Rembrandt the graceful girl who sits immortal on his knee in Dresden, and Rubens his abounding goddesses, were the synonymes of clumsy vulgarity."
+  },
+  {
+   "id": "x69802d6026",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "We have sometimes thought that the stricter definition and consequent seclusion from each other of the different callings in modern times, as it narrowed the chance of developing and giving variety to character, lessened also the interest of biography."
+  },
+  {
+   "id": "x40b31640ee",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "In proportion as his humor gradually overbalanced the other qualities of his mind, his taste for the eccentric, amorphous, and violent in men became excessive, disturbing more and more his perception of the more commonplace attributes which give consistency to portraiture."
+  },
+  {
+   "id": "xcd0dcf17ae",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "Neither his attention nor his genius was of the spontaneous kind. He discovered nothing. He thought everything a discovery of his own, from moonlight to the planting of acorns and nuts by squirrels. This is a defect in his character, but one of his chief charms as a writer."
+  },
+  {
+   "id": "x9dd69f081a",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "In his sentimentality, his love of the marvellous and the picturesque, he is its natural precursor. The analogy between his Fasti and the versified legends of saints is more than a fanciful one. He was certainly popular with the poets of the thirteenth and fourteenth centuries."
+  },
+  {
+   "id": "x1efd3c39a5",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "Not quarrelsome, but with indefatigable durability of fight in him, sound of stomach, and not too refined in nervous texture, he is capable of indefinitely prolonged punishment, with a singularly obtuse sense of propriety in acknowledging himself beaten."
+  },
+  {
+   "id": "x36f493945c",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "This poem is in stanzas, the verses of the first of which have all of them masculine rhymes, those of the second feminine ones, and so on in such continual alternation to the end, as to show that it was done with intention to avoid monotony."
+  },
+  {
+   "id": "x51e6a16313",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "Perhaps all is said in saying that he has style at all, for that consists mainly in the absence of undue emphasis and exaggeration, in the clear uniform pitch which penetrates our interest and retains it, where mere loudness would only disturb and irritate."
+  },
+  {
+   "id": "xff39839b23",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "It is time that an earnest protest should be uttered against the wrong done to the religious sentiment by the greater part of what is called religious poetry, and which is commonly a painful something misnamed by the noun and misqualified by the adjective."
+  },
+  {
+   "id": "x0ccc9d1df4",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "He alone never seeks in abnormal and monstrous characters to evade the risks and responsibilities of absolute truthfulness, nor to stimulate a jaded imagination by Caligulan horrors of plot."
+  },
+  {
+   "id": "x9c1d26ad64",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "At best, the translation of poetry is but an imitation of natural flowers in cambric or wax; and however much of likeness there may be, the aroma, whose charm of indefinable suggestion in the association of ideas is so powerful, is precisely what is lost irretrievably."
+  },
+  {
+   "id": "x1290629517",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "Difficulty without success is perhaps the least tolerable kind of writing. Mere stupidity is a natural failing; we skip and pardon. But the other is Dulness in a domino, that travesties its familiar figure, and lures us only to disappoint."
+  },
+  {
+   "id": "x7a0d7849d1",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "He was not a philologist in the stricter sense, but no man had such a commonplace-book as he, or knew so exactly the meaning with which words were used during the period he did so much to illustrate. Elegant scholar ship is not often, as in him, patient of drudgery and conscientious in painstaking."
+  },
+  {
+   "id": "x9dcb3be84a",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "Here the uninstructed reader would be as completely in the dark as to what longes meant as the editor plainly was himself. The old rhymer no doubt wrote Longis, meaning thereby Longinus, a personage familiar enough, one should think, to any reader of mediæval poetry."
+  },
+  {
+   "id": "x56a4522ff4",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "Neither the proposed etymology nor the illustration requires any remark from us. We will only say that point-device is excellently explained and illustrated by Wedgwood."
+  },
+  {
+   "id": "x359a5a509b",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "We are profoundly thankful for the omission of a glossary. It would have been a nursery and seminary of blunder. To expose pretentious charlatanry is sometimes the unpleasant duty of a reviewer."
+  },
+  {
+   "id": "x4c8c03c37c",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "Good taste is an excellent thing when it confines itself to its own rightful province of the proprieties, but when it attempts to correct those profound instincts out of whose judgments the higher principles of æsthetics have been formulated, its success is a disaster."
+  },
+  {
+   "id": "xf8ce2f0371",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "The facility of expression is remarkable, and we find also that perfect balance of metre, which he afterward carried so far as to be wearisome. His pastorals were written in his sixteenth year, and their publication immediately brought him into notice."
+  },
+  {
+   "id": "x9ea57ccd30",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "It has been praised and admired by men of the most opposite beliefs, and men of no belief at all. Bishops and free-thinkers have met here on a common ground of sympathetic approval. And, indeed, there is no particular faith in it. It is a droll medley of inconsistent opinions."
+  },
+  {
+   "id": "x71a629907f",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "The atmosphere in which he habitually dwelt was an essentially prosaic one, the language habitual to him was that of conversation and society, so that he lacked the help of that fresher dialect which seems like inspiration in the elder poets."
+  },
+  {
+   "id": "xd5f0ccf7f5",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "He has extraordinary patience and conscientiousness in the gathering and sifting of his material, but is scornful of commonplace facts and characters, impatient of whatever will not serve for one of his clever sketches, or group well in a more elaborate figure-piece."
+  },
+  {
+   "id": "xf2270b2272",
+   "work_id": "w449",
+   "kind": "narration",
+   "text": "The submission with which the greater number surrender their natural likings for the acquired taste of what for the moment is called the World is a highly curious phenomenon, and, however destructive of originality, is the main safeguard of society and nurse of civility."
+  },
+  {
+   "id": "x9172f0cebd",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Perhaps the sentiments contained in the following pages, are not yet sufficiently fashionable to procure them general favor; a long habit of not thinking a thing wrong, gives it a superficial appearance of being right, and raises at first a formidable outcry in defense of custom."
+  },
+  {
+   "id": "xbba8da696c",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Society is produced by our wants, and government by our wickedness; the former promotes our happiness positively by uniting our affections, the latter negatively by restraining our vices. The one encourages intercourse, the other creates distinctions."
+  },
+  {
+   "id": "x02922af3e8",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "I know it is difficult to get over local or long standing prejudices, yet if we will suffer ourselves to examine the component parts of the English constitution, we shall find them to be the base remains of two ancient tyrannies, compounded with some new republican materials."
+  },
+  {
+   "id": "xfe76db5659",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "There is something exceedingly ridiculous in the composition of monarchy; it first excludes a man from the means of information, yet empowers him to act in cases where the highest judgment is required."
+  },
+  {
+   "id": "x4d695f5bfa",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Mankind being originally equals in the order of creation, the equality could only be destroyed by some subsequent circumstance; the distinctions of rich, and poor, may in a great measure be accounted for, and that without having recourse to the harsh ill sounding names of oppression and avarice."
+  },
+  {
+   "id": "xe533562d30",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Yet his electors could have no idea of giving hereditary right to his descendants, because such a perpetual exclusion of themselves was incompatible with the free and unrestrained principles they professed to live by."
+  },
+  {
+   "id": "x7cce0c6aa1",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "However, it is needless to spend much time in exposing the folly of hereditary right; if there are any so weak as to believe it, let them promiscuously worship the ass and lion, and welcome. I shall neither copy their humility, nor disturb their devotion."
+  },
+  {
+   "id": "xecaa2f56ad",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "If we inquire into the business of a king, we shall find that in some countries they have none; and after sauntering away their lives without pleasure to themselves or advantage to the nation, withdraw from the scene, and leave their successors to tread the same idle round."
+  },
+  {
+   "id": "x161910bd4e",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "But she has protected us, say some. That she has engrossed us is true, and defended the continent at our expence as well as her own is admitted, and she would have defended Turkey from the same motive, viz. the sake of trade and dominion."
+  },
+  {
+   "id": "xb08e2e24bf",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "This is not inflaming or exaggerating matters, but trying them by those feelings and affections which nature justifies, and without which, we should be incapable of discharging the social duties of life, or enjoying the felicities of it."
+  },
+  {
+   "id": "xf8de54524e",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Instead of going forward we shall go backward, or be perpetually quarrelling or ridiculously petitioning.--We are already greater than the king wishes us to be, and will he not hereafter endeavour to make us less? To bring the matter to one point."
+  },
+  {
+   "id": "xe4983d9b92",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "I make the sufferers case my own, and I protest, that were I driven from house and home, my property destroyed, and my circumstances ruined, that as man, sensible of injuries, I could never relish the doctrine of reconciliation, or consider myself bound thereby."
+  },
+  {
+   "id": "x08f1d24c4b",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Those men would deserve the gratitude of ages, who should discover a mode of government that contained the greatest sum of individual happiness, with the least national expense."
+  },
+  {
+   "id": "xf100efa07a",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "The social compact would dissolve, and justice be extirpated the earth, or have only a casual existence were we callous to the touches of affection. The robber, and the murderer, would often escape unpunished, did not the injuries which our tempers sustain, provoke us into justice."
+  },
+  {
+   "id": "xc2b884a775",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Debts we have none; and whatever we may contract on this account will serve as a glorious memento of our virtue. Can we but leave posterity with a settled form of government, an independant constitution of its own, the purchase at any price will be cheap."
+  },
+  {
+   "id": "x3b4959fa7c",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Whereas the Dutch, who make large profits by hiring out their ships of war to the Spaniards and Portuguese, are obliged to import most of the materials they use. We ought to view the building a fleet as an article of commerce, it being the natural manufactory of this country."
+  },
+  {
+   "id": "x4210199f43",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Were we all of one way of thinking, our religious dispositions would want matter for probation; and on this liberal principle, I look on the various denominations among us, to be like children of the same family, differing only, in what is called, their Christian names."
+  },
+  {
+   "id": "x45d02a0be6",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "And I put it as a question to those, who make a study of mankind, whether representation and election is not too great a power for one and the same body of men to possess? When we are planning for posterity, we ought to remember, that virtue is not hereditary."
+  },
+  {
+   "id": "xeaf5464b23",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Had the spirit of prophecy directed the birth of this production, it could not have brought it forth, at a more seasonable juncture, or a more necessary time. The bloody mindedness of the one, shew the necessity of pursuing the doctrine of the other."
+  },
+  {
+   "id": "x7edd090d1e",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "It is in reality a self-evident position: For no nation in a state of foreign dependance, limited in its commerce, and cramped and fettered in its legislative powers, can ever arrive at any material eminence."
+  },
+  {
+   "id": "xcc3c1491c5",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "Without law, without government, without any other mode of power than what is founded on, and granted by courtesy. Held together by an unexampled concurrence of sentiment, which is nevertheless subject to change, and which every secret enemy is endeavouring to dissolve."
+  },
+  {
+   "id": "xa246fad84a",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "To God, and not to man, are all men accountable on the score of religion. Wherefore, this epistle is not so properly addressed to you as a religious, but as a political body, dabbling in matters, which the professed Quietude of your Principles instruct you not to meddle with."
+  },
+  {
+   "id": "xcd770a9d91",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "We are endeavoring, and will steadily continue to endeavour, to separate and dissolve a connexion which hath already filled our land with blood; and which, while the name of it remains, will be the fatal cause of future mischiefs to both countries."
+  },
+  {
+   "id": "xd09de92454",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "What a slap of the face is here! the men, who in the very paragraph before, have quietly and passively resigned up the ordering, altering, and disposal of kings and governments, into the hands of God, are now, recalling their principles, and putting in for a share of the business."
+  },
+  {
+   "id": "x8995ead99e",
+   "work_id": "w450",
+   "kind": "narration",
+   "text": "And as this frequent interchange will establish a common interest with every part of the community, they will mutually and naturally support each other, and on this (not on the unmeaning name of king) depends the strength of government, and the happiness of the governed."
+  },
+  {
+   "id": "x7e5818e885",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "I do not mean by this declaration to condemn those who believe otherwise; they have the same right to their belief as I have to mine. But it is necessary to the happiness of man, that he be mentally faithful to himself."
+  },
+  {
+   "id": "xd7062f842e",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "There are also many who have been so enthusiastically enraptured by what they conceived to be the infinite love of God to man, in making a sacrifice of himself, that the vehemence of the idea has forbidden and deterred them from examining into the absurdity and profaneness of the story."
+  },
+  {
+   "id": "x4b6d79759e",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "The manner in which it is here used strips it of all religious meaning, and shews that a man might then be a prophet, or he might Prophesy, as he may now be a poet or a musician, without any regard to the morality or the immorality of his character."
+  },
+  {
+   "id": "x97d96fbbb8",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "The invention of a purgatory, and of the releasing of souls therefrom, by prayers, bought of the church with money; the selling of pardons, dispensations, and indulgences, are revenue laws, without bearing that name or carrying that appearance."
+  },
+  {
+   "id": "x8600e24c5f",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "The effect of this obscurity has been that of turning everything upside down, and representing it in reverse; and among the revolutions it has thus magically produced, it has made a revolution in Theology."
+  },
+  {
+   "id": "xcb9c0b6db1",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "It is only by contemplating what he calls the starry heavens, as the book and school of science, that he discovers any use in their being visible to him, or any advantage resulting from his immensity of vision."
+  },
+  {
+   "id": "x5a4ff0e5b4",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "The mythologists pretended to more revealed religion than the christians do. They had their oracles and their priests, who were supposed to receive and deliver the word of God verbally on almost all occasions."
+  },
+  {
+   "id": "x418c8a99af",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "It is an idea I have never lost sight of, that all our knowledge of science is derived from the revolutions (exhibited to our eye and from thence to our understanding) which those several planets or worlds of which our system is composed make in their circuit round the Sun."
+  },
+  {
+   "id": "xbec0d3a302",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "And, besides these, there are mechanical and optical deceptions. There is now an exhibition in Paris of ghosts or spectres, which, though it is not imposed upon the spectators as a fact, has an astonishing appearance."
+  },
+  {
+   "id": "xf4cb26dd1c",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "These reasons, among many others, are the want of an universal language; the mutability of language; the errors to which translations are subject, the possibility of totally suppressing such a word; the probability of altering it, or of fabricating the whole, and imposing it upon the world."
+  },
+  {
+   "id": "x74674915af",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "It is not the antiquity of a tale that is an evidence of its truth; on the contrary, it is a symptom of its being fabulous; for the more ancient any history pretends to be, the more it has the resemblance of a fable."
+  },
+  {
+   "id": "x2463d46ddf",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "After this detestable order, follows an account of the plunder taken, and the manner of dividing it; and here it is that the profaneings of priestly hypocrisy increases the catalogue of crimes."
+  },
+  {
+   "id": "xd4fd3a8d70",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "Like all other ancient histories, they appear to be a jumble of fable and of fact, and of probable and of improbable things, but which distance of time and place, and change of circumstances in the world, have rendered obsolete and uninteresting."
+  },
+  {
+   "id": "xddd45becf8",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "But though men, in later times, have believed all that the prophets have said unto them, it does appear that those prophets, or historians, disbelieved each other: they knew each other too well."
+  },
+  {
+   "id": "x65b08fdc27",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "And in this manner he proceeds through all the families; and in the 64th verse, he makes a total, and says, the whole congregation together was forty and two thousand three hundred and threescore."
+  },
+  {
+   "id": "x14b681de55",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "It is a highly wrought composition, between willing submission and involuntary discontent; and shows man, as he sometimes is, more disposed to be resigned than he is capable of being."
+  },
+  {
+   "id": "x5f8a428455",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "The errors are such as could not have been committed by any person sitting down to compose a work. Were I, or any other man, to write in such a disordered manner, no body would read what was written, and every body would suppose that the writer was in a state of insanity."
+  },
+  {
+   "id": "x34236929a2",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "They pretend to have dreamed dreams, and seen visions, because it was unsafe for them to speak facts or plain language. We ought, however, to suppose, that the persons to whom they wrote understood what they meant, and that it was not intended anybody else should."
+  },
+  {
+   "id": "xb44f470f4e",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "Obscenity in matters of faith, however wrapped up, is always a token of fable and imposture; for it is necessary to our serious belief in God, that we do not connect it with stories that run, as this does, into ludicrous interpretations."
+  },
+  {
+   "id": "xf83221e572",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "Can any man of serious reflection hazard his future happiness upon the belief of a story naturally impossible, repugnant to every idea of decency, and related by persons already detected of falsehood?"
+  },
+  {
+   "id": "x4f8203f2e4",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "Secondly, that the writers, whoever they were, have not acted in concerted imposition, but each writer separately and individually for himself, and without the knowledge of the other."
+  },
+  {
+   "id": "x250fd84934",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "But the interest of the church, with the assistance of the faggot, bore down the opposition, and at last suppressed all investigation. Miracles followed upon miracles, if we will believe them, and men were taught to say they believed whether they believed or not."
+  },
+  {
+   "id": "x98ec60e5a8",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "Credulity, however, is not a crime, but it becomes criminal by resisting conviction. It is strangling in the womb of the conscience the efforts it makes to ascertain truth. We should never force belief upon ourselves in any thing."
+  },
+  {
+   "id": "x5af9ce20cf",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "All the knowledge man has of science and of machinery, by the aid of which his existence is rendered comfortable upon earth, and without which he would be scarcely distinguishable in appearance and condition from a common animal, comes from the great machine and structure of the universe."
+  },
+  {
+   "id": "xadda5d38ee",
+   "work_id": "w451",
+   "kind": "narration",
+   "text": "Every part of science, whether connected with the geometry of the universe, with the systems of animal and vegetable life, or with the properties of inanimate matter, is a text as well for devotion as for philosophy—for gratitude, as for human improvement."
+  },
+  {
+   "id": "x789febd585",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "My own private condition very handsome, and esteemed rich, but indeed very poor; besides my goods of my house, and my office, which at present is somewhat certain."
+  },
+  {
+   "id": "xe41ce21304",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Which was a very brave sight to visit all the ships, and to be received with the respect and honour that I was on board them all; and much more to see the great joy that I brought to all men; not one through the whole fleet showing the least dislike of the business."
+  },
+  {
+   "id": "x1aca09d143",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "I left him, and went to walk in the inward park, but could not get in; one man was basted by the keeper, for carrying some people over on his back, through the water. Home, and at night had a chapter read; and I read prayers out of the Common Prayer Book, the first time that ever I read prayers in this house."
+  },
+  {
+   "id": "xff1c819aa2",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "To the Red Bull (where I had not been since plays come up again) up to the tireing room, where strange the confusion and disorder that there is among them in fitting themselves, especially here, where the clothes are very poore, and the actors but common fellows."
+  },
+  {
+   "id": "x16d25ccd94",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "I run to see what was become of him, and we found him crawled upon his knees, but could not rise; so we went down into the garden and dragged him to a bench, where he looked like a dead man, but could not stir; and, though he had broke nothing, yet his pain in his back was such as he could not endure."
+  },
+  {
+   "id": "x5b57127009",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "I find nothing in them that is pleasing; and I see they have learnt to kiss and look freely up and down already, and I do believe will soon forget the recluse practice of their own country. They complain much for lack of good water to drink."
+  },
+  {
+   "id": "x2f10b4e921",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Found all things well, there happening nothing since our going to my discontent in the least degree; which do also please me, that I cannot but bless God for my journey, observing a whole course of successe from the beginning to the end of it."
+  },
+  {
+   "id": "x718b58ead3",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Upon which it was worth observing how far they are come from taking the reprehensions of a bishop seriously, that they all laugh in the chapel when he reflected on their ill actions and courses. He did much press us to joy in these publick days of joy, and to hospitality."
+  },
+  {
+   "id": "xc130fdddda",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "But, however, to use all care in suppressing any tumults, &c.; assuring them that the restless spirits of his and their adversaries have great expectations of something to be done this summer."
+  },
+  {
+   "id": "xfd2a5859f4",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "And to the purpose he told me how the Bellamys (who had some of the northern counties assigned them for their debt for the petty warrant victnalling) have often complained to him that they cannot get it collected, for that nobody minds, or if they do, they won't pay it in."
+  },
+  {
+   "id": "x78661ab19f",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "He showed me a very excellent argument to prove, that our importing lesse than we export, do not impoverish the kingdom, according to the received opinion: which, though it be a paradox, and that I do not remember the argument, yet methought there was a great deal in what he said."
+  },
+  {
+   "id": "xf8b1537dbb",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "I could grudge him, for his knavery and dissimulation, though I do not envy much the having the same place myself. Talk also of great haste in the getting out another fleet, and building some ships; and now it is likely we have put one another's dalliance past a retreate."
+  },
+  {
+   "id": "x43ee8bf922",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "And there I received their constitution under all their hands presently; so that I am already confirmed their treasurer, and put into a condition of striking of tallys; and all without; one harsh word of dislike, but quite the contrary; which is a good fortune beyond all imagination."
+  },
+  {
+   "id": "x769c6bfe88",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Which do trouble and perplex me to the heart; and more at noon when we were to go through them, for then above a whole hundred of them followed us; some cursing, some swearing, and some praying to us."
+  },
+  {
+   "id": "x240a3ccd74",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Particularly he entertained me with discourse of an Infirmary, which he hath projected for the sick and wounded seamen against the next year; which I mightily approve of; and will endeavour to promote it, being a worthy thing, and of use, and will save money."
+  },
+  {
+   "id": "x1638e1efb0",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "And then in the business of fore-castles, which he did oppose, all the world sees now the use of them for shelter of men. He did talk very rationally to me, insomuch that I took more pleasure this night in hearing him discourse, than I ever did in my life in any thing that he said."
+  },
+  {
+   "id": "xe5cc06fb7d",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "But upon the whole matter, the business of the dancing of itself was not extraordinary pleasing. But the clothes and sight of the persons were indeed very pleasing, and worth my coming, being never likely to see more gallantry while I live, if I should come twenty times."
+  },
+  {
+   "id": "x84ac52bad6",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "He himself is the poet as well as the musician; which is very much, and did sing the whole from the words without any musique prickt, and played all along upon a harpsicon most admirably, and the composition most excellent."
+  },
+  {
+   "id": "xc351a2d92d",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "I was mightily troubled at this heat, and it will breed ill blood between them, I fear; but things are in that bad condition, that I do daily expect we shall all fly in one another's faces, when we shall be reduced every one to answer for himself."
+  },
+  {
+   "id": "x811bb6cc90",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "But they (which do show the low esteem they have of us) have the confidence to demand that we shall have a cessation on our parts, and yet they at liberty to take what they will; which is such an affront, as another cannot be devised greater."
+  },
+  {
+   "id": "xee260b170b",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Some opposition there was, the foreman pressing them to declare the cause of the fever, thinking thereby to obstruct it; but they did adhere to their verdict, and would give no reason: so all trouble is now over, and she safe in her estate."
+  },
+  {
+   "id": "x3e89e99a83",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Come thither, and find them as prodigious as any tales I ever heard of them, and worth going this journey to see. God knows what their use was: they are hard to tell, but yet may be told. Gave the shepherd-woman, for leading our horses, 4d."
+  },
+  {
+   "id": "x629b8deddc",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Having dined very well, 10s., me come before night to the Bath; where I presently stepped out with my landlord, and saw the baths with people in them. They are not so large as I expected, but yet pleasant; and the town most of stone, and clean, though the streets generally narrow."
+  },
+  {
+   "id": "x7a115908e2",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "This morning comes to me the coachmaker, and agreed with me for 53l. and to stand to the courtesy of what more I should give him upon the finishing of it. He is likely also to fit me with a coachman."
+  },
+  {
+   "id": "xd205a1f953",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Here we saw a prize fought between a soldier and a country-fellow, one Warrel, who promised the least in his looks, and performed the most of valour in his boldness and evenness of mind, and smiles in all he did, that ever I saw; and we were all both deceived and infinitely taken with him."
+  },
+  {
+   "id": "x276a9e2663",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Then came he in, and took a very civil leave of me, beyond my expectations, for I was afraid that he would have told me something of removing me from my office; but he did not, but that he would do me any service that lay in his power."
+  },
+  {
+   "id": "x663106f462",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "To the quarter-deck, at which the taylors and painters were at work, cutting out some pieces of yellow cloth in the fashion of a crown and C. R. and put it upon a fine sheet, and that into the flag instead of the State's arms, which after dinner was finished and set up."
+  },
+  {
+   "id": "x771f657cab",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "This morning come home my fine Camlett cloak, with gold Buttons, and a silk suit, which cost me much money, and I pray God to make me able to pay for it."
+  },
+  {
+   "id": "x701884f8c9",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Which I answering as one that knew nothing, he enquired no further of me. But I do perceive by it that there is something in it that is ready to come out that the world knows not of yet."
+  },
+  {
+   "id": "x15d3a24f9f",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "My uncle's corps in a coffin standing upon joynt-stooles in the chimney in the hall; but it begun to smell, and so I caused it to be set forth in the yard all night, and watched by my aunt."
+  },
+  {
+   "id": "xe33b192850",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "We staid about this business at the office till ten at night, and at last did send him with a constable to the Counter; and did give warrants for the seizing of a complice of his, one Blenkinsopp."
+  },
+  {
+   "id": "x47755f5a5b",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "At the office all the morning. Among other businesses, I did get a vote signed by all, concerning my issuing of warrants, which they did not smell the use I intend to make of it; but it is to plead for my clerks to have their right of giving out all the warrants."
+  },
+  {
+   "id": "x5e4a030edf",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "In which business we had many fine pretty discourses; and I did here see the great pleasure to be had in discoursing of publick matters with men that are particularly acquainted with this or that business."
+  },
+  {
+   "id": "xd544c10616",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "This being upon a private quarrel, they did it in good earnest; and I felt one of the swords, and found it to be very little, if at all blunter on the edge, than the common swords are. Strange to see what a deal of money is flung to them both upon the stage between every boute."
+  },
+  {
+   "id": "xb37a5219a5",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "And anon their Laws that they take out of the press are carried by several men, four or five several burthens in all, and they do relieve one another; and whether it is that every one desires to have the carrying of it, thus they carried it round about the room while such a service is singing."
+  },
+  {
+   "id": "xed9673a0f2",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "I think I did thoroughly appease him, till he thanked me for my desire and pains to satisfy him; and upon my desiring to be directed who I should of his servants advise with about this business, he told me nobody, but would be glad to hear from me himself."
+  },
+  {
+   "id": "xf4588f98d6",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "But, Lord! to see what work they will make us, and what trouble we shall have to inform men in a business they are to begin to know, when the greatest of our hurry is, is a thing to be lamented; and I fear the consequence will be bad to us."
+  },
+  {
+   "id": "x8b9ff5acb2",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "And God forgive me! though I admire them with all the duty possible, yet the more a man considers and observes them, the less he finds of difference between them and other men, though (blessed be God!) they are both princes of great nobleness and spirits."
+  },
+  {
+   "id": "x044e577995",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "A flag of truce is said, and confessed by my Lord, that he believes it was hung out; but while they did hang it out, they did shoot at us; so that it was not seen, or perhaps they would not cease upon sight of it, while they continued actually in action against us."
+  },
+  {
+   "id": "x4d666c7394",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "However, I did bring him to incline towards it, if he be pressed to take it. I do think it may be some repute to me to have my kinsman in Commission there, specially, if he behave himself to content in the country."
+  },
+  {
+   "id": "xb6d2202ede",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "There is, too, nothing but discontent among the officers; and all the old experienced men are slighted. He tells me to my question, (but as a great secret,) that the dividing of the fleet did proceed first from a proposition from the fleet, though agreed to hence."
+  },
+  {
+   "id": "xba34e891fe",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "I had taken my Journal during the fire and the disorders following in loose papers until this very day, and could not get time to enter them in my book till January 18, in the morning, having made my eyes sore by frequent attempts this winter to do it."
+  },
+  {
+   "id": "x2fff1db9ca",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "And I was in the refectoire, where every man his napkin, knife, cup of earth, and basin of the same; and a place for one to sit and read while the rest are at meals. And into the kitchen I went, where a good neck of mutton at the fire, and other victuals boiling."
+  },
+  {
+   "id": "x7e018c705a",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "His brother intending, it seems, to kill the coachman, who did not please him, this fellow stepped in and took away his sword; who thereupon took out his knife, which was of the fashion, with a falchion blade, and a little cross at the hilt like a dagger; and with that stabbed him."
+  },
+  {
+   "id": "xf42bf68f82",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "Their business with me was to consider how to assigne such of our commanders as will take assignements upon the Act for their wages; and the consideration thereof was referred to me to give them an answer the next sitting: which is a horrid poor thing; but they scruple at nothing of honour in the case."
+  },
+  {
+   "id": "xedb0542eb4",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "In short, he do bless himself that he is no more concerned in matters now; and the hopes he hath of being at liberty, when his accounts are over, to retire into the country. That he do give over the kingdom for wholly lost."
+  },
+  {
+   "id": "x0e29dfcfaa",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "All the evening pricking down some things and trying some conclusions upon my viall, in order to the inventing a better theory of musique than hath yet been abroad; and I think verily I shall do it."
+  },
+  {
+   "id": "x12a77adda3",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "His wife a good woman, and so sober and substantiall as I was never more pleased any where, Servant-maid, 2s. So thence took leave and he with us through the city; where in walking I find the city pay him great respect, and he the like to the meanest, which pleased me mightily."
+  },
+  {
+   "id": "x51384b62a6",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "So we walked together, and I took this occasion to invite him to dinner to my house, and he readily appointed Friday next; which I shall be glad to have over to his content, he having never yet eat a bit of my bread."
+  },
+  {
+   "id": "x7a0e5df080",
+   "work_id": "w452",
+   "kind": "narration",
+   "text": "But he do tell me that the leisure he hath yet had do not at all begin to be burden some to him, he knowing how to spend his time with content to himself; and that he hopes shortly to contract his expence, so as that he shall not be under any straits in that respect neither; and so seems to be in very good condition of content."
+  },
+  {
+   "id": "x2f1d5461ac",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "It happens that I have practically some connexion with schools for different classes of youth; and I receive many letters from parents respecting the education of their children."
+  },
+  {
+   "id": "x510bea5775",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "But we make the worst possible use if we allow them to usurp the place of true books: for, strictly speaking, they are not books at all, but merely letters or newspapers in good print. Our friend’s letter may be delightful, or necessary, to-day: whether worth keeping or not, is to be considered."
+  },
+  {
+   "id": "x63809b1838",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "And this is so strongly felt, so conclusively admitted, by educated persons, that a false accent or a mistaken syllable is enough, in the parliament of any civilized nation, to assign to a man a certain degree of inferior standing for ever."
+  },
+  {
+   "id": "x988c862e89",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "Not so: its very audacity and pithiness are intended to make us look close at the phrase and remember it. Those two monosyllables express the precisely accurate contraries of right character, in the two great offices of the Church—those of bishop and pastor."
+  },
+  {
+   "id": "xe83c2bb6e9",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "The first thing, therefore, that a bishop has to do is at least to put himself in a position in which, at any moment, he can obtain the history, from childhood, of every living soul in his diocese, and of its present state."
+  },
+  {
+   "id": "x9e517f4335",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "No sentence of any great writer is intelligible to them. It is simply and sternly impossible for the English public, at this moment, to understand any thoughtful writing,—so incapable of thought has it become in its insanity of avarice."
+  },
+  {
+   "id": "xed1c8db219",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "The deceased had had no bedclothes. For four months he had had nothing but bread to eat. There was not a particle of fat in the body. There was no disease, but, if there had been medical attendance, he might have survived the syncope or fainting."
+  },
+  {
+   "id": "x556061eae7",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "They, and their courts, and their armies are, if one could see clearly, only a large species of marsh mosquito, with bayonet proboscis and melodious, band-mastered trumpeting, in the summer air; the twilight being, perhaps, sometimes fairer, but hardly more wholesome, for its glittering mists of midge companies."
+  },
+  {
+   "id": "x2fd54c8685",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "I want you to feel, with me, that whatever advantages we possess in the present day in the diffusion of education and of literature, can only be rightly used by any of us when we have apprehended clearly what education is to lead to, and literature to teach."
+  },
+  {
+   "id": "x1778d67d61",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "In Winter’s Tale, and in Cymbeline, the happiness and existence of two princely households, lost through long years, and imperilled to the death by the folly and obstinacy of the husbands, are redeemed at last by the queenly patience and wisdom of the wives."
+  },
+  {
+   "id": "xcbf645117b",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "Of any disciplined, or consistent character, earnest in a purpose wisely conceived, or dealing with forms of hostile evil, definitely challenged and resolutely subdued, there is no trace in his conceptions of young men."
+  },
+  {
+   "id": "x056cb317c3",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "The man’s power is active, progressive, defensive. He is eminently the doer, the creator, the discoverer, the defender. His intellect is for speculation and invention; his energy for adventure, for war, and for conquest, wherever war is just, wherever conquest necessary."
+  },
+  {
+   "id": "x7e8e75af2f",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "The first of our duties to her—no thoughtful persons now doubt this,—is to secure for her such physical training and exercise as may confirm her health, and perfect her beauty; the highest refinement of that beauty being unattainable without splendour of activity and of delicate strength."
+  },
+  {
+   "id": "x77e1ba92cb",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "But, chiefly of all, she is to be taught to extend the limits of her sympathy with respect to that history which is being for ever determined as the moments pass in which she draws her peaceful breath; and to the contemporary calamity, which, were it but rightly mourned by her, would recur no more hereafter."
+  },
+  {
+   "id": "x4d8f3de496",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "Without, however, venturing here on any attempt at decision how much novel reading should be allowed, let me at least clearly assert this,—that whether novels, or poetry, or history be read, they should be chosen, not for their freedom from evil, but for their possession of good."
+  },
+  {
+   "id": "xf364592c21",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "And do not think your daughters can be trained to the truth of their own human beauty, while the pleasant places, which God made at once for their schoolroom and their playground, lie desolate and defiled."
+  },
+  {
+   "id": "xaa8a8b7c18",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "What the man is at his own gate, defending it, if need be, against insult and spoil, that also, not in a less, but in a more devoted measure, he is to be at the gate of his country, leaving his home, if need be, even to the spoiler, to do his more incumbent work there."
+  },
+  {
+   "id": "xc2687c9769",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "Pardon me, not a whit—I mean what I say in calm English, spoken in resolute truth. You have heard it said—(and I believe there is more than fancy even in that saying, but let it pass for a fanciful one)—that flowers only flourish rightly in the garden of some one who loves them."
+  },
+  {
+   "id": "xc459c3a555",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "That was the first mystery of life to me. But, while my best energy was given to the study of painting, I had put collateral effort, more prudent if less enthusiastic, into that of architecture; and in this I could not complain of meeting with no sympathy."
+  },
+  {
+   "id": "x45fee58bbf",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "Because it has disappointed them, they think its nature is of disappointment always, or at best, of pleasure that can be grasped by imagination only; that the cloud of it has no strength nor fire within; but is a painted cloud only, to be delighted in, yet despised."
+  },
+  {
+   "id": "xcfaafaa9ec",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "They were men of intellectual war, unable, through darkness of controversy, or stress of personal grief, to discern where their own ambition modified their utterances of the moral law; or their own agony mingled with their anger at its violation."
+  },
+  {
+   "id": "x1cf321b5f9",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "These kings—these councillors—these statesmen and builders of kingdoms—these capitalists and men of business, who weigh the earth, and the dust of it, in a balance. They know the world, surely; and what is the mystery of life to us, is none to them."
+  },
+  {
+   "id": "xb3233d40eb",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "For, indeed, the arts, as regards teachableness, differ from the sciences also in this, that their power is founded not merely on facts which can be communicated, but on dispositions which require to be created. Art is neither to be achieved by effort of thinking, nor explained by accuracy of speaking."
+  },
+  {
+   "id": "xe759f56a77",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "Constructive and progressive creatures, that we are, with ruling brains, and forming hands, capable of fellowship, and thirsting for fame, can we not contend, in comfort, with the insects of the forest, or, in achievement, with the worm of the sea?"
+  },
+  {
+   "id": "x05aef624c1",
+   "work_id": "w453",
+   "kind": "narration",
+   "text": "Competitive examination will then, and not till then, be wholesome, because it will be daily, and calm, and in practice; and on these familiar arts, and minute, but certain and serviceable knowledges, will be surely edified and sustained the greater arts and splendid theoretical sciences."
+  },
+  {
+   "id": "x8c877f68aa",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "Their second object was to show that the acquisition of wealth was finally possible only under certain moral conditions of society, of which quite the first was a belief in the existence and even, for practical purposes, in the attainability of honesty."
+  },
+  {
+   "id": "x67fdcefe04",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "Lastly,--that for the old and destitute, comfort and home should be provided; which provision, when misfortune had been by the working of such a system sifted from guilt, would be honourable instead of disgraceful to the receiver."
+  },
+  {
+   "id": "xeb3ab6e380",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "It might be shown, on that supposition, that it would be advantageous to roll the students up into pellets, flatten them into cakes, or stretch them into cables; and that when these results were effected, the re-insertion of the skeleton would be attended with various inconveniences to their constitution."
+  },
+  {
+   "id": "xcf9da52abe",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "This is the politico-economical view of the case, according to the doctors of that science; who assert that by this procedure the greatest average of work will be obtained from the servant, and therefore, the greatest benefit to the community, and through the community, by reversion, to the servant himself."
+  },
+  {
+   "id": "x40b38fee3a",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "Passing from these simple examples to the more complicated relations existing between a manufacturer and his workmen, we are met first by certain curious difficulties, resulting, apparently, from a harder and colder state of moral elements."
+  },
+  {
+   "id": "x89be22fad7",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "This equality of wages, then, being the first object towards which we have to discover the directest available road; the second is, as above stated, that of maintaining constant numbers of workmen in employment, whatever may be the accidental demand for the article they produce."
+  },
+  {
+   "id": "xc7c099da2c",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "His work may be very necessary to the community; but the motive of it is understood to be wholly personal. The merchant's first object in all his dealings must be (the public believe) to get as much for himself, and leave as little to his neighbour (or customer) as possible."
+  },
+  {
+   "id": "xf2e8d05f62",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "Again: in his office as governor of the men employed by him, the merchant or manufacturer is invested with a distinctly paternal authority and responsibility."
+  },
+  {
+   "id": "x2d28f9df5e",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "Men nearly always speak and write as if riches were absolute, and it were possible, by following certain scientific precepts, for everybody to be rich. Whereas riches are a power like that of electricity, acting only through inequalities or negations of itself."
+  },
+  {
+   "id": "x38dca689ca",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "For the eternal and inevitable law in this matter is, that the beneficialness of the inequality depends, first, on the methods by which it was accomplished, and, secondly, on the purposes to which it is applied."
+  },
+  {
+   "id": "x270a977d14",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "If this carrier or messenger always brings to each estate, from the other, what is chiefly wanted, at the right time, the operations of the two farmers will go on prosperously, and the largest possible result in produce, or wealth, will be attained by the little community."
+  },
+  {
+   "id": "x82836629a4",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "So also, the power of our wealth seems limited as respects the comfort of the servants, no less than their quietude. The persons in the kitchen appear to be ill-dressed, squalid, half-starved. One cannot help imagining that the riches of the establishment must be of a very theoretical and documentary character."
+  },
+  {
+   "id": "x083f9ba10f",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "The course neither of clouds nor rivers can be forbidden by human will. But the disposition and administration of them can be altered by human forethought. Whether the stream shall be a curse or a blessing, depends upon man's labour, and administrating intelligence."
+  },
+  {
+   "id": "xb79967aaa3",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "We have to examine, then, in the subject before us, what are the laws of justice respecting payment of labour--no small part, these, of the foundations of all jurisprudence."
+  },
+  {
+   "id": "xd85d679b9f",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "But the secondary operation of justice is not less important. The insufficient payment of the group of men working for one, places each under a maximum of difficulty in rising above his position. The tendency of the system is to check advancement."
+  },
+  {
+   "id": "x3e62d1e7e3",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "So also unnecessary taxation oppresses them, through destruction of capital, but the destiny of the poor depends primarily always on this one question of dueness of wages."
+  },
+  {
+   "id": "x0ab875c116",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "He deserves honour among economists by inadvertently disclaiming the principles which he states, and tacitly introducing the moral considerations with which he declares his science has no connection."
+  },
+  {
+   "id": "xccbb7bb89e",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "Now, the economical usefulness of a thing depends not merely on its own nature, but on the number of people who can and will use it. A horse is useless, and therefore unsaleable, if no one can ride,--a sword if no one can strike, and meat, if no one can eat."
+  },
+  {
+   "id": "x65bd90d009",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "It were to be wished that our well-educated merchants recalled to mind always this much of their Latin schooling,--that the nominative of valorem (a word already sufficiently familiar to them) is valor; a word which, therefore, ought to be familiar to them."
+  },
+  {
+   "id": "xeb90c8c5f1",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "I may, however, anticipate future conclusions so far as to state that in a community regulated only by laws of demand and supply, but protected from open violence, the persons who become rich are, generally speaking, industrious, resolute, proud, covetous, prompt, methodical, sensible, unimaginative, insensitive, and ignorant."
+  },
+  {
+   "id": "x0b074ccff1",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "Do away with these, and catallactic advantage becomes impossible. So far, therefore as the science of exchange relates to the advantage of one of the exchanging persons only, it is founded on the ignorance or incapacity of the opposite person."
+  },
+  {
+   "id": "xf580f21301",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "And if, through want of sufficient botanical science, we have planted an upas-tree instead of an apple, the exchange value will be a negative quantity; still less proportionate to the labour expended."
+  },
+  {
+   "id": "xd5de8f3ba3",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "Neither does it anywise concern him whether, when the velvet is made, we consume it by walking on it, or wearing it, so long as our consumption of it is wholly selfish."
+  },
+  {
+   "id": "x1d58739d88",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "In all the ranges of human thought I know none so melancholy as the speculations of political economists on the population question. It is proposed to better the condition of the labourer by giving him higher wages."
+  },
+  {
+   "id": "xe093e29fc3",
+   "work_id": "w454",
+   "kind": "narration",
+   "text": "That chapter and the preceding one differ from the common writing of political economists in admitting some value in the aspect of nature, and expressing regret at the probability of the destruction of natural scenery. But we may spare our anxieties, on this head."
+  },
+  {
+   "id": "x93fe395ccc",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "He was usually appointed to the honorable office of turnspit, when there was anything to roast, which was not often, for, to do the brothers justice, they were hardly less sparing upon themselves than upon other people."
+  },
+  {
+   "id": "xcfec71bdd4",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "To do the little gentleman justice, he WAS wet. His feather hung down between his legs like a beaten puppy's tail, dripping like an umbrella, and from the ends of his mustaches the water was running into his waistcoat pockets and out again like a mill stream."
+  },
+  {
+   "id": "x11eb764cf5",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "Round he went to the door and opened it; and as the little gentleman walked in, there came a gust of wind through the house that made the old chimneys totter."
+  },
+  {
+   "id": "xcc62035539",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "Then the old gentleman walked into the kitchen and sat himself down on the hob, with the top of his cap accommodated up the chimney, for it was a great deal too high for the roof."
+  },
+  {
+   "id": "xff9dc4cbdf",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "Just as he had cut a large slice out of the mutton there came a tremendous rap at the door. The old gentleman jumped off the hob as if it had suddenly become inconveniently warm."
+  },
+  {
+   "id": "x3a9a7a342e",
+   "work_id": "w455",
+   "kind": "dialogue",
+   "text": "\"I'm a poor old man, sir,\" the little gentleman began very modestly, \"and I saw your fire through the window and begged shelter for a quarter of an hour.\""
+  },
+  {
+   "id": "x73e83e102a",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "But he had no sooner touched the old gentleman's collar than away he went after the rolling-pin, spinning round and round till he fell into the corner on the top of it."
+  },
+  {
+   "id": "xdb1ca0a464",
+   "work_id": "w455",
+   "kind": "dialogue",
+   "text": "\"Oh! and you were cutting it hot, I suppose, and going to catch all the gravy. It'll be long before I promise you such a thing again. Leave the room, sir; and have the kindness to wait in the coal cellar till I call you.\""
+  },
+  {
+   "id": "x9cc3e29f76",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "The room was full of water, and by a misty moonbeam, which found its way through a hole in the shutter, they could see in the midst of it an enormous foam globe, spinning round and bobbing up and down like a cork, on which, as on a most luxurious cushion, reclined the little old gentleman, cap and all."
+  },
+  {
+   "id": "x3fdcab9dee",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "What had once been the richest soil in the kingdom became a shifting heap of red sand, and the brothers, unable longer to contend with the adverse skies, abandoned their valueless patrimony in despair, to seek some means of gaining a livelihood among the cities and people of the plains."
+  },
+  {
+   "id": "x624ee378f9",
+   "work_id": "w455",
+   "kind": "dialogue",
+   "text": "He looked again into all the corners and cupboards, and then began turning round and round as fast as he could, in the middle of the room, thinking there was somebody behind him, when the same voice struck again on his ear. It was singing now, very merrily, \"Lala-lira-la\"--no words, only a soft, running, effervescent melody, something like that of a kettle on the boil."
+  },
+  {
+   "id": "x77211a7c07",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "The features of the face, however, were by no means finished with the same delicacy; they were rather coarse, slightly inclining to coppery in complexion, and indicative, in expression, of a very pertinacious and intractable disposition in their small proprietor."
+  },
+  {
+   "id": "xfd85b5d037",
+   "work_id": "w455",
+   "kind": "dialogue",
+   "text": "\"No,\" said the dwarf, conclusively, \"no, it wouldn't.\" And with that the dwarf pulled his cap hard over his brows and took two turns, of three feet long, up and down the room, lifting his legs up very high and setting them down very hard."
+  },
+  {
+   "id": "xa52fa7a910",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "In the morning, however, the steadiness with which he adhered to his story obtained him some degree of credence; the immediate consequence of which was that the two brothers, after wrangling a long time on the knotty question, which of them should try his fortune first, drew their swords and began fighting."
+  },
+  {
+   "id": "xcbbf53518d",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "Myriads of deceitful shadows and lurid lights played and floated about and through the pale blue pinnacles, dazzling and confusing the sight of the traveler, while his ears grew dull and his head giddy with the constant gush and roar of the concealed waters."
+  },
+  {
+   "id": "x14d5b0f7cb",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "He had been compelled to abandon his basket of food, which became a perilous incumbrance on the glacier, and had now no means of refreshing himself but by breaking off and eating some of the pieces of ice."
+  },
+  {
+   "id": "x3c54263774",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "Like his brother he was much surprised at the sight of the glacier and had great difficulty in crossing it, even after leaving his basket behind him. The day was cloudless but not bright; there was a heavy purple haze hanging over the sky, and the hills looked lowering and gloomy."
+  },
+  {
+   "id": "xc1a853a977",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "If the glacier had occasioned a great deal of fatigue in his brothers, it was twenty times worse for him, who was neither so strong nor so practiced on the mountains. He had several very bad falls, lost his basket and bread, and was very much frightened at the strange noises under the ice."
+  },
+  {
+   "id": "x215145b8a1",
+   "work_id": "w455",
+   "kind": "dialogue",
+   "text": "\"Why didn't you come before,\" continued the dwarf, \"instead of sending me those rascally brothers of yours, for me to have the trouble of turning into stones? Very hard stones they make, too.\""
+  },
+  {
+   "id": "x26d430966c",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "As he spoke the figure of the dwarf became indistinct. The playing colors of his robe formed themselves into a prismatic mist of dewy light; he stood for an instant veiled with them as with the belt of a broad rainbow."
+  },
+  {
+   "id": "x069bdc25f6",
+   "work_id": "w455",
+   "kind": "narration",
+   "text": "Young flowers opened suddenly along the riversides, as stars leap out when twilight is deepening, and thickets of myrtle and tendrils of vine cast lengthening shadows over the valley as they grew."
+  },
+  {
+   "id": "xe7b06de25d",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "Had a dominating character imposed itself upon a hostile environment? Or was the nineteenth century, after all, not so hostile? Was there something in it, scientific and progressive as it was, which went out to welcome the representative of ancient tradition and uncompromising faith?"
+  },
+  {
+   "id": "xcb8bc4c7eb",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "What was curious was that this task had been reserved, in so marked a manner, for them. Some of the divines of the seventeenth century had, perhaps, been vouchsafed glimpses of the truth; but they were glimpses and nothing more."
+  },
+  {
+   "id": "xd8ad429c0d",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "But, at last he began to see that terrible monarch glowering at him wherever he turned his eyes. First he tried to exorcise the spectre with the rolling periods of the Caroline divines; but it only strutted the more truculently."
+  },
+  {
+   "id": "x6ccdb4ddc8",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "In a moment of ambition, he had applied for the Readership of Lincoln's Inn, but, owing chiefly to the hostile influence of the Record, the appointment had gone elsewhere."
+  },
+  {
+   "id": "x33e830bb37",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "He spent several months there, and his Diary during the whole of that period is concerned entirely with detailed descriptions of churches, ceremonies, and relics, and with minute accounts of conversations with priests and nuns."
+  },
+  {
+   "id": "x2a8c4f96f6",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "He devoted much time and attention to the ceremonial details of his princely office. His knowledge of rubric and ritual, and of the symbolical significations of vestments, has rarely been equalled, and he took a profound delight in the ordering and the performance of elaborate processions."
+  },
+  {
+   "id": "x19b4ebd7f3",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "Whatever else he was, he was not unscrupulous. Rather, his scruples deepened with his desires; and he could satisfy his most exorbitant ambitions in a profundity of self-abasement."
+  },
+  {
+   "id": "x4f8d3c858b",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "Yet it was observed that the modern world proceeded as before. Something more drastic appeared to be necessary--some bold and striking measure which should concentrate the forces of the faithful, and confound their enemies."
+  },
+  {
+   "id": "x1c79405d5a",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "They would not actually deny that, as a matter of fact, it was so concentrated; but to declare that it was, to make the belief that it was an article of faith--what could be more--it was their favourite expression--more inopportune?"
+  },
+  {
+   "id": "x47cddc28bb",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "The ambiguities of his social position, and his desire to maintain intact the peculiar eminence of his office, combined to hold him aloof from the ordinary gatherings of society, though on the rare occasions of his appearance among fashionable and exalted persons, he carried all before him."
+  },
+  {
+   "id": "x6b11937614",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "As his years increased, his activities, if that were possible, increased too. Meetings, missions, lectures, sermons, articles, interviews, letters--such things came upon him in redoubled multitudes, and were dispatched with an unrelenting zeal."
+  },
+  {
+   "id": "xb9e8654259",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "The allurements of the world she had brushed aside with disdain and loathing; she had resisted the subtler temptation which, in her weariness, had sometimes come upon her, of devoting her baffled energies to art or literature; the last ordeal appeared in the shape of a desirable young man."
+  },
+  {
+   "id": "x8fae258989",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "Then she would fill pages with recommendations and suggestions, with criticisms of the minutest details of organisation, with elaborate calculations of contingencies, with exhaustive analyses and statistical statements piled up in breathless eagerness one on the top of the other."
+  },
+  {
+   "id": "x6208675795",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "She had a host of admirers and friends; and--to say nothing of her personal qualities--her knowledge, her tenacity, her tact--she possessed, too, one advantage which then, far more even than now, carried an immense weight--she belonged to the highest circle of society."
+  },
+  {
+   "id": "x1465337313",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "Soon after her arrival she examined the plans, and found that they reproduced all the worst faults of an out-of-date and mischievous system of hospital construction. She therefore urged that the matter should be reconsidered, and in the meantime the building stopped."
+  },
+  {
+   "id": "x6258d98576",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "Once, it is true, he had actually ventured to take a holiday; but he was recalled, and he did not repeat the experiment. He was wanted downstairs. There he sat, transacting business answering correspondence, interviewing callers, and exchanging innumerable notes with the unseen power above."
+  },
+  {
+   "id": "x87469568e6",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "But how was he to achieve his end? Was he to improve the character of his pupils by gradually spreading around them an atmosphere of cultivation and intelligence? By bringing them into close and friendly contact with civilised men, and even, perhaps, with civilised women?"
+  },
+  {
+   "id": "xbe1b6ca69e",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "He held decided opinions upon a large number of topics; and he enunciated them--based as they were almost invariably upon general principles--in pamphlets, in prefaces, and in magazine articles, with an impressive self-confidence. He was, as he constantly declared, a Liberal."
+  },
+  {
+   "id": "x17de7747b6",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "The circumstances of that tragic history, so famous, so bitterly debated, so often and so controversially described, remain full of suggestion for the curious examiner of the past. There emerges from those obscure, unhappy records an interest, not merely political and historical, but human and dramatic."
+  },
+  {
+   "id": "x893765e8c5",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "He was no simple quietist. He was an English gentleman, an officer, a man of energy and action, a lover of danger and the audacities that defeat danger; a passionate creature, flowing over with the self-assertiveness of independent judgment and the arbitrary temper of command."
+  },
+  {
+   "id": "xfeeb8e59f0",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "For the next three years he struggled with enormous difficulties--with the confused and horrible country, the appalling climate, the maddening insects and the loathsome diseases, the indifference of subordinates and superiors, the savagery of the slave-traders, and the hatred of the inhabitants."
+  },
+  {
+   "id": "x15ee491ac9",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "Nevertheless, the English themselves were slow to recognise this fact: their Government had intervened unwillingly; the occupation of the country was a merely temporary measure; their army was to be withdrawn as soon as a tolerable administration had been set up."
+  },
+  {
+   "id": "x27d2a5621c",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "With unceasing energy he devoted himself to the strengthening of his defences and the organisation of his resources--to the digging of earthworks, the manufacture of ammunition, the collection and the distribution of food."
+  },
+  {
+   "id": "xea76cc519e",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "With an unerring persistency he examined, he excused, he explained, his share in the complicated events which had led to his present situation. He rebutted the charges of imaginary enemies; he laid bare the ineptitude and the faithlessness of the English Government."
+  },
+  {
+   "id": "xc1de39dc54",
+   "work_id": "w456",
+   "kind": "narration",
+   "text": "There is no doubt--in view of the opposition which the relieving force actually met with--that his decision was a wise one; but unfortunately, he had miscalculated some of the essential elements in the situation."
+  },
+  {
+   "id": "x227d391ba5",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "Hideously ugly, with a distorted eye, he was bad-tempered and vindictive in private, a violent reactionary in politics, and was subsequently suspected of murdering his valet and of having carried on an amorous intrigue of an extremely scandalous kind."
+  },
+  {
+   "id": "xc97d82b4e7",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "She was certainly fortunate in her contented disposition; for she was fated, all through her life, to have much to put up with. Her second marriage, with its dubious prospects, seemed at first to be chiefly a source of difficulties and discomforts."
+  },
+  {
+   "id": "xf13b87aff0",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "The words were something more than a conventional protestation, something more than the expression of a superimposed desire; they were, in their limitation and their intensity, their egotism and their humility, an instinctive summary of the dominating qualities of a life."
+  },
+  {
+   "id": "xc10a36f99d",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "She had no notion of how to deal with him--could not understand him in the least. Occupied with her own position, her own responsibilities, her duty, and her daughter, she had no attention to spare for the peppery susceptibilities of a foolish, disreputable old man."
+  },
+  {
+   "id": "x3ef7c99f66",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "The satisfaction of his essential being lay in obscurity, in invisibility--in passing, unobserved, through a hidden entrance, into the very central chamber of power, and in sitting there, quietly, pulling the subtle strings that set the wheels of the whole world in motion."
+  },
+  {
+   "id": "x2ba1c2d7b0",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "Her absolute and unconcealed adoration was very natural; what innocent young creature could have resisted, in any circumstances, the charm and the devotion of such a man? But, in her situation, there was a special influence which gave a peculiar glow to all she felt."
+  },
+  {
+   "id": "x19225e3d67",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "And privileged observers were not without their fears. The strange mixture of ingenuous light-heartedness and fixed determination, of frankness and reticence, of childishness and pride, seemed to augur a future that was perplexed and full of dangers."
+  },
+  {
+   "id": "x9a6d3fa666",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "For a moment the child of a new age looked back, and wavered towards the eighteenth century. It was the most critical moment of her career. Had those influences lasted, the development of her character, the history of her life, would have been completely changed."
+  },
+  {
+   "id": "x47ba811942",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "But great exertion was repugnant to him; he seemed to be too willing to spare himself, and his good resolutions too often came to nothing. It was particularly unfortunate that he took not the slightest interest in politics, and never read a newspaper."
+  },
+  {
+   "id": "x9bc959c10c",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "It was only natural that in so peculiar a situation, in which the elements of power, passion, and pride were so strangely apportioned, there should have been occasionally something more than mere irritation--a struggle of angry wills."
+  },
+  {
+   "id": "x227fb00674",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "Having recovered from this slight shock, she found the country charming. She was feted everywhere, crowds of the surrounding royalties swooped down to welcome her, and the prettiest groups of peasant children, dressed in their best clothes, presented her with bunches of flowers."
+  },
+  {
+   "id": "xfa2cb3d6ac",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "There had been exhibitions before in the world, but this should surpass them all. It should contain specimens of what every country could produce in raw materials, in machinery and mechanical inventions, in manufactures, and in the applied and plastic arts."
+  },
+  {
+   "id": "xacd509c32d",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "His immense popularity was the result partly of his diplomatic successes, partly of his extraordinary personal affability, but chiefly of the genuine intensity with which he responded to the feelings and supported the interests of his countrymen."
+  },
+  {
+   "id": "x048a659568",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "Nothing could be more antipathetic to him than a mind so strangely lacking in patience, in reflection, in principle, and in the habits of ratiocination. For to him it was intolerable to think in a hurry, to jump to slapdash decisions, to act on instincts that could not be explained."
+  },
+  {
+   "id": "x82daf16646",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "The fact that this person was the Sovereign's husband, while it explained his influence and even made it inevitable, by no means diminished its strange and momentous import. An ambiguous, prepotent figure had come to disturb the ancient, subtle, and jealously guarded balance of the English Constitution."
+  },
+  {
+   "id": "xcd936ead66",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "The enrolment of a foreign legion, the establishment of a depot for troops at Malta, the institution of periodical reports and tabulated returns as to the condition of the army at Sebastopol--such were the contrivances and the achievements of his indefatigable brain."
+  },
+  {
+   "id": "xfc49df92b6",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "Some extraordinary, some sublime success? Possibly, it was a mixture of both. To dominate and to be understood! To conquer, by the same triumphant influence, the submission and the appreciation of men--that would be worth while indeed!"
+  },
+  {
+   "id": "xf88ec81d3a",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "On his return, it was clear that the fatigue and exposure to which he had been subjected had seriously affected his health. He was attacked by rheumatism, his sleeplessness continued, and he complained that he felt thoroughly unwell."
+  },
+  {
+   "id": "xe959721096",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "In the circumstances, and under such supervision, to have done anything else would have required talents considerably more distinguished than any that those gentlemen possessed. But that was not all."
+  },
+  {
+   "id": "x4845b4a88c",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "Upwards of eighty men sat down. Beef and mutton, plum pudding and cheese were supplied in abundance, and each man who desired it had three pints of beer, gingerbeer and lemonade being provided for the teetotalers, who formed a very considerable proportion..."
+  },
+  {
+   "id": "x3bf2328396",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "The Spenserian allusion was very pleasant--the elegant evocations of Gloriana; but there was more in it than that: there was the suggestion of a diminutive creature, endowed with magical--and mythical--properties, and a portentousness almost ridiculously out of keeping with the rest of her make-up."
+  },
+  {
+   "id": "xf20dd259c8",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "And, indeed, he was so impressed with this graceful illusion, that, having a banquet, where there were many stars and ribbons, he could not resist the temptation, by placing some snowdrops on his heart, of showing that, he, too, was decorated by a gracious Sovereign."
+  },
+  {
+   "id": "x3285830174",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "Her egotism proclaimed its rights. Her age increased still further the surrounding deference; and her force of character, emerging at length in all its plenitude, imposed absolutely upon its environment by the conscious effort of an imperious will."
+  },
+  {
+   "id": "x54f1919de6",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "Such was the irresistible potency of her personality, that anything but the most implicit obedience to her wishes was felt to be impossible; but sometimes somebody was unpunctual; and unpunctuality was one of the most heinous of sins."
+  },
+  {
+   "id": "xb8d4fea9c0",
+   "work_id": "w457",
+   "kind": "narration",
+   "text": "Her truthfulness, her single-mindedness, the vividness of her emotions and her unrestrained expression of them, were the varied forms which this central characteristic assumed. It was her sincerity which gave her at once her impressiveness, her charm, and her absurdity."
   }
  ]
 };
