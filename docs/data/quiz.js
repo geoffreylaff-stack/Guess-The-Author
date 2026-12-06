@@ -48367,10 +48367,10 @@ window.QUIZ_DATA = {
    "text": "In the forsaken road a man was walking swiftly. But in spite of his hurry, at every step he set down his feet with infinite care for the night was windless and the heavy silence intensified each sound; even the breaking of a twig could be plainly heard."
   },
   {
-   "id": "x4c05af755f",
+   "id": "x0ab834ccf0",
    "work_id": "w280",
    "kind": "narration",
-   "text": "He was a big, black man with pale brown eyes in which there was an odd mixture of fear and amazement. The light showed streaks of gray soil on his heavy, sweating face and great hands, and on his torn clothes. In his woolly hair clung bits of dried leaves and dead grass."
+   "text": "He was a big, black man with pale brown eyes in which there was an odd mixture of fear and amazement. The light showed streaks of gray soil on his heavy, sweating face and great hands, and on his torn clothes."
   },
   {
    "id": "x7a7c8d95db",
@@ -48413,12 +48413,6 @@ window.QUIZ_DATA = {
    "work_id": "w280",
    "kind": "narration",
    "text": "His thoughts were bitter and they ran through his mind like panic. He knew that it had come to pass as it said somewhere in the Bible about the wicked. The Lord had stretched out his hand and smitten him. He was paralyzed."
-  },
-  {
-   "id": "x03cdddb736",
-   "work_id": "w280",
-   "kind": "narration",
-   "text": "With the sound of the door closing on the departing men, power to move came back to the man in the bedroom. He pushed his dirt-caked feet out from the covers and rose up, but crouched down again. He wasn’t cold now, but hot all over and burning."
   },
   {
    "id": "x6a09f1e8a0",
