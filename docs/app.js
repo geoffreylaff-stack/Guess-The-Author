@@ -270,11 +270,17 @@
   // A tab left open keeps running the version it loaded. Before each new round, compare
   // this page's version (stamped into index.html by build/stamp_version.py) with the live
   // version.json. If the site has changed, load the new page and start the round there.
+  // If the server still sends the old page (its caches can lag behind for a few minutes),
+  // try again at a later round start: up to UPDATE_ATTEMPTS loads in all, waiting at
+  // least 1, 2, 4 and then 8 minutes between them, which spans GitHub Pages' 10-minute
+  // cache lifetime. Reloads happen only when the player starts a round, never mid-round.
   const versionMeta = document.querySelector('meta[name="site-version"]');
   const PAGE_VERSION = versionMeta ? versionMeta.content : "";
-  const RELOADED_FOR_KEY = "gta-reloaded-for";  // the version last reloaded for (stops loops)
+  const UPDATE_KEY = "gta-update";  // {version, attempts, last}: update loads tried in this tab
   const AUTOSTART_KEY = "gta-autostart";
   const VERSION_TIMEOUT_MS = 3000;
+  const UPDATE_ATTEMPTS = 5;
+  const RETRY_BASE_MS = 60 * 1000;
 
   function sessionGet(key) {
     try { return sessionStorage.getItem(key); } catch { return null; }
@@ -284,6 +290,27 @@
   }
   function sessionRemove(key) {
     try { sessionStorage.removeItem(key); } catch { /* storage unavailable */ }
+  }
+
+  function readUpdate() {
+    try {
+      const u = JSON.parse(sessionGet(UPDATE_KEY) || "null");
+      return u && typeof u.version === "string" && Number.isFinite(u.attempts) && Number.isFinite(u.last) ? u : null;
+    } catch { return null; }
+  }
+
+  // Whether to load the page again for version `live`, and if so record the attempt.
+  // Without storage the attempt cannot be recorded, so the tab plays on (no reload loop).
+  function claimUpdateAttempt(live) {
+    const u = readUpdate();
+    const same = u && u.version === live;
+    const attempts = same ? u.attempts : 0;
+    if (attempts >= UPDATE_ATTEMPTS) return false;
+    const wait = attempts === 0 ? 0 : RETRY_BASE_MS * 2 ** (attempts - 1);
+    const elapsed = same ? Date.now() - u.last : Infinity;
+    if (elapsed >= 0 && elapsed < wait) return false;  // too soon (a clock set back counts as long enough)
+    return sessionSet(UPDATE_KEY, JSON.stringify({ version: live, attempts: attempts + 1, last: Date.now() }))
+      && sessionSet(AUTOSTART_KEY, "1");
   }
 
   // The live version, or null if it cannot be had quickly (offline, opened from disk, slow).
@@ -306,12 +333,10 @@
     checking = true;
     liveVersion().then((live) => {
       checking = false;
-      // Reload at most once for a given version, and only if that can be recorded: if the
-      // new page has not reached the server's cache yet, play on rather than reload again.
-      if (live && live !== PAGE_VERSION && sessionGet(RELOADED_FOR_KEY) !== live
-          && sessionSet(RELOADED_FOR_KEY, live) && sessionSet(AUTOSTART_KEY, "1")) {
-        // A new address makes the browser fetch the page afresh rather than reuse a saved copy.
-        location.replace(`${location.pathname}?v=${encodeURIComponent(live)}`);
+      if (live && live !== PAGE_VERSION && claimUpdateAttempt(live)) {
+        // A new address each time makes the browser and the server's caches fetch the page
+        // afresh, rather than hand back a saved copy (including one saved by a failed try).
+        location.replace(`${location.pathname}?v=${encodeURIComponent(live)}&t=${Date.now()}`);
         return;
       }
       startRound();
@@ -319,6 +344,9 @@
   }
 
   // After an update reload: tidy the address and start the round the player asked for.
+  // If this page is the version that was sought, the update is done.
+  const pending = readUpdate();
+  if (pending && pending.version === PAGE_VERSION) sessionRemove(UPDATE_KEY);
   if (/[?&]v=/.test(location.search) && window.history && history.replaceState) {
     history.replaceState(null, "", location.pathname + location.hash);
   }
