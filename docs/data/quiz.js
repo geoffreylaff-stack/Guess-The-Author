@@ -6055,10 +6055,10 @@ window.QUIZ_DATA = {
    "text": "But though my submission and approbation could transfer me from hence, to the most beautiful apartment he is possessed of; yet I would grant neither, as something whispers me that it would be giving a sanction to adultery."
   },
   {
-   "id": "xbf59da581e",
+   "id": "x45481ae701",
    "work_id": "w7",
    "kind": "dialogue",
-   "text": "Not to leave me one!’—‘Alas! my husband,’ said my wife, ‘you seem to want comfort even more than I. Our distresses are great; but I could bear this and more, if I saw you but easy. They may take away my children and all the world, if they leave me but you.’"
+   "text": "‘And are you sure of all this,’ cried my wife, ‘are you sure that nothing ill has befallen my boy?’—‘Nothing indeed, madam,’ returned my son, ‘you shall see the letter, which will give you the highest pleasure; and if any thing can procure you comfort, I am sure that will.’"
   },
   {
    "id": "x385f7444f1",
@@ -7225,10 +7225,10 @@ window.QUIZ_DATA = {
    "text": "She was audaciously prejudiced in my favour, and quite unable to understand why I should have any misgivings, or be low-spirited about it. ‘The young lady might think herself well off,’ she observed, ‘to have such a beau. And as to her Pa,’ she said, ‘what did the gentleman expect, for gracious sake!’"
   },
   {
-   "id": "x6bd0578b1b",
+   "id": "xdb9d4d7432",
    "work_id": "w15",
    "kind": "narration",
-   "text": "I have already some acquaintance with the law--as a defendant on civil process--and I shall immediately apply myself to the Commentaries of one of the most eminent and remarkable of our English jurists. I believe it is unnecessary to add that I allude to Mr. justice Blackstone.’"
+   "text": "A display of indifference to all the actions and passions of mankind was not supposed to be such a distinguished quality at that time, I think, as I have observed it to be considered since. I have known it very fashionable indeed."
   },
   {
    "id": "xac2d92ec2d",
@@ -7249,10 +7249,10 @@ window.QUIZ_DATA = {
    "text": "He is perfectly good-humoured respecting his failure, and reminds me that he always did consider himself slow. He has occasional employment on the same newspaper, in getting up the facts of dry subjects, to be written about and embellished by more fertile minds."
   },
   {
-   "id": "xd0450ac295",
+   "id": "x7b3529d6ed",
    "work_id": "w15",
    "kind": "narration",
-   "text": "The kindnesses you have secretly done for his advancement, and then disclosed to me, for my surprise and pleasure, have been, you will believe, but aggravations of the unhappiness and burden of my secret.’"
+   "text": "I pondered on those words, even while I was studiously attending to what followed, as if they had some particular interest, or some strange application that I could not divine."
   },
   {
    "id": "x27aa0d851d",
@@ -7267,10 +7267,10 @@ window.QUIZ_DATA = {
    "text": "He saw everything he related. It passed before him, as he spoke, so vividly, that, in the intensity of his earnestness, he presented what he described to me, with greater distinctness than I can express."
   },
   {
-   "id": "x5a25cba262",
+   "id": "xde9c0e9bb8",
    "work_id": "w15",
    "kind": "narration",
-   "text": "I will not say, at present, might he aspire to be Governor, or anything of that sort; but would there be a reasonable opening for his talents to develop themselves--that would be amply sufficient--and find their own expansion?’"
+   "text": "My younger children are instructed to observe, as closely as circumstances will permit, the habits of the pigs and poultry maintained in the poorer parts of this city: a pursuit from which they have, on two occasions, been brought home, within an inch of being run over."
   },
   {
    "id": "x052c59e37c",
@@ -7957,10 +7957,10 @@ window.QUIZ_DATA = {
    "text": "When I came to the seventh verse she interrupted me, and, with needless apologies for such a liberty, desired me to read it very slowly, that she might take it all in, and dwell on every word; hoping I would excuse her, as she was but a “simple body.”"
   },
   {
-   "id": "xeb27555964",
+   "id": "x0564f1fc5e",
    "work_id": "w20",
    "kind": "narration",
-   "text": "The more happiness we bestow, the more we shall receive, even here; and the greater will be our reward in heaven when we rest from our labours.’ I believe, Miss, them is his very words, for I’ve thought ’em ower many a time."
+   "text": "So next Sunday morning, afore service, I just looked into the vestry, an’ began a-talking to th’ Rector again. I hardly could fashion to take such a liberty, but I thought when my soul was at stake I shouldn’t stick at a trifle."
   },
   {
    "id": "xea712a3549",
@@ -9397,10 +9397,10 @@ window.QUIZ_DATA = {
    "text": "If this be so, I presumed he was christened Obadiah, for that is his name, in commemoration of the conflict in which his ancestor so distinguished himself. All my researches on the subject have, however, failed in enabling me to fix the date on which the family changed its religion."
   },
   {
-   "id": "x4e69f103a8",
+   "id": "xdc7ac3c27e",
    "work_id": "w30",
    "kind": "dialogue",
-   "text": "We are all too fond of our own voices, and a preacher is encouraged in the vanity of making his heard by the privilege of a compelled audience. His sermon is the pleasant morsel of his life, his delicious moment of self-exaltation. 'I have preached nine sermons this week, four the week before."
+   "text": "Whereon was heard from the burly chancellor an ejaculation sounding somewhat like 'Pooh, pooh, pooh!' but it might have been that the worthy man was but blowing out the heavy breath from his windpipe."
   },
   {
    "id": "x18f86b5c79",
@@ -9451,10 +9451,10 @@ window.QUIZ_DATA = {
    "text": "What! Was he to feel within him the possession of no ordinary talents; was he to know himself to be courageous, firm, and, in matters where his conscience did not interfere, unscrupulous; and yet be contented to be the working factotum of a woman-prelate?"
   },
   {
-   "id": "x3eb0db3fea",
+   "id": "x5865d69993",
    "work_id": "w30",
    "kind": "dialogue",
-   "text": "She looked at him full in the face, not angrily, nor yet with a smile, but with an intense and overpowering gaze; and then holding up her forefinger, and slightly shaking her head she said:- 'Whatever you do, my friend, do not mingle love and business."
+   "text": "As she repeated that word 'insisted', she thought of the bishop in his night-cap, and with compressed lips slightly shook her head. Oh! my aspiring pastors, divines to whose ears nolo episcopari are the sweetest of words, which of you would be a bishop on such terms as these?"
   },
   {
    "id": "x6d0b02165e",
@@ -11017,10 +11017,10 @@ window.QUIZ_DATA = {
    "text": "Her daughter was in the room, too—an uncommonly fine girl she is, too; she was looking red about the eyes and her lips trembled as I spoke to her. That didn’t escape my notice. I began to smell a rat."
   },
   {
-   "id": "xc7ed078557",
+   "id": "x0a1a089859",
    "work_id": "w41",
    "kind": "narration",
-   "text": "On one occasion he actually seized her in his arms and embraced her—an outrage which caused his own secretary to reproach him for his unmanly conduct.’"
+   "text": "He was coarse in his habits and brutish in his ways. The very night of his arrival he became very much the worse for drink, and, indeed, after twelve o’clock in the day he could hardly ever be said to be sober. His manners towards the maid-servants were disgustingly free and familiar."
   },
   {
    "id": "x757dd720bc",
@@ -11969,12 +11969,6 @@ window.QUIZ_DATA = {
    "work_id": "w47",
    "kind": "narration",
    "text": "The darkness deepened. I was not even sure whether he had given me the right bundle. I rather suspect he wanted me to take care of another batch of his papers which, after his death, I saw the manager examining under the lamp."
-  },
-  {
-   "id": "xdcc2ce29aa",
-   "work_id": "w47",
-   "kind": "narration",
-   "text": "You know what vast plans he had. I knew of them, too—I could not perhaps understand—but others knew of them. Something must remain. His words, at least, have not died.’"
   },
   {
    "id": "xa7669a8c7f",
@@ -15673,10 +15667,10 @@ window.QUIZ_DATA = {
    "text": "She was provoked at his having written the apology. She answered in as light and bantering a spirit as she fancied it deserved, and said she would be glad to have him look in upon her at work whenever he felt the inclination and his business gave him the opportunity."
   },
   {
-   "id": "x0641d73206",
+   "id": "x0724645291",
    "work_id": "w72",
    "kind": "dialogue",
-   "text": "Here is a distinguished statesman with presidential possibilities; I shall proceed to fall in love with him.’ Or, ‘I shall set my heart upon this musician, whose fame is on every tongue?’ Or, ‘This financier, who controls the world’s money markets?’"
+   "text": "Does she say to herself: ‘Go to! Here is a distinguished statesman with presidential possibilities; I shall proceed to fall in love with him.’ Or, ‘I shall set my heart upon this musician, whose fame is on every tongue?’ Or, ‘This financier, who controls the world’s money markets?’"
   },
   {
    "id": "x7da7a6b188",
@@ -19291,10 +19285,10 @@ window.QUIZ_DATA = {
    "text": "The Times? Certainly not. I only read The Morning Post. All that one should know about modern life is where the Duchesses are; anything else is quite demoralising."
   },
   {
-   "id": "x8cf1e329dc",
+   "id": "x2db1fc588f",
    "work_id": "w97",
    "kind": "speech",
-   "text": "Unblemished career . . . Well-known integrity of character . . . Represents what is best in English public life . . . Noble contrast to the lax morality so common among foreign politicians.’"
+   "text": "Why, he denounced it roundly, and the whole system of modern political finance. This speech is the turning-point in his career, as The Times points out. You should read this article, sir."
   },
   {
    "id": "xedfe5a8fc9",
@@ -21067,10 +21061,10 @@ window.QUIZ_DATA = {
    "text": "This insinuation threw me into such a flutter, that she could not but observe my disorder; and, presuming upon the discovery, insisted upon my making her the confidante of my passion."
   },
   {
-   "id": "xedeafbd514",
+   "id": "xaee3d83f40",
    "work_id": "w112",
    "kind": "dialogue",
-   "text": "‘No (cried he) God forbid that I should call myself innocent, while my conscience is burthened with sin.’ ‘What then, you did commit this robbery?’ resumed his master. ‘No, sure (said he) blessed be the Lord, I’m free of that guilt.’"
+   "text": "The Templar affirmed, that the poor fellow was non compos; and exhorted the justice to discharge him as a lunatic.--‘You know very well (added he) that the robbery in question was not committed by the prisoner.’"
   },
   {
    "id": "x73130ec868",
@@ -21121,10 +21115,10 @@ window.QUIZ_DATA = {
    "text": "None of the company directly dissented from my opinion; but from the objections that were hinted, I could plainly perceive that the majority were persuaded there was something more extraordinary in the case."
   },
   {
-   "id": "xe9eecab43c",
+   "id": "xbad20a89ab",
    "work_id": "w112",
    "kind": "dialogue",
-   "text": "Will any sensible man affirm, that the national advantages of opulence are to be sought on these terms?’ ‘No, sure; but I am one of those who think, that, by proper regulations, commerce may produce every national benefit, without the allay of such concomitant evils.’"
+   "text": "‘No, sure; but I am one of those who think, that, by proper regulations, commerce may produce every national benefit, without the allay of such concomitant evils.’"
   },
   {
    "id": "x81c4994465",
@@ -21631,12 +21625,6 @@ window.QUIZ_DATA = {
    "text": "‘I shaved the day before yesterday,’ said he, ‘my dear, and that’s not what I’m thinking of now; but anything to oblige you, and to have peace and quietness, my dear’--and presently I had a glimpse of him at the cracked glass over the chimney-piece, standing up shaving himself to please my lady."
   },
   {
-   "id": "xf896d41d9e",
-   "work_id": "w116",
-   "kind": "narration",
-   "text": "That was the only unkind thing I can charge him with; for if he had not locked me up, I should never have had a serious thought of running away as I did.’"
-  },
-  {
    "id": "x9aca2c363e",
    "work_id": "w116",
    "kind": "narration",
@@ -21659,12 +21647,6 @@ window.QUIZ_DATA = {
    "work_id": "w116",
    "kind": "narration",
    "text": "So he lays him still, though well nigh stifled, and I made all haste to tell the secret of the joke, whispering to one and t’other, and there was a great surprise, but not so great as we had laid out it would."
-  },
-  {
-   "id": "x4f6909c2a0",
-   "work_id": "w116",
-   "kind": "narration",
-   "text": "His honour,’ says I, raising my voice, at which his honour wakens of his own accord, and calls to me from the room to know who it was I was speaking to."
   },
   {
    "id": "x4d33bd364f",
@@ -21949,10 +21931,10 @@ window.QUIZ_DATA = {
    "text": "As everybody was talking just then of the Centennial Exhibition at Philadelphia, I conceived the brilliant idea of crossing the Atlantic, in the hope that I might find valuable literary material at the Exhibition--or Exposition, as they called it--and elsewhere."
   },
   {
-   "id": "xe6ac4fafc2",
+   "id": "x68f9a03573",
    "work_id": "w118",
    "kind": "dialogue",
-   "text": "You remember his saying, “It is surprising how little literature people have.” His dictionary, I believe, defines the word as “learning, skill in letters”--nothing else.’"
+   "text": "‘I came here an hour ago,’ he continued, ‘with the hope of meeting an acquaintance who generally goes from this station at a certain time. I have missed him, and in doing so I missed what I had thought my one chance of a breakfast. When one has neither dined nor supped on the previous day, breakfast becomes a meal of some importance.’"
   },
   {
    "id": "x7b7413b932",
@@ -22363,10 +22345,10 @@ window.QUIZ_DATA = {
    "text": "It was, I believe, certain, however, that he did use that drug in startling quantities. It was, indeed, sometimes a topic of complaint with him that his neuralgia imposed this sad necessity upon him."
   },
   {
-   "id": "xf4ff732c3f",
+   "id": "xfbbaf35873",
    "work_id": "w121",
-   "kind": "dialogue",
-   "text": "You have no idea what those fellows can swallow. Read the \"Opium Eater.\" I knew two cases in which the quantity exceeded De Quincy's. Aha! it's new to you?' and he laughed quietly at my simplicity."
+   "kind": "narration",
+   "text": "But I could not make up my mind to reveal it; nor yet to erase the inscription, which was my alternative thought. Indeed I am a wavering, irresolute creature as ever lived, in my ordinary mood. High excitement or passion only can inspire me with decision."
   },
   {
    "id": "x643f0c59b9",
@@ -26593,12 +26575,6 @@ window.QUIZ_DATA = {
    "text": "His act was rather that of a harmless lunatic than an enemy. We were not so new to the country as not to know that the solitary life of many a plainsman had a tendency to develop eccentricities of conduct and character not always easily distinguishable from mental aberration."
   },
   {
-   "id": "xe5caa6c260",
-   "work_id": "w149",
-   "kind": "narration",
-   "text": "I have live without religion, and I am not acquaint with that of you. Pardon, senores, if I shock you, but for me the time is come to beat the game of the Apache.’"
-  },
-  {
    "id": "xd1cdcc3ae0",
    "work_id": "w150",
    "kind": "narration",
@@ -26977,10 +26953,10 @@ window.QUIZ_DATA = {
    "text": "He always thought everything of her, and last time he come home, knowing nothing of her change, he brought her a beautiful coral pin from a port he'd touched at somewheres up the Mediterranean."
   },
   {
-   "id": "x72241d34fd",
+   "id": "xf1a9f412f0",
    "work_id": "w152",
    "kind": "dialogue",
-   "text": "I have committed the unpardonable sin; you don't understand,' says she humbly. 'I was in great wrath and trouble, and my thoughts was so wicked towards God that I can't expect ever to be forgiven. I have come to know what it is to have patience, but I have lost my hope."
+   "text": "I believe she'd made a garden once, when she was stopping there with her father, and some things must have seeded in. It looked as if she might have gone over to the other side of the island. 'Twas neat and pretty all about the house, and a lovely day in July."
   },
   {
    "id": "xb083329108",
@@ -30313,10 +30289,10 @@ window.QUIZ_DATA = {
    "text": "So, my dear, you will find, from these acknowledgements, that you must justify me to those laws of friendship, which require undisguised frankness of heart; although you justification of me in that particular, will perhaps be at the expense of my prudence."
   },
   {
-   "id": "xe04cc00305",
+   "id": "x00269009fd",
    "work_id": "w177",
    "kind": "dialogue",
-   "text": "But she will not explain herself. 'Suppose this pretty business ends in murder! she says. I may rue my opposition as long as I live, for aught she knows. Parents will not be baffled out of their children by imprudent gentlemen; nor is it fit they should."
+   "text": "His reverence!--his unworthiness!--'Tis so apparent, that even he himself sees it, as well as every body else. Hence his offers to purchase me! Hence it is, that settlements are to make up for acknowledged want of merit!"
   },
   {
    "id": "x803309cc96",
@@ -30403,10 +30379,10 @@ window.QUIZ_DATA = {
    "text": "She submitted therefore to the penalty she had incurred. If they had any fault, it was only that they would not inform themselves of such circumstances, which would alleviate a little her misdeed; and that supposing her a more guilty creature than she was, they punished her without a hearing."
   },
   {
-   "id": "x07269c17bf",
+   "id": "x0916c1de6c",
    "work_id": "w177",
    "kind": "dialogue",
-   "text": "I, not needing their reproaches to be stung to the heart with my own reflections, and with the rage of disappointment; and as sincerely as any of them admiring her-- 'What the devil,' cried I, 'is all this for? Is it not enough to be despised and rejected?"
+   "text": "But 'tis strange to me, that thou wert ignorant of their beauty, and noble simplicity, till now. Their antiquity always made me reverence them: And how was it possible that thou couldest not, for that reason, if for no other, give them a perusal?"
   },
   {
    "id": "xdf25184bd4",
@@ -30421,10 +30397,10 @@ window.QUIZ_DATA = {
    "text": "I assured her of the most particular attention to this and to all her commands; and that in a manner so agreeable to her, that she invoked a blessing upon me for my goodness, as she called it, to a desolate creature who suffered under the worst of orphanage; those were her words."
   },
   {
-   "id": "x2bbd6a3097",
+   "id": "x13142fdc08",
    "work_id": "w177",
    "kind": "dialogue",
-   "text": "He tells her, 'That the Thursday before he had procured a general meeting of her principal relations, at her father's; though not without difficulty, her haughty brother opposing it, and, when met, rendering all his endeavours to reconcile them to her ineffectual."
+   "text": "I hope, my good friend, that the lady will not 'die': I shall be much 'grieved,' if she doth; and the more because of mine 'unhappy misrepresentation': so will 'you' for the 'same cause'; so will her 'parents' and 'friends.' They are very 'rich' and 'very worthy' gentlefolks."
   },
   {
    "id": "xb6ad6eeca8",
@@ -31033,10 +31009,10 @@ window.QUIZ_DATA = {
    "text": "Ask half the men you are acquainted with why they married, and their answer, if they speak truth, will be: \"Because I met Miss such-a-one at such a place, and we were continually together.\""
   },
   {
-   "id": "x5149a541cc",
+   "id": "x75aa92ad48",
    "work_id": "w182",
    "kind": "narration",
-   "text": "She was safe from the witty raillery, the sly innuendo, the insolent mimicry; but she was kept at a cold, impassable distance, by ceremony--'So far shalt thou go, and no farther' was expressed in every look, in every word, and in a thousand different ways."
+   "text": "So I, that am under no natural obligations to it by birth or otherwise, have just stood by through life, and asked myself, before I would volunteer being bound to it, what could this same family honour do for a man in this world?"
   },
   {
    "id": "x800a1d3f01",
@@ -31081,10 +31057,10 @@ window.QUIZ_DATA = {
    "text": "Scarcely had he uttered these words, and scarcely was the informer out of sight, when across the same bog, and over the ditch, came another man, a half kind of gentleman, with a red silk handkerchief about his neck, and a silver-handled whip in his hand."
   },
   {
-   "id": "xec4439c9a6",
+   "id": "x43ee7624ee",
    "work_id": "w182",
    "kind": "dialogue",
-   "text": "These words uttered with difficulty, he hurried out of the house, and into his carriage. 'Go back to them,' said he to the postillion; 'go back and ask whether, if I should stay a day or two longer in this country, they would let me return at night and lodge with them."
+   "text": "Her face flushed, and, looking much fatigued, she loosened the strings of her bonnet and cloak--'Then, I'm tired;' but, recollecting herself, she rose, and curtsied to the gentleman."
   },
   {
    "id": "xc5f9454c83",
@@ -31123,10 +31099,10 @@ window.QUIZ_DATA = {
    "text": "He rather too studiously avoided speaking of himself; and this fear of egotism diminished the peculiar interest he might have inspired: it disappointed curiosity, and deprived those with whom he conversed of many entertaining and instructive anecdotes."
   },
   {
-   "id": "xd0a46759a3",
+   "id": "x1ad6f77137",
    "work_id": "w182",
-   "kind": "dialogue",
-   "text": "His body was sent over to me in a lead coffin; and I saw it and I was asked--and I answered, \"in the family vault.\" But the shock is over,' said he; 'and, gentlemen, if the business of your visit relates to that subject, I trust I am now sufficiently composed to attend to you."
+   "kind": "narration",
+   "text": "Indeed, I ought to be prepared; for I had reason, for years, to expect the stroke; and yet, when it came, it seemed sudden!--it stunned me--put an end to all my worldly prospects--left me childless, without a single descendant or relation near enough to be dear to me!"
   },
   {
    "id": "x1d8a99af5b",
@@ -32065,10 +32041,10 @@ window.QUIZ_DATA = {
    "text": "Thirdly, why had he lost her? With the aid of a hotel-keeper, however, who spoke a little English, he overcame their scruples. They promised to act, and in the evening they brought her to him in a covered wagon, together with a bill for expenses. The meeting was not a tender one."
   },
   {
-   "id": "xa8a02e8bed",
+   "id": "x95fac5aefe",
    "work_id": "w189",
    "kind": "dialogue",
-   "text": "The air at the top of the hill will do it good, and it will suddenly come right again. Going downhill it will start reflecting what a nuisance it has been. This will lead to remorse, and finally to despair. It will say to itself: 'I'm not fit to be a brake."
+   "text": "This will lead to remorse, and finally to despair. It will say to itself: 'I'm not fit to be a brake. I don't help these fellows; I only hinder them. I'm a curse, that's what I am;' and, without a word of warning, it will 'chuck' the whole business."
   },
   {
    "id": "x6e18f46b66",
@@ -32317,10 +32293,10 @@ window.QUIZ_DATA = {
    "text": "Her will, or faith, must have failed her at the crucial instant, and the lower law of matter had its horrible revenge. There is the whole story, gentlemen, very sad and, as you think, very presumptuous and wicked, but certainly not criminal or in any way connected with me."
   },
   {
-   "id": "xf909db9e80",
+   "id": "x2f982acc1f",
    "work_id": "w190",
    "kind": "narration",
-   "text": "I cannot resist saying that few finer sights can have been seen in history than the last stand of this extraordinary regiment; wounded officers picking up the rifles of dead soldiers, and the general himself facing us on horseback bareheaded and with a broken sword.’"
+   "text": "Rightly or wrongly, he thought the final collapse was close, and resolved on suicide. Yet ordinary suicide would blazon the very idea he dreaded. As the campaign approached the clouds came thicker on his brain; and at last in a mad moment he sacrificed his public duty to his private."
   },
   {
    "id": "xade2ec2f64",
@@ -33601,10 +33577,10 @@ window.QUIZ_DATA = {
    "text": "She never tried to improve herself till since she knew him: and he is so considerate too; so respectful; so thoughtful and kind; so manly and honourable; and has such a tender friendship for her; such a brotherly, fatherly solicitude."
   },
   {
-   "id": "xa41a805354",
+   "id": "xb085ae9fd4",
    "work_id": "w199",
    "kind": "dialogue",
-   "text": "But, ladies,’ he added, starting up with animation, ‘I must improve this fine weather to ask you to show me the view of the sea from this little hill beyond your house, it is evidently so fine;—I trust I am not intruding too far on your morning?’"
+   "text": "‘He is, madam; but there could be no manner of danger with a person so admirably instructed as your daughter. If you please to see him, madam, I will call with him some time.’"
   },
   {
    "id": "x80bd0c1ec3",
@@ -36589,10 +36565,10 @@ window.QUIZ_DATA = {
    "text": "It came to pass on a certain Sunday morning, when the men and women were gathered before him, that he mounted his pulpit: and he said when the time for the sermon came, ‘In place that I should speak to you, I will read you a history.’"
   },
   {
-   "id": "xe7402aa3ed",
+   "id": "xedb9295cc5",
    "work_id": "w219",
    "kind": "narration",
-   "text": "Better that ten thousand of us should lie dead and defeated on one battlefield, fighting for some great cause, and my own sons among them, than that those twelve poor boys should have fallen at Doornkop, fighting to fill up the pockets of those already oe’r-heavy with gold.’"
+   "text": "We who had hoped to stand first in the Anglo-Saxon sisterhood for justice and freedom, are not even fit to stand last. Do I not know only too bitterly how weak is my voice; and that that which I can do is as nothing: but shall I remain silent?"
   },
   {
    "id": "x9d38a73a52",
@@ -36607,10 +36583,10 @@ window.QUIZ_DATA = {
    "text": "And, as they slept, at that hour when night is darkest, one stirred. Far off to the eastward, through his half-closed eyelids, he saw, as it were, one faint line, thin as a hair’s width, that edged the hill tops. And he whispered in the darkness to his fellows: ‘The dawn is coming.’"
   },
   {
-   "id": "xe465cd046c",
+   "id": "x6c9fd06df6",
    "work_id": "w219",
    "kind": "narration",
-   "text": "Has he not been a year in the country and he has not a share in a single company? Can anything he says be worth hearing? If he were a man of any sense he would have made five thousand pounds at least.’ And they will not listen to me."
+   "text": "And he flew from one to the other and flapped his wings in their faces till the beasts were blinded, and each believed it was his fellow who attacked him. And they fell to, and fought; they gored one another’s sides till the field was red with blood and the ground shook beneath them."
   },
   {
    "id": "xda425d2221",
@@ -42555,10 +42531,10 @@ window.QUIZ_DATA = {
    "poem": "Februarie"
   },
   {
-   "id": "x16c717432a",
+   "id": "x35d296298c",
    "work_id": "w261",
    "kind": "verse",
-   "text": "Thy waste bigness but cumbers the ground,\nAnd dirks the beauty of my blossoms round:\nThe mouldy moss, which thee accloyeth,\nMy cinnamon smell too much annoyeth:\nWherefore soon I rede thee hence remove,\nLest thou the price of my displeasure prove.'",
+   "text": "Nor for fruit nor for shadow serves thy stock;\nSeest how fresh my flowers be spread,\nDyed in lily white and crimson red,\nWith leaves engrained in lusty green;\nColours meet to clothe a maiden queen?",
    "poem": "Februarie"
   },
   {
@@ -45624,12 +45600,6 @@ window.QUIZ_DATA = {
    "text": "His strong heart sunk and sickened with excess\nOf love. He reared his shuddering limbs and quelled\nHis gasping breath, and spread his arms to meet\nHer panting bosom:...she drew back a while,\nThen, yielding to the irresistible joy,\nWith frantic gesture and short breathless cry\nFolded his frame in her dissolving arms."
   },
   {
-   "id": "xdc21a3d72b",
-   "work_id": "w281",
-   "kind": "verse",
-   "text": "And what am I that I should linger here,\nWith voice far sweeter than thy dying notes,\nSpirit more vast than thine, frame more attuned\nTo beauty, wasting these surpassing powers\nIn the deaf air, to the blind earth, and heaven\nThat echoes not my thoughts?' A gloomy smile\nOf desperate hope wrinkled his quivering lips."
-  },
-  {
    "id": "x25d3dd9854",
    "work_id": "w281",
    "kind": "verse",
@@ -45648,10 +45618,10 @@ window.QUIZ_DATA = {
    "text": "The noonday sun\nNow shone upon the forest, one vast mass\nOf mingling shade, whose brown magnificence\nA narrow vale embosoms. There, huge caves,\nScooped in the dark base of their aery rocks,\nMocking its moans, respond and roar for ever."
   },
   {
-   "id": "xd2fde0698a",
+   "id": "x5e3f287c26",
    "work_id": "w281",
    "kind": "verse",
-   "text": "And measureless ocean may declare as soon\nWhat oozy cavern or what wandering cloud\nContains thy waters, as the universe\nTell where these living thoughts reside, when stretched\nUpon thy flowers my bloodless limbs shall waste\nI' the passing wind!'"
+   "text": "Whose source is inaccessibly profound,\nWhither do thy mysterious waters tend?\nThou imagest my life. Thy darksome stillness,\nThy dazzling waves, thy loud and hollow gulfs,\nThy searchless fountain, and invisible course\nHave each their type in me; and the wide sky."
   },
   {
    "id": "x3c9e59a42a",
@@ -45744,16 +45714,10 @@ window.QUIZ_DATA = {
    "text": "Out of her secret paradise she sped,\nThrough camps and cities rough with stone and steel\nAnd human hearts, which, to her aery tread\nYielding not, wounded the invisible\nPalms of her tender feet where'er they fell.\nAnd barbèd tongues, and thoughts more sharp than they,\nRent the soft form they never could repel,\nWhose sacred blood, like the young tears of May,\nPaved with eternal flowers that undeserving way."
   },
   {
-   "id": "xf7f6ac49fa",
+   "id": "x3be06d94da",
    "work_id": "w282",
    "kind": "verse",
-   "text": "'O gentle child, beautiful as thou wert,\nWhy didst thou leave the trodden paths of men\nToo soon, and with weak hands though mighty heart\nDare the unpastured dragon in his den?\nDefenceless as thou wert, oh where was then\nWisdom the mirrored shield, or scorn the spear?--\nOr, hadst thou waited the full cycle when\nThy spirit should have filled its crescent sphere,\nThe monsters of life's waste had fled from thee like deer."
-  },
-  {
-   "id": "x9d3e2ab52c",
-   "work_id": "w282",
-   "kind": "verse",
-   "text": "'The herded wolves bold only to pursue,\nThe obscene ravens clamorous o'er the dead,\nThe vultures to the conqueror's banner true,\nWho feed where desolation first has fed,\nAnd whose wings rain contagion,--how they fled,\nWhen like Apollo, from his golden bow,\nThe Pythian of the age one arrow sped,\nAnd smiled!--The spoilers tempt no second blow,\nThey fawn on the proud feet that spurn them lying low."
+   "text": "'The sun comes forth, and many reptiles spawn:\nHe sets, and each ephemeral insect then\nIs gathered into death without a dawn,\nAnd the immortal stars awake again.\nSo is it in the world of living men:\nA godlike mind soars forth, in its delight\nMaking earth bare and veiling heaven; and, when\nIt sinks, the swarms that dimmed or shared its light\nLeave to its kindred lamps the spirit's awful night.'"
   },
   {
    "id": "xe410cfd544",
@@ -46502,10 +46466,10 @@ window.QUIZ_DATA = {
    "text": "We read, or talked, or quarrelled, as it chanced:\nWe were not lovers, nor even friends well-matched—\nSay rather, scholars upon different tracks,\nAnd thinkers disagreed; he, overfull\nOf what is, and I, haply, overbold\nFor what might be."
   },
   {
-   "id": "x6dd5f31881",
+   "id": "x4279b53858",
    "work_id": "w287",
    "kind": "verse",
-   "text": "What delicate discernment ... almost thought!\nThe book does honour to the sex, we hold.\nAmong our female authors we make room\nFor this fair writer, and congratulate\nThe country that produces in these times\nSuch women, competent to ... spell.’\n‘Stop there!’"
+   "text": "And what I said, is unrepented of,\nAs truth is always. Yet ... a princely man!—\nIf hard to me, heroic for himself!\nHe bears down on me through the slanting years,\nThe stronger for the distance. If he had loved,\nAy, loved me, with that retributive face, ..."
   },
   {
    "id": "x3dfe1f779a",
@@ -46544,10 +46508,10 @@ window.QUIZ_DATA = {
    "text": "He never could be anything complete,\nExcept a loyal, upright gentleman,\nA liberal landlord, graceful diner-out,\nAnd entertainer more than hospitable,\nWhom authors dine with and forget the port.\nWhatever he believes, and it is much,\nBut no-wise certain ... now here and now there, ..."
   },
   {
-   "id": "xa233e71632",
+   "id": "xca9da255b4",
    "work_id": "w287",
    "kind": "verse",
-   "text": "The little shepherd-maiden, eight years old,\nI’ve seen upon the mountains of Vaucluse,\nAsleep i’ the sun, her head upon her knees,\nThe flocks all scattered,—is more laudable\nThan any sheep-dog trained imperfectly,\nWho bites the kids through too much zeal.’"
+   "text": "‘Of use!’ I softly echoed, ‘there’s the point\nWe sweep about for ever in argument;\nLike swallows, which the exasperate, dying year\nSets spinning in black circles, round and round,\nPreparing for far flights o’er unknown seas.\nAnd we ... where tend we?’\n‘Where?’ he said, and sighed."
   },
   {
    "id": "x7b6f439d02",
@@ -46556,10 +46520,10 @@ window.QUIZ_DATA = {
    "text": "My ballads prospered; but the ballad’s race\nIs rapid for a poet who bears weights\nOf thought and golden image. He can stand\nLike Atlas, in the sonnet,—and support\nHis own heavens pregnant with dynastic stars;\nBut then he must stand still, nor take a step."
   },
   {
-   "id": "xd483e53ace",
+   "id": "xcbac4e6aa4",
    "work_id": "w287",
    "kind": "verse",
-   "text": "At which that bilious Grimwald, (he who writes\nFor the Renovator) who had seemed absorbed\nUpon the table-book of autographs,\n(I dare say mentally he crunched the bones\nOf all those writers, wishing them alive\nTo feel his tooth in earnest) turned short round\nWith low carnivorous laugh,—‘A flower, of course!"
+   "text": "They split the amaranth velvet-boddice down\nTo the waist, or nearly, with the audacious press\nOf full-breathed beauty. If the heart within\nWere half as white!—but, if it were, perhaps\nThe breast were closer covered, and the sight\nLess aspectable, by half, too."
   },
   {
    "id": "xf41282c549",
@@ -46610,10 +46574,10 @@ window.QUIZ_DATA = {
    "text": "Last night I started at a cockchafer,\nAnd shook a half-hour after. Have you learnt\nNo more of women, ’spite of privilege,\nThan still to take account too seriously\nOf such weak flutterings? Why, we like it, sir,—\nWe get our powers and our effects that way."
   },
   {
-   "id": "xeb90a5c210",
+   "id": "xe2be77e4e8",
    "work_id": "w287",
    "kind": "verse",
-   "text": "Come up, and toil and moil, and change the world,\nFor which the First has proved inadequate,\nHowever we talk bigly of His work\nAnd piously of His person. We blaspheme\nAt last, to finish that doxology,\nDespairing on the earth for which He died.’"
+   "text": "Perhaps I doubt more than you doubted then,\nIf I, the poet’s veritable charge,\nHave borne upon my forehead. If I have,\nIt might feel somewhat liker to a crown,\nThe foolish green one even.—Ah, I think,\nAnd chiefly when the sun shines, that I’ve failed."
   },
   {
    "id": "xd85c4505f0",
@@ -46903,10 +46867,10 @@ window.QUIZ_DATA = {
    "poem": "The Brook; an Idyl"
   },
   {
-   "id": "x21a5aeda90",
+   "id": "xaeb431cf8f",
    "work_id": "w289",
    "kind": "verse",
-   "text": "She told me all her friends had said;\nI raged against the public liar;\nShe talk'd as if her love were dead,\nBut in my words were seeds of fire.\n'No more of love; your sex is known:\nI never will be twice deceived.\nHenceforth I trust the man alone,\nThe woman cannot be believed.",
+   "text": "I turn'd and humm'd a bitter song\nThat mock'd the wholesome human heart,\nAnd then we met in wrath and wrong,\nWe met, but only meant to part.\nFull cold my greeting was and dry;\nShe faintly smiled, she hardly moved;\nI saw with half-unconscious eye\nShe wore the colours I approved.",
    "poem": "The Letters"
   },
   {
@@ -47145,10 +47109,10 @@ window.QUIZ_DATA = {
    "text": "(And here they noticed round his neck\nA scarf of red and yellow stripe,\nTo match with his coat of the self-same cheque;\nAnd at the scarf's end hung a pipe;\nAnd his fingers they noticed were ever straying\nAs if impatient to be playing\nUpon his pipe, as low it dangled\nOver his vesture so old-fangled.)"
   },
   {
-   "id": "x7e33be0ca8",
+   "id": "xcf07211b79",
    "work_id": "w291",
    "kind": "verse",
-   "text": "The world is grown to one vast drysaltery!\nSo munch on, crunch on, take your nuncheon,\nBreakfast, supper, dinner, luncheon!'\nAnd just as a bulky sugar-puncheon,\nAll ready staved, like a great sun shone\nGlorious scarce an inch before me,\nJust as methought it said, 'Come, bore me!'"
+   "text": "And just as a bulky sugar-puncheon,\nAll ready staved, like a great sun shone\nGlorious scarce an inch before me,\nJust as methought it said, 'Come, bore me!'"
   },
   {
    "id": "x15a7d5edc7",
@@ -50675,11 +50639,11 @@ window.QUIZ_DATA = {
    "poem": "The Cap and Bells"
   },
   {
-   "id": "x1e20072e1d",
+   "id": "x52a783ffd3",
    "work_id": "w313",
    "kind": "verse",
-   "text": "If this importunate heart trouble your peace\nWith words lighter than air,\nOr hopes that in mere hoping flicker and cease;\nCrumple the rose in your hair;\nAnd cover your lips with odorous twilight and say,\n'O Hearts of wind-blown flame!",
-   "poem": "Michael Robartes Asks Forgiveness Because of His Many Moods"
+   "text": "They set up a noise like crickets,\nA chattering wise and sweet,\nAnd her hair was a folded flower\nAnd the quiet of love in her feet.",
+   "poem": "The Cap and Bells"
   },
   {
    "id": "x385afc7a4e",
@@ -50701,13 +50665,6 @@ window.QUIZ_DATA = {
    "kind": "verse",
    "text": "Half close your eyelids, loosen your hair,\nAnd dream about the great and their pride;\nThey have spoken against you everywhere,\nBut weigh this song with the great and their pride;\nI made it out of a mouthful of air,\nTheir children's children shall say they have lied.",
    "poem": "Aedh Thinks of Those Who Have Spoken Evil of His Beloved"
-  },
-  {
-   "id": "x027fc6ba5b",
-   "work_id": "w313",
-   "kind": "verse",
-   "text": "'And blessedness goes where the wind goes,\n'And when it is gone we are dead;\n'I see the blessedest soul in the world\n'And he nods a drunken head.",
-   "poem": "The Blessed"
   },
   {
    "id": "xb71a413d80",
@@ -50752,10 +50709,10 @@ window.QUIZ_DATA = {
    "poem": "The Grey Rock"
   },
   {
-   "id": "xd9e6023cea",
+   "id": "x0a39fdcc34",
    "work_id": "w314",
    "kind": "verse",
-   "text": "I call for spade and horse and hound\nThat we may harry him.' Thereon\nShe cast herself upon the ground\nAnd rent her clothes and made her moan:\n'Why are they faithless when their might\nIs from the holy shades that rove\nThe grey rock and the windy light?",
+   "text": "I have kept my faith, though faith was tried,\nTo that rock-born, rock-wandering foot,\nAnd the world's altered since you died,\nAnd I am in no good repute\nWith the loud host before the sea,\nThat think sword strokes were better meant\nThan lover's music--let that be,\nSo that the wandering foot's content.",
    "poem": "The Grey Rock"
   },
   {
@@ -50850,17 +50807,17 @@ window.QUIZ_DATA = {
    "poem": "The Hour Before Dawn"
   },
   {
-   "id": "x095116c027",
+   "id": "xe4a4dfbdfe",
    "work_id": "w314",
    "kind": "verse",
-   "text": "So with a laugh at his own fear\nHe crawled into that pleasant nook.\nYoung Red-head stretched himself to yawn\nAnd murmured, 'May God curse the night\nThat's grown uneasy near the dawn\nSo that it seems even I sleep light;\nAnd who are you that wakens me?",
+   "text": "And then at last being wide awake,\n'I took you for a brawling ghost,\nSay what you please, but from day-break\nI'll sleep another century.'",
    "poem": "The Hour Before Dawn"
   },
   {
-   "id": "x63d1e40173",
+   "id": "xa32fff7260",
    "work_id": "w314",
    "kind": "verse",
-   "text": "I will sleep away all Time within it:\nMy sleep were now nine centuries\nBut for those mornings when I find\nThe lapwing at their foolish cries\nAnd the sheep bleating at the wind\nAs when I also played the fool.'",
+   "text": "The beggar in a rage began\nUpon his hunkers in the hole,\n'It's plain that you are no right man\nTo mock at everything I love\nAs if it were not worth the doing.\nI'd have a merry life enough\nIf a good Easter wind were blowing,\nAnd though the winter wind is bad\nI should not be too down in the mouth\nFor anything you did or said\nIf but this wind were in the south.'",
    "poem": "The Hour Before Dawn"
   },
   {
@@ -50941,11 +50898,11 @@ window.QUIZ_DATA = {
    "poem": "A Song"
   },
   {
-   "id": "x1a8ce17d6b",
+   "id": "x3b863b1351",
    "work_id": "w315",
    "kind": "verse",
-   "text": "'Though logic choppers rule the town,\nAnd every man and maid and boy\nHas marked a distant object down,\nAn aimless joy is a pure joy,'\nOr so did Tom O'Roughley say\nThat saw the surges running by,\n'And wisdom is a butterfly\nAnd not a gloomy bird of prey.",
-   "poem": "Tom O'roughley"
+   "text": "They'll cough in the ink to the world's end;\nWear out the carpet with their shoes\nEarning respect; have no strange friend;\nIf they have sinned nobody knows.\nLord, what would they say\nShould their Catullus walk that way?",
+   "poem": "The Scholars"
   },
   {
    "id": "xa635b327cc",
@@ -50962,10 +50919,10 @@ window.QUIZ_DATA = {
    "poem": "The Sad Shepherd"
   },
   {
-   "id": "xd58cc93463",
+   "id": "xcf24afda6f",
    "work_id": "w315",
    "kind": "verse",
-   "text": "'He grows younger every second\nThat were all his birthdays reckoned\nMuch too solemn seemed;\nBecause of what he had dreamed,\nOr the ambitions that he served,\nMuch too solemn and reserved.\nJaunting, journeying\nTo his own dayspring,\nHe unpacks the loaded pern\nOf all 'twas pain or joy to learn,\nOf all that he had made.",
+   "text": "They say that on your barren mountain ridge\nYou have measured out the road that the soul treads\nWhen it has vanished from our natural eyes;\nThat you have talked with apparitions.",
    "poem": "The Sad Shepherd"
   },
   {
@@ -51641,11 +51598,11 @@ window.QUIZ_DATA = {
    "poem": "Flower-gathering"
   },
   {
-   "id": "x8028673767",
+   "id": "x6701129cd3",
    "work_id": "w319",
    "kind": "verse",
-   "text": "A house that lacks, seemingly, mistress and master,\nWith doors that none but the wind ever closes,\nIts floor all littered with glass and with plaster;\nIt stands in a garden of old-fashioned roses.\nI pass by that way in the gloaming with Mary;\n'I wonder,' I say, 'who the owner of those is.",
-   "poem": "Asking for Roses"
+   "text": "There we bowed us in the burning,\nAs the sun's right worship is,\nTo pick where none could miss them\nA thousand orchises;\nFor though the grass was scattered,\nYet every second spear\nSeemed tipped with wings of color,\nThat tinged the atmosphere.",
+   "poem": "Rose Pogonias"
   },
   {
    "id": "x2f991a3afe",
@@ -52089,10 +52046,10 @@ window.QUIZ_DATA = {
    "poem": "Snow"
   },
   {
-   "id": "x60e4fb09e8",
+   "id": "x95f0cad83d",
    "work_id": "w321",
    "kind": "verse",
-   "text": "And I was burrowing in deep for warmth,\nPiling it well above the window-sills.\nThe snow against the window caught his eye.\n'Hey, that's a pretty thought'--those were his words.\n'So you can think it's six feet deep outside,\nWhile you sit warm and read up balanced rations.",
+   "text": "The snow against the window caught his eye.\n'Hey, that's a pretty thought'--those were his words.\n'So you can think it's six feet deep outside,\nWhile you sit warm and read up balanced rations.\nYou can't get too much winter in the winter.'",
    "poem": "Snow"
   },
   {

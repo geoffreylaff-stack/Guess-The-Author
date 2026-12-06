@@ -83,8 +83,13 @@ rejected if it:
   right way: one after a space or dash and before a word opens a quotation, any other closes one,
   so `...at Poona," he continued, "I managed...` (which starts partway through a speech) is
   rejected. In verse, a `"` at the start of a line may continue an open quotation, the old
-  convention for speeches over several lines. (Straight single quotes are not checked, because
-  they cannot be told apart from elisions such as 'tis and 'em.)
+  convention for speeches over several lines. Single quotes, straight (`'`) or curly (`‘’`), are
+  checked too, telling quotation marks from elisions ('tis, 'em, goin', o') and possessives
+  (boys') by where they stand: a quote after punctuation (`spell.’`, `,' he said`) closes a
+  quotation, so a passage starting partway through a speech is rejected; one at the start or
+  after punctuation and a space opens one, unless it begins a known elision; one after a letter
+  (`goin'`, `farther' was`) closes an open quotation only provisionally. Every quotation opened
+  must close inside the passage.
 - comes from verse or a chapter epigraph (often written by someone else);
 - is mostly non-English, or contains headings, footnotes or illustration markers. A footnote's own text
   (a paragraph starting "{4}" or "[4]", and any indented paragraphs that continue it) is never quoted.
