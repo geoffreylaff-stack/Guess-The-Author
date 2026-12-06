@@ -126,12 +126,10 @@
   }
 
   // Both selectors (start screen and end-of-round screen) show the same setting.
-  // The keyboard tip on the start screen names the keys for the chosen number of choices.
   const difficultySelects = [$("difficulty"), $("difficulty-again")];
   function setDifficulty(v) {
     difficulty = v;
     for (const sel of difficultySelects) sel.value = v;
-    $("key-max").textContent = String(choicesFor(v));
     try { localStorage.setItem(DIFFICULTY_KEY, v); } catch { /* storage unavailable */ }
   }
   for (const sel of difficultySelects) {
@@ -196,23 +194,18 @@
     els.count.textContent = `Question ${index + 1} of ${round.length}`;
     els.score.textContent = `Score: ${score}`;
     els.excerpt.textContent = excerpt.text;
-    els.choices.replaceChildren(...options.map((a, i) => {
+    els.choices.replaceChildren(...options.map((a) => {
       const li = document.createElement("li");
       const btn = document.createElement("button");
       btn.type = "button";
       btn.dataset.authorId = a.id;
-      const key = document.createElement("span");
-      key.className = "key";
-      key.textContent = String(i + 1);
-      const name = document.createElement("span");
-      name.textContent = a.name;
-      btn.append(key, name);
+      btn.textContent = a.name;
       btn.addEventListener("click", () => answer(a.id));
       li.append(btn);
       return li;
     }));
     els.reveal.hidden = true;
-    els.choices.querySelector("button").focus();
+    els.choices.scrollIntoView({ block: "nearest" });
   }
 
   // A poem's own title before the book it comes from: "“Ode to a Nightingale,” in ".
@@ -254,7 +247,7 @@
     els.score.textContent = `Score: ${score}`;
     els.next.textContent = index + 1 < round.length ? "Next question" : "See results";
     els.reveal.hidden = false;
-    els.next.focus();
+    els.next.scrollIntoView({ block: "nearest" });
   }
 
   function next() {
@@ -277,7 +270,7 @@
       if (!r.right) li.append(` — you chose ${r.chosen.name}`);
       return li;
     }));
-    $("again-btn").focus();
+    $("again-btn").scrollIntoView({ block: "nearest" });
   }
 
   // Abandon the round and go back to the start screen (the round-size and difficulty choices are kept).
@@ -289,20 +282,7 @@
     answered = false;
     show(els.start);
     window.scrollTo(0, 0);
-    $("start-btn").focus();
   }
-
-  document.addEventListener("keydown", (ev) => {
-    if (els.question.hidden || ev.altKey || ev.ctrlKey || ev.metaKey) return;
-    const n = Number(ev.key);
-    if (!answered && n >= 1 && n <= choiceCount) {
-      const btn = els.choices.querySelectorAll("button")[n - 1];
-      if (btn) btn.click();
-    } else if (answered && ev.key === "Enter" && !(document.activeElement instanceof HTMLButtonElement)) {
-      // A focused button (Next, Start Over) handles Enter itself.
-      next();
-    }
-  });
 
   // --- Updates ----------------------------------------------------------------
   // A tab left open keeps running the version it loaded. Before each new round, compare
