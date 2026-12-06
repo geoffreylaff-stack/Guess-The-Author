@@ -140,6 +140,11 @@ Zitkála-Šá's *Old Indian Legends* (1901) retells Dakota legends in her own En
 which quotes a 1915 government report at length; several of the book's pieces first appeared in
 *The Atlantic Monthly* (1900, 1902) and *Harper's* (1901), as the answer card notes.
 
+Isaac Asimov's four stories are the latest works in the quiz (1940–1957). Most of his work is still
+under copyright; these magazine stories are in the US public domain because their copyrights were
+not renewed, as Gutenberg's transcriber's notes record. Each Gutenberg text opens with the magazine
+editor's blurb, which the start markers skip.
+
 Every author gets at least 50 excerpts where the texts allow (`AUTHOR_MIN` in
 `build_excerpts.py`). An author whose works give fewer, such as a poet with one collection, gets
 more from passages the slices did not choose, one at a time to whichever of its works has the
