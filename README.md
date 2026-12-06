@@ -135,6 +135,11 @@ editors accepted Larsen's account that the resemblance was coincidental, and sch
 it. The story is included as Larsen's, as published. Its dialect spelling "niggah" was added to the
 slur filter.
 
+Zitkála-Šá's *Old Indian Legends* (1901) retells Dakota legends in her own English prose. Her
+*American Indian Stories* (1921) is quoted without its closing essay, "America's Indian Problem",
+which quotes a 1915 government report at length; several of the book's pieces first appeared in
+*The Atlantic Monthly* (1900, 1902) and *Harper's* (1901), as the answer card notes.
+
 Every author gets at least 50 excerpts where the texts allow (`AUTHOR_MIN` in
 `build_excerpts.py`). An author whose works give fewer, such as a poet with one collection, gets
 more from passages the slices did not choose, one at a time to whichever of its works has the
