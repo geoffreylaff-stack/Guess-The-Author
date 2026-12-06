@@ -3,6 +3,8 @@
 Usage, from build/:
     python3 sources/check_against_print.py "Passing" sources/larsen-passing.txt \
         sources/larsen-passing-1929-ocr.txt "It was the last letter" "A NOTE ON THE TYPE"
+    python3 sources/check_against_print.py "Sanctuary" sources/larsen-sanctuary.txt \
+        sources/larsen-sanctuary-1930-ocr.txt "On the Southern coast" "END OF STORY" "N THE Southern"
 
 The source file (a text not on Gutenberg) may differ from the printing: modernised
 spellings such as "goodbye" for "good-bye", or typos. The OCR text of a scan of the
@@ -12,8 +14,9 @@ for either reason, is unverified, and any excerpt of the work that touches one i
 to build/review.csv as a drop, so the next build replaces it. Rerun build_excerpts.py,
 then this script, until it adds nothing.
 
-The OCR text is cut from the first occurrence of START to that of END (the end of the
-author's text), with runs of spaces treated as one. Running heads and page numbers
+The OCR text is cut from the first occurrence of START (or of OCR_START, if given: a large
+opening capital is often misread, as "N THE" for "On the") to the next occurrence of END
+(the end of the author's text), with runs of spaces treated as one. Running heads and page numbers
 (lines of capitals or digits only) and words hyphenated at line ends are joined first.
 """
 import csv, difflib, json, pathlib, re, sys
@@ -26,11 +29,12 @@ def words(text):
     return [w.replace("’", "'") for w in re.findall(TOK, text.lower())]
 
 
-def main(title, source, ocr, start, end):
+def main(title, source, ocr, start, end, ocr_start=None):
     src = (here / source).read_text(encoding="utf-8-sig").replace("⁠", "").replace("‑", "-")
     src = src[src.index(start):]
     raw = re.sub(r"[ \t]+", " ", (here / ocr).read_text(encoding="utf-8"))
-    raw = raw[raw.index(start):raw.index(end)]
+    first = raw.index(ocr_start or start)
+    raw = raw[first:raw.index(end, first)]
     raw = re.sub(r"^\s*(?:[A-Z][A-Z -]*|\d{1,3})\s*$", "", raw, flags=re.M)  # running heads, page numbers
     raw = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", raw)                          # line-end hyphens
     a, b = words(src), words(raw)
@@ -73,4 +77,4 @@ def main(title, source, ocr, start, end):
 
 
 if __name__ == "__main__":
-    sys.exit(1 if main(*sys.argv[1:6]) else 0)
+    sys.exit(1 if main(*sys.argv[1:7]) else 0)

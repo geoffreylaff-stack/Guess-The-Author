@@ -216,7 +216,7 @@ def banned_words(paras, title, author_name, raw=""):
 
 
 # Editorial choice: excerpts containing racial or ethnic slurs are not used as quiz prompts.
-SLURS = re.compile(r"\b(nigger|niggers|nigga|darkey|darkeys|darky|darkies|coon|coons|chink|chinks|"
+SLURS = re.compile(r"\b(nigger|niggers|nigga|niggah|niggahs|darkey|darkeys|darky|darkies|coon|coons|chink|chinks|"
                    r"jap|japs|kike|kikes|wop|wops|dago|dagoes|squaw|squaws|redskin|redskins|half-breed|"
                    r"sambo|pickaninny|pickaninnies|gook)\b", re.I)
 # Any quotation mark: double quotes, a single quote opening a quotation, or one closing it
