@@ -9,8 +9,18 @@ Before a round the player chooses two settings, which the browser remembers:
 
 - **Questions Per Round:** 5, 10, 15, 20 or 25 (default 10).
 - **Degree of Difficulty:** Easy, Medium or Hard (default Easy), which show 3, 4 or 5 answer
-  choices per question. The wrong choices are drawn at random from the authors born nearest the
-  right one.
+  choices per question.
+
+The wrong choices are meant to be plausible:
+
+- They are authors who wrote in the same form as the excerpt (novel, poetry, play or essay) and
+  were born within 40 years of the right author.
+- In birth order, the quiz takes a run of up to 11 such authors that includes the right author at
+  a random place, and draws the wrong choices at random from the others in the run. Because the
+  right author's place is random, it is not usually the middle one of the choices by birth year.
+  Authors born in the same year are put in random order.
+- When there are too few such authors (Francis Bacon is the only essayist born before 1600), the
+  authors of any form born nearest the right one fill the remaining places.
 
 Every work was written and first published in English. Translations are excluded.
 

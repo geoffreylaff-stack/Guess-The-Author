@@ -16,8 +16,12 @@
   ];
   const DEFAULT_DIFFICULTY = "easy";
   const DIFFICULTY_KEY = "gta-difficulty";
-  // Distractors are drawn at random from the authors born nearest the correct one.
-  const NEAREST_POOL = 10;
+  // Distractors: authors who wrote the same form as the excerpt (novel, poetry,
+  // play, essay) and were born within MAX_YEARS of the correct author, drawn at
+  // random from a run of POOL_SIZE such authors next to the correct one in birth
+  // order. See distractorsFor().
+  const POOL_SIZE = 10;
+  const MAX_YEARS = 40;
   const SEEN_KEY = "gta-seen-excerpts";
 
   // Verdicts are picked at random, never the same one twice in a row. Each
@@ -62,6 +66,12 @@
   const data = window.QUIZ_DATA;
   const authors = new Map(data.authors.map((a) => [a.id, a]));
   const works = new Map(data.works.map((w) => [w.id, w]));
+  // The forms each author wrote in, from their works: "a12" -> Set {"novel", "essay"}.
+  const authorForms = new Map();
+  for (const w of data.works) {
+    if (!authorForms.has(w.author_id)) authorForms.set(w.author_id, new Set());
+    authorForms.get(w.author_id).add(w.form);
+  }
 
   const $ = (id) => document.getElementById(id);
   const els = {
@@ -158,12 +168,43 @@
     return picked;
   }
 
-  function distractorsFor(author) {
-    const others = data.authors
-      .filter((a) => a.id !== author.id)
-      .sort((a, b) => Math.abs(a.birth_year - author.birth_year) - Math.abs(b.birth_year - author.birth_year))
-      .slice(0, NEAREST_POOL);
-    return shuffle(others).slice(0, choiceCount - 1);
+  // Authors in birth order; authors born in the same year come in random order
+  // (shuffle first, then a stable sort), so no one is favoured by the data's order.
+  function byBirth(list) {
+    return shuffle(list).sort((a, b) => a.birth_year - b.birth_year);
+  }
+
+  // Wrong answers for an excerpt by `author` in the form `form`.
+  // 1. Candidates are the authors who wrote in the excerpt's form and were born
+  //    within MAX_YEARS of the correct author, so a poem is not answered with a
+  //    novelist who wrote no poetry, nor with a poet of another century.
+  // 2. In birth order, take a run of POOL_SIZE + 1 candidates that contains the
+  //    correct author at a random place in the run (as far as the ends of the
+  //    list allow), and draw the distractors at random from the rest of the run.
+  //    A run centred on the correct author would make the right answer usually
+  //    the middle one by birth year; a random place removes that clue.
+  // 3. If there are too few such authors (Bacon is the only essayist born
+  //    before 1600), the nearest-born authors of any form fill the remaining places.
+  function distractorsFor(author, form) {
+    const need = choiceCount - 1;
+    const sameForm = data.authors.filter((a) => a.id === author.id ||
+      (authorForms.get(a.id)?.has(form) && Math.abs(a.birth_year - author.birth_year) <= MAX_YEARS));
+    const line = byBirth(sameForm);
+    const at = line.findIndex((a) => a.id === author.id);
+    const size = Math.min(POOL_SIZE + 1, line.length);
+    // Possible starts of the run: it must contain `at` and fit inside the list.
+    const lo = Math.max(0, at - size + 1);
+    const hi = Math.min(at, line.length - size);
+    const start = lo + Math.floor(Math.random() * (hi - lo + 1));
+    const pool = line.slice(start, start + size).filter((a) => a.id !== author.id);
+    const picked = shuffle(pool).slice(0, need);
+    if (picked.length < need) {
+      const chosen = new Set([author.id, ...picked.map((a) => a.id)]);
+      const rest = shuffle(data.authors.filter((a) => !chosen.has(a.id)))
+        .sort((a, b) => Math.abs(a.birth_year - author.birth_year) - Math.abs(b.birth_year - author.birth_year));
+      picked.push(...rest.slice(0, need - picked.length));
+    }
+    return picked;
   }
 
   function lifeDates(a) {
@@ -189,7 +230,7 @@
     const excerpt = round[index];
     const work = works.get(excerpt.work_id);
     const author = authors.get(work.author_id);
-    const options = shuffle([author, ...distractorsFor(author)]);
+    const options = shuffle([author, ...distractorsFor(author, work.form)]);
 
     els.count.textContent = `Question ${index + 1} of ${round.length}`;
     els.score.textContent = `Score: ${score}`;
