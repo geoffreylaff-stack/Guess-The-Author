@@ -13,14 +13,18 @@ Before a round the player chooses two settings, which the browser remembers:
 
 The wrong choices are meant to be plausible:
 
-- They are authors who wrote in the same form as the excerpt (novel, poetry, play or essay) and
-  were born within 40 years of the right author.
-- In birth order, the quiz takes a run of up to 11 such authors that includes the right author at
+- They are authors with a work in the same form as the excerpt (novel, poetry, play or essay)
+  written within 25 years of the excerpt's work, and born within 40 years of the right author.
+  Each is dated by that nearest work.
+- A work's date here is the year it was written: its publication year, except for 27 works
+  published 10 or more years after they were written, such as Pepys's diary (kept 1660–69,
+  published 1825). These have a `written` year in `build/works.csv`; see "Written dates" below.
+- In date order, the quiz takes a run of up to 11 such authors that includes the right author at
   a random place, and draws the wrong choices at random from the others in the run. Because the
-  right author's place is random, it is not usually the middle one of the choices by birth year.
-  Authors born in the same year are put in random order.
-- When there are too few such authors (Francis Bacon is the only essayist born before 1600), the
-  authors of any form born nearest the right one fill the remaining places.
+  right author's place is random, it is not usually the middle one of the choices by date.
+  Authors with the same date are put in random order.
+- When there are too few such authors (no other essayist was writing within 25 years of Pepys),
+  the authors of any form born nearest the right one fill the remaining places.
 
 Every work was written and first published in English. Translations are excluded.
 
@@ -418,6 +422,9 @@ also bans words that start with it. The build stops if a row names a work that i
      `essay` or `poetry`. Poetry also needs the `poems` column (see "Poetry rules" above).
    - `pub_display` is the year of first publication as a complete book. `pub_note` records earlier
      serial publication, for example `serialized 1854–55`. For plays, see "Play rules" above.
+   - `written` (optional): the year the text was written, when that is 10 or more years before
+     `pub_display` (see "Written dates" below), with its source in `written_basis`. It is used
+     only to choose wrong answers of the same time.
    - `start_marker`: the work's opening words, used to skip front matter. Leave it empty to start
      at the first "Chapter I" heading. For multi-file works, give one marker per file, separated by
      ` || `.
@@ -438,6 +445,35 @@ checked on the web, since `verify_wikidata.py` has no ebook number to look it up
 
 For works still under copyright, which Gutenberg mostly does not carry, short fair-use excerpts
 would need to be entered by hand. That path is not built yet.
+
+## Written dates
+
+The quiz picks wrong answers from authors writing at about the same time as the excerpt's work.
+For most works that is the year of first publication. These 27 were published 10 or more years
+after they were written, so `build/works.csv` gives them a `written` year. Where the writing
+spans several years, the year is the middle of the span (a simplification). The source of each
+is in the `written_basis` column.
+
+- From dates already in the works' notes: *Macbeth* 1606, *The Tempest* 1610, *Twelfth Night*
+  1601, *Doctor Faustus* 1592, *The Jew of Malta* 1589, *The Duchess of Malfi* 1613, *The
+  Admirable Crichton* 1902, *What Every Woman Knows* 1908, Pepys's diary 1664 (kept 1660–69),
+  *The King of the Golden River* 1841, *A Chaste Maid in Cheapside* 1612, *Women Beware Women*
+  1621.
+- Checked on the web: *The Way of All Flesh* 1878 (written 1873–84); Shakespeare's *Sonnets* 1595
+  (mostly early to mid-1590s); *Christabel* 1798 (1797 and 1800); Housman's *Last Poems* 1907 (his
+  preface: a quarter from 1922, most from 1895–1910); Dickinson's *Poems* and *Second Series*
+  1862 (bulk 1858–65); Hopkins's *Poems* 1882 (mature poems 1875–89); Donne's *Songs and Sonnets*
+  1603 (c. 1590–1617); *The Eternal Moment* 1908 (c. 1903–14); Bacon's *Essays* 1612 (10 essays in 1597, 38 in 1612,
+  58 in 1625); Fuller's *Life Without and Life Within* 1843 (*The Dial* and
+  the *Tribune*, 1840–46); Thoreau's *Excursions* 1852 (essays of 1842–62); *American Indian
+  Stories* 1901 (*The Atlantic*, 1900 and 1902); Clare's *Poems Chiefly from Manuscript* 1830 (bulk
+  1824–36); *In the Midst of Life* 1890 (stories of 1888–91).
+- The least certain are Donne, the *Sonnets*, Thoreau, Bacon and Zitkála-Šá, whose pieces span
+  many years.
+- Not given a `written` year: works whose gap is under 10 years (*Astrophel and Stella*, *The
+  Yellow Wallpaper*, *Fifty "Bab" Ballads*); Boswell's *Tour to the Hebrides*, whose 1773 journal
+  was heavily revised for print in 1785; and Herrick's *Hesperides* and Hardy's *Wessex Poems*,
+  whose composition dates were not found or not yet researched.
 
 ## Data status
 

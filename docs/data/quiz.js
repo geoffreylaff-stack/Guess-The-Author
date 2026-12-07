@@ -1577,6 +1577,7 @@ window.QUIZ_DATA = {
    "published": "1719",
    "note": "",
    "form": "novel",
+   "written": 1719,
    "gutenberg_ids": [
     "521"
    ]
@@ -1588,6 +1589,7 @@ window.QUIZ_DATA = {
    "published": "1722",
    "note": "",
    "form": "novel",
+   "written": 1722,
    "gutenberg_ids": [
     "370"
    ]
@@ -1599,6 +1601,7 @@ window.QUIZ_DATA = {
    "published": "1726",
    "note": "",
    "form": "novel",
+   "written": 1726,
    "gutenberg_ids": [
     "829"
    ]
@@ -1610,6 +1613,7 @@ window.QUIZ_DATA = {
    "published": "1749",
    "note": "",
    "form": "novel",
+   "written": 1749,
    "gutenberg_ids": [
     "6593"
    ]
@@ -1621,6 +1625,7 @@ window.QUIZ_DATA = {
    "published": "1742",
    "note": "",
    "form": "novel",
+   "written": 1742,
    "gutenberg_ids": [
     "9611",
     "9609"
@@ -1633,6 +1638,7 @@ window.QUIZ_DATA = {
    "published": "1759–67",
    "note": "published in nine volumes",
    "form": "novel",
+   "written": 1759,
    "gutenberg_ids": [
     "1079"
    ]
@@ -1644,6 +1650,7 @@ window.QUIZ_DATA = {
    "published": "1766",
    "note": "",
    "form": "novel",
+   "written": 1766,
    "gutenberg_ids": [
     "2667"
    ]
@@ -1655,6 +1662,7 @@ window.QUIZ_DATA = {
    "published": "1813",
    "note": "",
    "form": "novel",
+   "written": 1813,
    "gutenberg_ids": [
     "1342"
    ]
@@ -1666,6 +1674,7 @@ window.QUIZ_DATA = {
    "published": "1815",
    "note": "title page dated 1816",
    "form": "novel",
+   "written": 1815,
    "gutenberg_ids": [
     "158"
    ]
@@ -1677,6 +1686,7 @@ window.QUIZ_DATA = {
    "published": "1817",
    "note": "title page dated 1818",
    "form": "novel",
+   "written": 1817,
    "gutenberg_ids": [
     "105"
    ]
@@ -1688,6 +1698,7 @@ window.QUIZ_DATA = {
    "published": "1818",
    "note": "",
    "form": "novel",
+   "written": 1818,
    "gutenberg_ids": [
     "84"
    ]
@@ -1699,6 +1710,7 @@ window.QUIZ_DATA = {
    "published": "1819",
    "note": "title page dated 1820",
    "form": "novel",
+   "written": 1819,
    "gutenberg_ids": [
     "82"
    ]
@@ -1710,6 +1722,7 @@ window.QUIZ_DATA = {
    "published": "1861",
    "note": "serialized 1860–61",
    "form": "novel",
+   "written": 1861,
    "gutenberg_ids": [
     "1400"
    ]
@@ -1721,6 +1734,7 @@ window.QUIZ_DATA = {
    "published": "1853",
    "note": "monthly parts 1852–53",
    "form": "novel",
+   "written": 1853,
    "gutenberg_ids": [
     "1023"
    ]
@@ -1732,6 +1746,7 @@ window.QUIZ_DATA = {
    "published": "1850",
    "note": "monthly parts 1849–50",
    "form": "novel",
+   "written": 1850,
    "gutenberg_ids": [
     "766"
    ]
@@ -1743,6 +1758,7 @@ window.QUIZ_DATA = {
    "published": "1847",
    "note": "",
    "form": "novel",
+   "written": 1847,
    "gutenberg_ids": [
     "1260"
    ]
@@ -1754,6 +1770,7 @@ window.QUIZ_DATA = {
    "published": "1853",
    "note": "",
    "form": "novel",
+   "written": 1853,
    "gutenberg_ids": [
     "9182"
    ]
@@ -1765,6 +1782,7 @@ window.QUIZ_DATA = {
    "published": "1847",
    "note": "",
    "form": "novel",
+   "written": 1847,
    "gutenberg_ids": [
     "768"
    ]
@@ -1776,6 +1794,7 @@ window.QUIZ_DATA = {
    "published": "1848",
    "note": "",
    "form": "novel",
+   "written": 1848,
    "gutenberg_ids": [
     "969"
    ]
@@ -1787,6 +1806,7 @@ window.QUIZ_DATA = {
    "published": "1847",
    "note": "",
    "form": "novel",
+   "written": 1847,
    "gutenberg_ids": [
     "767"
    ]
@@ -1798,6 +1818,7 @@ window.QUIZ_DATA = {
    "published": "1872",
    "note": "issued in eight parts, 1871–72",
    "form": "novel",
+   "written": 1872,
    "gutenberg_ids": [
     "145"
    ]
@@ -1809,6 +1830,7 @@ window.QUIZ_DATA = {
    "published": "1860",
    "note": "",
    "form": "novel",
+   "written": 1860,
    "gutenberg_ids": [
     "6688"
    ]
@@ -1820,6 +1842,7 @@ window.QUIZ_DATA = {
    "published": "1861",
    "note": "",
    "form": "novel",
+   "written": 1861,
    "gutenberg_ids": [
     "550"
    ]
@@ -1831,6 +1854,7 @@ window.QUIZ_DATA = {
    "published": "1891",
    "note": "serialized 1891",
    "form": "novel",
+   "written": 1891,
    "gutenberg_ids": [
     "110"
    ]
@@ -1842,6 +1866,7 @@ window.QUIZ_DATA = {
    "published": "1874",
    "note": "serialized 1874",
    "form": "novel",
+   "written": 1874,
    "gutenberg_ids": [
     "27"
    ]
@@ -1853,6 +1878,7 @@ window.QUIZ_DATA = {
    "published": "1895",
    "note": "title page dated 1896; serialized 1894–95",
    "form": "novel",
+   "written": 1895,
    "gutenberg_ids": [
     "153"
    ]
@@ -1864,6 +1890,7 @@ window.QUIZ_DATA = {
    "published": "1855",
    "note": "serialized 1854–55",
    "form": "novel",
+   "written": 1855,
    "gutenberg_ids": [
     "4276"
    ]
@@ -1875,6 +1902,7 @@ window.QUIZ_DATA = {
    "published": "1853",
    "note": "serialized 1851–53",
    "form": "novel",
+   "written": 1853,
    "gutenberg_ids": [
     "394"
    ]
@@ -1886,6 +1914,7 @@ window.QUIZ_DATA = {
    "published": "1855",
    "note": "",
    "form": "novel",
+   "written": 1855,
    "gutenberg_ids": [
     "619"
    ]
@@ -1897,6 +1926,7 @@ window.QUIZ_DATA = {
    "published": "1857",
    "note": "",
    "form": "novel",
+   "written": 1857,
    "gutenberg_ids": [
     "2432"
    ]
@@ -1908,6 +1938,7 @@ window.QUIZ_DATA = {
    "published": "1848",
    "note": "monthly parts 1847–48",
    "form": "novel",
+   "written": 1848,
    "gutenberg_ids": [
     "599"
    ]
@@ -1919,6 +1950,7 @@ window.QUIZ_DATA = {
    "published": "1860",
    "note": "serialized 1859–60",
    "form": "novel",
+   "written": 1860,
    "gutenberg_ids": [
     "583"
    ]
@@ -1930,6 +1962,7 @@ window.QUIZ_DATA = {
    "published": "1868",
    "note": "serialized 1868",
    "form": "novel",
+   "written": 1868,
    "gutenberg_ids": [
     "155"
    ]
@@ -1941,6 +1974,7 @@ window.QUIZ_DATA = {
    "published": "1865",
    "note": "",
    "form": "novel",
+   "written": 1865,
    "gutenberg_ids": [
     "11"
    ]
@@ -1952,6 +1986,7 @@ window.QUIZ_DATA = {
    "published": "1871",
    "note": "title page dated 1872",
    "form": "novel",
+   "written": 1871,
    "gutenberg_ids": [
     "12"
    ]
@@ -1963,6 +1998,7 @@ window.QUIZ_DATA = {
    "published": "1883",
    "note": "serialized 1881–82",
    "form": "novel",
+   "written": 1883,
    "gutenberg_ids": [
     "120"
    ]
@@ -1974,6 +2010,7 @@ window.QUIZ_DATA = {
    "published": "1886",
    "note": "",
    "form": "novel",
+   "written": 1886,
    "gutenberg_ids": [
     "43"
    ]
@@ -1985,6 +2022,7 @@ window.QUIZ_DATA = {
    "published": "1886",
    "note": "serialized 1886",
    "form": "novel",
+   "written": 1886,
    "gutenberg_ids": [
     "421"
    ]
@@ -1996,6 +2034,7 @@ window.QUIZ_DATA = {
    "published": "1891",
    "note": "first version in a magazine, 1890; this text is the revised 1891 book",
    "form": "novel",
+   "written": 1891,
    "gutenberg_ids": [
     "174"
    ]
@@ -2007,6 +2046,7 @@ window.QUIZ_DATA = {
    "published": "1902",
    "note": "serialized 1901–02",
    "form": "novel",
+   "written": 1902,
    "gutenberg_ids": [
     "2852"
    ]
@@ -2018,6 +2058,7 @@ window.QUIZ_DATA = {
    "published": "1888",
    "note": "first published in Beeton’s Christmas Annual, 1887",
    "form": "novel",
+   "written": 1888,
    "gutenberg_ids": [
     "244"
    ]
@@ -2029,6 +2070,7 @@ window.QUIZ_DATA = {
    "published": "1897",
    "note": "",
    "form": "novel",
+   "written": 1897,
    "gutenberg_ids": [
     "345"
    ]
@@ -2040,6 +2082,7 @@ window.QUIZ_DATA = {
    "published": "1895",
    "note": "serialized 1895; an earlier version appeared in 1894",
    "form": "novel",
+   "written": 1895,
    "gutenberg_ids": [
     "35"
    ]
@@ -2051,6 +2094,7 @@ window.QUIZ_DATA = {
    "published": "1898",
    "note": "serialized 1897",
    "form": "novel",
+   "written": 1898,
    "gutenberg_ids": [
     "36"
    ]
@@ -2062,6 +2106,7 @@ window.QUIZ_DATA = {
    "published": "1901",
    "note": "serialized 1900–01",
    "form": "novel",
+   "written": 1901,
    "gutenberg_ids": [
     "2226"
    ]
@@ -2073,6 +2118,7 @@ window.QUIZ_DATA = {
    "published": "1894",
    "note": "stories first published in magazines, 1893–94",
    "form": "novel",
+   "written": 1894,
    "gutenberg_ids": [
     "236"
    ]
@@ -2084,6 +2130,7 @@ window.QUIZ_DATA = {
    "published": "1902",
    "note": "serialized in Blackwood’s Magazine, 1899",
    "form": "novel",
+   "written": 1902,
    "gutenberg_ids": [
     "219"
    ]
@@ -2095,6 +2142,7 @@ window.QUIZ_DATA = {
    "published": "1900",
    "note": "serialized 1899–1900",
    "form": "novel",
+   "written": 1900,
    "gutenberg_ids": [
     "5658"
    ]
@@ -2106,6 +2154,7 @@ window.QUIZ_DATA = {
    "published": "1908",
    "note": "",
    "form": "novel",
+   "written": 1908,
    "gutenberg_ids": [
     "2641"
    ]
@@ -2117,6 +2166,7 @@ window.QUIZ_DATA = {
    "published": "1910",
    "note": "",
    "form": "novel",
+   "written": 1910,
    "gutenberg_ids": [
     "2891"
    ]
@@ -2128,6 +2178,7 @@ window.QUIZ_DATA = {
    "published": "1925",
    "note": "",
    "form": "novel",
+   "written": 1925,
    "gutenberg_ids": [
     "71865"
    ]
@@ -2139,6 +2190,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "",
    "form": "novel",
+   "written": 1915,
    "gutenberg_ids": [
     "144"
    ]
@@ -2150,6 +2202,7 @@ window.QUIZ_DATA = {
    "published": "1914",
    "note": "",
    "form": "novel",
+   "written": 1914,
    "gutenberg_ids": [
     "2814"
    ]
@@ -2161,6 +2214,7 @@ window.QUIZ_DATA = {
    "published": "1916",
    "note": "serialized 1914–15",
    "form": "novel",
+   "written": 1916,
    "gutenberg_ids": [
     "4217"
    ]
@@ -2172,6 +2226,7 @@ window.QUIZ_DATA = {
    "published": "1913",
    "note": "",
    "form": "novel",
+   "written": 1913,
    "gutenberg_ids": [
     "217"
    ]
@@ -2183,6 +2238,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "",
    "form": "novel",
+   "written": 1915,
    "gutenberg_ids": [
     "28948"
    ]
@@ -2194,6 +2250,7 @@ window.QUIZ_DATA = {
    "published": "1850",
    "note": "",
    "form": "novel",
+   "written": 1850,
    "gutenberg_ids": [
     "33"
    ]
@@ -2205,6 +2262,7 @@ window.QUIZ_DATA = {
    "published": "1851",
    "note": "",
    "form": "novel",
+   "written": 1851,
    "gutenberg_ids": [
     "77"
    ]
@@ -2216,6 +2274,7 @@ window.QUIZ_DATA = {
    "published": "1851",
    "note": "",
    "form": "novel",
+   "written": 1851,
    "gutenberg_ids": [
     "15"
    ]
@@ -2227,6 +2286,7 @@ window.QUIZ_DATA = {
    "published": "1846",
    "note": "",
    "form": "novel",
+   "written": 1846,
    "gutenberg_ids": [
     "28656"
    ]
@@ -2238,6 +2298,7 @@ window.QUIZ_DATA = {
    "published": "1884",
    "note": "",
    "form": "novel",
+   "written": 1884,
    "gutenberg_ids": [
     "76"
    ]
@@ -2249,6 +2310,7 @@ window.QUIZ_DATA = {
    "published": "1876",
    "note": "",
    "form": "novel",
+   "written": 1876,
    "gutenberg_ids": [
     "74"
    ]
@@ -2260,6 +2322,7 @@ window.QUIZ_DATA = {
    "published": "1881",
    "note": "serialized 1880–81; quoted from James's revised text of 1908",
    "form": "novel",
+   "written": 1881,
    "gutenberg_ids": [
     "2833",
     "2834"
@@ -2272,6 +2335,7 @@ window.QUIZ_DATA = {
    "published": "1898",
    "note": "serialized 1898",
    "form": "novel",
+   "written": 1898,
    "gutenberg_ids": [
     "42486"
    ]
@@ -2283,6 +2347,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "serialized 1920",
    "form": "novel",
+   "written": 1920,
    "gutenberg_ids": [
     "541"
    ]
@@ -2294,6 +2359,7 @@ window.QUIZ_DATA = {
    "published": "1905",
    "note": "serialized 1905",
    "form": "novel",
+   "written": 1905,
    "gutenberg_ids": [
     "284"
    ]
@@ -2305,6 +2371,7 @@ window.QUIZ_DATA = {
    "published": "1911",
    "note": "serialized 1911",
    "form": "novel",
+   "written": 1911,
    "gutenberg_ids": [
     "4517"
    ]
@@ -2316,6 +2383,7 @@ window.QUIZ_DATA = {
    "published": "1868–69",
    "note": "Part 1, 1868; Part 2, 1869",
    "form": "novel",
+   "written": 1868,
    "gutenberg_ids": [
     "514"
    ]
@@ -2327,6 +2395,7 @@ window.QUIZ_DATA = {
    "published": "1895",
    "note": "abridged newspaper serial 1894",
    "form": "novel",
+   "written": 1895,
    "gutenberg_ids": [
     "73"
    ]
@@ -2338,6 +2407,7 @@ window.QUIZ_DATA = {
    "published": "1903",
    "note": "serialized 1903",
    "form": "novel",
+   "written": 1903,
    "gutenberg_ids": [
     "215"
    ]
@@ -2349,6 +2419,7 @@ window.QUIZ_DATA = {
    "published": "1906",
    "note": "serialized 1906",
    "form": "novel",
+   "written": 1906,
    "gutenberg_ids": [
     "910"
    ]
@@ -2360,6 +2431,7 @@ window.QUIZ_DATA = {
    "published": "1899",
    "note": "",
    "form": "novel",
+   "written": 1899,
    "gutenberg_ids": [
     "160"
    ]
@@ -2371,6 +2443,7 @@ window.QUIZ_DATA = {
    "published": "1918",
    "note": "",
    "form": "novel",
+   "written": 1918,
    "gutenberg_ids": [
     "242"
    ]
@@ -2382,6 +2455,7 @@ window.QUIZ_DATA = {
    "published": "1913",
    "note": "",
    "form": "novel",
+   "written": 1913,
    "gutenberg_ids": [
     "24"
    ]
@@ -2393,6 +2467,7 @@ window.QUIZ_DATA = {
    "published": "1925",
    "note": "",
    "form": "novel",
+   "written": 1925,
    "gutenberg_ids": [
     "64317"
    ]
@@ -2404,6 +2479,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "",
    "form": "novel",
+   "written": 1920,
    "gutenberg_ids": [
     "805"
    ]
@@ -2415,6 +2491,7 @@ window.QUIZ_DATA = {
    "published": "1922",
    "note": "serialized 1922",
    "form": "novel",
+   "written": 1922,
    "gutenberg_ids": [
     "8403"
    ]
@@ -2426,6 +2503,7 @@ window.QUIZ_DATA = {
    "published": "1926",
    "note": "",
    "form": "novel",
+   "written": 1926,
    "gutenberg_ids": [
     "78890"
    ]
@@ -2437,6 +2515,7 @@ window.QUIZ_DATA = {
    "published": "1603",
    "note": "First Quarto; written c. 1599–1601",
    "form": "play",
+   "written": 1603,
    "gutenberg_ids": [
     "1524"
    ]
@@ -2448,6 +2527,7 @@ window.QUIZ_DATA = {
    "published": "1623",
    "note": "First Folio; first performed c. 1606",
    "form": "play",
+   "written": 1606,
    "gutenberg_ids": [
     "1533"
    ]
@@ -2459,6 +2539,7 @@ window.QUIZ_DATA = {
    "published": "1623",
    "note": "First Folio; written c. 1610–11",
    "form": "play",
+   "written": 1610,
    "gutenberg_ids": [
     "1540"
    ]
@@ -2470,6 +2551,7 @@ window.QUIZ_DATA = {
    "published": "1623",
    "note": "First Folio; written c. 1601–02, first recorded performance 1602",
    "form": "play",
+   "written": 1601,
    "gutenberg_ids": [
     "1526"
    ]
@@ -2481,6 +2563,7 @@ window.QUIZ_DATA = {
    "published": "1604",
    "note": "written c. 1592–93",
    "form": "play",
+   "written": 1592,
    "gutenberg_ids": [
     "779"
    ]
@@ -2492,6 +2575,7 @@ window.QUIZ_DATA = {
    "published": "1633",
    "note": "earliest surviving edition; written c. 1589–90",
    "form": "play",
+   "written": 1589,
    "gutenberg_ids": [
     "901"
    ]
@@ -2503,6 +2587,7 @@ window.QUIZ_DATA = {
    "published": "1607",
    "note": "first performed 1606",
    "form": "play",
+   "written": 1607,
    "gutenberg_ids": [
     "4039"
    ]
@@ -2514,6 +2599,7 @@ window.QUIZ_DATA = {
    "published": "1612",
    "note": "first performed 1610",
    "form": "play",
+   "written": 1612,
    "gutenberg_ids": [
     "4081"
    ]
@@ -2525,6 +2611,7 @@ window.QUIZ_DATA = {
    "published": "1623",
    "note": "first performed 1613–14",
    "form": "play",
+   "written": 1613,
    "gutenberg_ids": [
     "2232"
    ]
@@ -2536,6 +2623,7 @@ window.QUIZ_DATA = {
    "published": "1612",
    "note": "first performed 1612",
    "form": "play",
+   "written": 1612,
    "gutenberg_ids": [
     "12915"
    ]
@@ -2547,6 +2635,7 @@ window.QUIZ_DATA = {
    "published": "c. 1592",
    "note": "undated first quarto; written c. 1582–92",
    "form": "play",
+   "written": 1592,
    "gutenberg_ids": [
     "35330"
    ]
@@ -2558,6 +2647,7 @@ window.QUIZ_DATA = {
    "published": "1678",
    "note": "first performed 1677",
    "form": "play",
+   "written": 1678,
    "gutenberg_ids": [
     "2062"
    ]
@@ -2569,6 +2659,7 @@ window.QUIZ_DATA = {
    "published": "1700",
    "note": "first performed 1700",
    "form": "play",
+   "written": 1700,
    "gutenberg_ids": [
     "1292"
    ]
@@ -2580,6 +2671,7 @@ window.QUIZ_DATA = {
    "published": "1695",
    "note": "first performed 1695",
    "form": "play",
+   "written": 1695,
    "gutenberg_ids": [
     "1244"
    ]
@@ -2591,6 +2683,7 @@ window.QUIZ_DATA = {
    "published": "1707",
    "note": "first performed 1707",
    "form": "play",
+   "written": 1707,
    "gutenberg_ids": [
     "21334"
    ]
@@ -2602,6 +2695,7 @@ window.QUIZ_DATA = {
    "published": "1773",
    "note": "first performed 1773",
    "form": "play",
+   "written": 1773,
    "gutenberg_ids": [
     "383"
    ]
@@ -2613,6 +2707,7 @@ window.QUIZ_DATA = {
    "published": "1775",
    "note": "first performed 1775",
    "form": "play",
+   "written": 1775,
    "gutenberg_ids": [
     "24761"
    ]
@@ -2624,6 +2719,7 @@ window.QUIZ_DATA = {
    "published": "1899",
    "note": "first performed 1895",
    "form": "play",
+   "written": 1899,
    "gutenberg_ids": [
     "844"
    ]
@@ -2635,6 +2731,7 @@ window.QUIZ_DATA = {
    "published": "1899",
    "note": "first performed 1895",
    "form": "play",
+   "written": 1899,
    "gutenberg_ids": [
     "885"
    ]
@@ -2646,6 +2743,7 @@ window.QUIZ_DATA = {
    "published": "1893",
    "note": "first performed 1892",
    "form": "play",
+   "written": 1893,
    "gutenberg_ids": [
     "790"
    ]
@@ -2657,6 +2755,7 @@ window.QUIZ_DATA = {
    "published": "1898",
    "note": "in Plays Pleasant; first performed 1894",
    "form": "play",
+   "written": 1898,
    "gutenberg_ids": [
     "3618"
    ]
@@ -2668,6 +2767,7 @@ window.QUIZ_DATA = {
    "published": "1907",
    "note": "first performed 1905",
    "form": "play",
+   "written": 1907,
    "gutenberg_ids": [
     "3790"
    ]
@@ -2679,6 +2779,7 @@ window.QUIZ_DATA = {
    "published": "1898",
    "note": "in Plays Unpleasant; written 1893, first performed privately 1902",
    "form": "play",
+   "written": 1898,
    "gutenberg_ids": [
     "1097"
    ]
@@ -2690,6 +2791,7 @@ window.QUIZ_DATA = {
    "published": "1895",
    "note": "first performed 1893",
    "form": "play",
+   "written": 1895,
    "gutenberg_ids": [
     "40736"
    ]
@@ -2701,6 +2803,7 @@ window.QUIZ_DATA = {
    "published": "1907",
    "note": "first performed 1907",
    "form": "play",
+   "written": 1907,
    "gutenberg_ids": [
     "1240"
    ]
@@ -2712,6 +2815,7 @@ window.QUIZ_DATA = {
    "published": "1905",
    "note": "printed 1903 in Samhain; first performed 1904",
    "form": "play",
+   "written": 1905,
    "gutenberg_ids": [
     "994"
    ]
@@ -2723,6 +2827,7 @@ window.QUIZ_DATA = {
    "published": "1909",
    "note": "in Plays; first performed 1909",
    "form": "play",
+   "written": 1909,
    "gutenberg_ids": [
     "2908"
    ]
@@ -2734,6 +2839,7 @@ window.QUIZ_DATA = {
    "published": "1910",
    "note": "first performed 1910",
    "form": "play",
+   "written": 1910,
    "gutenberg_ids": [
     "2911"
    ]
@@ -2745,6 +2851,7 @@ window.QUIZ_DATA = {
    "published": "1914",
    "note": "first performed 1902",
    "form": "play",
+   "written": 1902,
    "gutenberg_ids": [
     "3490"
    ]
@@ -2756,6 +2863,7 @@ window.QUIZ_DATA = {
    "published": "1918",
    "note": "first performed 1908",
    "form": "play",
+   "written": 1908,
    "gutenberg_ids": [
     "5654"
    ]
@@ -2767,6 +2875,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "first performed 1920",
    "form": "play",
+   "written": 1920,
    "gutenberg_ids": [
     "58569"
    ]
@@ -2778,6 +2887,7 @@ window.QUIZ_DATA = {
    "published": "1922",
    "note": "with The Hairy Ape and The First Man; first performed 1921",
    "form": "play",
+   "written": 1922,
    "gutenberg_ids": [
     "4025"
    ]
@@ -2789,6 +2899,7 @@ window.QUIZ_DATA = {
    "published": "1740",
    "note": "",
    "form": "novel",
+   "written": 1740,
    "gutenberg_ids": [
     "6124"
    ]
@@ -2800,6 +2911,7 @@ window.QUIZ_DATA = {
    "published": "1771",
    "note": "",
    "form": "novel",
+   "written": 1771,
    "gutenberg_ids": [
     "2160"
    ]
@@ -2811,6 +2923,7 @@ window.QUIZ_DATA = {
    "published": "1778",
    "note": "",
    "form": "novel",
+   "written": 1778,
    "gutenberg_ids": [
     "6053"
    ]
@@ -2822,6 +2935,7 @@ window.QUIZ_DATA = {
    "published": "1764",
    "note": "",
    "form": "novel",
+   "written": 1764,
    "gutenberg_ids": [
     "696"
    ]
@@ -2833,6 +2947,7 @@ window.QUIZ_DATA = {
    "published": "1794",
    "note": "",
    "form": "novel",
+   "written": 1794,
    "gutenberg_ids": [
     "3268"
    ]
@@ -2844,6 +2959,7 @@ window.QUIZ_DATA = {
    "published": "1800",
    "note": "",
    "form": "novel",
+   "written": 1800,
    "gutenberg_ids": [
     "1424"
    ]
@@ -2855,6 +2971,7 @@ window.QUIZ_DATA = {
    "published": "1879",
    "note": "",
    "form": "novel",
+   "written": 1879,
    "gutenberg_ids": [
     "1684"
    ]
@@ -2866,6 +2983,7 @@ window.QUIZ_DATA = {
    "published": "1891",
    "note": "",
    "form": "novel",
+   "written": 1891,
    "gutenberg_ids": [
     "1709"
    ]
@@ -2877,6 +2995,7 @@ window.QUIZ_DATA = {
    "published": "1903",
    "note": "published after the author's death",
    "form": "novel",
+   "written": 1878,
    "gutenberg_ids": [
     "2084"
    ]
@@ -2888,6 +3007,7 @@ window.QUIZ_DATA = {
    "published": "1862",
    "note": "serialized 1861–62",
    "form": "novel",
+   "written": 1862,
    "gutenberg_ids": [
     "8954"
    ]
@@ -2899,6 +3019,7 @@ window.QUIZ_DATA = {
    "published": "1864",
    "note": "serialized 1864",
    "form": "novel",
+   "written": 1864,
    "gutenberg_ids": [
     "14851"
    ]
@@ -2910,6 +3031,7 @@ window.QUIZ_DATA = {
    "published": "1885",
    "note": "",
    "form": "novel",
+   "written": 1885,
    "gutenberg_ids": [
     "2166"
    ]
@@ -2921,6 +3043,7 @@ window.QUIZ_DATA = {
    "published": "1889",
    "note": "",
    "form": "novel",
+   "written": 1889,
    "gutenberg_ids": [
     "308"
    ]
@@ -2932,6 +3055,7 @@ window.QUIZ_DATA = {
    "published": "1908",
    "note": "",
    "form": "novel",
+   "written": 1908,
    "gutenberg_ids": [
     "1695"
    ]
@@ -2943,6 +3067,7 @@ window.QUIZ_DATA = {
    "published": "1908",
    "note": "",
    "form": "novel",
+   "written": 1908,
    "gutenberg_ids": [
     "5247"
    ]
@@ -2954,6 +3079,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "",
    "form": "novel",
+   "written": 1915,
    "gutenberg_ids": [
     "2775"
    ]
@@ -2965,6 +3091,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "",
    "form": "novel",
+   "written": 1915,
    "gutenberg_ids": [
     "351"
    ]
@@ -2976,6 +3103,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "",
    "form": "novel",
+   "written": 1915,
    "gutenberg_ids": [
     "2607"
    ]
@@ -2987,6 +3115,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "serialized 1915",
    "form": "novel",
+   "written": 1915,
    "gutenberg_ids": [
     "558"
    ]
@@ -2998,6 +3127,7 @@ window.QUIZ_DATA = {
    "published": "1908",
    "note": "",
    "form": "novel",
+   "written": 1908,
    "gutenberg_ids": [
     "289"
    ]
@@ -3009,6 +3139,7 @@ window.QUIZ_DATA = {
    "published": "1911",
    "note": "serialized 1910–11",
    "form": "novel",
+   "written": 1911,
    "gutenberg_ids": [
     "113"
    ]
@@ -3020,6 +3151,7 @@ window.QUIZ_DATA = {
    "published": "1826",
    "note": "",
    "form": "novel",
+   "written": 1826,
    "gutenberg_ids": [
     "940"
    ]
@@ -3031,6 +3163,7 @@ window.QUIZ_DATA = {
    "published": "1852",
    "note": "serialized 1851–52",
    "form": "novel",
+   "written": 1852,
    "gutenberg_ids": [
     "203"
    ]
@@ -3042,6 +3175,7 @@ window.QUIZ_DATA = {
    "published": "1885",
    "note": "serialized 1884–85",
    "form": "novel",
+   "written": 1885,
    "gutenberg_ids": [
     "154"
    ]
@@ -3053,6 +3187,7 @@ window.QUIZ_DATA = {
    "published": "1900",
    "note": "",
    "form": "novel",
+   "written": 1900,
    "gutenberg_ids": [
     "233"
    ]
@@ -3064,6 +3199,7 @@ window.QUIZ_DATA = {
    "published": "1899",
    "note": "",
    "form": "novel",
+   "written": 1899,
    "gutenberg_ids": [
     "165"
    ]
@@ -3075,6 +3211,7 @@ window.QUIZ_DATA = {
    "published": "1906",
    "note": "serialized 1905",
    "form": "novel",
+   "written": 1906,
    "gutenberg_ids": [
     "140"
    ]
@@ -3086,6 +3223,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "",
    "form": "novel",
+   "written": 1920,
    "gutenberg_ids": [
     "543"
    ]
@@ -3097,6 +3235,7 @@ window.QUIZ_DATA = {
    "published": "1918",
    "note": "",
    "form": "novel",
+   "written": 1918,
    "gutenberg_ids": [
     "8867"
    ]
@@ -3108,6 +3247,7 @@ window.QUIZ_DATA = {
    "published": "1925",
    "note": "",
    "form": "novel",
+   "written": 1925,
    "gutenberg_ids": [
     "66191"
    ]
@@ -3119,6 +3259,7 @@ window.QUIZ_DATA = {
    "published": "1901",
    "note": "",
    "form": "novel",
+   "written": 1901,
    "gutenberg_ids": [
     "11228"
    ]
@@ -3130,6 +3271,7 @@ window.QUIZ_DATA = {
    "published": "1902",
    "note": "first printed in a magazine, 1901",
    "form": "novel",
+   "written": 1902,
    "gutenberg_ids": [
     "17854"
    ]
@@ -3141,6 +3283,7 @@ window.QUIZ_DATA = {
    "published": "1926",
    "note": "",
    "form": "novel",
+   "written": 1926,
    "gutenberg_ids": [
     "67138"
    ]
@@ -3152,6 +3295,7 @@ window.QUIZ_DATA = {
    "published": "1929",
    "note": "",
    "form": "novel",
+   "written": 1929,
    "gutenberg_ids": [
     "75170"
    ]
@@ -3163,6 +3307,7 @@ window.QUIZ_DATA = {
    "published": "1930",
    "note": "serialized 1929–30",
    "form": "novel",
+   "written": 1930,
    "gutenberg_ids": [
     "77600"
    ]
@@ -3174,6 +3319,7 @@ window.QUIZ_DATA = {
    "published": "1923",
    "note": "",
    "form": "novel",
+   "written": 1923,
    "gutenberg_ids": [
     "60093"
    ]
@@ -3185,6 +3331,7 @@ window.QUIZ_DATA = {
    "published": "1840",
    "note": "first printed in a magazine, 1839",
    "form": "novel",
+   "written": 1840,
    "gutenberg_ids": [
     "932"
    ]
@@ -3196,6 +3343,7 @@ window.QUIZ_DATA = {
    "published": "1906",
    "note": "",
    "form": "novel",
+   "written": 1906,
    "gutenberg_ids": [
     "2776"
    ]
@@ -3207,6 +3355,7 @@ window.QUIZ_DATA = {
    "published": "1893",
    "note": "first edition 1893; quoted from the revised collected edition of 1909, whose contents differ",
    "form": "novel",
+   "written": 1893,
    "gutenberg_ids": [
     "4366"
    ]
@@ -3218,6 +3367,7 @@ window.QUIZ_DATA = {
    "published": "1911",
    "note": "",
    "form": "novel",
+   "written": 1911,
    "gutenberg_ids": [
     "3688"
    ]
@@ -3229,6 +3379,7 @@ window.QUIZ_DATA = {
    "published": "1922",
    "note": "",
    "form": "novel",
+   "written": 1922,
    "gutenberg_ids": [
     "1429"
    ]
@@ -3240,6 +3391,7 @@ window.QUIZ_DATA = {
    "published": "1896",
    "note": "serialized 1896",
    "form": "novel",
+   "written": 1896,
    "gutenberg_ids": [
     "367"
    ]
@@ -3251,6 +3403,7 @@ window.QUIZ_DATA = {
    "published": "1899",
    "note": "first printed in a magazine, 1892",
    "form": "novel",
+   "written": 1899,
    "gutenberg_ids": [
     "1952"
    ]
@@ -3262,6 +3415,7 @@ window.QUIZ_DATA = {
    "published": "1919",
    "note": "",
    "form": "novel",
+   "written": 1919,
    "gutenberg_ids": [
     "416"
    ]
@@ -3273,6 +3427,7 @@ window.QUIZ_DATA = {
    "published": "1820",
    "note": "issued in parts, 1819–20; quoted from Irving's revised edition of 1848",
    "form": "novel",
+   "written": 1820,
    "gutenberg_ids": [
     "2048"
    ]
@@ -3284,6 +3439,7 @@ window.QUIZ_DATA = {
    "published": "1883",
    "note": "",
    "form": "novel",
+   "written": 1883,
    "gutenberg_ids": [
     "1441"
    ]
@@ -3295,6 +3451,7 @@ window.QUIZ_DATA = {
    "published": "1901",
    "note": "",
    "form": "novel",
+   "written": 1901,
    "gutenberg_ids": [
     "11620"
    ]
@@ -3306,6 +3463,7 @@ window.QUIZ_DATA = {
    "published": "1908",
    "note": "",
    "form": "novel",
+   "written": 1908,
    "gutenberg_ids": [
     "45"
    ]
@@ -3317,6 +3475,7 @@ window.QUIZ_DATA = {
    "published": "1912",
    "note": "",
    "form": "novel",
+   "written": 1912,
    "gutenberg_ids": [
     "3533"
    ]
@@ -3328,6 +3487,7 @@ window.QUIZ_DATA = {
    "published": "1709",
    "note": "first performed 1709",
    "form": "play",
+   "written": 1709,
    "gutenberg_ids": [
     "16740"
    ]
@@ -3339,6 +3499,7 @@ window.QUIZ_DATA = {
    "published": "1909",
    "note": "privately performed 1907; this is the original text, not the 1926 revision",
    "form": "play",
+   "written": 1909,
    "gutenberg_ids": [
     "15788"
    ]
@@ -3350,6 +3511,7 @@ window.QUIZ_DATA = {
    "published": "1905",
    "note": "first performed 1901",
    "form": "play",
+   "written": 1905,
    "gutenberg_ids": [
     "16635"
    ]
@@ -3361,6 +3523,7 @@ window.QUIZ_DATA = {
    "published": "1910",
    "note": "first performed 1908",
    "form": "play",
+   "written": 1910,
    "gutenberg_ids": [
     "27271"
    ]
@@ -3372,6 +3535,7 @@ window.QUIZ_DATA = {
    "published": "1878",
    "note": "first performed 1878",
    "form": "play",
+   "written": 1878,
    "gutenberg_ids": [
     "808"
    ]
@@ -3383,6 +3547,7 @@ window.QUIZ_DATA = {
    "published": "1704",
    "note": "",
    "form": "novel",
+   "written": 1704,
    "gutenberg_ids": [
     "4737"
    ]
@@ -3394,6 +3559,7 @@ window.QUIZ_DATA = {
    "published": "1768",
    "note": "",
    "form": "novel",
+   "written": 1768,
    "gutenberg_ids": [
     "804"
    ]
@@ -3405,6 +3571,7 @@ window.QUIZ_DATA = {
    "published": "1826",
    "note": "",
    "form": "novel",
+   "written": 1826,
    "gutenberg_ids": [
     "18247"
    ]
@@ -3416,6 +3583,7 @@ window.QUIZ_DATA = {
    "published": "1814",
    "note": "",
    "form": "novel",
+   "written": 1814,
    "gutenberg_ids": [
     "5998"
    ]
@@ -3427,6 +3595,7 @@ window.QUIZ_DATA = {
    "published": "1852",
    "note": "",
    "form": "novel",
+   "written": 1852,
    "gutenberg_ids": [
     "2511"
    ]
@@ -3438,6 +3607,7 @@ window.QUIZ_DATA = {
    "published": "1890",
    "note": "",
    "form": "novel",
+   "written": 1890,
    "gutenberg_ids": [
     "68966"
    ]
@@ -3449,6 +3619,7 @@ window.QUIZ_DATA = {
    "published": "1871",
    "note": "",
    "form": "novel",
+   "written": 1871,
    "gutenberg_ids": [
     "2788"
    ]
@@ -3460,6 +3631,7 @@ window.QUIZ_DATA = {
    "published": "1893",
    "note": "quoted from Crane's revised text of 1896",
    "form": "novel",
+   "written": 1893,
    "gutenberg_ids": [
     "447"
    ]
@@ -3471,6 +3643,7 @@ window.QUIZ_DATA = {
    "published": "1894",
    "note": "",
    "form": "novel",
+   "written": 1894,
    "gutenberg_ids": [
     "46650"
    ]
@@ -3482,6 +3655,7 @@ window.QUIZ_DATA = {
    "published": "1706",
    "note": "first performed 1706",
    "form": "play",
+   "written": 1706,
    "gutenberg_ids": [
     "37012"
    ]
@@ -3493,6 +3667,7 @@ window.QUIZ_DATA = {
    "published": "1781",
    "note": "first performed 1779",
    "form": "play",
+   "written": 1781,
    "gutenberg_ids": [
     "7108"
    ]
@@ -3504,6 +3679,7 @@ window.QUIZ_DATA = {
    "published": "1898",
    "note": "first performed 1898",
    "form": "play",
+   "written": 1898,
    "gutenberg_ids": [
     "47561"
    ]
@@ -3515,6 +3691,7 @@ window.QUIZ_DATA = {
    "published": "1748",
    "note": "published in instalments, 1747–48",
    "form": "novel",
+   "written": 1748,
    "gutenberg_ids": [
     "9296",
     "9798",
@@ -3534,6 +3711,7 @@ window.QUIZ_DATA = {
    "published": "1748",
    "note": "",
    "form": "novel",
+   "written": 1748,
    "gutenberg_ids": [
     "4085"
    ]
@@ -3545,6 +3723,7 @@ window.QUIZ_DATA = {
    "published": "1782",
    "note": "",
    "form": "novel",
+   "written": 1782,
    "gutenberg_ids": [
     "6346",
     "7146",
@@ -3558,6 +3737,7 @@ window.QUIZ_DATA = {
    "published": "1785",
    "note": "privately printed; published 1798",
    "form": "novel",
+   "written": 1785,
    "gutenberg_ids": [
     "14098"
    ]
@@ -3569,6 +3749,7 @@ window.QUIZ_DATA = {
    "published": "1791",
    "note": "",
    "form": "novel",
+   "written": 1791,
    "gutenberg_ids": [
     "64701"
    ]
@@ -3580,6 +3761,7 @@ window.QUIZ_DATA = {
    "published": "1812",
    "note": "",
    "form": "novel",
+   "written": 1812,
    "gutenberg_ids": [
     "1473"
    ]
@@ -3591,6 +3773,7 @@ window.QUIZ_DATA = {
    "published": "1859",
    "note": "quoted from a later text; Meredith condensed the opening chapters in 1878",
    "form": "novel",
+   "written": 1859,
    "gutenberg_ids": [
     "4412"
    ]
@@ -3602,6 +3785,7 @@ window.QUIZ_DATA = {
    "published": "1893",
    "note": "",
    "form": "novel",
+   "written": 1893,
    "gutenberg_ids": [
     "4313"
    ]
@@ -3613,6 +3797,7 @@ window.QUIZ_DATA = {
    "published": "1872",
    "note": "quoted from Butler's revised and enlarged text of 1901",
    "form": "novel",
+   "written": 1872,
    "gutenberg_ids": [
     "1906"
    ]
@@ -3624,6 +3809,7 @@ window.QUIZ_DATA = {
    "published": "1863",
    "note": "serialized 1862–63",
    "form": "novel",
+   "written": 1863,
    "gutenberg_ids": [
     "48020",
     "48021",
@@ -3637,6 +3823,7 @@ window.QUIZ_DATA = {
    "published": "1872",
    "note": "",
    "form": "novel",
+   "written": 1872,
    "gutenberg_ids": [
     "10007"
    ]
@@ -3648,6 +3835,7 @@ window.QUIZ_DATA = {
    "published": "1887",
    "note": "",
    "form": "novel",
+   "written": 1887,
    "gutenberg_ids": [
     "3155"
    ]
@@ -3659,6 +3847,7 @@ window.QUIZ_DATA = {
    "published": "1900",
    "note": "",
    "form": "novel",
+   "written": 1900,
    "gutenberg_ids": [
     "2183"
    ]
@@ -3670,6 +3859,7 @@ window.QUIZ_DATA = {
    "published": "1911",
    "note": "",
    "form": "novel",
+   "written": 1911,
    "gutenberg_ids": [
     "204"
    ]
@@ -3681,6 +3871,7 @@ window.QUIZ_DATA = {
    "published": "1910",
    "note": "",
    "form": "novel",
+   "written": 1910,
    "gutenberg_ids": [
     "21249"
    ]
@@ -3692,6 +3883,7 @@ window.QUIZ_DATA = {
    "published": "1924",
    "note": "",
    "form": "novel",
+   "written": 1924,
    "gutenberg_ids": [
     "64248"
    ]
@@ -3703,6 +3895,7 @@ window.QUIZ_DATA = {
    "published": "1919",
    "note": "",
    "form": "novel",
+   "written": 1919,
    "gutenberg_ids": [
     "222"
    ]
@@ -3714,6 +3907,7 @@ window.QUIZ_DATA = {
    "published": "1923",
    "note": "",
    "form": "novel",
+   "written": 1923,
    "gutenberg_ids": [
     "59254"
    ]
@@ -3725,6 +3919,7 @@ window.QUIZ_DATA = {
    "published": "1916",
    "note": "",
    "form": "novel",
+   "written": 1916,
    "gutenberg_ids": [
     "559"
    ]
@@ -3736,6 +3931,7 @@ window.QUIZ_DATA = {
    "published": "1895",
    "note": "",
    "form": "novel",
+   "written": 1895,
    "gutenberg_ids": [
     "291"
    ]
@@ -3747,6 +3943,7 @@ window.QUIZ_DATA = {
    "published": "1905",
    "note": "",
    "form": "novel",
+   "written": 1905,
    "gutenberg_ids": [
     "146"
    ]
@@ -3758,6 +3955,7 @@ window.QUIZ_DATA = {
    "published": "1841",
    "note": "",
    "form": "novel",
+   "written": 1841,
    "gutenberg_ids": [
     "3285"
    ]
@@ -3769,6 +3967,7 @@ window.QUIZ_DATA = {
    "published": "1859",
    "note": "serialized 1858–59",
    "form": "novel",
+   "written": 1859,
    "gutenberg_ids": [
     "47958"
    ]
@@ -3780,6 +3979,7 @@ window.QUIZ_DATA = {
    "published": "1890",
    "note": "",
    "form": "novel",
+   "written": 1890,
    "gutenberg_ids": [
     "4600"
    ]
@@ -3791,6 +3991,7 @@ window.QUIZ_DATA = {
    "published": "1911",
    "note": "",
    "form": "novel",
+   "written": 1911,
    "gutenberg_ids": [
     "28988"
    ]
@@ -3802,6 +4003,7 @@ window.QUIZ_DATA = {
    "published": "1901",
    "note": "",
    "form": "novel",
+   "written": 1901,
    "gutenberg_ids": [
     "268"
    ]
@@ -3813,6 +4015,7 @@ window.QUIZ_DATA = {
    "published": "1927",
    "note": "serialized 1926–27",
    "form": "novel",
+   "written": 1927,
    "gutenberg_ids": [
     "70379"
    ]
@@ -3824,6 +4027,7 @@ window.QUIZ_DATA = {
    "published": "1922",
    "note": "",
    "form": "novel",
+   "written": 1922,
    "gutenberg_ids": [
     "1156"
    ]
@@ -3835,6 +4039,7 @@ window.QUIZ_DATA = {
    "published": "1921",
    "note": "",
    "form": "novel",
+   "written": 1921,
    "gutenberg_ids": [
     "980"
    ]
@@ -3846,6 +4051,7 @@ window.QUIZ_DATA = {
    "published": "1913",
    "note": "",
    "form": "novel",
+   "written": 1913,
    "gutenberg_ids": [
     "26316"
    ]
@@ -3857,6 +4063,7 @@ window.QUIZ_DATA = {
    "published": "1900",
    "note": "",
    "form": "novel",
+   "written": 1900,
    "gutenberg_ids": [
     "472"
    ]
@@ -3868,6 +4075,7 @@ window.QUIZ_DATA = {
    "published": "1898",
    "note": "",
    "form": "novel",
+   "written": 1898,
    "gutenberg_ids": [
     "25171"
    ]
@@ -3879,6 +4087,7 @@ window.QUIZ_DATA = {
    "published": "1929",
    "note": "",
    "form": "novel",
+   "written": 1929,
    "gutenberg_ids": [
     "75201"
    ]
@@ -3890,6 +4099,7 @@ window.QUIZ_DATA = {
    "published": "1838",
    "note": "opening chapters printed in a magazine, 1837",
    "form": "novel",
+   "written": 1838,
    "gutenberg_ids": [
     "51060"
    ]
@@ -3901,6 +4111,7 @@ window.QUIZ_DATA = {
    "published": "1904",
    "note": "",
    "form": "novel",
+   "written": 1904,
    "gutenberg_ids": [
     "2777"
    ]
@@ -3912,6 +4123,7 @@ window.QUIZ_DATA = {
    "published": "1909",
    "note": "first collected as Tales of Soldiers and Civilians (dated 1891); quoted from Bierce's revised collected edition of 1909",
    "form": "novel",
+   "written": 1890,
    "gutenberg_ids": [
     "13334"
    ]
@@ -3923,6 +4135,7 @@ window.QUIZ_DATA = {
    "published": "1914",
    "note": "",
    "form": "novel",
+   "written": 1914,
    "gutenberg_ids": [
     "269"
    ]
@@ -3934,6 +4147,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "",
    "form": "novel",
+   "written": 1920,
    "gutenberg_ids": [
     "44385"
    ]
@@ -3945,6 +4159,7 @@ window.QUIZ_DATA = {
    "published": "1877",
    "note": "",
    "form": "novel",
+   "written": 1877,
    "gutenberg_ids": [
     "15985"
    ]
@@ -3956,6 +4171,7 @@ window.QUIZ_DATA = {
    "published": "1910",
    "note": "serialized 1909–10",
    "form": "novel",
+   "written": 1910,
    "gutenberg_ids": [
     "3016"
    ]
@@ -3967,6 +4183,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "",
    "form": "novel",
+   "written": 1920,
    "gutenberg_ids": [
     "7414"
    ]
@@ -3978,6 +4195,7 @@ window.QUIZ_DATA = {
    "published": "1824",
    "note": "",
    "form": "novel",
+   "written": 1824,
    "gutenberg_ids": [
     "13514"
    ]
@@ -3989,6 +4207,7 @@ window.QUIZ_DATA = {
    "published": "1897",
    "note": "",
    "form": "novel",
+   "written": 1897,
    "gutenberg_ids": [
     "1431"
    ]
@@ -4000,6 +4219,7 @@ window.QUIZ_DATA = {
    "published": "1909",
    "note": "",
    "form": "novel",
+   "written": 1909,
    "gutenberg_ids": [
     "21659"
    ]
@@ -4011,6 +4231,7 @@ window.QUIZ_DATA = {
    "published": "1926",
    "note": "",
    "form": "novel",
+   "written": 1926,
    "gutenberg_ids": [
     "67979"
    ]
@@ -4022,6 +4243,7 @@ window.QUIZ_DATA = {
    "published": "1914",
    "note": "",
    "form": "novel",
+   "written": 1914,
    "gutenberg_ids": [
     "4020"
    ]
@@ -4033,6 +4255,7 @@ window.QUIZ_DATA = {
    "published": "1703",
    "note": "first performed 1702",
    "form": "play",
+   "written": 1703,
    "gutenberg_ids": [
     "36234"
    ]
@@ -4044,6 +4267,7 @@ window.QUIZ_DATA = {
    "published": "1700",
    "note": "first performed 1700",
    "form": "play",
+   "written": 1700,
    "gutenberg_ids": [
     "38931"
    ]
@@ -4055,6 +4279,7 @@ window.QUIZ_DATA = {
    "published": "1909",
    "note": "first performed 1905",
    "form": "play",
+   "written": 1909,
    "gutenberg_ids": [
     "35640"
    ]
@@ -4066,6 +4291,7 @@ window.QUIZ_DATA = {
    "published": "1905",
    "note": "first performed 1902",
    "form": "play",
+   "written": 1905,
    "gutenberg_ids": [
     "19101"
    ]
@@ -4077,6 +4303,7 @@ window.QUIZ_DATA = {
    "published": "1896",
    "note": "first performed 1896",
    "form": "play",
+   "written": 1896,
    "gutenberg_ids": [
     "47331"
    ]
@@ -4088,6 +4315,7 @@ window.QUIZ_DATA = {
    "published": "1885",
    "note": "first performed 1885",
    "form": "play",
+   "written": 1885,
    "gutenberg_ids": [
     "808"
    ]
@@ -4099,6 +4327,7 @@ window.QUIZ_DATA = {
    "published": "1673",
    "note": "first performed 1672",
    "form": "play",
+   "written": 1673,
    "gutenberg_ids": [
     "15349"
    ]
@@ -4110,6 +4339,7 @@ window.QUIZ_DATA = {
    "published": "1625",
    "note": "final, enlarged edition (58 essays); first edition 1597",
    "form": "essay",
+   "written": 1612,
    "gutenberg_ids": [
     "575"
    ]
@@ -4121,6 +4351,7 @@ window.QUIZ_DATA = {
    "published": "1750–52",
    "note": "periodical essays",
    "form": "essay",
+   "written": 1750,
    "gutenberg_ids": [
     "43656"
    ]
@@ -4132,6 +4363,7 @@ window.QUIZ_DATA = {
    "published": "1758–60",
    "note": "periodical essays",
    "form": "essay",
+   "written": 1758,
    "gutenberg_ids": [
     "12050"
    ]
@@ -4143,6 +4375,7 @@ window.QUIZ_DATA = {
    "published": "1741–42",
    "note": "",
    "form": "essay",
+   "written": 1741,
    "gutenberg_ids": [
     "36120"
    ]
@@ -4154,6 +4387,7 @@ window.QUIZ_DATA = {
    "published": "1823",
    "note": "published as Elia",
    "form": "essay",
+   "written": 1823,
    "gutenberg_ids": [
     "10343"
    ]
@@ -4165,6 +4399,7 @@ window.QUIZ_DATA = {
    "published": "1833",
    "note": "",
    "form": "essay",
+   "written": 1833,
    "gutenberg_ids": [
     "10343"
    ]
@@ -4176,6 +4411,7 @@ window.QUIZ_DATA = {
    "published": "1821–22",
    "note": "",
    "form": "essay",
+   "written": 1821,
    "gutenberg_ids": [
     "3020"
    ]
@@ -4187,6 +4423,7 @@ window.QUIZ_DATA = {
    "published": "1826",
    "note": "",
    "form": "essay",
+   "written": 1826,
    "gutenberg_ids": [
     "58408"
    ]
@@ -4198,6 +4435,7 @@ window.QUIZ_DATA = {
    "published": "1841",
    "note": "",
    "form": "essay",
+   "written": 1841,
    "gutenberg_ids": [
     "2944"
    ]
@@ -4209,6 +4447,7 @@ window.QUIZ_DATA = {
    "published": "1844",
    "note": "",
    "form": "essay",
+   "written": 1844,
    "gutenberg_ids": [
     "2945"
    ]
@@ -4220,6 +4459,7 @@ window.QUIZ_DATA = {
    "published": "1854",
    "note": "",
    "form": "essay",
+   "written": 1854,
    "gutenberg_ids": [
     "205"
    ]
@@ -4231,6 +4471,7 @@ window.QUIZ_DATA = {
    "published": "1863",
    "note": "published after his death",
    "form": "essay",
+   "written": 1852,
    "gutenberg_ids": [
     "9846"
    ]
@@ -4242,6 +4483,7 @@ window.QUIZ_DATA = {
    "published": "1843",
    "note": "",
    "form": "essay",
+   "written": 1843,
    "gutenberg_ids": [
     "2332"
    ]
@@ -4253,6 +4495,7 @@ window.QUIZ_DATA = {
    "published": "1888",
    "note": "published after his death",
    "form": "essay",
+   "written": 1888,
    "gutenberg_ids": [
     "77244"
    ]
@@ -4264,6 +4507,7 @@ window.QUIZ_DATA = {
    "published": "1889",
    "note": "",
    "form": "essay",
+   "written": 1889,
    "gutenberg_ids": [
     "4037"
    ]
@@ -4275,6 +4519,7 @@ window.QUIZ_DATA = {
    "published": "1893",
    "note": "",
    "form": "essay",
+   "written": 1893,
    "gutenberg_ids": [
     "1276"
    ]
@@ -4286,6 +4531,7 @@ window.QUIZ_DATA = {
    "published": "1896",
    "note": "",
    "form": "essay",
+   "written": 1896,
    "gutenberg_ids": [
     "1205"
    ]
@@ -4297,6 +4543,7 @@ window.QUIZ_DATA = {
    "published": "1891",
    "note": "",
    "form": "essay",
+   "written": 1891,
    "gutenberg_ids": [
     "59018"
    ]
@@ -4308,6 +4555,7 @@ window.QUIZ_DATA = {
    "published": "1893",
    "note": "",
    "form": "essay",
+   "written": 1893,
    "gutenberg_ids": [
     "59430"
    ]
@@ -4319,6 +4567,7 @@ window.QUIZ_DATA = {
    "published": "1896",
    "note": "",
    "form": "essay",
+   "written": 1896,
    "gutenberg_ids": [
     "1859"
    ]
@@ -4330,6 +4579,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "",
    "form": "essay",
+   "written": 1920,
    "gutenberg_ids": [
     "1956"
    ]
@@ -4341,6 +4591,7 @@ window.QUIZ_DATA = {
    "published": "1908",
    "note": "",
    "form": "essay",
+   "written": 1908,
    "gutenberg_ids": [
     "7432"
    ]
@@ -4352,6 +4603,7 @@ window.QUIZ_DATA = {
    "published": "1903",
    "note": "",
    "form": "essay",
+   "written": 1903,
    "gutenberg_ids": [
     "408"
    ]
@@ -4363,6 +4615,7 @@ window.QUIZ_DATA = {
    "published": "1919",
    "note": "",
    "form": "essay",
+   "written": 1919,
    "gutenberg_ids": [
     "53538"
    ]
@@ -4374,6 +4627,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "",
    "form": "essay",
+   "written": 1920,
    "gutenberg_ids": [
     "53467"
    ]
@@ -4385,6 +4639,7 @@ window.QUIZ_DATA = {
    "published": "1765",
    "note": "",
    "form": "essay",
+   "written": 1765,
    "gutenberg_ids": [
     "79560"
    ]
@@ -4396,6 +4651,7 @@ window.QUIZ_DATA = {
    "published": "1881",
    "note": "",
    "form": "essay",
+   "written": 1881,
    "gutenberg_ids": [
     "386"
    ]
@@ -4407,6 +4663,7 @@ window.QUIZ_DATA = {
    "published": "1891",
    "note": "",
    "form": "essay",
+   "written": 1891,
    "gutenberg_ids": [
     "887"
    ]
@@ -4418,6 +4675,7 @@ window.QUIZ_DATA = {
    "published": "1886",
    "note": "",
    "form": "essay",
+   "written": 1886,
    "gutenberg_ids": [
     "849"
    ]
@@ -4429,6 +4687,7 @@ window.QUIZ_DATA = {
    "published": "1898",
    "note": "",
    "form": "essay",
+   "written": 1898,
    "gutenberg_ids": [
     "1915"
    ]
@@ -4440,6 +4699,7 @@ window.QUIZ_DATA = {
    "published": "1908",
    "note": "",
    "form": "essay",
+   "written": 1908,
    "gutenberg_ids": [
     "11505"
    ]
@@ -4451,6 +4711,7 @@ window.QUIZ_DATA = {
    "published": "1924",
    "note": "",
    "form": "essay",
+   "written": 1924,
    "gutenberg_ids": [
     "63022"
    ]
@@ -4462,6 +4723,7 @@ window.QUIZ_DATA = {
    "published": "1909",
    "note": "",
    "form": "novel",
+   "written": 1909,
    "gutenberg_ids": [
     "15408"
    ]
@@ -4473,6 +4735,7 @@ window.QUIZ_DATA = {
    "published": "1914",
    "note": "",
    "form": "novel",
+   "written": 1914,
    "gutenberg_ids": [
     "15396"
    ]
@@ -4484,6 +4747,7 @@ window.QUIZ_DATA = {
    "published": "1792",
    "note": "",
    "form": "essay",
+   "written": 1792,
    "gutenberg_ids": [
     "3420"
    ]
@@ -4495,6 +4759,7 @@ window.QUIZ_DATA = {
    "published": "1788",
    "note": "",
    "form": "novel",
+   "written": 1788,
    "gutenberg_ids": [
     "16357"
    ]
@@ -4506,6 +4771,7 @@ window.QUIZ_DATA = {
    "published": "1677",
    "note": "first performed 1677",
    "form": "play",
+   "written": 1677,
    "gutenberg_ids": [
     "21339"
    ]
@@ -4517,6 +4783,7 @@ window.QUIZ_DATA = {
    "published": "1688",
    "note": "",
    "form": "novel",
+   "written": 1688,
    "gutenberg_ids": [
     "29854"
    ]
@@ -4528,6 +4795,7 @@ window.QUIZ_DATA = {
    "published": "1845",
    "note": "",
    "form": "essay",
+   "written": 1845,
    "gutenberg_ids": [
     "8642"
    ]
@@ -4539,6 +4807,7 @@ window.QUIZ_DATA = {
    "published": "1860",
    "note": "Published after Fuller's death, edited by her brother Arthur B. Fuller.",
    "form": "essay",
+   "written": 1843,
    "gutenberg_ids": [
     "39037"
    ]
@@ -4550,6 +4819,7 @@ window.QUIZ_DATA = {
    "published": "1892",
    "note": "serialized 1892",
    "form": "novel",
+   "written": 1892,
    "gutenberg_ids": [
     "17790"
    ]
@@ -4561,6 +4831,7 @@ window.QUIZ_DATA = {
    "published": "1894",
    "note": "",
    "form": "novel",
+   "written": 1894,
    "gutenberg_ids": [
     "17428"
    ]
@@ -4572,6 +4843,7 @@ window.QUIZ_DATA = {
    "published": "1909",
    "note": "",
    "form": "play",
+   "written": 1909,
    "gutenberg_ids": [
     "41653"
    ]
@@ -4583,6 +4855,7 @@ window.QUIZ_DATA = {
    "published": "1913",
    "note": "",
    "form": "play",
+   "written": 1913,
    "gutenberg_ids": [
     "11749"
    ]
@@ -4594,6 +4867,7 @@ window.QUIZ_DATA = {
    "published": "1902",
    "note": "serialized 1902",
    "form": "novel",
+   "written": 1902,
    "gutenberg_ids": [
     "778"
    ]
@@ -4605,6 +4879,7 @@ window.QUIZ_DATA = {
    "published": "1905",
    "note": "serialized 1905",
    "form": "novel",
+   "written": 1905,
    "gutenberg_ids": [
     "1874"
    ]
@@ -4616,6 +4891,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "",
    "form": "novel",
+   "written": 1915,
    "gutenberg_ids": [
     "32432"
    ]
@@ -4627,6 +4903,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "",
    "form": "play",
+   "written": 1920,
    "gutenberg_ids": [
     "59432"
    ]
@@ -4638,6 +4915,7 @@ window.QUIZ_DATA = {
    "published": "1928",
    "note": "",
    "form": "novel",
+   "written": 1928,
    "gutenberg_ids": []
   },
   {
@@ -4647,6 +4925,7 @@ window.QUIZ_DATA = {
    "published": "1929",
    "note": "",
    "form": "novel",
+   "written": 1929,
    "gutenberg_ids": []
   },
   {
@@ -4656,6 +4935,7 @@ window.QUIZ_DATA = {
    "published": "1930",
    "note": "a short story in The Forum, January 1930",
    "form": "novel",
+   "written": 1930,
    "gutenberg_ids": []
   },
   {
@@ -4665,6 +4945,7 @@ window.QUIZ_DATA = {
    "published": "1901",
    "note": "",
    "form": "novel",
+   "written": 1901,
    "gutenberg_ids": [
     "338"
    ]
@@ -4676,6 +4957,7 @@ window.QUIZ_DATA = {
    "published": "1921",
    "note": "several pieces first appeared in The Atlantic Monthly (1900, 1902) and Harper's (1901)",
    "form": "novel",
+   "written": 1901,
    "gutenberg_ids": [
     "10376"
    ]
@@ -4687,6 +4969,7 @@ window.QUIZ_DATA = {
    "published": "1940",
    "note": "a short story in Future Fiction, July 1940",
    "form": "novel",
+   "written": 1940,
    "gutenberg_ids": [
     "76871"
    ]
@@ -4698,6 +4981,7 @@ window.QUIZ_DATA = {
    "published": "1952",
    "note": "a short story in Space Science Fiction, May 1952",
    "form": "novel",
+   "written": 1952,
    "gutenberg_ids": [
     "31547"
    ]
@@ -4709,6 +4993,7 @@ window.QUIZ_DATA = {
    "published": "1953",
    "note": "a short story in Universe Science Fiction, December 1953",
    "form": "novel",
+   "written": 1953,
    "gutenberg_ids": [
     "77254"
    ]
@@ -4720,6 +5005,7 @@ window.QUIZ_DATA = {
    "published": "1957",
    "note": "a short story in Infinity, February 1957",
    "form": "novel",
+   "written": 1957,
    "gutenberg_ids": [
     "68377"
    ]
@@ -4731,6 +5017,7 @@ window.QUIZ_DATA = {
    "published": "1958",
    "note": "a short story in Future Science Fiction, February 1958",
    "form": "novel",
+   "written": 1958,
    "gutenberg_ids": [
     "78751"
    ]
@@ -4742,6 +5029,7 @@ window.QUIZ_DATA = {
    "published": "1579",
    "note": "",
    "form": "poetry",
+   "written": 1579,
    "gutenberg_ids": [
     "42607"
    ]
@@ -4753,6 +5041,7 @@ window.QUIZ_DATA = {
    "published": "1590",
    "note": "Books I–III 1590; Books IV–VI 1596. Quoted from Book I.",
    "form": "poetry",
+   "written": 1590,
    "gutenberg_ids": [
     "15272"
    ]
@@ -4764,6 +5053,7 @@ window.QUIZ_DATA = {
    "published": "1591",
    "note": "Published after Sidney's death; written in the early 1580s.",
    "form": "poetry",
+   "written": 1591,
    "gutenberg_ids": [
     "56375"
    ]
@@ -4775,6 +5065,7 @@ window.QUIZ_DATA = {
    "published": "1609",
    "note": "",
    "form": "poetry",
+   "written": 1595,
    "gutenberg_ids": [
     "1041"
    ]
@@ -4786,6 +5077,7 @@ window.QUIZ_DATA = {
    "published": "1598",
    "note": "Published after Marlowe's death.",
    "form": "poetry",
+   "written": 1598,
    "gutenberg_ids": [
     "18781"
    ]
@@ -4797,6 +5089,7 @@ window.QUIZ_DATA = {
    "published": "1633",
    "note": "First printed in Poems (1633), after Donne's death; the heading Songs and Sonets dates from the 1635 edition. Quoted from Grierson's 1912 edition.",
    "form": "poetry",
+   "written": 1603,
    "gutenberg_ids": [
     "48688"
    ]
@@ -4808,6 +5101,7 @@ window.QUIZ_DATA = {
    "published": "1648",
    "note": "",
    "form": "poetry",
+   "written": 1648,
    "gutenberg_ids": [
     "22421"
    ]
@@ -4819,6 +5113,7 @@ window.QUIZ_DATA = {
    "published": "1667",
    "note": "Quoted from the first edition, in ten books; the second edition (1674) has twelve.",
    "form": "poetry",
+   "written": 1667,
    "gutenberg_ids": [
     "20"
    ]
@@ -4830,6 +5125,7 @@ window.QUIZ_DATA = {
    "published": "1671",
    "note": "",
    "form": "poetry",
+   "written": 1671,
    "gutenberg_ids": [
     "58"
    ]
@@ -4841,6 +5137,7 @@ window.QUIZ_DATA = {
    "published": "1714",
    "note": "A two-canto version appeared in 1712; the five-canto version of 1714 is quoted.",
    "form": "poetry",
+   "written": 1714,
    "gutenberg_ids": [
     "9800"
    ]
@@ -4852,6 +5149,7 @@ window.QUIZ_DATA = {
    "published": "1711",
    "note": "",
    "form": "poetry",
+   "written": 1711,
    "gutenberg_ids": [
     "7409"
    ]
@@ -4863,6 +5161,7 @@ window.QUIZ_DATA = {
    "published": "1733–34",
    "note": "",
    "form": "poetry",
+   "written": 1733,
    "gutenberg_ids": [
     "2428"
    ]
@@ -4874,6 +5173,7 @@ window.QUIZ_DATA = {
    "published": "1773",
    "note": "",
    "form": "poetry",
+   "written": 1773,
    "gutenberg_ids": [
     "409"
    ]
@@ -4885,6 +5185,7 @@ window.QUIZ_DATA = {
    "published": "1785",
    "note": "",
    "form": "poetry",
+   "written": 1785,
    "gutenberg_ids": [
     "3698"
    ]
@@ -4896,6 +5197,7 @@ window.QUIZ_DATA = {
    "published": "1794",
    "note": "Songs of Innocence appeared alone in 1789.",
    "form": "poetry",
+   "written": 1794,
    "gutenberg_ids": [
     "1934"
    ]
@@ -4907,6 +5209,7 @@ window.QUIZ_DATA = {
    "published": "1807",
    "note": "",
    "form": "poetry",
+   "written": 1807,
    "gutenberg_ids": [
     "8774",
     "8824"
@@ -4919,6 +5222,7 @@ window.QUIZ_DATA = {
    "published": "1798",
    "note": "First published in Lyrical Ballads (1798); quoted from Coleridge's later revised text.",
    "form": "poetry",
+   "written": 1798,
    "gutenberg_ids": [
     "151"
    ]
@@ -4930,6 +5234,7 @@ window.QUIZ_DATA = {
    "published": "1816",
    "note": "",
    "form": "poetry",
+   "written": 1798,
    "gutenberg_ids": [
     "8208"
    ]
@@ -4941,6 +5246,7 @@ window.QUIZ_DATA = {
    "published": "1812–18",
    "note": "Published in four cantos, 1812–18.",
    "form": "poetry",
+   "written": 1812,
    "gutenberg_ids": [
     "5131"
    ]
@@ -4952,6 +5258,7 @@ window.QUIZ_DATA = {
    "published": "1819–24",
    "note": "Published in parts, 1819–24.",
    "form": "poetry",
+   "written": 1819,
    "gutenberg_ids": [
     "21700"
    ]
@@ -4963,6 +5270,7 @@ window.QUIZ_DATA = {
    "published": "1816",
    "note": "",
    "form": "poetry",
+   "written": 1816,
    "gutenberg_ids": [
     "4797"
    ]
@@ -4974,6 +5282,7 @@ window.QUIZ_DATA = {
    "published": "1821",
    "note": "",
    "form": "poetry",
+   "written": 1821,
    "gutenberg_ids": [
     "10119"
    ]
@@ -4985,6 +5294,7 @@ window.QUIZ_DATA = {
    "published": "1817",
    "note": "",
    "form": "poetry",
+   "written": 1817,
    "gutenberg_ids": [
     "8209"
    ]
@@ -4996,6 +5306,7 @@ window.QUIZ_DATA = {
    "published": "1818",
    "note": "",
    "form": "poetry",
+   "written": 1818,
    "gutenberg_ids": [
     "24280"
    ]
@@ -5007,6 +5318,7 @@ window.QUIZ_DATA = {
    "published": "1820",
    "note": "",
    "form": "poetry",
+   "written": 1820,
    "gutenberg_ids": [
     "23684"
    ]
@@ -5018,6 +5330,7 @@ window.QUIZ_DATA = {
    "published": "1850",
    "note": "First published in Poems (1850).",
    "form": "poetry",
+   "written": 1850,
    "gutenberg_ids": [
     "2002"
    ]
@@ -5029,6 +5342,7 @@ window.QUIZ_DATA = {
    "published": "1856",
    "note": "",
    "form": "poetry",
+   "written": 1856,
    "gutenberg_ids": [
     "56621"
    ]
@@ -5040,6 +5354,7 @@ window.QUIZ_DATA = {
    "published": "1850",
    "note": "",
    "form": "poetry",
+   "written": 1850,
    "gutenberg_ids": [
     "70950"
    ]
@@ -5051,6 +5366,7 @@ window.QUIZ_DATA = {
    "published": "1855",
    "note": "Quoted from a later printing (\"A New Edition\").",
    "form": "poetry",
+   "written": 1855,
    "gutenberg_ids": [
     "56913"
    ]
@@ -5062,6 +5378,7 @@ window.QUIZ_DATA = {
    "published": "1859–85",
    "note": "The first four idylls appeared in 1859; the full sequence of twelve, quoted here, was completed in 1885.",
    "form": "poetry",
+   "written": 1859,
    "gutenberg_ids": [
     "610"
    ]
@@ -5073,6 +5390,7 @@ window.QUIZ_DATA = {
    "published": "1842",
    "note": "First published in Dramatic Lyrics (1842).",
    "form": "poetry",
+   "written": 1842,
    "gutenberg_ids": [
     "18343"
    ]
@@ -5084,6 +5402,7 @@ window.QUIZ_DATA = {
    "published": "1850",
    "note": "First published in Christmas-Eve and Easter-Day (1850).",
    "form": "poetry",
+   "written": 1850,
    "gutenberg_ids": [
     "6670"
    ]
@@ -5095,6 +5414,7 @@ window.QUIZ_DATA = {
    "published": "1847",
    "note": "",
    "form": "poetry",
+   "written": 1847,
    "gutenberg_ids": [
     "2039"
    ]
@@ -5106,6 +5426,7 @@ window.QUIZ_DATA = {
    "published": "1855",
    "note": "",
    "form": "poetry",
+   "written": 1855,
    "gutenberg_ids": [
     "30795"
    ]
@@ -5117,6 +5438,7 @@ window.QUIZ_DATA = {
    "published": "1866",
    "note": "",
    "form": "poetry",
+   "written": 1866,
    "gutenberg_ids": [
     "20226"
    ]
@@ -5128,6 +5450,7 @@ window.QUIZ_DATA = {
    "published": "1855",
    "note": "First edition 1855; quoted from the text of the final edition (1891–92), which Whitman had revised and greatly enlarged.",
    "form": "poetry",
+   "written": 1855,
    "gutenberg_ids": [
     "1322"
    ]
@@ -5139,6 +5462,7 @@ window.QUIZ_DATA = {
    "published": "1853",
    "note": "First published in Poems (1853); quoted from a later collected edition.",
    "form": "poetry",
+   "written": 1853,
    "gutenberg_ids": [
     "54985"
    ]
@@ -5150,6 +5474,7 @@ window.QUIZ_DATA = {
    "published": "1862",
    "note": "Quoted from the collected Poems (1904), edited by W. M. Rossetti.",
    "form": "poetry",
+   "written": 1862,
    "gutenberg_ids": [
     "16950"
    ]
@@ -5161,6 +5486,7 @@ window.QUIZ_DATA = {
    "published": "1866",
    "note": "Quoted from the collected Poems (1904), edited by W. M. Rossetti.",
    "form": "poetry",
+   "written": 1866,
    "gutenberg_ids": [
     "16950"
    ]
@@ -5172,6 +5498,7 @@ window.QUIZ_DATA = {
    "published": "1866",
    "note": "",
    "form": "poetry",
+   "written": 1866,
    "gutenberg_ids": [
     "35402"
    ]
@@ -5183,6 +5510,7 @@ window.QUIZ_DATA = {
    "published": "1871",
    "note": "",
    "form": "poetry",
+   "written": 1871,
    "gutenberg_ids": [
     "4072"
    ]
@@ -5194,6 +5522,7 @@ window.QUIZ_DATA = {
    "published": "1890",
    "note": "Published after Dickinson's death; quoted from the 1890 text edited by Mabel Loomis Todd and T. W. Higginson, who regularised some of her wording and punctuation.",
    "form": "poetry",
+   "written": 1862,
    "gutenberg_ids": [
     "2678"
    ]
@@ -5205,6 +5534,7 @@ window.QUIZ_DATA = {
    "published": "1891",
    "note": "Published after Dickinson's death; quoted from the 1891 text edited by T. W. Higginson and Mabel Loomis Todd, who regularised some of her wording and punctuation.",
    "form": "poetry",
+   "written": 1862,
    "gutenberg_ids": [
     "2679"
    ]
@@ -5216,6 +5546,7 @@ window.QUIZ_DATA = {
    "published": "1918",
    "note": "Published after Hopkins's death, edited by Robert Bridges.",
    "form": "poetry",
+   "written": 1882,
    "gutenberg_ids": [
     "22403"
    ]
@@ -5227,6 +5558,7 @@ window.QUIZ_DATA = {
    "published": "1898",
    "note": "Quoted from a 1919 Macmillan printing.",
    "form": "poetry",
+   "written": 1898,
    "gutenberg_ids": [
     "3167"
    ]
@@ -5238,6 +5570,7 @@ window.QUIZ_DATA = {
    "published": "1901",
    "note": "The first edition is dated 1902 on its title page. Quoted from a 1919 Macmillan printing.",
    "form": "poetry",
+   "written": 1901,
    "gutenberg_ids": [
     "3168"
    ]
@@ -5249,6 +5582,7 @@ window.QUIZ_DATA = {
    "published": "1845",
    "note": "Quoted from John H. Ingram's later edition of Poe's poems.",
    "form": "poetry",
+   "written": 1845,
    "gutenberg_ids": [
     "10031"
    ]
@@ -5260,6 +5594,7 @@ window.QUIZ_DATA = {
    "published": "1892",
    "note": "The first series only; quoted from Project Gutenberg's text.",
    "form": "poetry",
+   "written": 1892,
    "gutenberg_ids": [
     "2819"
    ]
@@ -5271,6 +5606,7 @@ window.QUIZ_DATA = {
    "published": "1896",
    "note": "",
    "form": "poetry",
+   "written": 1896,
    "gutenberg_ids": [
     "5720"
    ]
@@ -5282,6 +5618,7 @@ window.QUIZ_DATA = {
    "published": "1922",
    "note": "",
    "form": "poetry",
+   "written": 1907,
    "gutenberg_ids": [
     "7848"
    ]
@@ -5293,6 +5630,7 @@ window.QUIZ_DATA = {
    "published": "1898",
    "note": "Published under the name C.3.3.",
    "form": "poetry",
+   "written": 1898,
    "gutenberg_ids": [
     "301"
    ]
@@ -5304,6 +5642,7 @@ window.QUIZ_DATA = {
    "published": "1895",
    "note": "Quoted from a 1905 reprint.",
    "form": "poetry",
+   "written": 1895,
    "gutenberg_ids": [
     "40786"
    ]
@@ -5315,6 +5654,7 @@ window.QUIZ_DATA = {
    "published": "1899",
    "note": "Quoted from the fourth edition (1903).",
    "form": "poetry",
+   "written": 1899,
    "gutenberg_ids": [
     "32233"
    ]
@@ -5326,6 +5666,7 @@ window.QUIZ_DATA = {
    "published": "1914",
    "note": "Quoted from the 1916 Macmillan edition, Responsibilities and Other Poems.",
    "form": "poetry",
+   "written": 1914,
    "gutenberg_ids": [
     "36865"
    ]
@@ -5337,6 +5678,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "First printed by the Cuala Press in 1917; quoted from the enlarged Macmillan edition of 1919, which added poems.",
    "form": "poetry",
+   "written": 1917,
    "gutenberg_ids": [
     "32491"
    ]
@@ -5348,6 +5690,7 @@ window.QUIZ_DATA = {
    "published": "1897",
    "note": "Quoted from a 1905 printing.",
    "form": "poetry",
+   "written": 1897,
    "gutenberg_ids": [
     "313"
    ]
@@ -5359,6 +5702,7 @@ window.QUIZ_DATA = {
    "published": "1916",
    "note": "",
    "form": "poetry",
+   "written": 1916,
    "gutenberg_ids": [
     "1035"
    ]
@@ -5370,6 +5714,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "Quoted from the enlarged edition of 1916, which added further epitaphs.",
    "form": "poetry",
+   "written": 1915,
    "gutenberg_ids": [
     "1280"
    ]
@@ -5381,6 +5726,7 @@ window.QUIZ_DATA = {
    "published": "1913",
    "note": "",
    "form": "poetry",
+   "written": 1913,
    "gutenberg_ids": [
     "3021"
    ]
@@ -5392,6 +5738,7 @@ window.QUIZ_DATA = {
    "published": "1914",
    "note": "",
    "form": "poetry",
+   "written": 1914,
    "gutenberg_ids": [
     "3026"
    ]
@@ -5403,6 +5750,7 @@ window.QUIZ_DATA = {
    "published": "1916",
    "note": "Quoted from a 1931 printing.",
    "form": "poetry",
+   "written": 1916,
    "gutenberg_ids": [
     "29345"
    ]
@@ -5414,6 +5762,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "Published after Brooke's death.",
    "form": "poetry",
+   "written": 1915,
    "gutenberg_ids": [
     "33902"
    ]
@@ -5425,6 +5774,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "Published after Owen's death, with an introduction by Siegfried Sassoon.",
    "form": "poetry",
+   "written": 1920,
    "gutenberg_ids": [
     "1034"
    ]
@@ -5436,6 +5786,7 @@ window.QUIZ_DATA = {
    "published": "1918",
    "note": "",
    "form": "poetry",
+   "written": 1918,
    "gutenberg_ids": [
     "8930"
    ]
@@ -5447,6 +5798,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "Published after Thomas's death.",
    "form": "poetry",
+   "written": 1917,
    "gutenberg_ids": [
     "22423"
    ]
@@ -5458,6 +5810,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "",
    "form": "poetry",
+   "written": 1917,
    "gutenberg_ids": [
     "1459"
    ]
@@ -5469,6 +5822,7 @@ window.QUIZ_DATA = {
    "published": "1916",
    "note": "",
    "form": "poetry",
+   "written": 1916,
    "gutenberg_ids": [
     "28665"
    ]
@@ -5480,6 +5834,7 @@ window.QUIZ_DATA = {
    "published": "1921",
    "note": "",
    "form": "poetry",
+   "written": 1921,
    "gutenberg_ids": [
     "28666"
    ]
@@ -5491,6 +5846,7 @@ window.QUIZ_DATA = {
    "published": "1914",
    "note": "",
    "form": "poetry",
+   "written": 1914,
    "gutenberg_ids": [
     "1020"
    ]
@@ -5502,6 +5858,7 @@ window.QUIZ_DATA = {
    "published": "1916",
    "note": "",
    "form": "poetry",
+   "written": 1916,
    "gutenberg_ids": [
     "841"
    ]
@@ -5513,6 +5870,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "",
    "form": "poetry",
+   "written": 1915,
    "gutenberg_ids": [
     "596"
    ]
@@ -5524,6 +5882,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "",
    "form": "poetry",
+   "written": 1920,
    "gutenberg_ids": [
     "591"
    ]
@@ -5535,6 +5894,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "",
    "form": "poetry",
+   "written": 1917,
    "gutenberg_ids": [
     "109"
    ]
@@ -5546,6 +5906,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "Quoted from the enlarged edition of 1922, which added several poems.",
    "form": "poetry",
+   "written": 1920,
    "gutenberg_ids": [
     "4399"
    ]
@@ -5557,6 +5918,7 @@ window.QUIZ_DATA = {
    "published": "1921",
    "note": "",
    "form": "poetry",
+   "written": 1921,
    "gutenberg_ids": [
     "1247"
    ]
@@ -5568,6 +5930,7 @@ window.QUIZ_DATA = {
    "published": "1923",
    "note": "",
    "form": "poetry",
+   "written": 1923,
    "gutenberg_ids": [
     "78743"
    ]
@@ -5579,6 +5942,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "",
    "form": "poetry",
+   "written": 1917,
    "gutenberg_ids": [
     "51997"
    ]
@@ -5590,6 +5954,7 @@ window.QUIZ_DATA = {
    "published": "1921",
    "note": "",
    "form": "poetry",
+   "written": 1921,
    "gutenberg_ids": [
     "35667"
    ]
@@ -5601,6 +5966,7 @@ window.QUIZ_DATA = {
    "published": "1921",
    "note": "Published in London by the Egoist Press.",
    "form": "poetry",
+   "written": 1921,
    "gutenberg_ids": [
     "62833"
    ]
@@ -5612,6 +5978,7 @@ window.QUIZ_DATA = {
    "published": "1922",
    "note": "",
    "form": "poetry",
+   "written": 1922,
    "gutenberg_ids": [
     "64989"
    ]
@@ -5623,6 +5990,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "",
    "form": "poetry",
+   "written": 1917,
    "gutenberg_ids": [
     "17884"
    ]
@@ -5634,6 +6002,7 @@ window.QUIZ_DATA = {
    "published": "1926",
    "note": "",
    "form": "poetry",
+   "written": 1926,
    "gutenberg_ids": [
     "74745"
    ]
@@ -5645,6 +6014,7 @@ window.QUIZ_DATA = {
    "published": "1925",
    "note": "",
    "form": "poetry",
+   "written": 1925,
    "gutenberg_ids": [
     "70543"
    ]
@@ -5656,6 +6026,7 @@ window.QUIZ_DATA = {
    "published": "1929",
    "note": "",
    "form": "poetry",
+   "written": 1929,
    "gutenberg_ids": [
     "77442"
    ]
@@ -5667,6 +6038,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "",
    "form": "poetry",
+   "written": 1915,
    "gutenberg_ids": [
     "62494"
    ]
@@ -5678,6 +6050,7 @@ window.QUIZ_DATA = {
    "published": "1918",
    "note": "",
    "form": "poetry",
+   "written": 1918,
    "gutenberg_ids": [
     "312"
    ]
@@ -5689,6 +6062,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "",
    "form": "poetry",
+   "written": 1920,
    "gutenberg_ids": [
     "74579"
    ]
@@ -5700,6 +6074,7 @@ window.QUIZ_DATA = {
    "published": "1876",
    "note": "Gilbert's own selection from his two earlier Bab Ballads collections. Quoted from an 1884 printing.",
    "form": "poetry",
+   "written": 1876,
    "gutenberg_ids": [
     "757"
    ]
@@ -5711,6 +6086,7 @@ window.QUIZ_DATA = {
    "published": "1926",
    "note": "",
    "form": "poetry",
+   "written": 1926,
    "gutenberg_ids": [
     "68353"
    ]
@@ -5722,6 +6098,7 @@ window.QUIZ_DATA = {
    "published": "1916",
    "note": "poems; published in Oxford by B. H. Blackwell",
    "form": "poetry",
+   "written": 1916,
    "gutenberg_ids": [
     "47912"
    ]
@@ -5733,6 +6110,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "poems; a pamphlet printed at the Holywell Press, Oxford, for Christmas 1917",
    "form": "poetry",
+   "written": 1917,
    "gutenberg_ids": [
     "62709"
    ]
@@ -5744,6 +6122,7 @@ window.QUIZ_DATA = {
    "published": "1918",
    "note": "published in Oxford by B. H. Blackwell",
    "form": "poetry",
+   "written": 1918,
    "gutenberg_ids": [
     "24364"
    ]
@@ -5755,6 +6134,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "poems",
    "form": "poetry",
+   "written": 1920,
    "gutenberg_ids": [
     "49493"
    ]
@@ -5766,6 +6146,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "stories",
    "form": "novel",
+   "written": 1920,
    "gutenberg_ids": [
     "54895"
    ]
@@ -5777,6 +6158,7 @@ window.QUIZ_DATA = {
    "published": "1921",
    "note": "",
    "form": "novel",
+   "written": 1921,
    "gutenberg_ids": [
     "1999"
    ]
@@ -5788,6 +6170,7 @@ window.QUIZ_DATA = {
    "published": "1922",
    "note": "stories",
    "form": "novel",
+   "written": 1922,
    "gutenberg_ids": [
     "39378"
    ]
@@ -5799,6 +6182,7 @@ window.QUIZ_DATA = {
    "published": "1923",
    "note": "",
    "form": "novel",
+   "written": 1923,
    "gutenberg_ids": [
     "60483"
    ]
@@ -5810,6 +6194,7 @@ window.QUIZ_DATA = {
    "published": "1923",
    "note": "essays; most first appeared in The Athenæum (signed Autolycus)",
    "form": "essay",
+   "written": 1923,
    "gutenberg_ids": [
     "60866"
    ]
@@ -5821,6 +6206,7 @@ window.QUIZ_DATA = {
    "published": "1924",
    "note": "stories; published in America as Young Archimedes",
    "form": "novel",
+   "written": 1924,
    "gutenberg_ids": [
     "64814"
    ]
@@ -5832,6 +6218,7 @@ window.QUIZ_DATA = {
    "published": "1925",
    "note": "",
    "form": "novel",
+   "written": 1925,
    "gutenberg_ids": [
     "74437"
    ]
@@ -5843,6 +6230,7 @@ window.QUIZ_DATA = {
    "published": "1919",
    "note": "",
    "form": "novel",
+   "written": 1919,
    "gutenberg_ids": [
     "1245"
    ]
@@ -5854,6 +6242,7 @@ window.QUIZ_DATA = {
    "published": "1921",
    "note": "stories and sketches",
    "form": "novel",
+   "written": 1921,
    "gutenberg_ids": [
     "29220"
    ]
@@ -5865,6 +6254,7 @@ window.QUIZ_DATA = {
    "published": "1922",
    "note": "",
    "form": "novel",
+   "written": 1922,
    "gutenberg_ids": [
     "5670"
    ]
@@ -5876,6 +6266,7 @@ window.QUIZ_DATA = {
    "published": "1925",
    "note": "essays; some first appeared in the Times Literary Supplement and The Dial",
    "form": "essay",
+   "written": 1925,
    "gutenberg_ids": [
     "64457"
    ]
@@ -5887,6 +6278,7 @@ window.QUIZ_DATA = {
    "published": "1905",
    "note": "",
    "form": "novel",
+   "written": 1905,
    "gutenberg_ids": [
     "2948"
    ]
@@ -5898,6 +6290,7 @@ window.QUIZ_DATA = {
    "published": "1907",
    "note": "",
    "form": "novel",
+   "written": 1907,
    "gutenberg_ids": [
     "2604"
    ]
@@ -5909,6 +6302,7 @@ window.QUIZ_DATA = {
    "published": "1911",
    "note": "stories; first printed in The Albany Review, The English Review, The Independent Review, The Pall Mall Magazine and Putnam's Magazine",
    "form": "novel",
+   "written": 1911,
    "gutenberg_ids": [
     "34089"
    ]
@@ -5920,6 +6314,7 @@ window.QUIZ_DATA = {
    "published": "1924",
    "note": "",
    "form": "novel",
+   "written": 1924,
    "gutenberg_ids": [
     "61221"
    ]
@@ -5931,6 +6326,7 @@ window.QUIZ_DATA = {
    "published": "1928",
    "note": "stories written before 1914",
    "form": "novel",
+   "written": 1908,
    "gutenberg_ids": [
     "72890"
    ]
@@ -5942,6 +6338,7 @@ window.QUIZ_DATA = {
    "published": "1884",
    "note": "",
    "form": "novel",
+   "written": 1884,
    "gutenberg_ids": [
     "97"
    ]
@@ -5953,6 +6350,7 @@ window.QUIZ_DATA = {
    "published": "1906",
    "note": "stories",
    "form": "novel",
+   "written": 1906,
    "gutenberg_ids": [
     "14471"
    ]
@@ -5964,6 +6362,7 @@ window.QUIZ_DATA = {
    "published": "1908",
    "note": "stories",
    "form": "novel",
+   "written": 1908,
    "gutenberg_ids": [
     "49222"
    ]
@@ -5975,6 +6374,7 @@ window.QUIZ_DATA = {
    "published": "1914",
    "note": "first published in The All-Story, October 1912",
    "form": "novel",
+   "written": 1914,
    "gutenberg_ids": [
     "78"
    ]
@@ -5986,6 +6386,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "serialized in The All-Story, 1912, as Under the Moons of Mars",
    "form": "novel",
+   "written": 1917,
    "gutenberg_ids": [
     "62"
    ]
@@ -5997,6 +6398,7 @@ window.QUIZ_DATA = {
    "published": "1910",
    "note": "stories",
    "form": "novel",
+   "written": 1910,
    "gutenberg_ids": [
     "8129"
    ]
@@ -6008,6 +6410,7 @@ window.QUIZ_DATA = {
    "published": "1912",
    "note": "stories",
    "form": "novel",
+   "written": 1912,
    "gutenberg_ids": [
     "7477"
    ]
@@ -6019,6 +6422,7 @@ window.QUIZ_DATA = {
    "published": "1924",
    "note": "",
    "form": "novel",
+   "written": 1924,
    "gutenberg_ids": [
     "61077"
    ]
@@ -6030,6 +6434,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "",
    "form": "novel",
+   "written": 1917,
    "gutenberg_ids": [
     "70073"
    ]
@@ -6041,6 +6446,7 @@ window.QUIZ_DATA = {
    "published": "1923",
    "note": "",
    "form": "novel",
+   "written": 1923,
    "gutenberg_ids": [
     "59249"
    ]
@@ -6052,6 +6458,7 @@ window.QUIZ_DATA = {
    "published": "1912",
    "note": "",
    "form": "novel",
+   "written": 1912,
    "gutenberg_ids": [
     "1300"
    ]
@@ -6063,6 +6470,7 @@ window.QUIZ_DATA = {
    "published": "1915",
    "note": "copyright 1914",
    "form": "novel",
+   "written": 1915,
    "gutenberg_ids": [
     "1027"
    ]
@@ -6074,6 +6482,7 @@ window.QUIZ_DATA = {
    "published": "1894",
    "note": "",
    "form": "novel",
+   "written": 1894,
    "gutenberg_ids": [
     "95"
    ]
@@ -6085,6 +6494,7 @@ window.QUIZ_DATA = {
    "published": "1894",
    "note": "",
    "form": "novel",
+   "written": 1894,
    "gutenberg_ids": [
     "1203"
    ]
@@ -6096,6 +6506,7 @@ window.QUIZ_DATA = {
    "published": "1904",
    "note": "",
    "form": "novel",
+   "written": 1904,
    "gutenberg_ids": [
     "942"
    ]
@@ -6107,6 +6518,7 @@ window.QUIZ_DATA = {
    "published": "1918",
    "note": "memoir of his childhood in Argentina",
    "form": "essay",
+   "written": 1918,
    "gutenberg_ids": [
     "6093"
    ]
@@ -6118,6 +6530,7 @@ window.QUIZ_DATA = {
    "published": "1896",
    "note": "stories",
    "form": "novel",
+   "written": 1896,
    "gutenberg_ids": [
     "5758"
    ]
@@ -6129,6 +6542,7 @@ window.QUIZ_DATA = {
    "published": "1902",
    "note": "stories",
    "form": "novel",
+   "written": 1902,
    "gutenberg_ids": [
     "12133"
    ]
@@ -6140,6 +6554,7 @@ window.QUIZ_DATA = {
    "published": "1904",
    "note": "stories",
    "form": "novel",
+   "written": 1904,
    "gutenberg_ids": [
     "8486"
    ]
@@ -6151,6 +6566,7 @@ window.QUIZ_DATA = {
    "published": "1911",
    "note": "stories",
    "form": "novel",
+   "written": 1911,
    "gutenberg_ids": [
     "9629"
    ]
@@ -6162,6 +6578,7 @@ window.QUIZ_DATA = {
    "published": "1916",
    "note": "letters first printed in The Saturday Evening Post, 1914",
    "form": "novel",
+   "written": 1916,
    "gutenberg_ids": [
     "52670"
    ]
@@ -6173,6 +6590,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "stories",
    "form": "novel",
+   "written": 1917,
    "gutenberg_ids": [
     "35162"
    ]
@@ -6184,6 +6602,7 @@ window.QUIZ_DATA = {
    "published": "1858",
    "note": "",
    "form": "novel",
+   "written": 1858,
    "gutenberg_ids": [
     "325"
    ]
@@ -6195,6 +6614,7 @@ window.QUIZ_DATA = {
    "published": "1872",
    "note": "",
    "form": "novel",
+   "written": 1872,
    "gutenberg_ids": [
     "708"
    ]
@@ -6206,6 +6626,7 @@ window.QUIZ_DATA = {
    "published": "1895",
    "note": "",
    "form": "novel",
+   "written": 1895,
    "gutenberg_ids": [
     "1640"
    ]
@@ -6217,6 +6638,7 @@ window.QUIZ_DATA = {
    "published": "1894",
    "note": "",
    "form": "novel",
+   "written": 1894,
    "gutenberg_ids": [
     "389"
    ]
@@ -6228,6 +6650,7 @@ window.QUIZ_DATA = {
    "published": "1907",
    "note": "",
    "form": "novel",
+   "written": 1907,
    "gutenberg_ids": [
     "13969"
    ]
@@ -6239,6 +6662,7 @@ window.QUIZ_DATA = {
    "published": "1858",
    "note": "first printed in The Atlantic Monthly, 1857–58",
    "form": "essay",
+   "written": 1858,
    "gutenberg_ids": [
     "751"
    ]
@@ -6250,6 +6674,7 @@ window.QUIZ_DATA = {
    "published": "1861",
    "note": "serialized in The Atlantic Monthly, 1859–61, as The Professor's Story",
    "form": "novel",
+   "written": 1861,
    "gutenberg_ids": [
     "2696"
    ]
@@ -6261,6 +6686,7 @@ window.QUIZ_DATA = {
    "published": "1890",
    "note": "serialized in Commonweal, 1890; first printed as a book in Boston, 1890",
    "form": "novel",
+   "written": 1890,
    "gutenberg_ids": [
     "3261"
    ]
@@ -6272,6 +6698,7 @@ window.QUIZ_DATA = {
    "published": "1894",
    "note": "",
    "form": "novel",
+   "written": 1894,
    "gutenberg_ids": [
     "3055"
    ]
@@ -6283,6 +6710,7 @@ window.QUIZ_DATA = {
    "published": "1845",
    "note": "",
    "form": "essay",
+   "written": 1845,
    "gutenberg_ids": [
     "23"
    ]
@@ -6294,6 +6722,7 @@ window.QUIZ_DATA = {
    "published": "1855",
    "note": "",
    "form": "essay",
+   "written": 1855,
    "gutenberg_ids": [
     "202"
    ]
@@ -6305,6 +6734,7 @@ window.QUIZ_DATA = {
    "published": "1901",
    "note": "first printed in The Outlook, 1900–01",
    "form": "essay",
+   "written": 1901,
    "gutenberg_ids": [
     "2376"
    ]
@@ -6316,6 +6746,7 @@ window.QUIZ_DATA = {
    "published": "1904",
    "note": "",
    "form": "essay",
+   "written": 1904,
    "gutenberg_ids": [
     "64504"
    ]
@@ -6327,6 +6758,7 @@ window.QUIZ_DATA = {
    "published": "1911",
    "note": "",
    "form": "essay",
+   "written": 1911,
    "gutenberg_ids": [
     "32540"
    ]
@@ -6338,6 +6770,7 @@ window.QUIZ_DATA = {
    "published": "1894",
    "note": "",
    "form": "essay",
+   "written": 1894,
    "gutenberg_ids": [
     "10012"
    ]
@@ -6349,6 +6782,7 @@ window.QUIZ_DATA = {
    "published": "1711–12",
    "note": "papers from The Spectator, 1711–12, selected by Henry Morley, 1888",
    "form": "essay",
+   "written": 1711,
    "gutenberg_ids": [
     "2791"
    ]
@@ -6360,6 +6794,7 @@ window.QUIZ_DATA = {
    "published": "1785",
    "note": "",
    "form": "essay",
+   "written": 1785,
    "gutenberg_ids": [
     "6018"
    ]
@@ -6371,6 +6806,7 @@ window.QUIZ_DATA = {
    "published": "1791",
    "note": "quoted from Charles Grosvenor Osgood's abridgement, 1917",
    "form": "essay",
+   "written": 1791,
    "gutenberg_ids": [
     "1564"
    ]
@@ -6382,6 +6818,7 @@ window.QUIZ_DATA = {
    "published": "1757",
    "note": "quoted from the second edition (1759), with the author's additions",
    "form": "essay",
+   "written": 1757,
    "gutenberg_ids": [
     "15043"
    ]
@@ -6393,6 +6830,7 @@ window.QUIZ_DATA = {
    "published": "1790",
    "note": "",
    "form": "essay",
+   "written": 1790,
    "gutenberg_ids": [
     "15679"
    ]
@@ -6404,6 +6842,7 @@ window.QUIZ_DATA = {
    "published": "1836",
    "note": "serialized in Fraser's Magazine, 1833–34; first book edition Boston, 1836",
    "form": "essay",
+   "written": 1836,
    "gutenberg_ids": [
     "1051"
    ]
@@ -6415,6 +6854,7 @@ window.QUIZ_DATA = {
    "published": "1837",
    "note": "",
    "form": "essay",
+   "written": 1837,
    "gutenberg_ids": [
     "1301"
    ]
@@ -6426,6 +6866,7 @@ window.QUIZ_DATA = {
    "published": "1841",
    "note": "lectures given in 1840",
    "form": "essay",
+   "written": 1841,
    "gutenberg_ids": [
     "1091"
    ]
@@ -6437,6 +6878,7 @@ window.QUIZ_DATA = {
    "published": "1822",
    "note": "first printed in The London Magazine, 1821; quoted from that text",
    "form": "essay",
+   "written": 1822,
    "gutenberg_ids": [
     "2040"
    ]
@@ -6448,6 +6890,7 @@ window.QUIZ_DATA = {
    "published": "1847–49",
    "note": "magazine essays: Joan of Arc in Tait's Magazine, 1847; The English Mail-Coach in Blackwood's Magazine, 1849",
    "form": "essay",
+   "written": 1847,
    "gutenberg_ids": [
     "6359"
    ]
@@ -6459,6 +6902,7 @@ window.QUIZ_DATA = {
    "published": "1776",
    "note": "",
    "form": "essay",
+   "written": 1776,
    "gutenberg_ids": [
     "890"
    ]
@@ -6470,6 +6914,7 @@ window.QUIZ_DATA = {
    "published": "1796",
    "note": "put together after his death by Lord Sheffield from Gibbon's drafts",
    "form": "essay",
+   "written": 1796,
    "gutenberg_ids": [
     "6031"
    ]
@@ -6481,6 +6926,7 @@ window.QUIZ_DATA = {
    "published": "1907",
    "note": "lectures given in 1906–07",
    "form": "essay",
+   "written": 1907,
    "gutenberg_ids": [
     "5116"
    ]
@@ -6492,6 +6938,7 @@ window.QUIZ_DATA = {
    "published": "1897",
    "note": "",
    "form": "essay",
+   "written": 1897,
    "gutenberg_ids": [
     "26659"
    ]
@@ -6503,6 +6950,7 @@ window.QUIZ_DATA = {
    "published": "1870",
    "note": "",
    "form": "essay",
+   "written": 1870,
    "gutenberg_ids": [
     "8503"
    ]
@@ -6514,6 +6962,7 @@ window.QUIZ_DATA = {
    "published": "1871",
    "note": "",
    "form": "essay",
+   "written": 1871,
    "gutenberg_ids": [
     "73710"
    ]
@@ -6525,6 +6974,7 @@ window.QUIZ_DATA = {
    "published": "1776",
    "note": "",
    "form": "essay",
+   "written": 1776,
    "gutenberg_ids": [
     "147"
    ]
@@ -6536,6 +6986,7 @@ window.QUIZ_DATA = {
    "published": "1794–95",
    "note": "Part I, 1794; Part II, 1795",
    "form": "essay",
+   "written": 1794,
    "gutenberg_ids": [
     "3743"
    ]
@@ -6547,6 +6998,7 @@ window.QUIZ_DATA = {
    "published": "1825",
    "note": "kept 1660–69; first published in Lord Braybrooke's selection, 1825",
    "form": "essay",
+   "written": 1664,
    "gutenberg_ids": [
     "3331"
    ]
@@ -6558,6 +7010,7 @@ window.QUIZ_DATA = {
    "published": "1865",
    "note": "quoted from a later edition, which adds a third lecture",
    "form": "essay",
+   "written": 1865,
    "gutenberg_ids": [
     "1293"
    ]
@@ -6569,6 +7022,7 @@ window.QUIZ_DATA = {
    "published": "1862",
    "note": "first printed in The Cornhill Magazine, 1860",
    "form": "essay",
+   "written": 1862,
    "gutenberg_ids": [
     "36541"
    ]
@@ -6580,6 +7034,7 @@ window.QUIZ_DATA = {
    "published": "1851",
    "note": "a fairy tale written in 1841; issued for Christmas 1850, dated 1851",
    "form": "novel",
+   "written": 1841,
    "gutenberg_ids": [
     "701"
    ]
@@ -6591,6 +7046,7 @@ window.QUIZ_DATA = {
    "published": "1918",
    "note": "",
    "form": "essay",
+   "written": 1918,
    "gutenberg_ids": [
     "2447"
    ]
@@ -6602,6 +7058,7 @@ window.QUIZ_DATA = {
    "published": "1921",
    "note": "",
    "form": "essay",
+   "written": 1921,
    "gutenberg_ids": [
     "1265"
    ]
@@ -6613,6 +7070,7 @@ window.QUIZ_DATA = {
    "published": "1920",
    "note": "edited from his manuscripts by Edmund Blunden and Alan Porter; ninety of the poems were first printed here",
    "form": "poetry",
+   "written": 1830,
    "gutenberg_ids": [
     "8672"
    ]
@@ -6624,6 +7082,7 @@ window.QUIZ_DATA = {
    "published": "1751",
    "note": "first printed by Dodsley as An Elegy Wrote in a Country Church Yard, 1751; quoted from W. J. Rolfe's edition, 1876",
    "form": "poetry",
+   "written": 1751,
    "gutenberg_ids": [
     "30357"
    ]
@@ -6635,6 +7094,7 @@ window.QUIZ_DATA = {
    "published": "1757",
    "note": "The Progress of Poesy and The Bard, printed at Strawberry Hill for R. and J. Dodsley, 1757; quoted from W. J. Rolfe's edition, 1876",
    "form": "poetry",
+   "written": 1757,
    "gutenberg_ids": [
     "30357"
    ]
@@ -6646,6 +7106,7 @@ window.QUIZ_DATA = {
    "published": "1871",
    "note": "from Nonsense Songs, Stories, Botany, and Alphabets",
    "form": "poetry",
+   "written": 1871,
    "gutenberg_ids": [
     "13647"
    ]
@@ -6657,6 +7118,7 @@ window.QUIZ_DATA = {
    "published": "1877",
    "note": "",
    "form": "poetry",
+   "written": 1877,
    "gutenberg_ids": [
     "13649"
    ]
@@ -6668,6 +7130,7 @@ window.QUIZ_DATA = {
    "published": "1913",
    "note": "",
    "form": "poetry",
+   "written": 1913,
    "gutenberg_ids": [
     "424"
    ]
@@ -6679,6 +7142,7 @@ window.QUIZ_DATA = {
    "published": "1917",
    "note": "the Booker Washington Trilogy and the sermon after it, written in a caricatured dialect, are left out",
    "form": "poetry",
+   "written": 1917,
    "gutenberg_ids": [
     "592"
    ]
@@ -6690,6 +7154,7 @@ window.QUIZ_DATA = {
    "published": "1858",
    "note": "quoted from the text as revised for the Kelmscott Press edition, 1892",
    "form": "poetry",
+   "written": 1858,
    "gutenberg_ids": [
     "22650"
    ]
@@ -6701,6 +7166,7 @@ window.QUIZ_DATA = {
    "published": "1922",
    "note": "selected and edited by Gordon Bottomley after his death in 1918",
    "form": "poetry",
+   "written": 1922,
    "gutenberg_ids": [
     "66889"
    ]
@@ -6712,6 +7178,7 @@ window.QUIZ_DATA = {
    "published": "1881",
    "note": "a sonnet sequence: sixteen sonnets in The Fortnightly Review, 1869, and fifty in Poems, 1870; the complete sequence in Ballads and Sonnets, 1881",
    "form": "poetry",
+   "written": 1881,
    "gutenberg_ids": [
     "3692"
    ]
@@ -6723,6 +7190,7 @@ window.QUIZ_DATA = {
    "published": "1850",
    "note": "first printed in The Germ, 1850; quoted from his revised text",
    "form": "poetry",
+   "written": 1850,
    "gutenberg_ids": [
     "52695"
    ]
@@ -6734,6 +7202,7 @@ window.QUIZ_DATA = {
    "published": "1848",
    "note": "",
    "form": "poetry",
+   "written": 1848,
    "gutenberg_ids": [
     "66213"
    ]
@@ -6745,6 +7214,7 @@ window.QUIZ_DATA = {
    "published": "1713",
    "note": "first performed 1713; quoted from Mrs. Inchbald's acting text, taken from the Covent Garden prompt book",
    "form": "play",
+   "written": 1713,
    "gutenberg_ids": [
     "31592"
    ]
@@ -6756,6 +7226,7 @@ window.QUIZ_DATA = {
    "published": "1701",
    "note": "title page dated 1702; first performed 1701",
    "form": "play",
+   "written": 1701,
    "gutenberg_ids": [
     "55922"
    ]
@@ -6767,6 +7238,7 @@ window.QUIZ_DATA = {
    "published": "1704",
    "note": "first performed 1703",
    "form": "play",
+   "written": 1704,
    "gutenberg_ids": [
     "55922"
    ]
@@ -6778,6 +7250,7 @@ window.QUIZ_DATA = {
    "published": "1705",
    "note": "first performed 1705",
    "form": "play",
+   "written": 1705,
    "gutenberg_ids": [
     "55922"
    ]
@@ -6789,6 +7262,7 @@ window.QUIZ_DATA = {
    "published": "1723",
    "note": "first performed 1722",
    "form": "play",
+   "written": 1723,
    "gutenberg_ids": [
     "55922"
    ]
@@ -6800,6 +7274,7 @@ window.QUIZ_DATA = {
    "published": "1675",
    "note": "first performed 1675 (some scholars date it 1672–74)",
    "form": "play",
+   "written": 1675,
    "gutenberg_ids": [
     "55426"
    ]
@@ -6811,6 +7286,7 @@ window.QUIZ_DATA = {
    "published": "1677",
    "note": "first performed 1676 (some scholars date it earlier)",
    "form": "play",
+   "written": 1677,
    "gutenberg_ids": [
     "55426"
    ]
@@ -6822,6 +7298,7 @@ window.QUIZ_DATA = {
    "published": "1608",
    "note": "first performed c. 1605–06",
    "form": "play",
+   "written": 1608,
    "gutenberg_ids": [
     "75604"
    ]
@@ -6833,6 +7310,7 @@ window.QUIZ_DATA = {
    "published": "1608",
    "note": "first performed c. 1605",
    "form": "play",
+   "written": 1608,
    "gutenberg_ids": [
     "75604"
    ]
@@ -6844,6 +7322,7 @@ window.QUIZ_DATA = {
    "published": "1630",
    "note": "first performed c. 1611–13",
    "form": "play",
+   "written": 1612,
    "gutenberg_ids": [
     "75606"
    ]
@@ -6855,6 +7334,7 @@ window.QUIZ_DATA = {
    "published": "1657",
    "note": "written c. 1621; first printed in Two New Plays, 1657",
    "form": "play",
+   "written": 1621,
    "gutenberg_ids": [
     "75606"
    ]
