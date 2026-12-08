@@ -8,7 +8,7 @@ the title of the poem).
 Before a round the player chooses three settings, which the browser remembers:
 
 - **Questions Per Round:** 5, 10, 15, 20 or 25 (default 10).
-- **Number of Answers Per Question:** 3, 4 or 5 (default 3).
+- **Answer Choices Per Question:** 3, 4 or 5 (default 3).
 - **Degree of Difficulty:** Easy, Medium or Hard (default Easy), which sets how close the wrong
   answers are to the right one (below).
 
