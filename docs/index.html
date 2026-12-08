@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Guess the Author</title>
-  <meta name="site-version" content="a3599000ba">
+  <meta name="site-version" content="129d67dc40">
   <meta name="description" content="A literature quiz: read a short passage from a classic of English-language literature and pick its author.">
   <link rel="stylesheet" href="style.css?v=5248bcd33e">
 </head>
@@ -16,12 +16,16 @@
     </header>
 
     <section id="start" class="panel">
-      <p>To begin, select the number of quiz questions per round and the degree of difficulty. Each question will
-         display an excerpt from a novel, story, play, essay, or poem written in English. Your goal is to identify
-         the author. Good luck!</p>
+      <p>To begin, select the number of quiz questions per round, the number of answers per question and the
+         degree of difficulty. Each question will display an excerpt from a novel, story, play, essay, or poem
+         written in English. Your goal is to identify the author. Good luck!</p>
       <p class="round-setting">
         <label for="round-size">Questions Per Round</label>
         <select id="round-size" class="round-size"></select>
+      </p>
+      <p class="round-setting">
+        <label for="answer-count">Number of Answers Per Question</label>
+        <select id="answer-count" class="round-size"></select>
       </p>
       <p class="round-setting">
         <label for="difficulty">Degree of Difficulty</label>
@@ -60,6 +64,10 @@
         <select id="round-size-again" class="round-size"></select>
       </p>
       <p class="round-setting">
+        <label for="answer-count-again">Number of Answers Per Question</label>
+        <select id="answer-count-again" class="round-size"></select>
+      </p>
+      <p class="round-setting">
         <label for="difficulty-again">Degree of Difficulty</label>
         <select id="difficulty-again" class="round-size"></select>
       </p>
@@ -81,6 +89,6 @@
   </main>
 
   <script src="data/quiz.js?v=8c7179f200"></script>
-  <script src="app.js?v=386feb2f52"></script>
+  <script src="app.js?v=9490ed63c3"></script>
 </body>
 </html>

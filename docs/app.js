@@ -7,23 +7,25 @@
   const ROUND_SIZES = [5, 10, 15, 20, 25];
   const DEFAULT_ROUND_SIZE = 10;
   const ROUND_SIZE_KEY = "gta-round-size";
-  // Degree of difficulty: the number of answer choices shown with each question.
-  // The player picks one; the choice is remembered.
+  // Number of answers per question: the player picks one; the choice is remembered.
+  const CHOICE_COUNTS = [3, 4, 5];
+  const DEFAULT_CHOICES = 3;
+  const CHOICES_KEY = "gta-choices";
+  // Degree of difficulty: how close the wrong answers are to the right one. Each
+  // level sets which authors can be wrong answers (see distractorsFor()):
+  //   sameForm   - only authors with a work in the excerpt's form (novel, poetry, play, essay);
+  //   writtenGap - that work (any work, if not sameForm) was written within this many
+  //                years of the excerpt's work;
+  //   birthGap   - the author was born within this many years of the right author;
+  //   pool       - wrong answers come from a run of this many such authors next to the
+  //                right author in date order: a small pool keeps them close in time.
   const DIFFICULTIES = [
-    { value: "easy", label: "Easy", choices: 3 },
-    { value: "medium", label: "Medium", choices: 4 },
-    { value: "hard", label: "Hard", choices: 5 },
+    { value: "easy", label: "Easy", sameForm: false, writtenGap: 75, birthGap: 100, pool: 60 },
+    { value: "medium", label: "Medium", sameForm: true, writtenGap: 25, birthGap: 40, pool: 10 },
+    { value: "hard", label: "Hard", sameForm: true, writtenGap: 12, birthGap: 30, pool: 5 },
   ];
   const DEFAULT_DIFFICULTY = "easy";
   const DIFFICULTY_KEY = "gta-difficulty";
-  // Distractors: authors who wrote in the same form as the excerpt (novel, poetry,
-  // play, essay) at about the same time (a work of that form written within
-  // MAX_WRITTEN_GAP years of the excerpt's work) and were born within
-  // MAX_BIRTH_GAP years of the correct author, drawn at random from a run of
-  // POOL_SIZE such authors next to the correct one in date order. See distractorsFor().
-  const POOL_SIZE = 10;
-  const MAX_WRITTEN_GAP = 25;
-  const MAX_BIRTH_GAP = 40;
   const SEEN_KEY = "gta-seen-excerpts";
 
   // Verdicts are picked at random, never the same one twice in a row. Each
@@ -69,17 +71,18 @@
   const authors = new Map(data.authors.map((a) => [a.id, a]));
   const works = new Map(data.works.map((w) => [w.id, w]));
   // When each author wrote in each form, from their works' `written` years:
-  // "a12" -> Map {"novel" => [1850, 1861], "essay" => [1868]}.
+  // "a12" -> Map {"any" => [1850, 1861, 1868], "novel" => [1850, 1861], "essay" => [1868]}.
   const authorForms = new Map();
   for (const w of data.works) {
-    if (!authorForms.has(w.author_id)) authorForms.set(w.author_id, new Map());
+    if (!authorForms.has(w.author_id)) authorForms.set(w.author_id, new Map([["any", []]]));
     const forms = authorForms.get(w.author_id);
     if (!forms.has(w.form)) forms.set(w.form, []);
     forms.get(w.form).push(w.written);
+    forms.get("any").push(w.written);
   }
 
-  // The year of `authorId`'s work in `form` written nearest to `year`, or null if
-  // the author has no work in that form.
+  // The year of `authorId`'s work in `form` ("any" for any form) written nearest to
+  // `year`, or null if the author has no work in that form.
   function nearestWritten(authorId, form, year) {
     const years = authorForms.get(authorId)?.get(form);
     if (!years) return null;
@@ -97,7 +100,9 @@
 
   let roundLength = loadRoundSize();
   let difficulty = loadDifficulty();
-  let choiceCount = choicesFor(difficulty);  // fixed for a round when it starts
+  let choiceSetting = loadChoices();
+  let choiceCount = choiceSetting;  // fixed for a round when it starts
+  let roundLevel = difficulty;      // likewise
   let round = [];
   let index = 0;
   let score = 0;
@@ -139,9 +144,29 @@
     sel.addEventListener("change", () => setRoundSize(Number(sel.value)));
   }
 
-  function choicesFor(value) {
-    return DIFFICULTIES.find((d) => d.value === value).choices;
+  function loadChoices() {
+    let n = NaN;
+    try {
+      n = Number(localStorage.getItem(CHOICES_KEY));
+      // Before this setting existed, the difficulty level set the number of answers
+      // (Easy 3, Medium 4, Hard 5): keep a returning player's number of answers.
+      if (!n) n = { easy: 3, medium: 4, hard: 5 }[localStorage.getItem(DIFFICULTY_KEY)];
+    } catch { /* storage unavailable */ }
+    return CHOICE_COUNTS.includes(n) ? n : DEFAULT_CHOICES;
   }
+
+  // Both selectors (start screen and end-of-round screen) show the same setting.
+  const choiceSelects = [$("answer-count"), $("answer-count-again")];
+  function setChoices(n) {
+    choiceSetting = n;
+    for (const sel of choiceSelects) sel.value = String(n);
+    try { localStorage.setItem(CHOICES_KEY, String(n)); } catch { /* storage unavailable */ }
+  }
+  for (const sel of choiceSelects) {
+    sel.replaceChildren(...CHOICE_COUNTS.map((n) => new Option(String(n), String(n))));
+    sel.addEventListener("change", () => setChoices(Number(sel.value)));
+  }
+
   function loadDifficulty() {
     let v = DEFAULT_DIFFICULTY;
     try { v = localStorage.getItem(DIFFICULTY_KEY) || v; } catch { /* storage unavailable */ }
@@ -156,7 +181,7 @@
     try { localStorage.setItem(DIFFICULTY_KEY, v); } catch { /* storage unavailable */ }
   }
   for (const sel of difficultySelects) {
-    sel.replaceChildren(...DIFFICULTIES.map((d) => new Option(`${d.label} (${d.choices} choices)`, d.value)));
+    sel.replaceChildren(...DIFFICULTIES.map((d) => new Option(d.label, d.value)));
     sel.addEventListener("change", () => setDifficulty(sel.value));
   }
 
@@ -181,44 +206,50 @@
     return picked;
   }
 
+  // The authors who can be wrong answers for an excerpt from `work` by `author` at
+  // difficulty `level`, each with the year of the work that qualifies them, plus the
+  // right author with the excerpt's year. "Written" is the publication year except
+  // for works published long after they were written (Pepys's diary, written in the
+  // 1660s, published 1825).
+  function candidatesFor(author, work, level) {
+    const list = [{ author, year: work.written }];
+    for (const a of data.authors) {
+      if (a.id === author.id || Math.abs(a.birth_year - author.birth_year) > level.birthGap) continue;
+      const year = nearestWritten(a.id, level.sameForm ? work.form : "any", work.written);
+      if (year !== null && Math.abs(year - work.written) <= level.writtenGap) list.push({ author: a, year });
+    }
+    return list;
+  }
+
   // Wrong answers for an excerpt from `work` by `author`.
-  // 1. Candidates are authors with a work in the excerpt's form written within
-  //    MAX_WRITTEN_GAP years of the excerpt's work, who were born within
-  //    MAX_BIRTH_GAP years of the correct author. Each is dated by that nearest
-  //    work. "Written" is the publication year except for works published long
-  //    after they were written (Pepys's diary, written 1660s, published 1825).
+  // 1. Candidates follow the round's difficulty level (see DIFFICULTIES). If that
+  //    level has too few, the next easier level is used, and so on.
   // 2. In date order (ties in random order: shuffle, then a stable sort), take a
-  //    run of POOL_SIZE + 1 candidates that contains the correct author at a
-  //    random place in the run (as far as the ends of the list allow), and draw
-  //    the distractors at random from the rest of the run. A run centred on the
-  //    correct author would make the right answer usually the middle one by date;
-  //    a random place removes that clue.
-  // 3. If there are too few candidates (no other essayist wrote within 25 years
-  //    of Pepys), the nearest-born authors of any form fill the remaining places.
+  //    run of level.pool + 1 candidates that contains the right author at a random
+  //    place in the run (as far as the ends of the list allow), and draw the wrong
+  //    answers at random from the rest of the run. A run centred on the right
+  //    author would make the right answer usually the middle one by date; a random
+  //    place removes that clue.
+  // 3. If even Easy has too few, the nearest-born authors of any form are used.
   function distractorsFor(author, work) {
     const need = choiceCount - 1;
-    const candidates = [{ author, year: work.written }];
-    for (const a of data.authors) {
-      if (a.id === author.id || Math.abs(a.birth_year - author.birth_year) > MAX_BIRTH_GAP) continue;
-      const year = nearestWritten(a.id, work.form, work.written);
-      if (year !== null && Math.abs(year - work.written) <= MAX_WRITTEN_GAP) candidates.push({ author: a, year });
+    const levels = DIFFICULTIES.slice(0, DIFFICULTIES.findIndex((d) => d.value === roundLevel) + 1).reverse();
+    for (const level of levels) {
+      const candidates = candidatesFor(author, work, level);
+      if (candidates.length - 1 < need) continue;
+      const line = shuffle(candidates).sort((a, b) => a.year - b.year);
+      const at = line.findIndex((c) => c.author.id === author.id);
+      const size = Math.min(level.pool + 1, line.length);
+      // Possible starts of the run: it must contain `at` and fit inside the list.
+      const lo = Math.max(0, at - size + 1);
+      const hi = Math.min(at, line.length - size);
+      const start = lo + Math.floor(Math.random() * (hi - lo + 1));
+      const pool = line.slice(start, start + size).filter((c) => c.author.id !== author.id).map((c) => c.author);
+      return shuffle(pool).slice(0, need);
     }
-    const line = shuffle(candidates).sort((a, b) => a.year - b.year);
-    const at = line.findIndex((c) => c.author.id === author.id);
-    const size = Math.min(POOL_SIZE + 1, line.length);
-    // Possible starts of the run: it must contain `at` and fit inside the list.
-    const lo = Math.max(0, at - size + 1);
-    const hi = Math.min(at, line.length - size);
-    const start = lo + Math.floor(Math.random() * (hi - lo + 1));
-    const pool = line.slice(start, start + size).filter((c) => c.author.id !== author.id).map((c) => c.author);
-    const picked = shuffle(pool).slice(0, need);
-    if (picked.length < need) {
-      const chosen = new Set([author.id, ...picked.map((a) => a.id)]);
-      const rest = shuffle(data.authors.filter((a) => !chosen.has(a.id)))
-        .sort((a, b) => Math.abs(a.birth_year - author.birth_year) - Math.abs(b.birth_year - author.birth_year));
-      picked.push(...rest.slice(0, need - picked.length));
-    }
-    return picked;
+    return shuffle(data.authors.filter((a) => a.id !== author.id))
+      .sort((a, b) => Math.abs(a.birth_year - author.birth_year) - Math.abs(b.birth_year - author.birth_year))
+      .slice(0, need);
   }
 
   function lifeDates(a) {
@@ -231,7 +262,8 @@
 
   function startRound() {
     round = buildRound();
-    choiceCount = choicesFor(difficulty);
+    choiceCount = choiceSetting;
+    roundLevel = difficulty;
     index = 0;
     score = 0;
     results = [];
@@ -427,6 +459,7 @@
   sessionRemove(AUTOSTART_KEY);
 
   setRoundSize(roundLength);
+  setChoices(choiceSetting);
   setDifficulty(difficulty);
   $("start-btn").addEventListener("click", requestRound);
   els.next.addEventListener("click", next);
