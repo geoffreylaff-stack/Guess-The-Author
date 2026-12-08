@@ -157,7 +157,8 @@ button.primary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2p
 button.primary.outline { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 button.primary.outline:hover { background: var(--paper); }
 
-.final-score { font-family: var(--serif); font-size: 1.5rem; margin: 0 0 1rem; }
+.final-score { font-family: var(--serif); font-size: 1.5rem; margin: 0 0 0.25rem; }
+.round-played { color: var(--muted); margin: 0 0 1rem; }
 .review { padding-left: 1.25rem; margin: 0 0 1.25rem; }
 .review li { margin-bottom: 0.35rem; }
 .review .mark-right { color: var(--right); font-weight: 700; }

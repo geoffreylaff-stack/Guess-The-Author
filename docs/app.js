@@ -97,7 +97,7 @@
     count: $("q-count"), score: $("q-score"), excerpt: $("excerpt"), choices: $("choices"),
     reveal: $("reveal"), verdict: $("verdict"), ansAuthor: $("ans-author"), ansDates: $("ans-dates"),
     ansPoem: $("ans-poem"), ansTitle: $("ans-title"), ansYear: $("ans-year"), ansNote: $("ans-note"), ansLink: $("ans-link"),
-    next: $("next-btn"), finalScore: $("final-score"), review: $("review"),
+    next: $("next-btn"), finalScore: $("final-score"), roundPlayed: $("round-played"), review: $("review"),
   };
 
   let roundLength = loadRoundSize();
@@ -359,6 +359,9 @@
   function renderSummary() {
     show(els.summary);
     els.finalScore.textContent = `You scored ${score} out of ${round.length}.`;
+    // The settings this round was played with (the menus below may since have been changed).
+    const level = DIFFICULTIES.find((d) => d.value === roundLevel).label;
+    els.roundPlayed.textContent = `This round: ${round.length} questions, ${choiceCount} choices, ${level}`;
     els.review.replaceChildren(...results.map((r) => {
       const li = document.createElement("li");
       const mark = document.createElement("span");

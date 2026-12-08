@@ -12,6 +12,10 @@ Before a round the player chooses three settings, which the browser remembers:
 - **Degree of Difficulty:** Easy, Medium or Hard (default Easy), which sets how close the wrong
   answers are to the right one (below).
 
+The page at the end of a round shows the score, each question's answer, and the settings the round
+was played with (for example "This round: 10 questions, 3 choices, Medium"), above the menus for
+the next round.
+
 The wrong answers are drawn from authors who meet the level's limits:
 
 | Level | Same form as the excerpt | Work written within | Born within | Pool of wrong answers |
