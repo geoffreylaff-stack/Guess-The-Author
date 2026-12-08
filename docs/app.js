@@ -134,8 +134,9 @@
     return ROUND_SIZES.includes(n) ? n : DEFAULT_ROUND_SIZE;
   }
 
-  // Both selectors (start screen and end-of-round screen) show the same setting.
-  const sizeSelects = [$("round-size"), $("round-size-again")];
+  // The settings menus are on the start screen only. "Play another round" keeps the
+  // previous round's settings; "Start Over" goes back to the start screen to change them.
+  const sizeSelects = [$("round-size")];
   function setRoundSize(n) {
     roundLength = n;
     for (const sel of sizeSelects) sel.value = String(n);
@@ -157,8 +158,7 @@
     return CHOICE_COUNTS.includes(n) ? n : DEFAULT_CHOICES;
   }
 
-  // Both selectors (start screen and end-of-round screen) show the same setting.
-  const choiceSelects = [$("answer-count"), $("answer-count-again")];
+  const choiceSelects = [$("answer-count")];
   function setChoices(n) {
     choiceSetting = n;
     for (const sel of choiceSelects) sel.value = String(n);
@@ -175,8 +175,7 @@
     return DIFFICULTIES.some((d) => d.value === v) ? v : DEFAULT_DIFFICULTY;
   }
 
-  // Both selectors (start screen and end-of-round screen) show the same setting.
-  const difficultySelects = [$("difficulty"), $("difficulty-again")];
+  const difficultySelects = [$("difficulty")];
   function setDifficulty(v) {
     difficulty = v;
     for (const sel of difficultySelects) sel.value = v;
@@ -359,7 +358,7 @@
   function renderSummary() {
     show(els.summary);
     els.finalScore.textContent = `You scored ${score} out of ${round.length}.`;
-    // The settings this round was played with (the menus below may since have been changed).
+    // The settings this round was played with; "Play another round" uses them again.
     const level = DIFFICULTIES.find((d) => d.value === roundLevel).label;
     els.roundPlayed.textContent = `This round: ${round.length} questions, ${choiceCount} choices, ${level}`;
     els.review.replaceChildren(...results.map((r) => {
@@ -376,7 +375,8 @@
     $("again-btn").scrollIntoView({ block: "nearest" });
   }
 
-  // Abandon the round and go back to the start screen (the round-size and difficulty choices are kept).
+  // Abandon the round and go back to the start screen, where the settings can be changed
+  // (the menus keep the last ones chosen).
   function startOver() {
     round = [];
     index = 0;
