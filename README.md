@@ -7,10 +7,14 @@ the title of the poem).
 
 Before a round the player chooses three settings, which the browser remembers:
 
-- **Questions Per Round:** 5, 10, 15, 20 or 25 (default 10).
+- **Questions Per Round:** 5, 10 or 15 (default 10). A saved choice of 20 or 25 from before reverts to 10.
 - **Choices Per Question:** 3, 4 or 5 (default 3).
 - **Degree of Difficulty:** Easy, Medium or Hard (default Easy), which sets how close the wrong
   answers are to the right one (below).
+
+The page at the end of a round shows the score, each question's answer, and the settings the round
+was played with (for example "This round: 10 questions, 3 choices, Medium"), above the menus for
+the next round.
 
 The wrong answers are drawn from authors who meet the level's limits:
 
