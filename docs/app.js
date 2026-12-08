@@ -4,7 +4,7 @@
   "use strict";
 
   // Questions per round: the player picks one of these; the choice is remembered.
-  const ROUND_SIZES = [5, 10, 15, 20, 25];
+  const ROUND_SIZES = [5, 10, 15];
   const DEFAULT_ROUND_SIZE = 10;
   const ROUND_SIZE_KEY = "gta-round-size";
   // Number of answers per question: the player picks one; the choice is remembered.
