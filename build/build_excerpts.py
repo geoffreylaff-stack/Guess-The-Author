@@ -1366,6 +1366,10 @@ def main():
         work_id = f"w{n + 1}"
         out_works.append({"id": work_id, "author_id": a["author_id"], "title": w["title"],
                           "published": w["pub_display"], "note": w["pub_note"], "form": w.get("form") or "novel",
+                          # The year the text was written, for choosing wrong answers of its time: the
+                          # `written` column where set (works published long after they were written),
+                          # else the first year of `pub_display` ("1711–12" -> 1711, "c. 1592" -> 1592).
+                          "written": int(w.get("written") or re.search(r"\d{4}", w["pub_display"]).group(0)),
                           # Empty for a text not on Gutenberg: the answer card then has no link.
                           "gutenberg_ids": [i for i in w["pg_ids"].split() if i.isdigit()]})
         records.append({"work": w, "work_id": work_id, "npos": npos, "cands": cands,
