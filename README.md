@@ -12,9 +12,10 @@ Before a round the player chooses three settings, which the browser remembers:
 - **Degree of Difficulty:** Easy, Medium or Hard (default Easy), which sets how close the wrong
   answers are to the right one (below).
 
-The page at the end of a round shows the score, each question's answer, and the settings the round
-was played with (for example "This round: 10 questions, 3 choices, Medium"), above the menus for
-the next round.
+The settings menus are on the start screen only. The page at the end of a round shows the score,
+each question's answer, and the settings the round was played with (for example "This round: 10
+questions, 3 choices, Medium"). **Play another round** starts a new round with the same settings;
+**Start Over** returns to the start screen, where they can be changed.
 
 The wrong answers are drawn from authors who meet the level's limits:
 
