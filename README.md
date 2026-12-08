@@ -14,11 +14,11 @@ Before a round the player chooses three settings, which the browser remembers:
 
 The wrong answers are drawn from authors who meet the level's limits:
 
-| Level | Same form as the excerpt | Work written within | Born within | Run of |
+| Level | Same form as the excerpt | Work written within | Born within | Pool of wrong answers |
 |---|---|---|---|---|
 | Easy | not required | 75 years | 100 years | 60 authors |
 | Medium | required | 25 years | 40 years | 10 authors |
-| Hard | required | 12 years | 30 years | 5 authors |
+| Hard | required | 12 years | 30 years | 6 authors, never fewer |
 
 - "Same form" means a work in the excerpt's form (novel, poetry, play or essay). Each candidate is
   dated by their work, in that form (or any form, on Easy), written nearest to the excerpt's work.
@@ -26,18 +26,26 @@ The wrong answers are drawn from authors who meet the level's limits:
 - A work's date here is the year it was written: its publication year, except for 27 works
   published 10 or more years after they were written, such as Pepys's diary (kept 1660–69,
   published 1825). These have a `written` year in `build/works.csv`; see "Written dates" below.
-- In date order, the quiz takes a run of that many candidates that includes the right author at a
-  random place, and draws the wrong answers at random from the others in the run. A small run
-  keeps the wrong answers close in time. Because the right author's place is random, it is not
-  usually the middle one of the answers by date. Candidates with the same date are put in random
-  order.
+- In date order, the quiz takes a run of candidates one longer than the pool, which includes the
+  right author at a random place, and draws the wrong answers at random from the others in the run.
+  A small pool keeps the wrong answers close in time. Because the right author's place is random,
+  it is not usually the middle one of the answers by date. Candidates with the same date are put
+  in random order.
+- On Hard, when fewer than 6 authors meet the limits, the nearest other authors in the same form
+  are added until there are 6: nearest by date of work, then by birth, ties in random order. For
+  *Pride and Prejudice* (1813) the limits give Edgeworth 1812, Scott 1814, Mary Shelley 1818 and
+  Irving 1820, and Cooper 1826 and Radcliffe 1794 are added. In periods with few authors in a form
+  the added ones can be far off: Bacon's *Essays* (1612) get Pepys 1664, Addison 1711, Hume 1741,
+  Johnson 1750, Burke 1757 and Goldsmith 1765.
 - When a level has too few candidates for the number of answers, the next easier level's limits
   are used (Hard, then Medium, then Easy); if even Easy has too few, the authors of any form born
   nearest the right one are used.
 - In simulations of 30,000 questions per setting, the wrong answers' works were written a median
   of 8 years from the excerpt's on Easy, 3 on Medium and 2 on Hard; about 42% of Easy's wrong
-  answers wrote in the excerpt's form, against 95–97% on Medium and Hard. Hard used its own limits
-  for 94% of questions with 3 answers and 81% with 5; the rest used an easier level's.
+  answers wrote in the excerpt's form, against 95–97% on Medium and 100% on Hard. Before Hard's
+  minimum of 6 (when Hard's pool was 5 and too few candidates meant falling back to Medium), Hard
+  fell back for 7–19% of questions; its wrong answers' works were written a mean of 4.4–5.9 years
+  from the excerpt's (90th percentile 10–16), against 7.3–7.4 (90th percentile 19) since.
 
 Every work was written and first published in English. Translations are excluded.
 

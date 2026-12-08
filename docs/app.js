@@ -18,11 +18,13 @@
   //                years of the excerpt's work;
   //   birthGap   - the author was born within this many years of the right author;
   //   pool       - wrong answers come from a run of this many such authors next to the
-  //                right author in date order: a small pool keeps them close in time.
+  //                right author in date order: a small pool keeps them close in time;
+  //   minPool    - if fewer authors than this meet the limits, the nearest others in the
+  //                same form (by date of work, then birth) are added to make up the number.
   const DIFFICULTIES = [
     { value: "easy", label: "Easy", sameForm: false, writtenGap: 75, birthGap: 100, pool: 60 },
     { value: "medium", label: "Medium", sameForm: true, writtenGap: 25, birthGap: 40, pool: 10 },
-    { value: "hard", label: "Hard", sameForm: true, writtenGap: 12, birthGap: 30, pool: 5 },
+    { value: "hard", label: "Hard", sameForm: true, writtenGap: 12, birthGap: 30, pool: 6, minPool: 6 },
   ];
   const DEFAULT_DIFFICULTY = "easy";
   const DIFFICULTY_KEY = "gta-difficulty";
@@ -210,13 +212,24 @@
   // difficulty `level`, each with the year of the work that qualifies them, plus the
   // right author with the excerpt's year. "Written" is the publication year except
   // for works published long after they were written (Pepys's diary, written in the
-  // 1660s, published 1825).
+  // 1660s, published 1825). If fewer than level.minPool authors meet the limits, the
+  // nearest others are added: by date of work, then by birth, ties in random order.
   function candidatesFor(author, work, level) {
     const list = [{ author, year: work.written }];
+    const others = [];
     for (const a of data.authors) {
-      if (a.id === author.id || Math.abs(a.birth_year - author.birth_year) > level.birthGap) continue;
+      if (a.id === author.id) continue;
       const year = nearestWritten(a.id, level.sameForm ? work.form : "any", work.written);
-      if (year !== null && Math.abs(year - work.written) <= level.writtenGap) list.push({ author: a, year });
+      if (year === null) continue;
+      const gap = Math.abs(year - work.written);
+      const born = Math.abs(a.birth_year - author.birth_year);
+      if (gap <= level.writtenGap && born <= level.birthGap) list.push({ author: a, year });
+      else others.push({ author: a, year, gap, born });
+    }
+    const short = (level.minPool || 0) - (list.length - 1);
+    if (short > 0) {
+      const nearest = shuffle(others).sort((x, y) => x.gap - y.gap || x.born - y.born);
+      for (const c of nearest.slice(0, short)) list.push({ author: c.author, year: c.year });
     }
     return list;
   }
