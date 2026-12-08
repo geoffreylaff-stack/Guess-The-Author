@@ -20,11 +20,13 @@
   //   pool       - wrong answers come from a run of this many such authors next to the
   //                right author in date order: a small pool keeps them close in time;
   //   minPool    - if fewer authors than this meet the limits, the nearest others in the
-  //                same form (by date of work, then birth) are added to make up the number.
+  //                same form (by date of work, then birth) are added to make up the number,
+  //                but only those within topUpWrittenGap and topUpBirthGap (Medium's limits),
+  //                so the pool can still fall short of minPool.
   const DIFFICULTIES = [
     { value: "easy", label: "Easy", sameForm: false, writtenGap: 75, birthGap: 100, pool: 60 },
     { value: "medium", label: "Medium", sameForm: true, writtenGap: 25, birthGap: 40, pool: 10 },
-    { value: "hard", label: "Hard", sameForm: true, writtenGap: 12, birthGap: 30, pool: 6, minPool: 6 },
+    { value: "hard", label: "Hard", sameForm: true, writtenGap: 12, birthGap: 30, pool: 6, minPool: 6, topUpWrittenGap: 25, topUpBirthGap: 40 },
   ];
   const DEFAULT_DIFFICULTY = "easy";
   const DIFFICULTY_KEY = "gta-difficulty";
@@ -212,7 +214,8 @@
   // right author with the excerpt's year. "Written" is the publication year except
   // for works published long after they were written (Pepys's diary, written in the
   // 1660s, published 1825). If fewer than level.minPool authors meet the limits, the
-  // nearest others are added: by date of work, then by birth, ties in random order.
+  // nearest others within the level's top-up limits are added: by date of work, then by
+  // birth, ties in random order.
   function candidatesFor(author, work, level) {
     const list = [{ author, year: work.written }];
     const others = [];
@@ -223,7 +226,9 @@
       const gap = Math.abs(year - work.written);
       const born = Math.abs(a.birth_year - author.birth_year);
       if (gap <= level.writtenGap && born <= level.birthGap) list.push({ author: a, year });
-      else others.push({ author: a, year, gap, born });
+      else if (gap <= (level.topUpWrittenGap ?? Infinity) && born <= (level.topUpBirthGap ?? Infinity)) {
+        others.push({ author: a, year, gap, born });
+      }
     }
     const short = (level.minPool || 0) - (list.length - 1);
     if (short > 0) {
