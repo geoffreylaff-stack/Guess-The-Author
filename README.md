@@ -5,26 +5,39 @@ English-language novel, story, play, poem or essay, and the player picks its aut
 answer the site shows the author's name and dates, plus the title and date of the work (and, for poetry,
 the title of the poem).
 
-Before a round the player chooses two settings, which the browser remembers:
+Before a round the player chooses three settings, which the browser remembers:
 
 - **Questions Per Round:** 5, 10, 15, 20 or 25 (default 10).
-- **Degree of Difficulty:** Easy, Medium or Hard (default Easy), which show 3, 4 or 5 answer
-  choices per question.
+- **Number of Answers Per Question:** 3, 4 or 5 (default 3).
+- **Degree of Difficulty:** Easy, Medium or Hard (default Easy), which sets how close the wrong
+  answers are to the right one (below).
 
-The wrong choices are meant to be plausible:
+The wrong answers are drawn from authors who meet the level's limits:
 
-- They are authors with a work in the same form as the excerpt (novel, poetry, play or essay)
-  written within 25 years of the excerpt's work, and born within 40 years of the right author.
-  Each is dated by that nearest work.
+| Level | Same form as the excerpt | Work written within | Born within | Run of |
+|---|---|---|---|---|
+| Easy | not required | 75 years | 100 years | 60 authors |
+| Medium | required | 25 years | 40 years | 10 authors |
+| Hard | required | 12 years | 30 years | 5 authors |
+
+- "Same form" means a work in the excerpt's form (novel, poetry, play or essay). Each candidate is
+  dated by their work, in that form (or any form, on Easy), written nearest to the excerpt's work.
+  "Born within" is measured from the right author's birth year.
 - A work's date here is the year it was written: its publication year, except for 27 works
   published 10 or more years after they were written, such as Pepys's diary (kept 1660–69,
   published 1825). These have a `written` year in `build/works.csv`; see "Written dates" below.
-- In date order, the quiz takes a run of up to 11 such authors that includes the right author at
-  a random place, and draws the wrong choices at random from the others in the run. Because the
-  right author's place is random, it is not usually the middle one of the choices by date.
-  Authors with the same date are put in random order.
-- When there are too few such authors (no other essayist was writing within 25 years of Pepys),
-  the authors of any form born nearest the right one fill the remaining places.
+- In date order, the quiz takes a run of that many candidates that includes the right author at a
+  random place, and draws the wrong answers at random from the others in the run. A small run
+  keeps the wrong answers close in time. Because the right author's place is random, it is not
+  usually the middle one of the answers by date. Candidates with the same date are put in random
+  order.
+- When a level has too few candidates for the number of answers, the next easier level's limits
+  are used (Hard, then Medium, then Easy); if even Easy has too few, the authors of any form born
+  nearest the right one are used.
+- In simulations of 30,000 questions per setting, the wrong answers' works were written a median
+  of 8 years from the excerpt's on Easy, 3 on Medium and 2 on Hard; about 42% of Easy's wrong
+  answers wrote in the excerpt's form, against 95–97% on Medium and Hard. Hard used its own limits
+  for 94% of questions with 3 answers and 81% with 5; the rest used an easier level's.
 
 Every work was written and first published in English. Translations are excluded.
 
