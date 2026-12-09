@@ -23,7 +23,7 @@ The wrong answers are drawn from authors who meet the level's limits:
 |---|---|---|---|---|
 | Easy | not required | 75 years | 100 years | 60 authors |
 | Medium | required | 25 years | 40 years | 10 authors |
-| Hard | required | 12 years | 30 years | 6 authors, never fewer |
+| Hard | required | 12 years | 30 years | 6 authors, topped up within Medium's limits |
 
 - "Same form" means a work in the excerpt's form (novel, poetry, play or essay). Each candidate is
   dated by their work, in that form (or any form, on Easy), written nearest to the excerpt's work.
@@ -37,20 +37,24 @@ The wrong answers are drawn from authors who meet the level's limits:
   it is not usually the middle one of the answers by date. Candidates with the same date are put
   in random order.
 - On Hard, when fewer than 6 authors meet the limits, the nearest other authors in the same form
-  are added until there are 6: nearest by date of work, then by birth, ties in random order. For
+  are added until there are 6: nearest by date of work, then by birth, ties in random order. Only
+  authors within Medium's limits (a work written within 25 years, born within 40) are added. For
   *Pride and Prejudice* (1813) the limits give Edgeworth 1812, Scott 1814, Mary Shelley 1818 and
   Irving 1820, and Cooper 1826 and Radcliffe 1794 are added. In periods with few authors in a form
-  the added ones can be far off: Bacon's *Essays* (1612) get Pepys 1664, Addison 1711, Hume 1741,
-  Johnson 1750, Burke 1757 and Goldsmith 1765.
+  the pool can stay under 6 (for 15% of excerpts); if it is too small for the number of answers,
+  the next easier level is used, as below. Bacon's *Essays* (1612), for example, have no other
+  essayist within 25 years, so their wrong answers come from Easy's limits (any form).
 - When a level has too few candidates for the number of answers, the next easier level's limits
   are used (Hard, then Medium, then Easy); if even Easy has too few, the authors of any form born
   nearest the right one are used.
 - In simulations of 30,000 questions per setting, the wrong answers' works were written a median
   of 8 years from the excerpt's on Easy, 3 on Medium and 2 on Hard; about 42% of Easy's wrong
-  answers wrote in the excerpt's form, against 95–97% on Medium and 100% on Hard. Before Hard's
-  minimum of 6 (when Hard's pool was 5 and too few candidates meant falling back to Medium), Hard
-  fell back for 7–19% of questions; its wrong answers' works were written a mean of 4.4–5.9 years
-  from the excerpt's (90th percentile 10–16), against 7.3–7.4 (90th percentile 19) since.
+  answers wrote in the excerpt's form, against about 96% on Medium and Hard. With 3, 4 and 5
+  answers, Hard used an easier level for 3.3%, 4.3% and 5.9% of questions, and its wrong answers'
+  works were written a mean of 5.5–6.1 years from the excerpt's (90th percentile 15–16, largest
+  76–81). Before the top-up was capped (when it added the nearest authors in the same form however
+  far off), those figures were 0%, a mean of 7.2–7.4 years and a 90th percentile of 18–19 (largest
+  153); before Hard had a minimum pool at all, Hard used an easier level for 7–19% of questions.
 
 Every work was written and first published in English. Translations are excluded.
 
