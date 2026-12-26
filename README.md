@@ -255,6 +255,14 @@ added later the same month; the tenth, William Cullen Bryant, is not included.
   text can cut lines; it has not been compared with the 1713 printing. Farquhar's *The Recruiting
   Officer*, added earlier, is also an Inchbald acting text.
 
+Mary Mapes Dodge (1831–1905; Gutenberg's catalog gives 1830) is quoted from *Hans Brinker; or, The
+Silver Skates* (1865), *Donald and Dorothy* (1883) and her verse for children, *Rhymes and Jingles*
+(copyright 1874; the title page is dated 1875). The *Hans Brinker* text is a later edition that adds
+her 1873 "Letter from Holland", which the start marker skips. In *Rhymes and Jingles* many poems
+have no title and are set apart by rows of hyphens, which the `rules` flag reads as poem breaks; the
+section heading "Garden Songs" is not shown as a poem's title. *Po-No-Kah* (on Gutenberg in a 1903
+edition) is left out, because its first publication could not be confirmed.
+
 Every author gets at least 50 excerpts where the texts allow (`AUTHOR_MIN` in
 `build_excerpts.py`). An author whose works give fewer, such as a poet with one collection, gets
 more from passages the slices did not choose, one at a time to whichever of its works has the
@@ -374,7 +382,7 @@ The `poems` column of `works.csv` tells the build how the edition sets out its p
 
 Flags can follow, each starting with `+`, for example `+col0+wrap`. They cover lines set flush left
 as titles (`col0`), long lines wrapped by the edition (`wrap`, `wraplc`, `wrap2`, `joinlong`), editors'
-textual notes (`apparatus`), rows of asterisks between poems (`stars`), subtitles and dedications
+textual notes (`apparatus`), rows of asterisks or hyphens between poems (`stars`, `rules`), subtitles and dedications
 (`capsub`, `lead`), numbered parts (`numparts`), speaker headings in dialogue poems (`speakers`),
 centred titles (`center`), sentences that run on across stanza breaks (`runon`), long-line
 couplets (`longverse`) and a title printed above the verse with no blank line between
