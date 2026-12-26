@@ -739,7 +739,8 @@ def is_poem_verse(lines):
 def title_case(heading):
     """'ODE TO A NIGHTINGALE' -> 'Ode to a Nightingale'. Headings already in mixed case are kept."""
     heading = re.sub(r"\s*\[[^\]]*\]\s*$", "", heading)  # "MEMORIAL TO D. C. [Vassar College, 1918]"
-    heading = re.sub(r"\b[A-Z](?: [A-Z]\b)+", lambda m: m.group(0).replace(" ", ""), heading)  # letter-spaced: "O D E" -> "ODE"
+    # letter-spaced: "O D E" -> "ODE"; not "WOULDN'T A-WOOING", whose "T A" are a word's end and a word
+    heading = re.sub(r"(?<!['’])\b[A-Z](?: [A-Z]\b(?!-))+", lambda m: m.group(0).replace(" ", ""), heading)
     initials = re.search(r"(?:\b[A-Z]\. ?){2,}$", heading.replace("_", "").strip())
     heading = re.sub(r"\s+", " ", heading.replace("_", "")).strip().rstrip(".:;,")
     if initials:
@@ -808,6 +809,9 @@ def split_poems(body, mode):
           next title set flush left (needs a "re:" mode); "stars" - a row of asterisks
           between poems starts a new poem, known by its first line (straight after a
           title it is only an ornament). Without "stars" such a row is only a break;
+          "rules" - the same for a row of five or more hyphens ("----------"), and a
+          heading ending "Songs", "Rhymes", "Jingles" or "Verses" ("GARDEN SONGS.") is a
+          section heading, whose poems go by their first lines;
           "capsub" - a capitalised line set flush left with indented lines below it
           in the same block is a title and its subtitle (the subtitle is not shown);
           "numparts" - "II. OUTSIDE CHURCH" under a titled poem is its second part;
@@ -826,7 +830,7 @@ def split_poems(body, mode):
           parts of the current poem if it starts with part 1; otherwise each
           is a separate untitled poem, known by its first line."""
     # Only known flags at the very end count: a "re:" pattern may itself contain "+".
-    m = re.match(r"^(.*?)((?:\+(?:col0|wraplc|wrap2|wrap|apparatus|stars|capsub|numparts|speakers|lead|joinlong|center|runon|longverse|headline))*)$", mode, re.S)
+    m = re.match(r"^(.*?)((?:\+(?:col0|wraplc|wrap2|wrap|apparatus|stars|rules|capsub|numparts|speakers|lead|joinlong|center|runon|longverse|headline))*)$", mode, re.S)
     mode, flags = m.group(1), set(filter(None, m.group(2).split("+")))
     blocks, col0, raws, lowcaps = [], set(), {}, set()
     title_re = re.compile(mode[3:]) if mode.startswith("re:") else None
@@ -894,6 +898,9 @@ def split_poems(body, mode):
         if re.fullmatch(r"(?:\*\s*){3,}", "".join(raw).strip()):
             blocks.append("stars" if "stars" in flags else None)  # a row of asterisks
             continue
+        if "rules" in flags and re.fullmatch(r"-{5,}", "".join(raw).strip()):
+            blocks.append("stars")  # a row of hyphens between poems: as "stars"
+            continue
         if is_epigraph(raw):
             # An epigraph (usually another writer's lines) and its source: never quoted.
             if len(raw) == 1 and blocks:
@@ -940,7 +947,7 @@ def split_poems(body, mode):
             # Editions often set a poem's first word in capitals: "I CAUGHT this morning".
             first = next(st for st in stanzas if st)
             m = re.match(r"^([“‘\"'(]?(?:[AIO] )?)([A-Z][A-Z’']+)(?=[\s,;:!?.—-])(.*)$", first[0])
-            if m and re.search(r"[a-z]", m.group(3)):
+            if m and (re.search(r"[a-z]", m.group(3)) or not m.group(3).strip(" !?.,;:—-")):  # or one word: "HOLLOA!"
                 # "I HAVE" -> "I have", "A BUGLER" -> "A bugler", but "O LORD" -> "O Lord"
                 word = m.group(2).lower() if m.group(1)[-2:] in ("I ", "A ") else m.group(2).capitalize()
                 first[0] = m.group(1) + word + m.group(3)
@@ -957,6 +964,9 @@ def split_poems(body, mode):
         if title and re.fullmatch(r"(?:l['’])?envo[iy]\.?", title_case(text), re.I):
             stanzas.append(None)  # a ballade's envoy belongs to the ballade
             return
+        if title and re.fullmatch(r"(?:the )?moral\.?", title_case(text), re.I):
+            stanzas.append(None)  # "THE MORAL." of a fable belongs to the fable
+            return
         flush()
         title, untitled, parts = title_case(text), False, False
         if title.lower() in ("another", "the same", "another on the same", "the same continued"):
@@ -964,6 +974,8 @@ def split_poems(body, mode):
         elif all(w.capitalize() in GENERIC_TITLE_WORDS or w.lower() in ("of", "and", "the", "in", "by")
                  or re.fullmatch(ROMAN, w) for w in re.findall(r"[A-Za-z]+", title)):
             title = None  # a section heading such as "POEMS." or "SONNETS": poems below go by first line
+        elif "rules" in flags and title.split()[-1] in ("Songs", "Rhymes", "Jingles", "Verses"):
+            title = None  # "GARDEN SONGS.": in a book of short pieces between rules, a section heading
 
     title_italic = False
     heading_count = collections.Counter(

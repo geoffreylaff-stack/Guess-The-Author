@@ -1567,6 +1567,13 @@ window.QUIZ_DATA = {
    "born": "1580",
    "died": "1627",
    "birth_year": 1580
+  },
+  {
+   "id": "adodge",
+   "name": "Mary Mapes Dodge",
+   "born": "1831",
+   "died": "1905",
+   "birth_year": 1831
   }
  ],
  "works": [
@@ -7337,6 +7344,42 @@ window.QUIZ_DATA = {
    "written": 1621,
    "gutenberg_ids": [
     "75606"
+   ]
+  },
+  {
+   "id": "w481",
+   "author_id": "adodge",
+   "title": "Hans Brinker; or, The Silver Skates",
+   "published": "1865",
+   "note": "Gutenberg text is a later edition with the 1873 \"Letter from Holland\"",
+   "form": "novel",
+   "written": 1865,
+   "gutenberg_ids": [
+    "764"
+   ]
+  },
+  {
+   "id": "w482",
+   "author_id": "adodge",
+   "title": "Donald and Dorothy",
+   "published": "1883",
+   "note": "serialized in St. Nicholas from 1881",
+   "form": "novel",
+   "written": 1883,
+   "gutenberg_ids": [
+    "28856"
+   ]
+  },
+  {
+   "id": "w483",
+   "author_id": "adodge",
+   "title": "Rhymes and Jingles",
+   "published": "1874",
+   "note": "copyright 1874; title page dated 1875",
+   "form": "poetry",
+   "written": 1874,
+   "gutenberg_ids": [
+    "46486"
    ]
   }
  ],
@@ -85291,6 +85334,481 @@ window.QUIZ_DATA = {
    "work_id": "w480",
    "kind": "verse",
    "text": "Upon the first night of our nuptial honours\nDestruction play her triumph, and great mischiefs\nMask in expected pleasures! ’tis prodigious!\nThey’re things most fearfully ominous; I like ’em not.—\nRemove these ruin’d bodies from our eyes."
+  },
+  {
+   "id": "x797bdab5fb",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "Every year millions of dollars are spent in repairing dikes and regulating water levels. If these important duties were neglected, the country would be uninhabitable. Already dreadful consequences, as I have said, have followed the bursting of these dikes."
+  },
+  {
+   "id": "x16fbd9094d",
+   "work_id": "w481",
+   "kind": "dialogue",
+   "text": "“Oh, I beg your pardon. You see, I am nearly fourteen, and so large for my age that other girls seem small to me, but that is nothing. Perhaps you will shoot up far above me yet, but not unless you dress more warmly, though. Shivering girls never grow.”"
+  },
+  {
+   "id": "xe3fccb4787",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "Not a footprint marred the sanded paths where pebbles and seashells lay in fanciful designs. Every window shutter was tightly closed as though air and sunshine were poison, and the massive front doors were never opened except on the occasion of a wedding, a christening, or a funeral."
+  },
+  {
+   "id": "x20c6e8a896",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "It was strange, too, that the saint should have found certain things made by the elder children and had actually placed them upon the table, labeled with parents’ and grandparents’ names. But all were too much absorbed in happiness to notice slight inconsistencies."
+  },
+  {
+   "id": "x715df5df47",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "This excitement over, they began to travel more leisurely and indulge in conversation and frolic. Sometimes they stopped to exchange a word with the guards who were stationed at certain distances along the canal. These men, in winter, attend to keeping the surface free from obstruction and garbage."
+  },
+  {
+   "id": "xe21f645051",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "Everyone speculated in tulips, even bargemen and rag women and chimney sweeps. The richest merchants were not ashamed to share the excitement. People bought bulbs and sold them again at a tremendous profit without ever seeing them. It grew into a kind of gambling."
+  },
+  {
+   "id": "x5b17bf5520",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "Without a thought of harm she coquetted with her studies, her duties, even her little troubles. She coquetted with her mother, her pet lamb, her baby brother, even with her own golden curls--tossing them back as if she despised them. Everyone liked her, but who could love her?"
+  },
+  {
+   "id": "x0081033722",
+   "work_id": "w481",
+   "kind": "dialogue",
+   "text": "He gained admittance and was playing upon it with all his might when the regular organist chanced to enter the building. The man stood awestruck. He was a good player himself, but he had never heard such music before. ‘Who is there?’ he cried."
+  },
+  {
+   "id": "xc9b6348881",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "Mounted upon shining runners, it slid along, pushed by the sleepiest of servants, who, looking neither to the right nor the left, bent himself to his task while she cast direful glances upon the screaming little rowdies who invariably acted as bodyguard."
+  },
+  {
+   "id": "x7038929ca9",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "The men in the stern would not even look at him. Three drays on runners came along, but they were already loaded to the utmost. Then an iceboat, a beautiful, tempting little one, whizzed past like an arrow. The boys had just time to stare eagerly at it when it was gone."
+  },
+  {
+   "id": "x2003dd6594",
+   "work_id": "w481",
+   "kind": "dialogue",
+   "text": "By this time the boys had reached the “beautiful room with three beds in it.” A dumpy little maiden with long earrings met them at the doorway, dropped them a curtsy, and passed out. She carried a long-handled thing that resembled a frying pan with a cover."
+  },
+  {
+   "id": "xf13237a721",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "Its hideous reveille, clanging through the house, generally startled the drowsiest lodgers into activity, but the maiden would not allow it to be sounded this morning."
+  },
+  {
+   "id": "x9a0d7b0482",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "Meanwhile, as if to reward the citizens for allowing her to have her way for once, Nature departs from the invariable level, wearing gracefully the ornaments that have been reverently bestowed upon her."
+  },
+  {
+   "id": "xb88389c298",
+   "work_id": "w481",
+   "kind": "dialogue",
+   "text": "There was no lingering at the threshold when the cordial “Good night!” was spoken. Even while our boys were mounting the stairs, the invisible household fairies again clustered around them, whispering that system and regularity had been chief builders of the master’s prosperity."
+  },
+  {
+   "id": "x69b21707aa",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "The yard was well stocked, and better than all, was provided with a complete set of skittles, so our boys soon turned the detention into a frolic. The wind was troublesome even in that sheltered quarter, but they were on good standing ground and did not mind it."
+  },
+  {
+   "id": "x2d63f13ad2",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "Then he conferred a moment with his assistant, who listened with great outward deference but was inwardly rejoicing at the grand joke he would have to tell his fellow students."
+  },
+  {
+   "id": "xa7241297c4",
+   "work_id": "w481",
+   "kind": "dialogue",
+   "text": "Her whole countenance was changed. She looked like one who had never wept, never felt a moment’s weakness. Her voice was low but decided. “I stay with my husband, mynheer.”"
+  },
+  {
+   "id": "x44afb501c5",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "The idiot had immediately sprung to his feet, in full possession of all his faculties, knocked over the doctor or thrashed him (there was admitted to be a slight uncertainty as to which of these penalties was inflicted), then sat down and addressed him for all the world like a lawyer."
+  },
+  {
+   "id": "x275226dadd",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "The dame, though none of your fragile ladies, was in such a state of alarm and excitement at the bold step they were taking in lifting him without the meester’s orders that she came near pulling her husband over, even while she believed herself to be his main prop and support."
+  },
+  {
+   "id": "xcc902b842e",
+   "work_id": "w481",
+   "kind": "dialogue",
+   "text": "The sun had gone down quite out of sight when our hero--with a happy heart but with something like a sneer on his countenance as he jerked off the wooden “runners”--trudged hopefully toward the tiny hutlike building, known of old as the “idiot’s cottage.”"
+  },
+  {
+   "id": "x75452b8d5a",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "Through many an hour of sore temptation she had dreaded almost to look upon it, lest she might be tempted to disobey her husband’s request. It had been hard to see her children hungry and to know that the watch, if sold, would enable the roses to bloom in their cheeks again."
+  },
+  {
+   "id": "xbce213cefe",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "The dame’s thee proved her mingled fear and delight, even more than the rush which she made toward her husband. Soon he was comfortably settled under the new cover, declaring, as his vrouw tucked him in snug and warm, that it was the last daylight that should see him abed."
+  },
+  {
+   "id": "xb982ece194",
+   "work_id": "w481",
+   "kind": "dialogue",
+   "text": "He had soon suspected that his fairy godmother was the mysterious “friend” who bought them. This settled, he had boldly charged her with the deed, and she, knowing well that all her little savings had been spent in the purchase, had not had the face to deny it."
+  },
+  {
+   "id": "x7f66001f10",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "The skate case was elegantly made of crimson morocco, ornamented with silver. If a fairy had designed its delicate tracery, they could not have been more daintily beautiful."
+  },
+  {
+   "id": "x89ecdb6f34",
+   "work_id": "w481",
+   "kind": "narration",
+   "text": "Years ago he had suddenly appeared in the place a lad of eighteen, learned his trade faithfully, and risen in the confidence of his employer, been taken in as a partner soon after the time was up. Finally, when old Willett died, had assumed the business on his own hands."
+  },
+  {
+   "id": "xa70ae25008",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "All difficulties that were under his power to control he would bravely meet; but when anything troubled him which he could not remedy,--in fact, on occasions when he was perplexed, worried, or unable to decide promptly upon a course of action,--he often was a changed being."
+  },
+  {
+   "id": "x2c3574e08b",
+   "work_id": "w482",
+   "kind": "dialogue",
+   "text": "At this very moment he was wondering at his own weakness \"in turning himself into a miserable land-lubber, all for love of the capt'n and the two little middies.\""
+  },
+  {
+   "id": "x2cf02deef3",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "She was thoroughly sincere and full of sympathy for the kind, painstaking man who, notwithstanding one or two peculiarities which she and her brother could not help observing, was really a good teacher."
+  },
+  {
+   "id": "x3432364c3a",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "But that same learned instructor would have delighted in the cleverness of the sons and daughters, had he been so fortunate as to direct their studies."
+  },
+  {
+   "id": "x59ca303ee2",
+   "work_id": "w482",
+   "kind": "dialogue",
+   "text": "\"It is sure to come soon. I've had pulls at this tangle from time to time without getting a fair hold of it. But I intend to straighten it out before long, or know the reason why.\""
+  },
+  {
+   "id": "x6deb6e39f4",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "He had remained up to write a letter to a friend at boarding-school, and somehow had managed to upset his inkstand. His attempts to prevent serious damage had only increased the mischief. A pale but very large ink-stain stared up at him from the wet carpet."
+  },
+  {
+   "id": "xee435c8ac7",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "I don't know where she was. One instant we men was all obeyin' orders; the next, everything was wild. It was dark night, women screamin', men shoutin', the ship sinkin', some hollerin' she was afire, and every one savin' himself an' others as best he could."
+  },
+  {
+   "id": "xd6205bd4ce",
+   "work_id": "w482",
+   "kind": "dialogue",
+   "text": "Meantime the noble old church on Broadway stood calmly overlooking the bustle and hurry of Wall Street, where the \"money, money, money\" chorus goes on day after day, ceasing only on Sundays and holidays, and when the clustering stars shed their light upon the spire."
+  },
+  {
+   "id": "xc66f2bb143",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "It did not occur to him to mention that the idea of a house-picnic was purely an invention of his own; nor did he suspect that it was one which could have found favor only in the brain of a doting and rich bachelor uncle."
+  },
+  {
+   "id": "x8e8bc50d7a",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "The drawing was perfect, the coloring exquisite, and so well were the pictures lighted, so cunningly provided with dark backgrounds, that they seemed really to be paintings."
+  },
+  {
+   "id": "xf0f5f5142b",
+   "work_id": "w482",
+   "kind": "dialogue",
+   "text": "The boys who had thimbles, and the girls who had balls, had great fun displaying their prizes, and trying to \"trade.\" After a deal of laughter and merry bargaining, the gifts became properly distributed, and then the piano and violin significantly played \"Home, Sweet Home!\""
+  },
+  {
+   "id": "x391def398b",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "Meantime, a pleasant heat came in upon her from the warm hall, not a sound was to be heard, and she was soon lost in the enjoyment of the book, which had carried her across the seas, far into foreign scenes and places."
+  },
+  {
+   "id": "x8c34ae1acb",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "It has been my great consolation to think and speak of your father and her as my brother and sister, and to see you, day by day, growing to love and honor her memory as she deserved. Now, do you not understand it all?"
+  },
+  {
+   "id": "xdd09123aa6",
+   "work_id": "w482",
+   "kind": "dialogue",
+   "text": "And if the honorary members were troublesome now and then, scaring the girls half to death with lizards, toads, or harmless garter-snakes, why it was only \"the boys;\" and after all, it really was fun to scream a little by way of lightening the more solid pursuits of the club."
+  },
+  {
+   "id": "x49826d9770",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "He is sitting in his arm-chair by the window, but the warm breeze stealing through the closed blinds is not lulling him to repose; his face is troubled, and he holds something in his hand which he is studying intently, though it seems to give him no satisfaction."
+  },
+  {
+   "id": "x922cbda397",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "They were linked by a hidden bond; and while they laughed heartily at their own expense, and tacitly confessed themselves beaten, they compelled all outsiders to be satisfied with guessing and with hints of the catastrophe that somehow came to light."
+  },
+  {
+   "id": "xa025319f9b",
+   "work_id": "w482",
+   "kind": "dialogue",
+   "text": "\"Not extra,\" he answered, in an aggravating tone--first looking up at the windows to be sure that none of the family were near; \"think the girth's 'most broke; 't ain't worth while to be too pertickler.\""
+  },
+  {
+   "id": "xd9ecf9c747",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "She turned the key in the lock and ran to the window, pulling its green-paper shade aside. Nothing to be seen but tumble-down out-buildings, a dog-kennel, trampled grass, an empty clothes-line, and a barrel or two."
+  },
+  {
+   "id": "x625e916f81",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "Parents and their children were separated in the darkness--all, passengers and crew alike, too panic-stricken to act in concert. In the distracting terror of the occasion, there was great difficulty in lowering the steamer's boats--now their only possible hope of rescue."
+  },
+  {
+   "id": "x7da79c7e44",
+   "work_id": "w482",
+   "kind": "dialogue",
+   "text": "\"A fellow can't do more than use his wits, after all,\" he said to himself, \"and all this studying and getting ready to enter Columbia College next year, as Uncle says I may, will do well enough afterward; but at present we've something else to attend to.\""
+  },
+  {
+   "id": "x482c4285e0",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "A shutter in some other part of the building blew open violently, and the wind moaned through the pine-trees at the corner of the house. Then the sweet, warm visions that had comforted her faded from her mind and a dreadful loneliness came over her."
+  },
+  {
+   "id": "x442dcfd7fe",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "If need be, he could settle there for a while, and patiently follow every possible clew that presented itself. Perhaps the chain had been purchased there. What more likely, he thought, than that, just before sailing, his mother had bought the pretty little trinket as a parting souvenir?"
+  },
+  {
+   "id": "xeb857258bd",
+   "work_id": "w482",
+   "kind": "dialogue",
+   "text": "\"Ah, no! It is the mother I am thinking of. How proud and happy she would be now with this beautiful daughter! For surely this is your sister's likeness, sir?\""
+  },
+  {
+   "id": "x19d1e8059e",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "Yes, all things considered, he would do so in this instance. His uncle had given him permission to do whatever, in his own judgment, was necessary to be done; therefore, despite his just scruples, he decided that this was a necessary act."
+  },
+  {
+   "id": "xd93bad35a9",
+   "work_id": "w482",
+   "kind": "narration",
+   "text": "My earnings enabled my poor husband to stay and take the waters; and when he grow better, as he did, he got a situation with a photographer in the town. But it was only for a while. He sickened again--Heaven rest and bless his precious soul!--and soon passed away like a little child."
+  },
+  {
+   "id": "x53aa05816b",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "How, growing ever bolder,\nWith his reed upon his shoulder,\nAnd an acorn-shield upon his little arm\nWell equipped--\nHe sought a mighty giant,\nWho was known as \"Worm, the pliant,\"\nAnd after giving battle, fierce and warm,\nLeft him whipped.",
+   "poem": "Elfin Jack, the Giant-Killer"
+  },
+  {
+   "id": "x674b20421d",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Short was his song,\nThough his bill it was long;\nHis weight altogether\nNot more than a feather.\nFrom dipping his head\nIn the sunset red,\nAnd gilding his side\nIn its fiery tide,\nHe gleamed like a jewel,\nAnd darted around,\n'Twixt sunlight and starlight,\nNe'er touching the ground.",
+   "poem": "Little green Hummer"
+  },
+  {
+   "id": "x05b49a2127",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Up in the tree top, down in the ground,\nHigh in the blue sky, far, all around,--\nNear by and everywhere creatures are striving,\nLabor is surely the price of their thriving.",
+   "poem": "Song of Summer"
+  },
+  {
+   "id": "x2c5003b185",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Valleys, hills, and mountain passes,\nSunny fields and drear morasses,\nSilent plains and busy towns,\nYankee meadows, English downs,--\nWhether crowded, lone or wild,\nSo it holds one little child,--\nEvery spot, he knows by heart;\nWhat if half the world apart?",
+   "poem": "A Song of Saint Nicholas"
+  },
+  {
+   "id": "xab1c334c5e",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Another old lady, all dressed in patches,\nLived upon nothing but Lucifer matches;\nSo the world, it made her strangle and cough,\nAnd sure as you rubbed her you set her off.",
+   "poem": "The Difference"
+  },
+  {
+   "id": "x5973380335",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Two little froggies they sighed to one another:\n\"Our puddle is all liquor and no meat.\n\nLet us sit upon the bank, where the lovely mud is shining,\nAnd maybe we'll see something good to eat.\"",
+   "poem": "Two Little Froggies"
+  },
+  {
+   "id": "xaea6d682d1",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Four little piggies, bound for a frolic,\nAte green apples till one got the colic.\nOne was so greedy he stuffed his maw;\nOne munched so hard that he cracked his jaw.\nOne had the toothache and couldn't chew a bit,\nSo he swallowed them whole and died in a fit.",
+   "poem": "Four little piggies, bound for a frolic"
+  },
+  {
+   "id": "xf832ad4bba",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "\"Attention, class!\" said the cat-mamma,\n\"And tell me quick where your noses are.\"\nAt this all the kittens sniffed the air\nAs though it were filled with a perfume rare.",
+   "poem": "Pussy's Class"
+  },
+  {
+   "id": "xa335fe8bc3",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Together their voices in harmony blend,\nAnd steep all their days in a joy without end;\nAnd yet in their hearts they have always confessed\nThat lovely duet long ago was the best,\nWhen they tingled their lips at the musical comb,\nAnd told all the world there was \"zno blaizzz liew zhome.\"",
+   "poem": "Comb Music"
+  },
+  {
+   "id": "x4a21998bed",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "A dog was she of high degree,\nBorn of an ancient family.\nFrom her mother's side\nCame her Spanish pride;\nShe had royal ways,\nAnd her pedigree reckoned\nFrom the glorious days\nOf Charles the Second!",
+   "poem": "The Dainty Miss Rose"
+  },
+  {
+   "id": "x49731a6259",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Oh my! if she hadn't had\nHer faithful sister Ann,\nNo one ever would have come\nTo kill that wicked man!",
+   "poem": "Fairy Tales"
+  },
+  {
+   "id": "xe1e10a41f2",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Is it looking in, Mammy, that hinders the boil?\nWell, I'd feel very bad for my pudding to spoil;\nSo I'll cover it up, like a good little son,\nAnd play on the floor till you tell me it's done.",
+   "poem": "The Cook's Little Boy"
+  },
+  {
+   "id": "xaa23204487",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "At eight he was slender; at seven, quite fat;\nAt six he was saucy--depend upon that!\nAt five he put on his first trowsers and jacket;\nAt four who could match him for making a racket?",
+   "poem": "Harry"
+  },
+  {
+   "id": "x64f86d4802",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "A glow in the sunshine,\nA pulse in the air,\nA something of gladness--\nWe cannot tell where;\nBlue, born of heaven,\nFilling the sky;\nA laugh in the brooklet\nHastening by;\nA stirring of insects\nWaking the wood;\nPrayer breathed in secret:\n\"God, thou art good!\"",
+   "poem": "Out of the Ground"
+  },
+  {
+   "id": "x40840af2b1",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "'Tis writ on the air,\nIn incense and harmony\nBreathed everywhere!\nWinds murmur no longer\nTheir woe to the pines--\nBut spiders are spinning\nTheir gossamer lines.\nBlue-birds are darting\nThe branches among,\nWild with a pleasure\nOnly half sung.",
+   "poem": "Out of the Ground"
+  },
+  {
+   "id": "xc3be36ce7f",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "But when did the heartless, disdainful, and flat\nLive on, unrebuked by this world's tit for tat?\nAnd why did our frog trust his fate to a rat?\nOne day, as he drove,\nThere came forth to stare--\nKingfisher and Duck--\nA most comical pair.",
+   "poem": "The Frog Who Wouldn't A-Wooing Go"
+  },
+  {
+   "id": "xc283e75558",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "These words were his last. He never moved more,\nBut lay through the starlight, all fainting and sore\n(And those weary night-watchers, how rasping their snore)!\nIn the morning they found him\nStretched out stiff and stark--\nHe had died all alone\nIn the cold and the dark.",
+   "poem": "The Frog Who Wouldn't A-Wooing Go"
+  },
+  {
+   "id": "x6e358993b2",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "They were here; they were gone while their kisses were warm.\nI scarce knew the hour when they slipped from my arm--\nOh! where was I looking when peerless and sweet,\nThey followed the track of your echoless feet?",
+   "poem": "A Birthday"
+  },
+  {
+   "id": "x35d46fa230",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "There she comes! as clear as day,--\nNow the clouds are going away.\nShe is smiling, I can see,\nAnd she's looking straight at me.\n\nPretty moon, so bright and round,\nWon't you tell me what you found?",
+   "poem": "At the Window"
+  },
+  {
+   "id": "xac0fa97d58",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Firelight flashed in the darkened room,\nShadows were sliding and creeping\nOver the beds where, half in the gloom,\nTwo little children were sleeping.",
+   "poem": "Red and White"
+  },
+  {
+   "id": "xa1421af1d5",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "A horrible black humble bumble,\nBound straight for my beautiful nose;\nFor an instant (I'll own) I did tumble,\nBut quickly in majesty rose.\nEach childish emotion I swallowed,\nMoving onward as fast as I could;\nThe great buzzing monster, he followed\nTill we came to a shadowy wood.",
+   "poem": "Master Tremble's Adventure"
+  },
+  {
+   "id": "x01dac06558",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "With deepened joy and prayerful love\nAll in the autumn's splendor,\nI hail you, boy of mine, and give\nA welcome proud and tender.\n'Tis grand to take the birthdays in,\nIf, while the years we're counting,\nIn heart and soul, in hope and aim,\nWe steadily keep mounting.",
+   "poem": "A Birthday Rhyme"
+  },
+  {
+   "id": "x0427075ebe",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Kneeling, fair, in the twilight gray,\nA beautiful child was trying to pray;\nHis cheek on his mother's knee,\nHis bare little feet half hidden,\nHis smile still coming unbidden,\nAnd his heart brimful of glee.",
+   "poem": "Learning to Pray"
+  },
+  {
+   "id": "xc3f5eb334a",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "The mother, singing, clasped him tight,\nKissing and cooing her fond \"Good night,\"\nAnd treasured his every word;\nFor well she knew that the artless joy\nAnd love of her precious, innocent boy\nWere a prayer that her Lord had heard.",
+   "poem": "Learning to Pray"
+  },
+  {
+   "id": "xd49234aeaf",
+   "work_id": "w483",
+   "kind": "verse",
+   "text": "Whether life be bright or drear,\nThere's a message, sweet and clear,\nWhispered down to every ear--\nHear it!",
+   "poem": "Resolution"
   }
  ]
 };
